@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Discovery Kingdom Child Care — Daycare &amp; Preschool in Charleston, WV</title>
+<meta name="description" content="Discovery Kingdom Child Care in Charleston, WV — infant care, toddler care, preschool, school-age care and a summer program at 1400 Quarrier St. Call (304) 345-5437.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --red: #ef4925;
+    --red-dark: #d63a18;
+    --orange: #ff8c24;
+    --navy: #102e41;
+    --navy-light: #1b4258;
+    --sky: #7cc4e8;
+    --sky-light: #e8f4fb;
+    --cream: #fff8f2;
+    --ink: #102e41;
+    --muted: #4d6474;
+    --line: #eadfd8;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    color: var(--ink);
+    background: #fff;
+    line-height: 1.6;
+    font-size: 17px;
+  }
+  h1, h2, h3 { font-family: 'Fraunces', Georgia, serif; line-height: 1.15; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+  .section { padding: 88px 0; }
+  .eyebrow {
+    font-size: 13px; font-weight: 800; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--red); margin-bottom: 12px;
+  }
+  .section-title { font-size: clamp(30px, 4.5vw, 44px); color: var(--navy); margin-bottom: 16px; }
+  .section-sub { color: var(--muted); max-width: 640px; margin-bottom: 40px; }
+
+  header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(255, 255, 255, 0.97);
+    border-bottom: 1px solid var(--line);
+  }
+  .header-inner {
+    max-width: 1100px; margin: 0 auto; padding: 14px 24px;
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  }
+  .logo { display: flex; align-items: center; gap: 12px; }
+  .logo-mark { flex: 0 0 auto; width: 44px; height: 44px; }
+  .logo-text { font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 23px; color: var(--navy); line-height: 1.05; }
+  .logo-text small { display: block; font-family: 'Inter', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.28em; text-transform: uppercase; color: var(--red); }
+  nav { display: flex; gap: 28px; font-size: 15px; font-weight: 600; color: var(--navy); }
+  nav a:hover { color: var(--red); }
+  .header-call {
+    background: var(--red); color: #fff; font-weight: 700; font-size: 15px;
+    padding: 10px 18px; border-radius: 999px; white-space: nowrap;
+  }
+  .header-call:hover { background: var(--red-dark); }
+  @media (max-width: 760px) { nav { display: none; } }
+
+  .hero { background: var(--cream); overflow: hidden; }
+  .hero-inner { max-width: 1100px; margin: 0 auto; padding: 96px 24px 88px; }
+  .hero h1 { font-size: clamp(40px, 6.5vw, 66px); color: var(--navy); max-width: 820px; margin-bottom: 18px; }
+  .hero h1 em { color: var(--red); font-style: normal; }
+  .hero p { font-size: clamp(17px, 2.2vw, 21px); max-width: 640px; color: var(--muted); margin-bottom: 32px; }
+  .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+  .btn {
+    display: inline-block; font-weight: 700; font-size: 16px;
+    padding: 14px 26px; border-radius: 999px;
+  }
+  .btn-red { background: var(--red); color: #fff; }
+  .btn-red:hover { background: var(--red-dark); }
+  .btn-outline { background: #fff; color: var(--navy); border: 2px solid var(--navy); }
+  .btn-outline:hover { background: var(--navy); color: #fff; }
+  .hero-rainbow { margin-top: 44px; max-width: 520px; }
+
+  .trust { background: var(--navy); color: #fff; }
+  .trust-inner {
+    max-width: 1100px; margin: 0 auto; padding: 28px 24px;
+    display: flex; gap: 40px; flex-wrap: wrap; justify-content: center; text-align: center;
+  }
+  .trust-item b { display: block; font-family: 'Fraunces', Georgia, serif; font-size: 25px; color: #fff; }
+  .trust-item span { font-size: 14px; opacity: 0.85; }
+
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+  @media (max-width: 820px) { .about-grid { grid-template-columns: 1fr; gap: 32px; } }
+  .about-grid p { color: var(--muted); margin-bottom: 16px; }
+  .about-quote {
+    border-left: 3px solid var(--orange); padding-left: 18px; margin: 24px 0;
+    font-family: 'Fraunces', Georgia, serif; font-size: 21px; color: var(--navy); line-height: 1.4;
+  }
+  .about-list { list-style: none; }
+  .about-list li {
+    padding: 12px 0 12px 30px; border-bottom: 1px solid var(--line);
+    position: relative; font-weight: 600; color: var(--navy);
+  }
+  .about-list li::before {
+    content: ""; position: absolute; left: 0; top: 20px;
+    width: 12px; height: 12px; border-radius: 50%; background: var(--orange);
+  }
+  .about-list li span { display: block; font-weight: 400; color: var(--muted); font-size: 15px; }
+
+  .programs { background: var(--sky-light); }
+  .program-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  @media (max-width: 820px) { .program-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .program-grid { grid-template-columns: 1fr; } }
+  .program-card {
+    background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 28px;
+  }
+  .program-card .dot { width: 14px; height: 14px; border-radius: 50%; margin-bottom: 14px; }
+  .program-card h3 { font-size: 21px; color: var(--navy); margin-bottom: 8px; }
+  .program-card p { color: var(--muted); font-size: 15.5px; }
+
+  .visit {
+    background: var(--red); color: #fff; border-radius: 24px;
+    padding: 48px; display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; align-items: center;
+  }
+  @media (max-width: 820px) { .visit { grid-template-columns: 1fr; padding: 36px 28px; } }
+  .visit h2 { color: #fff; font-size: clamp(26px, 3.5vw, 34px); margin-bottom: 12px; }
+  .visit p { opacity: 0.95; }
+  .visit .btn { margin-top: 20px; background: #fff; color: var(--red); }
+  .visit .btn:hover { background: var(--navy); color: #fff; }
+
+  .contact-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  @media (max-width: 820px) { .contact-grid { grid-template-columns: 1fr; } }
+  .contact-card { background: var(--cream); border: 1px solid var(--line); border-radius: 20px; padding: 28px; }
+  .contact-card h3 { font-size: 19px; color: var(--navy); margin-bottom: 8px; }
+  .contact-card p, .contact-card a { color: var(--muted); font-size: 15.5px; }
+  .contact-card a:hover { color: var(--red); }
+  .contact-card a.big-link { display: block; font-weight: 700; color: var(--navy); font-size: 17px; margin-bottom: 4px; }
+
+  footer { background: var(--navy); color: #b9c9d4; padding: 40px 0; font-size: 14.5px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; align-items: center; }
+  footer a { color: #fff; font-weight: 600; }
+  footer a:hover { color: var(--orange); }
+  .demo-note { max-width: 560px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a class="logo" href="#">
+      <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M6 40 A18 18 0 0 1 42 40" fill="none" stroke="#ef4925" stroke-width="5" stroke-linecap="round"/>
+        <path d="M11 40 A13 13 0 0 1 37 40" fill="none" stroke="#ff8c24" stroke-width="5" stroke-linecap="round"/>
+        <path d="M16 40 A8 8 0 0 1 32 40" fill="none" stroke="#7cc4e8" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="24" cy="40" r="3.5" fill="#102e41"/>
+      </svg>
+      <span class="logo-text">Discovery Kingdom<small>Child Care</small></span>
+    </a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#programs">Programs</a>
+      <a href="#visit">Visit Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="header-call" href="tel:+13043455437">Call (304) 345-5437</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Daycare &amp; Preschool · Charleston, West Virginia</p>
+    <h1>Where little ones <em>learn, play &amp; grow</em> every day.</h1>
+    <p>Discovery Kingdom Child Care welcomes children from infancy through school age — with preschool, toddler care, school-age care and a summer program, right in downtown Charleston.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-red" href="tel:+13043455437">Call (304) 345-5437</a>
+      <a class="btn btn-outline" href="https://www.facebook.com/discoverykingdomchildcare" target="_blank" rel="noopener">Find us on Facebook</a>
+    </div>
+    <svg class="hero-rainbow" viewBox="0 0 520 90" aria-hidden="true">
+      <path d="M10 88 A250 250 0 0 1 510 88" fill="none" stroke="#ef4925" stroke-width="10" stroke-linecap="round"/>
+      <path d="M40 88 A220 220 0 0 1 480 88" fill="none" stroke="#ff8c24" stroke-width="10" stroke-linecap="round"/>
+      <path d="M70 88 A190 190 0 0 1 450 88" fill="none" stroke="#ffd23e" stroke-width="10" stroke-linecap="round"/>
+      <path d="M100 88 A160 160 0 0 1 420 88" fill="none" stroke="#7cc4e8" stroke-width="10" stroke-linecap="round"/>
+      <path d="M130 88 A130 130 0 0 1 390 88" fill="none" stroke="#102e41" stroke-width="10" stroke-linecap="round"/>
+    </svg>
+  </div>
+</section>
+
+<section class="trust">
+  <div class="trust-inner">
+    <div class="trust-item"><b>Infant Care</b><span>Care for our youngest</span></div>
+    <div class="trust-item"><b>Toddler Care</b><span>Play &amp; early learning</span></div>
+    <div class="trust-item"><b>Preschool</b><span>Ready for school</span></div>
+    <div class="trust-item"><b>School-Age Care</b><span>Before &amp; after school</span></div>
+    <div class="trust-item"><b>Summer Program</b><span>Fun all summer long</span></div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <p class="eyebrow">About Discovery Kingdom</p>
+        <h2 class="section-title">A caring place for Charleston&rsquo;s children</h2>
+        <p>Discovery Kingdom Child Care is a daycare and preschool in downtown Charleston, West Virginia, caring for children from infancy through school age.</p>
+        <p>From a baby&rsquo;s first months to preschool and after-school care, children here learn through play in a warm, welcoming setting — and families stay connected through our active Facebook page.</p>
+        <div class="about-quote">After-school care · School · Education — right on Quarrier Street in downtown Charleston.</div>
+      </div>
+      <div>
+        <ul class="about-list">
+          <li>Infant care<span>Gentle, attentive care for babies.</span></li>
+          <li>Toddler care<span>Play-based days that help toddlers explore and grow.</span></li>
+          <li>Preschool<span>Early learning that gets children ready for school.</span></li>
+          <li>School-age care<span>Care for school-age children, including after school.</span></li>
+          <li>Summer program<span>A summer program for school-age children.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section programs" id="programs">
+  <div class="wrap">
+    <p class="eyebrow">What we offer</p>
+    <h2 class="section-title">Programs for every age</h2>
+    <p class="section-sub">Care and early learning for children from infancy through school age — all in one place in downtown Charleston.</p>
+    <div class="program-grid">
+      <div class="program-card">
+        <div class="dot" style="background:#ef4925;"></div>
+        <h3>Infant Care</h3>
+        <p>Warm, attentive care for babies — a safe, gentle start to their very first months.</p>
+      </div>
+      <div class="program-card">
+        <div class="dot" style="background:#ff8c24;"></div>
+        <h3>Toddler Care</h3>
+        <p>Busy days of play and discovery, helping toddlers learn, move and make friends.</p>
+      </div>
+      <div class="program-card">
+        <div class="dot" style="background:#ffd23e;"></div>
+        <h3>Preschool</h3>
+        <p>Early learning through play, preparing children for kindergarten and beyond.</p>
+      </div>
+      <div class="program-card">
+        <div class="dot" style="background:#7cc4e8;"></div>
+        <h3>School-Age Care</h3>
+        <p>Care for school-age children — including after-school care on school days.</p>
+      </div>
+      <div class="program-card">
+        <div class="dot" style="background:#102e41;"></div>
+        <h3>Summer Program</h3>
+        <p>A summer program that keeps school-age children learning and having fun.</p>
+      </div>
+      <div class="program-card">
+        <div class="dot" style="background:#ef4925;"></div>
+        <h3>Downtown Charleston</h3>
+        <p>Located at 1400 Quarrier Street — easy to reach for families across Charleston.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="visit">
+  <div class="wrap">
+    <div class="visit">
+      <div>
+        <h2>Come and see Discovery Kingdom for yourself</h2>
+        <p>The best way to know if a child care center is right for your family is to visit. Call us to arrange a look around — we&rsquo;d love to show you where your child will learn and play.</p>
+        <a class="btn" href="tel:+13043455437">Call (304) 345-5437</a>
+      </div>
+      <div>
+        <p><strong>Visit us</strong></p>
+        <p style="margin-top:10px;">1400 Quarrier St<br>Charleston, WV 25302</p>
+        <p style="margin-top:14px;">Call <strong>(304) 345-5437</strong> or email <strong>Discoverykingdomchildcare@yahoo.com</strong> to arrange your visit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="wrap">
+    <p class="eyebrow">Get in touch</p>
+    <h2 class="section-title">Contact Discovery Kingdom Child Care</h2>
+    <p class="section-sub">Call, email or message us on Facebook or Instagram — we&rsquo;d love to hear from you.</p>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Call</h3>
+        <a class="big-link" href="tel:+13043455437">(304) 345-5437</a>
+        <p>Call to ask about enrollment or arrange a visit.</p>
+      </div>
+      <div class="contact-card">
+        <h3>Email</h3>
+        <a class="big-link" href="mailto:Discoverykingdomchildcare@yahoo.com">Discoverykingdomchildcare@yahoo.com</a>
+        <p>Send us an email and we&rsquo;ll get back to you.</p>
+      </div>
+      <div class="contact-card">
+        <h3>Visit</h3>
+        <a class="big-link" href="https://www.google.com/maps/search/?api=1&amp;query=Discovery+Kingdom+Child+Care+1400+Quarrier+St+Charleston+WV+25302" target="_blank" rel="noopener">1400 Quarrier St, Charleston, WV 25302</a>
+        <p>Find us on Google Maps, or follow us on <a href="https://www.facebook.com/discoverykingdomchildcare" target="_blank" rel="noopener">Facebook</a> and <a href="https://www.instagram.com/discoverykingdomchildcare" target="_blank" rel="noopener">Instagram</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> for Discovery Kingdom Child Care — a sample of what a proper website for this business could look like.</p>
+    <p>Discovery Kingdom Child Care · (304) 345-5437 · <a href="https://www.facebook.com/discoverykingdomchildcare" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/discoverykingdomchildcare" target="_blank" rel="noopener">Instagram</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
