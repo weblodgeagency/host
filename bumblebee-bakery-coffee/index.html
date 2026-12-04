@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bumblebee Bakery &amp; Coffee — Albuquerque, NM</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Source Sans 3', 'Segoe UI', sans-serif; background: #fbf6ee; color: #3b2a1e; line-height: 1.6; }
+  header { background: #fffaf2; border-bottom: 3px solid #c98f2e; padding: 28px 20px 22px; text-align: center; }
+  header .mark { font-size: 34px; }
+  header h1 { font-family: 'Playfair Display', Georgia, serif; font-size: 40px; color: #5b3a1a; letter-spacing: .5px; }
+  header h1 span { color: #c98f2e; }
+  header p.tag { font-style: italic; color: #8a6a45; margin-top: 4px; font-size: 17px; }
+  nav { margin-top: 14px; }
+  nav a { color: #5b3a1a; text-decoration: none; font-weight: 600; margin: 0 14px; font-size: 15px; }
+  nav a:hover { color: #c98f2e; }
+  .hero { background: #5b3a1a; color: #fdf6e9; text-align: center; padding: 56px 20px 60px; }
+  .hero h2 { font-family: 'Playfair Display', Georgia, serif; font-size: 38px; font-style: italic; margin-bottom: 12px; }
+  .hero p { max-width: 640px; margin: 0 auto; font-size: 17px; opacity: .95; }
+  .hero .cta { display: inline-block; margin-top: 24px; background: #c98f2e; color: #fff; padding: 12px 28px; border-radius: 30px; text-decoration: none; font-weight: 700; }
+  section { max-width: 880px; margin: 0 auto; padding: 44px 20px; }
+  section h2 { font-family: 'Playfair Display', Georgia, serif; font-size: 30px; color: #5b3a1a; text-align: center; margin-bottom: 8px; }
+  section p.lead { text-align: center; color: #8a6a45; margin-bottom: 28px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+  .card { background: #fff; border: 1px solid #eadfc8; border-radius: 12px; padding: 22px; }
+  .card h3 { font-family: 'Playfair Display', Georgia, serif; color: #5b3a1a; font-size: 20px; margin-bottom: 6px; }
+  .card p { font-size: 15px; color: #6b4c33; }
+  .card .price { color: #c98f2e; font-weight: 700; margin-top: 8px; display: block; }
+  .story { background: #fff; border: 1px solid #eadfc8; border-radius: 12px; padding: 28px 30px; font-size: 16px; }
+  .story p + p { margin-top: 12px; }
+  .visit { background: #5b3a1a; color: #fdf6e9; border-radius: 12px; padding: 28px 30px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+  .visit h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 20px; margin-bottom: 6px; color: #f3d68a; }
+  .visit a { color: #f3d68a; }
+  footer { background: #3b2a1e; color: #d8c3a5; text-align: center; padding: 26px 20px; font-size: 14px; }
+  footer a { color: #f3d68a; }
+</style>
+</head>
+<body>
+<header>
+  <div class="mark">&#127857;</div>
+  <h1>Bumblebee <span>Bakery &amp; Coffee</span></h1>
+  <p class="tag">Baked goods, coffee, and more all in one place!</p>
+  <nav>
+    <a href="#menu">Our Bakes</a>
+    <a href="#story">Our Story</a>
+    <a href="#visit">Visit Us</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>Start Your Day The Bumblebee Way</h2>
+  <p>Fresh pies, cheesecakes, scones and muffins — baked in small batches every morning on Albuquerque&rsquo;s Westside, with coffee made from Villa Myriam beans.</p>
+  <a class="cta" href="#visit">Come See Us</a>
+</div>
+
+<section id="menu">
+  <h2>Our Bakes</h2>
+  <p class="lead">Pie is our specialty — by the slice or whole. Everything is baked fresh in the shop.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Pies</h3>
+      <p>Pecan, pumpkin, key lime, apple, apple cranberry and chocolate pecan — by the slice or whole.</p>
+      <span class="price">Whole pies from $25</span>
+    </div>
+    <div class="card">
+      <h3>Cheesecake</h3>
+      <p>Rich, creamy cheesecake by the slice or as a whole cake for the table.</p>
+      <span class="price">10-inch whole cheesecake $50</span>
+    </div>
+    <div class="card">
+      <h3>Scones &amp; Muffins</h3>
+      <p>Fresh scones and muffins every morning, alongside brownies and coffeecake.</p>
+    </div>
+    <div class="card">
+      <h3>Cookies &amp; Cupcakes</h3>
+      <p>Cookies, cupcakes and potato bread cinnamon rolls on the days we bake them.</p>
+      <span class="price">Cookies from $1.50</span>
+    </div>
+    <div class="card">
+      <h3>Coffee</h3>
+      <p>Coffee drinks made with Villa Myriam beans — the perfect partner to a warm slice of pie.</p>
+    </div>
+  </div>
+</section>
+
+<section id="story">
+  <h2>Our Story</h2>
+  <p class="lead">A longtime dream, baked into being.</p>
+  <div class="story">
+    <p>Bumblebee Bakery &amp; Coffee opened its doors on October 24, 2026, taking over the storefront on Golf Course Road on Albuquerque&rsquo;s Westside.</p>
+    <p>Owner and baker Lino Casiano spent 20 years baking in New York before opening his own shop. Legally blind, Lino built the bakery around what he can produce consistently and well — scones, muffins, cheesecakes and, above all, pies.</p>
+    <p>Hours stay modest, five days a week, mornings into early afternoon — the kind of schedule a hands-on baker can sustain, so every bake gets his full attention.</p>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="visit">
+    <div>
+      <h3>Visit Us</h3>
+      <p>9250 Golf Course Rd NW<br>Albuquerque, NM</p>
+      <p>Phone: <a href="tel:+15059003814">(505) 900-3814</a></p>
+    </div>
+    <div>
+      <h3>Hours</h3>
+      <p>Wednesday – Friday: 7:00 AM – 1:00 PM<br>Saturday – Sunday: 7:00 AM – 3:00 PM<br>Monday – Tuesday: Closed</p>
+    </div>
+    <div>
+      <h3>Find Us Online</h3>
+      <p><a href="https://www.facebook.com/p/Bumblebee-Bakery-and-Coffee-61595795134623/">Facebook: Bumblebee Bakery and Coffee</a></p>
+      <p>Call or stop by the shop to order.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>This is a free preview demo website made by <a href="https://weblodge.agency">WebLodge</a> for Bumblebee Bakery &amp; Coffee.</p>
+</footer>
+</body>
+</html>
