@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krown Carpet Cleaning LLC — Carpet Cleaning in Oklahoma City, OK</title>
+<meta name="description" content="Krown Carpet Cleaning LLC — carpet cleaning in Oklahoma City, OK. Holiday Special now on. Call (405) 625-0662 to schedule.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#04070C; --panel:#0A0F18; --panel2:#0E1725; --ink:#EAF4FF; --arc:#E0EDFF;
+  --dim:#9FB0C2; --red:#E8323F; --red-d:#C22430; --amber:#FFB03A; --volt:#0055FF;
+  --grn:#2EE6A0; --light:#F2F7FC; --line:rgba(224,237,255,.12);
+  --disp:'Chakra Petch',sans-serif; --sans:'Inter',sans-serif; --mono:'JetBrains Mono',monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--amber)}
+.eyebrow .dot{color:var(--red)}
+h1,h2,h3{font-family:var(--disp);line-height:1.08;letter-spacing:-.01em}
+.btn{display:inline-block;font-family:var(--disp);font-weight:700;font-size:15px;letter-spacing:.04em;text-decoration:none;padding:15px 26px;border-radius:6px;transition:.15s}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-d)}
+.btn-ghost{border:1px solid var(--line);color:var(--ink);background:transparent}
+.btn-ghost:hover{border-color:var(--amber);color:var(--amber)}
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:50;background:rgba(4,7,12,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;gap:14px;padding:12px 0}
+.logo-img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--amber);flex:0 0 auto;background:#fff}
+.brand{font-family:var(--disp);font-weight:700;font-size:19px;line-height:1.15}
+.brand small{display:block;font-family:var(--mono);font-weight:400;font-size:10px;letter-spacing:.22em;color:var(--dim);text-transform:uppercase}
+.header-cta{margin-left:auto;display:flex;gap:10px;align-items:center}
+.header-cta .phone{font-family:var(--mono);font-size:14px;font-weight:700;color:var(--ink);text-decoration:none}
+.header-cta .phone:hover{color:var(--amber)}
+/* ---------- hero ---------- */
+.hero{padding:84px 0 64px;background:
+  radial-gradient(900px 480px at 85% -10%, rgba(0,85,255,.28), transparent 60%),
+  radial-gradient(700px 420px at 8% 110%, rgba(232,50,63,.16), transparent 60%), var(--bg)}
+.hero h1{font-size:clamp(38px,6.2vw,66px);font-weight:700;margin:18px 0 20px;max-width:760px}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero p.lede{font-size:18px;color:var(--dim);max-width:640px;margin-bottom:30px}
+.hero p.lede strong{color:var(--ink)}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero-note{margin-top:22px;font-family:var(--mono);font-size:13px;color:var(--dim)}
+.hero-note b{color:var(--grn)}
+/* holiday special banner */
+.special{margin:0 0 0;background:var(--amber);color:#1A1200}
+.special-in{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:20px 0}
+.special .tag{font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;background:#1A1200;color:var(--amber);padding:6px 12px;border-radius:4px}
+.special p{font-family:var(--disp);font-weight:600;font-size:19px;line-height:1.3}
+.special a{margin-left:auto;font-family:var(--disp);font-weight:700;color:#1A1200;text-decoration:underline;text-underline-offset:3px}
+/* ---------- sections ---------- */
+section{padding:72px 0}
+.sec-head{margin-bottom:36px}
+.sec-head h2{font-size:clamp(28px,4vw,42px);margin-top:14px}
+.sec-head p{color:var(--dim);max-width:640px;margin-top:12px}
+.light{background:var(--light);color:#0B1420}
+.light .sec-head p{color:#41505F}
+.light .eyebrow{color:#B3261E}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:28px 24px}
+.step .num{font-family:var(--mono);font-size:13px;font-weight:700;color:var(--amber)}
+.step h3{font-size:21px;margin:14px 0 10px}
+.step p{color:var(--dim);font-size:15px}
+/* services */
+.services{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+.service-card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:34px 30px}
+.service-card h3{font-size:26px;margin:12px 0 12px}
+.service-card p{color:var(--dim)}
+.service-card ul{list-style:none;margin-top:18px}
+.service-card ul li{padding:9px 0 9px 30px;position:relative;border-top:1px solid var(--line);color:var(--arc);font-size:15px}
+.service-card ul li:before{content:"\2713";position:absolute;left:4px;color:var(--grn);font-weight:700}
+.side-card{background:var(--red);border-radius:10px;padding:34px 30px;color:#fff}
+.side-card h3{font-size:24px;margin-bottom:12px}
+.side-card p{color:rgba(255,255,255,.85);font-size:15px}
+.side-card .big-phone{display:block;font-family:var(--disp);font-size:26px;font-weight:700;color:#fff;text-decoration:none;margin:18px 0 6px}
+.side-card .big-phone:hover{text-decoration:underline}
+/* straight answers */
+.qa{border-top:1px solid #D5DEE8}
+.qa-item{padding:26px 0;border-bottom:1px solid #D5DEE8;display:grid;grid-template-columns:56px 1fr;gap:16px}
+.qa-item .q-num{font-family:var(--mono);font-weight:700;color:var(--red);font-size:14px;padding-top:4px}
+.qa-item h3{font-size:20px;color:#0B1420;margin-bottom:8px}
+.qa-item p{color:#41505F;font-size:15px;max-width:720px}
+.qa-item p a{color:#B3261E;font-weight:600}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.contact-card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:28px 24px}
+.contact-card .label{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--amber)}
+.contact-card a.value{display:block;font-family:var(--disp);font-size:19px;font-weight:600;color:var(--ink);text-decoration:none;margin-top:10px;word-break:break-word}
+.contact-card a.value:hover{color:var(--amber)}
+.contact-card p{color:var(--dim);font-size:14px;margin-top:8px}
+/* footer */
+footer{border-top:1px solid var(--line);padding:36px 0 44px}
+.foot-in{display:flex;gap:20px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.foot-brand{display:flex;align-items:center;gap:12px}
+.foot-brand img{width:40px;height:40px;border-radius:50%;object-fit:cover;border:2px solid var(--amber)}
+.foot-brand span{font-family:var(--disp);font-weight:700;font-size:16px}
+footer p{color:var(--dim);font-size:13px;max-width:560px}
+footer p a{color:var(--amber);text-decoration:none}
+footer p a:hover{text-decoration:underline}
+@media(max-width:760px){
+  .steps,.services,.contact-grid{grid-template-columns:1fr}
+  .header-cta .phone{display:none}
+  .hero{padding:56px 0 48px}
+  section{padding:52px 0}
+  .qa-item{grid-template-columns:34px 1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <img class="logo-img" src="data:image/jpeg;base64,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" alt="Krown Carpet Cleaning LLC logo">
+    <div class="brand">Krown Carpet Cleaning LLC<small>Carpet Cleaning &middot; Oklahoma City, OK</small></div>
+    <div class="header-cta">
+      <a class="phone" href="tel:+14056250662">(405) 625-0662</a>
+      <a class="btn btn-red" href="tel:+14056250662">Book Now</a>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <p class="eyebrow"><span class="dot">&#9679;</span> Carpet Cleaning &mdash; Oklahoma City, OK</p>
+    <h1>Clean carpet for the holidays. <em>Booked in one call.</em></h1>
+    <p class="lede">Krown Carpet Cleaning LLC cleans carpets for homes in <strong>Oklahoma City</strong> &mdash; so your floors look fresh when family walks through the door. <strong>Our Holiday Special is on now.</strong></p>
+    <div class="hero-ctas">
+      <a class="btn btn-red" href="tel:+14056250662">Call (405) 625-0662</a>
+      <a class="btn btn-ghost" href="https://www.facebook.com/KrownCarpetCleaning57/" target="_blank" rel="noopener">Message us on Facebook</a>
+    </div>
+    <p class="hero-note"><b>&#9679; Holiday Special running now</b> &nbsp;&middot;&nbsp; Contact us today to schedule</p>
+  </div>
+</div>
+
+<div class="special">
+  <div class="wrap special-in">
+    <span class="tag">Holiday Special</span>
+    <p>Get your carpet cleaned before the holidays &mdash; contact us today to schedule.</p>
+    <a href="tel:+14056250662">Call (405) 625-0662 &rarr;</a>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="dot">&#9679;</span> How it works</p>
+      <h2>Three steps. No fuss.</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="num">01</div>
+        <h3>Contact us</h3>
+        <p>Call, email or message us on Facebook and tell us what needs cleaning.</p>
+      </div>
+      <div class="step">
+        <div class="num">02</div>
+        <h3>Schedule a time</h3>
+        <p>We agree a time that works for you &mdash; and confirm it before the day.</p>
+      </div>
+      <div class="step">
+        <div class="num">03</div>
+        <h3>Cleaned carpet</h3>
+        <p>We clean your carpet so it looks and feels fresh for the holidays and beyond.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="services">
+      <div class="service-card">
+        <p class="eyebrow"><span class="dot">&#9679;</span> What we do</p>
+        <h3>Carpet cleaning, done properly.</h3>
+        <p>One service, done well. Krown Carpet Cleaning LLC focuses on carpet cleaning for homes in Oklahoma City &mdash; the floors your family actually walks on, every day.</p>
+        <ul>
+          <li>Carpet cleaning for homes</li>
+          <li>Holiday Special &mdash; running now</li>
+          <li>Book by phone, email or Facebook message</li>
+          <li>Serving Oklahoma City, OK</li>
+        </ul>
+      </div>
+      <div class="side-card">
+        <p class="eyebrow" style="color:#FFD9A0"><span class="dot">&#9679;</span> Book today</p>
+        <h3>Ready when you are.</h3>
+        <p>Contact us today to schedule your cleaning &mdash; holiday slots go first.</p>
+        <a class="big-phone" href="tel:+14056250662">(405) 625-0662</a>
+        <p><a href="mailto:krowncarpetcleaning@yahoo.com" style="color:#fff">krowncarpetcleaning@yahoo.com</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="light">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="dot">&#9679;</span> Straight answers</p>
+      <h2>Before you book anything.</h2>
+      <p>Straight answers to the questions people actually ask us.</p>
+    </div>
+    <div class="qa">
+      <div class="qa-item">
+        <div class="q-num">01</div>
+        <div>
+          <h3>How do I book a carpet cleaning?</h3>
+          <p>Call <a href="tel:+14056250662">(405) 625-0662</a>, email <a href="mailto:krowncarpetcleaning@yahoo.com">krowncarpetcleaning@yahoo.com</a>, or send us a message on <a href="https://www.facebook.com/KrownCarpetCleaning57/" target="_blank" rel="noopener">Facebook</a>. Tell us what needs cleaning and we will agree a time with you.</p>
+        </div>
+      </div>
+      <div class="qa-item">
+        <div class="q-num">02</div>
+        <div>
+          <h3>Where do you work?</h3>
+          <p>We are based in Oklahoma City, OK, and clean carpets for homes in Oklahoma City.</p>
+        </div>
+      </div>
+      <div class="qa-item">
+        <div class="q-num">03</div>
+        <div>
+          <h3>What is the Holiday Special?</h3>
+          <p>Our Holiday Special is running now &mdash; get your carpet cleaned before the holidays. Contact us today to schedule, while slots are still open.</p>
+        </div>
+      </div>
+      <div class="qa-item">
+        <div class="q-num">04</div>
+        <div>
+          <h3>How can I see your recent work?</h3>
+          <p>Follow us on <a href="https://www.facebook.com/KrownCarpetCleaning57/" target="_blank" rel="noopener">Facebook</a> &mdash; we post our latest work and offers there.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="dot">&#9679;</span> Get in touch</p>
+      <h2>Contact us today to schedule.</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="label">Call</div>
+        <a class="value" href="tel:+14056250662">(405) 625-0662</a>
+        <p>Fastest way to book a cleaning.</p>
+      </div>
+      <div class="contact-card">
+        <div class="label">Email</div>
+        <a class="value" href="mailto:krowncarpetcleaning@yahoo.com">krowncarpetcleaning@yahoo.com</a>
+        <p>Send us a message any time.</p>
+      </div>
+      <div class="contact-card">
+        <div class="label">Facebook</div>
+        <a class="value" href="https://www.facebook.com/KrownCarpetCleaning57/" target="_blank" rel="noopener">Krown Carpet Cleaning LLC</a>
+        <p>Message us and see our latest posts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <img src="data:image/jpeg;base64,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" alt="Krown Carpet Cleaning LLC logo">
+      <span>Krown Carpet Cleaning LLC</span>
+    </div>
+    <p>Krown Carpet Cleaning LLC &middot; Carpet cleaning in Oklahoma City, OK &middot; (405) 625-0662 &middot; <a href="mailto:krowncarpetcleaning@yahoo.com">krowncarpetcleaning@yahoo.com</a></p>
+    <p>This is a free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>
