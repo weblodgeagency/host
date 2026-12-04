@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>J.I. Woodworking — Custom Woodworking in Indianapolis, IN</title>
+<meta name="description" content="J.I. Woodworking — custom woodworking in Indianapolis, Indiana. Handmade cutting boards, coasters, furniture and pens, crafted by hand.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abel&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#3a5627;
+    --green-dark:#2c421e;
+    --cream:#fffdf7;
+    --cream-2:#f4f1e9;
+    --ink:#212121;
+    --muted:#5c5a52;
+    --wood:#8a5a33;
+    --wood-light:#b07a45;
+    --line:#e5e0d3;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'DM Sans',Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+  h1,h2,h3,.abel{font-family:'Abel',sans-serif;font-weight:400;letter-spacing:.04em}
+  a{color:var(--green);text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+  /* Top bar */
+  .topbar{background:var(--green);color:#fff;font-size:13px;letter-spacing:.08em;text-transform:uppercase;text-align:center;padding:9px 16px}
+  .topbar span{opacity:.92}
+
+  /* Header */
+  header{background:var(--cream);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+  .head-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 24px;max-width:1120px;margin:0 auto}
+  .brand{font-family:'Abel',sans-serif;font-size:26px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+  .brand em{font-style:normal;color:var(--green)}
+  .brand small{display:block;font-family:'DM Sans',sans-serif;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:1px}
+  nav{display:flex;gap:28px;font-size:15px}
+  nav a{color:var(--ink)}
+  nav a:hover{color:var(--green)}
+  .btn{display:inline-block;background:var(--green);color:#fff;font-weight:600;font-size:15px;padding:12px 26px;border-radius:999px;border:1px solid var(--green)}
+  .btn:hover{background:var(--green-dark)}
+  .btn.ghost{background:transparent;color:var(--green)}
+  .btn.ghost:hover{background:var(--green);color:#fff}
+  .btn.small{padding:9px 20px;font-size:14px;white-space:nowrap}
+  @media(max-width:760px){nav{display:none}}
+
+  /* Hero */
+  .hero{padding:72px 0 64px;background:var(--cream)}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+  @media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:36px}}
+  .eyebrow{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--green);font-weight:700;margin-bottom:18px}
+  .hero h1{font-size:clamp(40px,5.4vw,62px);line-height:1.08;color:var(--ink)}
+  .hero h1 em{font-style:italic;color:var(--green)}
+  .hero p.lede{font-size:19px;color:var(--muted);margin:22px 0 30px;max-width:520px}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-note{margin-top:26px;font-size:14px;color:var(--muted)}
+  .hero-note strong{color:var(--ink)}
+
+  /* CSS wood panel visual */
+  .wood-panel{border-radius:18px;overflow:hidden;box-shadow:0 24px 48px rgba(33,33,33,.18);position:relative;min-height:420px;
+    background:
+      repeating-linear-gradient(93deg, rgba(0,0,0,0) 0 46px, rgba(90,50,20,.10) 46px 48px),
+      repeating-linear-gradient(88deg, rgba(255,255,255,.05) 0 90px, rgba(0,0,0,0) 90px 180px),
+      linear-gradient(160deg,#c89a63 0%,#a9743c 34%,#8a5a33 62%,#6f4525 100%);
+  }
+  .wood-panel::after{content:"";position:absolute;inset:0;
+    background:radial-gradient(ellipse 90% 55% at 30% 20%, rgba(255,235,200,.28), rgba(255,235,200,0) 60%),
+               radial-gradient(ellipse 70% 45% at 80% 90%, rgba(60,30,10,.35), rgba(60,30,10,0) 65%);}
+  .wood-card{position:absolute;left:24px;right:24px;bottom:24px;background:rgba(255,253,247,.96);border-radius:12px;padding:20px 22px;z-index:2}
+  .wood-card .abel{font-size:22px;letter-spacing:.1em;text-transform:uppercase;color:var(--green-dark)}
+  .wood-card p{font-size:15px;color:var(--muted);margin-top:4px}
+  .wood-badge{position:absolute;top:22px;left:22px;z-index:2;background:var(--green);color:#fff;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:8px 14px;border-radius:999px}
+
+  /* Trust strip */
+  .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
+  .strip-in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:20px 24px;max-width:1120px;margin:0 auto}
+  .strip-in span{font-family:'Abel',sans-serif;font-size:17px;letter-spacing:.1em;text-transform:uppercase;color:var(--green-dark)}
+  .strip-in span::before{content:"— ";color:var(--green)}
+
+  /* Sections */
+  section{padding:72px 0}
+  .sec-head{max-width:640px;margin-bottom:44px}
+  .sec-head h2{font-size:clamp(30px,3.6vw,42px);line-height:1.15}
+  .sec-head h2 em{font-style:italic;color:var(--green)}
+  .sec-head p{color:var(--muted);font-size:17px;margin-top:14px}
+
+  /* What we make */
+  .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  @media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:520px){.cards{grid-template-columns:1fr}}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px 24px;transition:transform .2s ease, box-shadow .2s ease}
+  .card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(33,33,33,.10)}
+  .card .glyph{width:52px;height:52px;border-radius:12px;background:var(--cream-2);display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:18px}
+  .card h3{font-size:21px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+  .card p{font-size:15px;color:var(--muted)}
+
+  /* Pen drop spotlight */
+  .spot{background:var(--green);color:#fff;border-radius:18px;padding:52px 48px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+  @media(max-width:860px){.spot{grid-template-columns:1fr;padding:40px 28px}}
+  .spot .eyebrow{color:#dfe8c9}
+  .spot h2{font-size:clamp(30px,3.6vw,44px);line-height:1.12}
+  .spot h2 em{font-style:italic;color:#e9d9a6}
+  .spot p{color:#eef2e4;margin-top:16px;font-size:17px}
+  .spot .price{font-family:'Abel',sans-serif;font-size:20px;letter-spacing:.1em;text-transform:uppercase;margin-top:22px;color:#e9d9a6}
+  .spot .btn{background:#fff;color:var(--green-dark);border-color:#fff;margin-top:24px}
+  .spot .btn:hover{background:var(--cream-2)}
+  .pen-visual{display:flex;flex-direction:column;gap:14px}
+  .pen-row{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:16px 20px;font-size:15px}
+  .pen-row strong{display:block;font-family:'Abel',sans-serif;font-size:18px;letter-spacing:.08em;text-transform:uppercase}
+  .pen-row span{opacity:.85}
+
+  /* Process */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  @media(max-width:760px){.steps{grid-template-columns:1fr}}
+  .step{border-top:3px solid var(--green);padding-top:22px}
+  .step .num{font-family:'Abel',sans-serif;font-size:15px;letter-spacing:.2em;color:var(--green);font-weight:700}
+  .step h3{font-size:23px;letter-spacing:.08em;text-transform:uppercase;margin:10px 0 8px}
+  .step p{font-size:15px;color:var(--muted)}
+
+  /* Contact */
+  .contact{background:var(--cream-2)}
+  .contact-box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:48px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px}
+  @media(max-width:860px){.contact-box{grid-template-columns:1fr;padding:32px 24px}}
+  .contact-box h2{font-size:clamp(28px,3.4vw,40px);line-height:1.15}
+  .contact-box h2 em{font-style:italic;color:var(--green)}
+  .contact-box p{color:var(--muted);margin-top:14px;font-size:17px}
+  .contact-list{list-style:none}
+  .contact-list li{padding:16px 0;border-bottom:1px solid var(--line);font-size:16px}
+  .contact-list li:last-child{border-bottom:0}
+  .contact-list small{display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:2px}
+  .contact-list a{font-weight:600;color:var(--ink)}
+  .contact-list a:hover{color:var(--green)}
+
+  footer{background:var(--green-dark);color:#cfd8c2;padding:36px 0;font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+  footer a{color:#fff;text-decoration:underline}
+  footer .fbrand{font-family:'Abel',sans-serif;font-size:20px;letter-spacing:.14em;text-transform:uppercase;color:#fff}
+</style>
+</head>
+<body>
+
+<div class="topbar"><span>Handcrafted in Indianapolis, Indiana</span></div>
+
+<header>
+  <div class="head-in">
+    <a class="brand" href="#">J.I. <em>Woodworking</em><small>Hand Crafted by Jeremy</small></a>
+    <nav>
+      <a href="#make">What We Make</a>
+      <a href="#pens">The Pen Drop</a>
+      <a href="#process">How It Works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn small" href="tel:+13179102976">Call (317) 910-2976</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Custom woodworking · Indianapolis, IN</p>
+      <h1>Handmade woodwork, <em>crafted around you.</em></h1>
+      <p class="lede">From first sketch to final finish. Cutting boards, coasters, furniture and handmade pens — each piece made by hand, one at a time.</p>
+      <div class="hero-cta">
+        <a class="btn" href="tel:+13179102976">Call Jeremy</a>
+        <a class="btn ghost" href="https://www.facebook.com/jiwoodworking/" target="_blank" rel="noopener">See us on Facebook</a>
+      </div>
+      <p class="hero-note"><strong>Latest:</strong> The Pen Drop — handmade pens, starting at $75.</p>
+    </div>
+    <div class="wood-panel" role="img" aria-label="Handcrafted wood with the J.I. Woodworking brand">
+      <span class="wood-badge">Hand Crafted</span>
+      <div class="wood-card">
+        <p class="abel">Made by hand, made to last</p>
+        <p>Every piece is shaped, sanded and finished by Jeremy in Indianapolis, Indiana.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="strip-in">
+    <span>Handmade in Indianapolis</span>
+    <span>Made to order</span>
+    <span>Pens from $75</span>
+  </div>
+</div>
+
+<section id="make">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Explore what we make</p>
+      <h2>Custom pieces, <em>made for your home.</em></h2>
+      <p>Choose the piece you have in mind — each one is made by hand, to order.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="glyph">🪵</div>
+        <h3>Cutting Boards</h3>
+        <p>Handmade cutting boards, built to be used every day and to last for years.</p>
+      </div>
+      <div class="card">
+        <div class="glyph">☕</div>
+        <h3>Coasters</h3>
+        <p>Wooden coasters, made by hand — a small piece of craft for your table.</p>
+      </div>
+      <div class="card">
+        <div class="glyph">🪑</div>
+        <h3>Furniture</h3>
+        <p>Custom furniture, made to your space and your ideas.</p>
+      </div>
+      <div class="card">
+        <div class="glyph">🖊️</div>
+        <h3>Handmade Pens</h3>
+        <p>Hand-turned pens, each one unique. Starting at $75 — see The Pen Drop below.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pens" style="padding-top:0">
+  <div class="wrap">
+    <div class="spot">
+      <div>
+        <p class="eyebrow">Project spotlight · The Pen Drop</p>
+        <h2>A pen, <em>made by hand.</em></h2>
+        <p>Our latest drop: handmade pens, turned and finished one at a time. A pen that feels as good as it looks — and no two are ever quite the same.</p>
+        <p class="price">Starting at $75</p>
+        <a class="btn" href="https://www.facebook.com/jiwoodworking/" target="_blank" rel="noopener">See the drop on Facebook</a>
+      </div>
+      <div class="pen-visual">
+        <div class="pen-row"><strong>Hand-turned</strong><span>Each pen shaped by hand in the workshop.</span></div>
+        <div class="pen-row"><strong>One of a kind</strong><span>Natural wood grain means every pen is unique.</span></div>
+        <div class="pen-row"><strong>From $75</strong><span>Starting price for pens in The Pen Drop.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="process" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">From first sketch to final finish</p>
+      <h2>An idea, brought <em>beautifully to life.</em></h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <p class="num">01 · Tell us</p>
+        <h3>Share your idea</h3>
+        <p>Tell Jeremy what you have in mind — a board, a piece of furniture, a pen. We talk through what you need and the next step.</p>
+      </div>
+      <div class="step">
+        <p class="num">02 · Made by hand</p>
+        <h3>Crafted in the workshop</h3>
+        <p>Your piece is shaped, sanded and finished by hand, with care given to the wood and the finish.</p>
+      </div>
+      <div class="step">
+        <p class="num">03 · Made to last</p>
+        <h3>Enjoy it for years</h3>
+        <p>A handmade piece, built to be used and loved — not just looked at.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="contact-box">
+      <div>
+        <p class="eyebrow">Let&rsquo;s discuss your project</p>
+        <h2>What would you <em>like to make?</em></h2>
+        <p>A cutting board, a piece of furniture, or a handmade pen — tell us what you need and we&rsquo;ll talk through the next step.</p>
+        <p style="margin-top:22px"><a class="btn" href="tel:+13179102976">Call (317) 910-2976</a></p>
+      </div>
+      <ul class="contact-list">
+        <li><small>Phone</small><a href="tel:+13179102976">(317) 910-2976</a></li>
+        <li><small>WhatsApp</small><a href="https://wa.me/13179102976" target="_blank" rel="noopener">Chat on WhatsApp</a></li>
+        <li><small>Facebook</small><a href="https://www.facebook.com/jiwoodworking/" target="_blank" rel="noopener">facebook.com/jiwoodworking</a></li>
+        <li><small>Based in</small>Indianapolis, Indiana, USA</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="fbrand">J.I. Woodworking</span>
+    <span>Indianapolis, IN &nbsp;·&nbsp; (317) 910-2976 &nbsp;·&nbsp; <a href="https://www.facebook.com/jiwoodworking/" target="_blank" rel="noopener">Facebook</a></span>
+    <span>This is a free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</span>
+  </div>
+</footer>
+
+</body>
+</html>

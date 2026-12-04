@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>French Quarter Gem &amp; Lapidary — Fine Jewelry, Gemstones &amp; Custom Design in New Orleans</title>
+<meta name="description" content="French Quarter Gem and Lapidary — jewelry, gemstones and minerals, custom design and jewelry repair in the heart of the French Quarter, New Orleans. Visit us at 527 St Philip St.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Poppins',sans-serif;color:#3a3a3a;background:#ffffff;line-height:1.7;font-weight:300}
+  a{color:#261629;text-decoration:none}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+  /* top bar */
+  .topbar{background:#261629;color:#d8cfe0;font-size:13px;letter-spacing:.04em}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+  .topbar a{color:#fff}
+  .topbar .phone{color:#bf70ce;font-weight:500}
+  /* header */
+  header{background:#fff;border-bottom:1px solid #ececec;text-align:center;padding:34px 20px 0}
+  header .eyebrow{font-size:12px;letter-spacing:.35em;text-transform:uppercase;color:#bf70ce;font-weight:500}
+  header h1{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:44px;line-height:1.15;color:#261629;margin:10px 0 6px}
+  header .tagline{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:18px;color:#757575}
+  nav{margin-top:26px;border-top:1px solid #f0f0f0}
+  nav ul{list-style:none;display:flex;justify-content:center;gap:34px;flex-wrap:wrap;padding:14px 0}
+  nav a{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#261629;font-weight:500}
+  nav a:hover{color:#bf70ce}
+  /* hero */
+  .hero{background:#f9f9f9;text-align:center;padding:64px 20px 70px}
+  .hero h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:40px;line-height:1.25;color:#261629;max-width:760px;margin:0 auto 18px}
+  .hero p{max-width:640px;margin:0 auto 8px;color:#555}
+  .hero .gem{margin:34px auto 6px;width:200px;height:200px;border-radius:50%;overflow:hidden;border:5px solid #fff;box-shadow:0 10px 30px rgba(38,22,41,.18)}
+  .hero .gem img{display:block;width:100%;height:100%;object-fit:cover}
+  .hero .caption{font-size:13px;color:#757575;font-style:italic}
+  .btns{margin-top:30px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:13px 30px;border-radius:2px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:500}
+  .btn-dark{background:#261629;color:#fff}
+  .btn-dark:hover{background:#bf70ce}
+  .btn-line{border:1.5px solid #261629;color:#261629}
+  .btn-line:hover{border-color:#bf70ce;color:#bf70ce}
+  /* sections */
+  section{padding:64px 0}
+  .sec-head{text-align:center;margin-bottom:40px}
+  .sec-head .kicker{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#bf70ce;font-weight:500}
+  .sec-head h3{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:32px;color:#261629;margin-top:8px}
+  .sec-head p{max-width:640px;margin:12px auto 0;color:#555}
+  /* services */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px}
+  .card{border:1px solid #eee;padding:34px 28px;text-align:center;background:#fff}
+  .card .num{font-family:Georgia,'Times New Roman',serif;font-size:15px;color:#bf70ce;letter-spacing:.2em}
+  .card h4{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:22px;color:#261629;margin:12px 0 10px}
+  .card p{font-size:14px;color:#555}
+  /* birthstones */
+  .birth{background:#261629;color:#e9e2ee}
+  .birth .sec-head h3{color:#fff}
+  .birth .sec-head p{color:#cbbfd4}
+  .stones{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;text-align:center}
+  .stone{border:1px solid rgba(255,255,255,.18);padding:30px 20px}
+  .stone .dot{width:54px;height:54px;border-radius:50%;margin:0 auto 16px;border:2px solid rgba(255,255,255,.4)}
+  .stone.turq .dot{background:linear-gradient(135deg,#40c4b5,#1f8a80)}
+  .stone.tanz .dot{background:linear-gradient(135deg,#6a5acd,#2f2a6e)}
+  .stone.topaz .dot{background:linear-gradient(135deg,#7ec8f2,#2f7fc4)}
+  .stone h4{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:21px;color:#fff;margin-bottom:8px}
+  .stone p{font-size:14px;color:#cbbfd4}
+  .birth .note{text-align:center;margin-top:34px;font-size:14px;color:#cbbfd4;font-style:italic}
+  /* visit */
+  .visit{background:#f9f9f9}
+  .visit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+  .visit-box{background:#fff;border:1px solid #eee;padding:32px 28px}
+  .visit-box h4{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:21px;color:#261629;margin-bottom:14px}
+  .visit-box p,.visit-box li{font-size:15px;color:#555}
+  .visit-box ul{list-style:none}
+  .visit-box li{padding:5px 0;border-bottom:1px solid #f2f2f2}
+  .visit-box li:last-child{border-bottom:0}
+  .visit-box .big{font-size:19px;color:#261629;font-weight:500}
+  .stars{color:#bf70ce;font-size:18px;letter-spacing:.1em}
+  /* footer */
+  footer{background:#261629;color:#b9adc2;text-align:center;padding:40px 20px;font-size:13px}
+  footer a{color:#fff}
+  footer .name{font-family:Georgia,'Times New Roman',serif;font-size:20px;color:#fff;margin-bottom:8px}
+  footer .demo-note{margin-top:18px;padding-top:18px;border-top:1px solid rgba(255,255,255,.15);color:#9d92a8}
+  footer .demo-note a{color:#bf70ce}
+  @media(max-width:640px){
+    header h1{font-size:32px}
+    .hero h2{font-size:29px}
+    section{padding:48px 0}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>527 St Philip St, New Orleans, LA 70116</span>
+    <span>Call us: <a class="phone" href="tel:+15045249596">(504) 524-9596</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="eyebrow">French Quarter &middot; New Orleans</div>
+  <h1>French Quarter Gem &amp; Lapidary</h1>
+  <div class="tagline">Fine Jewelry &middot; Gemstones &amp; Minerals &middot; Custom Design &middot; Jewelry Repair</div>
+  <nav>
+    <ul>
+      <li><a href="#gemstones">Gemstones</a></li>
+      <li><a href="#services">Custom Design</a></li>
+      <li><a href="#services">Jewelry Repair</a></li>
+      <li><a href="#visit">Visit Us</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>Gemstones &amp; Fine Jewelry in the Heart of the French Quarter</h2>
+  <p>A neighborhood gem shop on St Philip Street — beautiful stones, one-of-a-kind jewelry, custom design and careful repair, right in the French Quarter.</p>
+  <div class="gem"><img src="data:image/jpeg;base64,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" alt="Blue topaz — a December birthstone"></div>
+  <p class="caption">Blue topaz — one of December&rsquo;s birthstones</p>
+  <div class="btns">
+    <a class="btn btn-dark" href="tel:+15045249596">Call (504) 524-9596</a>
+    <a class="btn btn-line" href="https://www.facebook.com/FrenchQuarterGemLapidary" target="_blank" rel="noopener">Visit Us on Facebook</a>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">What We Do</div>
+      <h3>Jewelry, Stones &amp; Craftsmanship</h3>
+      <p>From a single beautiful stone to a custom piece made just for you — and repairs that keep the jewelry you love looking its best.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="num">01</div>
+        <h4>Gemstones &amp; Minerals</h4>
+        <p>A curated selection of gemstones and mineral specimens — including December birthstones turquoise, tanzanite and blue topaz.</p>
+      </div>
+      <div class="card">
+        <div class="num">02</div>
+        <h4>Custom Design</h4>
+        <p>One-of-a-kind jewelry designed around your stone, your idea and your style — made to be worn and treasured.</p>
+      </div>
+      <div class="card">
+        <div class="num">03</div>
+        <h4>Jewelry Repair</h4>
+        <p>Careful, expert repair for the pieces you already love — so they can be worn for years to come.</p>
+      </div>
+      <div class="card">
+        <div class="num">04</div>
+        <h4>Fine Jewelry</h4>
+        <p>Beautiful finished jewelry in the heart of the French Quarter — stop in and see what&rsquo;s new in the shop.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="birth" id="gemstones">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">December Birthstones</div>
+      <h3>Born in December? These Stones Are Yours</h3>
+      <p>December has three birthstones — each one beautiful in its own way, and each one makes a wonderful gift.</p>
+    </div>
+    <div class="stones">
+      <div class="stone turq"><div class="dot"></div><h4>Turquoise</h4><p>A sky-blue classic, treasured for centuries.</p></div>
+      <div class="stone tanz"><div class="dot"></div><h4>Tanzanite</h4><p>Deep violet-blue, rare and richly colored.</p></div>
+      <div class="stone topaz"><div class="dot"></div><h4>Blue Topaz</h4><p>Bright, clear blue — like the stone pictured above.</p></div>
+    </div>
+    <p class="note">Ask in the shop about December birthstone jewelry and gifts.</p>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Where To Find Us</div>
+      <h3>Visit the Shop</h3>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-box">
+        <h4>Find Us</h4>
+        <p>527 St Philip St<br>New Orleans, LA 70116<br>United States</p>
+        <p style="margin-top:14px"><a href="https://www.google.com/maps/search/French+Quarter+Gem+and+Lapidary+527+St+Philip+St+New+Orleans+LA" target="_blank" rel="noopener">Get directions on Google Maps &rarr;</a></p>
+      </div>
+      <div class="visit-box">
+        <h4>Hours</h4>
+        <ul>
+          <li><strong>Saturday</strong> &mdash; 10:00 AM &ndash; 6:00 PM</li>
+          <li><strong>Sunday</strong> &mdash; 10:00 AM &ndash; 6:00 PM</li>
+        </ul>
+        <p style="margin-top:12px;font-size:14px;color:#757575">Weekend hours as posted for Small Business Saturday. Follow our Facebook page for current hours and new arrivals.</p>
+      </div>
+      <div class="visit-box">
+        <h4>Contact &amp; Reviews</h4>
+        <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+        <p><strong>4.7 stars</strong> &mdash; 406 reviews on Google</p>
+        <p style="margin-top:14px">Phone: <a class="big" href="tel:+15045249596">(504) 524-9596</a></p>
+        <p style="margin-top:10px"><a href="https://www.facebook.com/FrenchQuarterGemLapidary" target="_blank" rel="noopener">facebook.com/FrenchQuarterGemLapidary</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="name">French Quarter Gem &amp; Lapidary</div>
+  <p>527 St Philip St, New Orleans, LA 70116 &middot; (504) 524-9596</p>
+  <p><a href="https://www.facebook.com/FrenchQuarterGemLapidary" target="_blank" rel="noopener">Facebook</a> &nbsp;&middot;&nbsp; <a href="https://www.google.com/maps/search/French+Quarter+Gem+and+Lapidary+527+St+Philip+St+New+Orleans+LA" target="_blank" rel="noopener">Google Maps</a></p>
+  <p class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</p>
+</footer>
+
+</body>
+</html>
