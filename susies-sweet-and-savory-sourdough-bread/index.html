@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Susie's Sweet and Savory Sourdough Bread — Soddy-Daisy, TN</title>
+<meta name="description" content="Susie's Sweet and Savory Sourdough Bread in Soddy-Daisy, Tennessee. Fresh sourdough bread, rolls and donuts — pre-orders taken.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Just+Another+Hand&family=Special+Elite&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Arial,Helvetica,sans-serif;color:#1C2323;background:#fff;line-height:1.6}
+  a{color:#EC5823;text-decoration:none}
+  a:hover{text-decoration:underline}
+  /* Frank's black announcement banner */
+  .banner{background:#000;color:#fff;text-align:center;padding:12px 16px;font-size:15px;letter-spacing:.4px}
+  .banner strong{color:#f37644}
+  /* Header — name as text, Frank's handwritten nav font */
+  header{background:#fff;text-align:center;padding:28px 16px 10px;border-bottom:1px solid #e5e5e5}
+  .brand{font-family:'Just Another Hand',cursive;font-size:64px;line-height:1;color:#000;letter-spacing:1px}
+  .brand span{color:#EC5823}
+  .tagline{font-family:'Special Elite',cursive;font-size:17px;color:#454545;margin-top:6px}
+  nav{padding:14px 0 20px}
+  nav a{font-family:'Just Another Hand',cursive;font-weight:600;font-size:26px;color:#000;margin:0 18px;text-transform:uppercase;letter-spacing:1px}
+  nav a:hover{color:#EC5823;text-decoration:none}
+  /* Hero */
+  .hero{background:linear-gradient(160deg,#fdf3e7 0%,#fbe3c8 45%,#f6cf9e 100%);text-align:center;padding:78px 20px 84px}
+  .hero .eyebrow{font-family:'Special Elite',cursive;font-size:18px;color:#bf1e2e;letter-spacing:2px;text-transform:uppercase}
+  .hero h1{font-family:'Just Another Hand',cursive;font-size:76px;line-height:1.05;color:#1C2323;margin:12px 0 10px}
+  .hero h1 em{font-style:normal;color:#EC5823}
+  .hero p{max-width:640px;margin:0 auto 30px;font-size:18px;color:#4A4A4A}
+  .btn{display:inline-block;background:#EC5823;color:#fff;font-size:18px;font-weight:bold;text-transform:uppercase;letter-spacing:1px;padding:16px 38px;border-radius:4px}
+  .btn:hover{background:#f15a24;color:#fff;text-decoration:none}
+  .btn.ghost{background:#fff;color:#1C2323;border:2px solid #1C2323;margin-left:12px}
+  .btn.ghost:hover{background:#1C2323;color:#fff}
+  .hero .note{margin-top:22px;font-family:'Special Elite',cursive;font-size:16px;color:#696969}
+  /* Sections — Frank's centered section headers */
+  section{padding:64px 20px}
+  .wrap{max-width:960px;margin:0 auto}
+  .section-header{font-family:'Just Another Hand',cursive;font-size:52px;line-height:1;color:#1C2323;text-align:center}
+  .section-sub{font-family:'Special Elite',cursive;font-size:18px;color:#888;text-align:center;margin:8px 0 36px}
+  .rule{width:70px;height:4px;background:#EC5823;margin:0 auto 36px;border-radius:2px}
+  .about p{max-width:720px;margin:0 auto 16px;text-align:center;font-size:17px;color:#4A4A4A}
+  /* Menu — light grey panel like Frank's traditional menu */
+  .menu{background:#F2F2F2}
+  .menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:860px;margin:0 auto}
+  .menu-item{background:#fff;border:1px solid #e2e2e2;border-radius:6px;padding:28px 26px;text-align:center}
+  .menu-item h3{font-family:'Just Another Hand',cursive;font-size:36px;line-height:1.1;color:#1C2323}
+  .menu-item .badge{display:inline-block;background:#bf1e2e;color:#fff;font-size:12px;font-weight:bold;letter-spacing:1.5px;text-transform:uppercase;padding:4px 10px;border-radius:20px;margin-bottom:10px}
+  .menu-item p{color:#696969;font-size:15px;margin-top:8px}
+  .menu-note{text-align:center;color:#888;font-size:14px;margin-top:28px;font-style:italic}
+  /* Fresh from the oven — typewriter quote, Frank's press style */
+  .fresh{text-align:center}
+  .fresh blockquote{font-family:'Special Elite',cursive;font-size:26px;line-height:1.5;color:#1C2323;max-width:680px;margin:0 auto}
+  .fresh cite{display:block;margin-top:18px;font-family:Arial,sans-serif;font-style:normal;font-size:14px;color:#888}
+  .fresh .post-date{display:inline-block;margin-top:14px;background:#F2F2F2;border-radius:20px;padding:6px 16px;font-size:13px;color:#454545}
+  /* Visit / contact */
+  .visit{background:#F2F2F2}
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:860px;margin:0 auto}
+  .visit-card{background:#fff;border:1px solid #e2e2e2;border-radius:6px;padding:30px 28px}
+  .visit-card h3{font-family:'Just Another Hand',cursive;font-size:34px;color:#1C2323;margin-bottom:12px}
+  .visit-card p{color:#4A4A4A;font-size:16px;margin-bottom:8px}
+  .visit-card .big{font-size:19px;font-weight:bold;color:#1C2323}
+  .visit-card .big a{color:#1C2323}
+  .hours-note{font-size:14px;color:#888;font-style:italic}
+  /* Footer — black like Frank's banner */
+  footer{background:#000;color:#fff;text-align:center;padding:44px 20px}
+  footer .foot-brand{font-family:'Just Another Hand',cursive;font-size:40px;line-height:1}
+  footer p{color:#ccc;font-size:14px;margin-top:10px}
+  footer a{color:#f37644}
+  footer .demo-note{margin-top:22px;padding-top:20px;border-top:1px solid #333;color:#999;font-size:13px}
+  @media (max-width:640px){
+    .brand{font-size:44px}
+    .hero h1{font-size:52px}
+    .menu-grid,.visit-grid{grid-template-columns:1fr}
+    nav a{font-size:21px;margin:0 10px}
+    .btn{display:block;margin:10px auto 0;max-width:320px}
+    .btn.ghost{margin-left:auto}
+    section{padding:48px 16px}
+  }
+</style>
+</head>
+<body>
+
+<div class="banner">Fresh sourdough, baked to order &nbsp;·&nbsp; <strong>Pre-orders taken</strong> &nbsp;·&nbsp; Soddy-Daisy, Tennessee</div>
+
+<header>
+  <div class="brand">Susie&rsquo;s <span>Sweet &amp; Savory</span><br>Sourdough Bread</div>
+  <div class="tagline">Sourdough bread, rolls &amp; donuts — baked in Soddy-Daisy, TN</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#breads">Our Breads</a>
+    <a href="#fresh">Fresh From the Oven</a>
+    <a href="#visit">Visit Us</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="eyebrow">Soddy-Daisy &middot; Tennessee</div>
+  <h1>Start Your Day<br><em>The Susie&rsquo;s Way</em></h1>
+  <p>Warm, homemade sourdough bread, rolls and donuts — baked fresh and ready for pre-order. Sweet or savory, every loaf is made the Susie&rsquo;s way.</p>
+  <a class="btn" href="tel:+14236377763">Call to Pre-Order</a>
+  <a class="btn ghost" href="https://www.facebook.com/people/Susies-Sweet-and-Savory-Sourdough-Bread/61579055035399" target="_blank" rel="noopener">Message Us on Facebook</a>
+  <div class="note">Pre-orders taken &mdash; message us on Facebook or call ahead.</div>
+</div>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <h2 class="section-header">Welcome</h2>
+    <div class="section-sub">To Taste is to Enjoy</div>
+    <div class="rule"></div>
+    <p>Susie&rsquo;s Sweet and Savory Sourdough Bread is a home bakery in Soddy-Daisy, Tennessee, baking fresh sourdough bread, sourdough rolls and sourdough donuts for the local community.</p>
+    <p>From classic sourdough loaves to seasonal specials like gingerbread and hot chocolate sourdough, everything is baked to order &mdash; just message us on Facebook or give us a call to place a pre-order.</p>
+  </div>
+</section>
+
+<section class="menu" id="breads">
+  <div class="wrap">
+    <h2 class="section-header">Our Breads</h2>
+    <div class="section-sub">Baked fresh &mdash; pre-order yours</div>
+    <div class="rule"></div>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <h3>Sourdough Bread</h3>
+        <p>Our classic homemade sourdough loaf &mdash; crusty outside, soft and tangy inside.</p>
+      </div>
+      <div class="menu-item">
+        <h3>Sourdough Rolls</h3>
+        <p>Soft sourdough rolls, perfect for the dinner table &mdash; pre-order for Thanksgiving and holidays.</p>
+      </div>
+      <div class="menu-item">
+        <h3>Sourdough Donuts</h3>
+        <p>Fresh sourdough donuts &mdash; a sweet twist on a bakery favorite.</p>
+      </div>
+      <div class="menu-item">
+        <span class="badge">Seasonal</span>
+        <h3>Gingerbread &amp; Hot Chocolate Sourdough</h3>
+        <p>Our seasonal loaf &mdash; warm gingerbread and rich hot chocolate sourdough.</p>
+      </div>
+    </div>
+    <p class="menu-note">Pre-orders taken on Facebook or by phone. Ask us what&rsquo;s baking this week.</p>
+  </div>
+</section>
+
+<section class="fresh" id="fresh">
+  <div class="wrap">
+    <h2 class="section-header">Fresh From the Oven</h2>
+    <div class="section-sub">Straight from our Facebook page</div>
+    <div class="rule"></div>
+    <blockquote>&ldquo;Gingerbread and hot chocolate sourdough&hellip;.MMMmmmm&rdquo;</blockquote>
+    <cite>&mdash; Susie&rsquo;s Sweet and Savory Sourdough Bread</cite>
+    <div><span class="post-date">Posted on Facebook &middot; December 3, 2026</span></div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <h2 class="section-header">Visit Us</h2>
+    <div class="section-sub">Location &amp; Contact</div>
+    <div class="rule"></div>
+    <div class="visit-grid">
+      <div class="visit-card">
+        <h3>Find Us</h3>
+        <p class="big">11199 Captains Cove Dr<br>Soddy-Daisy, TN</p>
+        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=11199+Captains+Cove+Dr+Soddy-Daisy+TN" target="_blank" rel="noopener">Get directions on Google Maps &rarr;</a></p>
+        <p class="hours-note">Bakery hours are not listed &mdash; please call or message us to arrange your pre-order and pickup.</p>
+      </div>
+      <div class="visit-card">
+        <h3>Get In Touch</h3>
+        <p class="big"><a href="tel:+14236377763">(423) 637-7763</a></p>
+        <p class="big"><a href="mailto:bskt1999@aol.com">bskt1999@aol.com</a></p>
+        <p><a href="https://www.facebook.com/people/Susies-Sweet-and-Savory-Sourdough-Bread/61579055035399" target="_blank" rel="noopener">Follow us on Facebook &rarr;</a></p>
+        <p>Pre-orders taken on Facebook, by phone or by email.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-brand">Susie&rsquo;s Sweet &amp; Savory Sourdough Bread</div>
+  <p>11199 Captains Cove Dr, Soddy-Daisy, TN &nbsp;·&nbsp; (423) 637-7763 &nbsp;·&nbsp; bskt1999@aol.com</p>
+  <p><a href="https://www.facebook.com/people/Susies-Sweet-and-Savory-Sourdough-Bread/61579055035399" target="_blank" rel="noopener">Facebook</a></p>
+  <p class="demo-note">This is a free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> &mdash; a sample website to show how a proper website could look for Susie&rsquo;s Sweet and Savory Sourdough Bread.</p>
+</footer>
+
+</body>
+</html>

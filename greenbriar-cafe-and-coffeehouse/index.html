@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Greenbriar Cafe and Coffeehouse — Richmond, VA</title>
+<meta name="description" content="Greenbriar Cafe and Coffeehouse — a cozy cafe on West Main Street in Richmond, Virginia. Coffee, iced drinks and seasonal cold foam drinks.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter','Helvetica Neue',Helvetica,Arial,sans-serif;color:#13181b;background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
+  a{color:#13181b;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  /* Header — Brio style: clean white bar, centred logo */
+  header{background:#fff;border-bottom:1px solid #e8e9e4;padding:28px 0 22px;text-align:center}
+  .logo{width:150px;height:150px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 14px;border:3px solid #f2f6f9;box-shadow:0 4px 18px rgba(19,24,27,.12)}
+  header h1{font-size:30px;font-weight:800;letter-spacing:-.5px;line-height:1.2}
+  header .tag{color:#5a6b6d;font-size:15px;margin-top:6px;letter-spacing:.4px}
+  nav{margin-top:16px;font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase}
+  nav a{margin:0 14px;color:#303e3f}
+  nav a:hover{color:#db6554}
+  /* Hero — Brio style: pale cool-grey panel, warm welcome, coral accent */
+  .hero{background:#f2f6f9;text-align:center;padding:72px 24px 64px}
+  .eyebrow{font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#db6554}
+  .hero h2{font-size:clamp(34px,5.5vw,54px);font-weight:800;line-height:1.12;letter-spacing:-1px;margin:14px auto 18px;max-width:720px}
+  .hero p{font-size:18px;color:#303e3f;max-width:640px;margin:0 auto 8px}
+  .hero .welcome{font-size:18px;color:#303e3f;margin-top:14px}
+  .rule{width:56px;height:3px;background:#db6554;margin:26px auto 0;border-radius:2px}
+  .btn{display:inline-block;background:#db6554;color:#fff;font-weight:700;font-size:15px;padding:14px 30px;border-radius:6px;margin-top:28px;letter-spacing:.3px}
+  .btn:hover{background:#c45443}
+  .btn.ghost{background:transparent;color:#13181b;border:1.5px solid #b8c2c3;margin-left:10px}
+  .btn.ghost:hover{border-color:#13181b}
+  /* Sections — Brio style: generous whitespace, small-caps label, centred rule */
+  section{padding:72px 0}
+  .label{font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#db6554;text-align:center}
+  section h2{font-size:clamp(26px,4vw,36px);font-weight:800;text-align:center;letter-spacing:-.5px;margin:12px 0 8px}
+  section h2:after{content:"";display:block;width:56px;height:3px;background:#db6554;margin:20px auto 0;border-radius:2px}
+  .lede{text-align:center;color:#303e3f;font-size:17px;max-width:640px;margin:22px auto 0}
+  /* Offerings cards */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:44px}
+  .card{background:#f5f5f5;border:1px solid #e8e9e4;border-radius:10px;padding:30px 26px;text-align:center}
+  .card .icon{font-size:34px;line-height:1}
+  .card h3{font-size:19px;font-weight:700;margin:14px 0 8px}
+  .card p{font-size:15px;color:#303e3f}
+  /* Seasonal feature — warm off-white panel like Brio's imagery sections */
+  .feature{background:#e8e9e4}
+  .feature-inner{max-width:720px;margin:0 auto;text-align:center}
+  .feature .badge{display:inline-block;background:#db6554;color:#fff;font-size:12px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;padding:7px 16px;border-radius:20px}
+  .feature h2{margin-top:18px}
+  .feature p{color:#303e3f;font-size:17px;margin-top:20px}
+  .feature p strong{color:#13181b}
+  /* Visit — Brio's "Pop into our roastery" block */
+  .visit{background:#f2f6f9}
+  .visit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:44px}
+  .visit-box{background:#fff;border:1px solid #e8e9e4;border-radius:10px;padding:28px 26px;text-align:center}
+  .visit-box h3{font-size:13px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:#db6554;margin-bottom:12px}
+  .visit-box p{font-size:16px;color:#303e3f}
+  .visit-box a{color:#13181b;font-weight:600;border-bottom:1px solid #b8c2c3}
+  .visit-box a:hover{color:#db6554;border-color:#db6554}
+  .hours{list-style:none;font-size:16px;color:#303e3f}
+  .hours li{display:flex;justify-content:space-between;gap:16px;padding:5px 0;border-bottom:1px dashed #e8e9e4}
+  .hours li:last-child{border-bottom:0}
+  .hours span:first-child{font-weight:600;color:#13181b}
+  /* Footer */
+  footer{background:#13181b;color:#b8c2c3;text-align:center;padding:44px 24px 36px;font-size:14px}
+  footer .fname{color:#fff;font-weight:800;font-size:18px;margin-bottom:6px}
+  footer a{color:#fff;border-bottom:1px solid #db6554}
+  footer .demo-note{margin-top:16px;font-size:13px;color:#8a9799}
+  @media (max-width:600px){
+    .btn.ghost{margin-left:0;margin-top:12px}
+    section{padding:52px 0}
+    .hero{padding:56px 20px 48px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <img class="logo" src="data:image/jpeg;base64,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" alt="Greenbriar Cafe and Coffeehouse logo">
+    <h1>Greenbriar Cafe and Coffeehouse</h1>
+    <p class="tag">Coffee &amp; community on West Main Street, Richmond, Virginia</p>
+    <nav>
+      <a href="#drinks">Drinks</a>
+      <a href="#seasonal">Seasonal</a>
+      <a href="#visit">Visit Us</a>
+      <a href="https://www.facebook.com/GreenbriarCafeandCoffeehouse" target="_blank" rel="noopener">Facebook</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <p class="eyebrow">Richmond, Virginia</p>
+  <h2>Good coffee, warm welcome, right on Main Street.</h2>
+  <p>Greenbriar Cafe and Coffeehouse is a cozy neighborhood cafe in Richmond — come in for a proper cup of coffee, stay a while, and make yourself at home.</p>
+  <p class="welcome">We&rsquo;re glad you&rsquo;re here, make yourself at home!</p>
+  <div class="rule"></div>
+  <a class="btn" href="#visit">Plan Your Visit</a>
+  <a class="btn ghost" href="https://www.facebook.com/GreenbriarCafeandCoffeehouse" target="_blank" rel="noopener">Follow Us on Facebook</a>
+</div>
+
+<section id="drinks">
+  <div class="wrap">
+    <p class="label">Choose Your Coffee Adventure</p>
+    <h2>What We Serve</h2>
+    <p class="lede">Simple, well-made cafe drinks — brewed fresh and served with a smile.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">&#9749;</div>
+        <h3>Coffee</h3>
+        <p>Freshly brewed hot coffee, made the way a neighborhood cafe should make it.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#129482;</div>
+        <h3>Iced Drinks</h3>
+        <p>Cool, refreshing iced drinks for warm Richmond afternoons — or any afternoon at all.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#10052;</div>
+        <h3>Cold Foam Drinks</h3>
+        <p>Smooth cold foam crowns our iced drinks — including our seasonal holiday favorite below.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="feature" id="seasonal">
+  <div class="wrap feature-inner">
+    <span class="badge">Popular Now &mdash; Seasonal</span>
+    <h2>Jingle Town Jumbo</h2>
+    <p><strong>Chocolate peppermint cold foam</strong> adds a little holiday pizzazz to any of our iced drinks. It&rsquo;s our seasonal favorite — ask for it on your next iced drink while the holidays last.</p>
+    <a class="btn" href="https://www.facebook.com/GreenbriarCafeandCoffeehouse" target="_blank" rel="noopener">See It on Facebook</a>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <p class="label">Pop In &mdash; We Can&rsquo;t Wait to See You</p>
+    <h2>Visit Us</h2>
+    <p class="lede">Pop into our cafe on West Main Street. We can&rsquo;t wait to see you!</p>
+    <div class="visit-grid">
+      <div class="visit-box">
+        <h3>Find Us</h3>
+        <p>1211 W Main St<br>Richmond, VA 23220</p>
+        <p style="margin-top:12px"><a href="https://www.google.com/maps/search/?api=1&amp;query=1211+W+Main+St+Richmond+VA+23220" target="_blank" rel="noopener">Get Directions on Google Maps</a></p>
+      </div>
+      <div class="visit-box">
+        <h3>Hours</h3>
+        <ul class="hours">
+          <li><span>Monday &ndash; Friday</span><span>8:00 AM &ndash; 3:00 PM</span></li>
+          <li><span>Saturday &ndash; Sunday</span><span>Closed</span></li>
+        </ul>
+      </div>
+      <div class="visit-box">
+        <h3>Contact</h3>
+        <p>Phone: <a href="tel:+18043555282">(804) 355-5282</a></p>
+        <p style="margin-top:10px"><a href="https://wa.me/18043555282" target="_blank" rel="noopener">Message us on WhatsApp</a></p>
+        <p style="margin-top:10px"><a href="https://www.facebook.com/GreenbriarCafeandCoffeehouse" target="_blank" rel="noopener">Facebook Page</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="fname">Greenbriar Cafe and Coffeehouse</p>
+    <p>1211 W Main St, Richmond, VA 23220 &nbsp;&middot;&nbsp; (804) 355-5282</p>
+    <p class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> — a sample of what a proper website for Greenbriar Cafe and Coffeehouse could look like.</p>
+  </div>
+</footer>
+
+</body>
+</html>

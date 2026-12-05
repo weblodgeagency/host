@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vintage Marketplace | Antique Shop in Wilmington, NC</title>
+<meta name="description" content="Vintage Marketplace is a vintage marketplace in Wilmington, North Carolina — vendor booths full of antiques, vintage finds and collectibles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter',Arial,Helvetica,sans-serif;color:#212934;background:#f2f3eb;line-height:1.65}
+  a{color:#65bc7b;text-decoration:none}
+  a:hover{color:#3a523a}
+  .topbar{background:#212934;color:#fff;font-size:13px;text-align:center;padding:9px 16px;letter-spacing:.4px}
+  .topbar span{color:#e3b53d;font-weight:600}
+  header{background:#fff;border-bottom:4px solid #65bc7b;padding:18px 20px;text-align:center}
+  header .name{font-family:'Montserrat',Arial,sans-serif;font-size:clamp(30px,5.4vw,46px);font-weight:800;color:#3a523a;letter-spacing:1px;text-transform:uppercase;line-height:1.1}
+  header .name em{font-style:normal;color:#65bc7b}
+  header .tag{font-family:'Montserrat',Arial,sans-serif;font-size:13px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:#a3222e;margin-top:6px}
+  nav{margin-top:14px}
+  nav a{font-family:'Montserrat',Arial,sans-serif;font-size:14px;font-weight:600;color:#212934;text-transform:uppercase;letter-spacing:1px;margin:0 14px;padding-bottom:4px}
+  nav a:hover,nav a.active{color:#65bc7b;border-bottom:3px solid #65bc7b}
+  .hero{background:linear-gradient(135deg,#3a523a 0%,#54770f 55%,#65bc7b 100%);color:#fff;text-align:center;padding:74px 20px 66px}
+  .hero h1{font-family:'Montserrat',Arial,sans-serif;font-size:clamp(30px,5vw,48px);font-weight:800;line-height:1.15;max-width:820px;margin:0 auto}
+  .hero p{max-width:680px;margin:18px auto 0;font-size:18px;color:#f2f3eb}
+  .hero .rule{width:90px;height:4px;background:#e3b53d;margin:26px auto 0;border-radius:2px}
+  .btn{display:inline-block;font-family:'Montserrat',Arial,sans-serif;font-weight:700;font-size:15px;letter-spacing:.5px;text-transform:uppercase;background:#65bc7b;color:#fff;padding:14px 32px;border-radius:4px;margin-top:30px}
+  .btn:hover{background:#3a523a;color:#fff}
+  .btn.gold{background:#e3b53d;color:#212934}
+  .btn.gold:hover{background:#c0830b;color:#fff}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+  section{padding:56px 0}
+  h2{font-family:'Montserrat',Arial,sans-serif;font-size:clamp(24px,3.6vw,32px);font-weight:700;color:#3a523a;text-align:center;line-height:1.25}
+  h2:after{content:"";display:block;width:70px;height:4px;background:#e3b53d;margin:16px auto 0;border-radius:2px}
+  .lead{max-width:760px;margin:22px auto 0;text-align:center;font-size:17px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px;margin-top:40px}
+  .card{background:#fff;border:1px solid #e5e4e3;border-top:5px solid #65bc7b;border-radius:6px;padding:30px 28px;text-align:center}
+  .card:nth-child(2){border-top-color:#e3b53d}
+  .card h3{font-family:'Montserrat',Arial,sans-serif;font-size:20px;font-weight:700;color:#3a523a;margin-bottom:10px}
+  .card p{font-size:15.5px;color:#4a4e57}
+  .card .btn{margin-top:20px;padding:11px 24px;font-size:13px}
+  .event{background:#fff;border:1px solid #e5e4e3;border-radius:6px;padding:36px 32px;margin-top:40px;text-align:center}
+  .event .eyebrow{font-family:'Montserrat',Arial,sans-serif;font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#a3222e}
+  .event h3{font-family:'Montserrat',Arial,sans-serif;font-size:24px;font-weight:700;color:#3a523a;margin:10px 0}
+  .event p{max-width:640px;margin:0 auto;color:#4a4e57}
+  .visit{background:#212934;color:#fff}
+  .visit h2{color:#fff}
+  .visit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px;margin-top:38px}
+  .visit-box{background:#2c3542;border-radius:6px;padding:26px 24px}
+  .visit-box h3{font-family:'Montserrat',Arial,sans-serif;font-size:16px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#e3b53d;margin-bottom:12px}
+  .visit-box p,.visit-box li{font-size:15.5px;color:#e5e4e3}
+  .visit-box ul{list-style:none}
+  .visit-box li{display:flex;justify-content:space-between;border-bottom:1px solid #3a4552;padding:6px 0}
+  .visit-box li:last-child{border-bottom:0}
+  .visit-box a{color:#65bc7b}
+  .visit-box a:hover{color:#e3b53d}
+  .cta{text-align:center}
+  .cta p{max-width:640px;margin:18px auto 0;font-size:17px}
+  footer{background:#202220;color:#ababab;text-align:center;padding:28px 20px;font-size:14px}
+  footer a{color:#65bc7b}
+  footer .demo{margin-top:8px;font-size:13px}
+  @media(max-width:600px){nav a{margin:0 8px;font-size:12px}.hero{padding:54px 16px 48px}section{padding:42px 0}}
+</style>
+</head>
+<body>
+
+<div class="topbar">Wilmington, North Carolina &nbsp;·&nbsp; <span>Open Today — Come Browse the Booths</span></div>
+
+<header>
+  <div class="name">Vintage <em>Marketplace</em></div>
+  <div class="tag">Antique Shop &nbsp;·&nbsp; Wilmington, NC</div>
+  <nav>
+    <a href="#about" class="active">Home</a>
+    <a href="#booths">Vendor Booths</a>
+    <a href="#visit">Visit Us</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>A Treasure Hunt Around Every Corner</h1>
+  <p>Vintage Marketplace is a vintage marketplace in Wilmington, North Carolina — aisles of vendor booths filled with antiques, vintage finds and collectibles, waiting to be discovered.</p>
+  <div class="rule"></div>
+  <a class="btn gold" href="#visit">Plan Your Visit</a>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <h2>The Vintage Shopping Experience</h2>
+    <p class="lead">Stroll through booth after booth of one-of-a-kind treasures — antique furniture, vintage décor, retro collectibles and more. Every visit turns up something different, because every vendor brings their own eye for the past.</p>
+
+    <div class="cards" id="booths">
+      <div class="card">
+        <h3>Vendor Booths</h3>
+        <p>Browse a marketplace of independent vendors, each with their own booth of hand-picked vintage goods. Vendors like Urban Goods &amp; Garden fill the shop with fresh finds, so there is always something new to discover.</p>
+        <a class="btn" href="#visit">See Us In Person</a>
+      </div>
+      <div class="card">
+        <h3>Christmas Open House</h3>
+        <p>Our Christmas Open House ran November 27–29 — the shop dressed for the season and full of holiday vintage. Follow us on Facebook to hear about the next special event at the Marketplace.</p>
+        <a class="btn" href="https://www.facebook.com/vtgmktplace" target="_blank" rel="noopener">Follow on Facebook</a>
+      </div>
+    </div>
+
+    <div class="event">
+      <div class="eyebrow">Now at the Marketplace</div>
+      <h3>Urban Goods &amp; Garden</h3>
+      <p>Urban Goods &amp; Garden is one of the vendors at Vintage Marketplace — stop by their booth when you visit and see what they have brought in.</p>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <h2>Visit the Marketplace</h2>
+    <div class="visit-grid">
+      <div class="visit-box">
+        <h3>Find Us</h3>
+        <p>5128 Oleander Dr<br>Wilmington, NC 28403<br>United States</p>
+        <p style="margin-top:14px"><a href="https://www.google.com/maps/search/?api=1&amp;query=5128+Oleander+Dr+Wilmington+NC+28403" target="_blank" rel="noopener">Get Directions on Google Maps →</a></p>
+      </div>
+      <div class="visit-box">
+        <h3>Opening Hours</h3>
+        <ul>
+          <li><span>Monday – Saturday</span><span>10:00 AM – 5:00 PM</span></li>
+          <li><span>Sunday</span><span>12:00 PM – 5:00 PM</span></li>
+        </ul>
+      </div>
+      <div class="visit-box" id="contact">
+        <h3>Contact</h3>
+        <p>Phone: <a href="tel:+19103369212">(910) 336-9212</a><br>
+        Email: <a href="mailto:vintagemarketplace@yahoo.com">vintagemarketplace@yahoo.com</a></p>
+        <p style="margin-top:14px"><a href="https://www.facebook.com/vtgmktplace" target="_blank" rel="noopener">Visit us on Facebook →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Come Find Your Next Treasure</h2>
+    <p>New vendor finds arrive all the time — the best way to see them is in person. We look forward to welcoming you to the Marketplace.</p>
+    <a class="btn" href="https://www.facebook.com/vtgmktplace" target="_blank" rel="noopener">Follow Us on Facebook</a>
+  </div>
+</section>
+
+<footer>
+  <p>Vintage Marketplace — 5128 Oleander Dr, Wilmington, NC 28403 · (910) 336-9212</p>
+  <p class="demo">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</p>
+</footer>
+
+</body>
+</html>

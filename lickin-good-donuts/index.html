@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lickin Good Donuts — Soddy-Daisy, TN | Fresh Donuts, Breakfast Burritos &amp; Coffee</title>
+<meta name="description" content="Lickin Good Donuts of Soddy-Daisy, TN — fresh donuts, homemade breakfast burritos, bold iced coffees and creamy fraps. Drive-thru, free Wi-Fi, pet-friendly seating. Now available on DoorDash.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:#fdf6ec;color:#3a2a1c;line-height:1.6}
+  a{color:#b07d2b}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+  /* Header — Frank's style: name, phone and address right up top */
+  header{background:#fff;border-bottom:4px solid #e75480}
+  .topbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:18px 0}
+  .brand{font-family:'Fraunces',Georgia,serif;font-size:34px;font-weight:700;color:#3a2a1c;line-height:1.05;text-decoration:none}
+  .brand span{color:#e75480}
+  .top-contact{text-align:right;font-size:15px}
+  .top-contact a{color:#3a2a1c;text-decoration:none;font-weight:700;font-size:19px}
+  .top-contact a:hover{color:#e75480}
+  .top-contact p{color:#6f6255;font-size:14px}
+  nav{background:#3a2a1c}
+  nav .wrap{display:flex;flex-wrap:wrap;gap:6px;padding:0 22px}
+  nav a{color:#fdf6ec;text-decoration:none;font-weight:600;font-size:15px;padding:13px 16px}
+  nav a:hover{background:#e75480;color:#fff}
+  /* Hero — Frank's headline-first layout */
+  .hero{background:#f3ead9;text-align:center;padding:64px 22px 56px}
+  .hero .kicker{letter-spacing:.22em;text-transform:uppercase;font-size:13px;font-weight:700;color:#b07d2b}
+  .hero h1{font-family:'Fraunces',Georgia,serif;font-size:clamp(38px,6vw,60px);font-weight:700;line-height:1.08;margin:14px 0 18px;color:#2b2118}
+  .hero h1 em{color:#e75480;font-style:normal}
+  .hero p{max-width:640px;margin:0 auto 26px;font-size:18px;color:#6f6255}
+  .btn{display:inline-block;background:#e75480;color:#fff;text-decoration:none;font-weight:700;font-size:17px;padding:14px 30px;border-radius:999px;margin:4px 6px}
+  .btn:hover{background:#c93a68}
+  .btn.ghost{background:#3a2a1c}
+  .btn.ghost:hover{background:#2b2118}
+  /* Intro — Frank's warm welcome paragraph */
+  .intro{padding:56px 0 8px;text-align:center}
+  .intro h2{font-family:'Fraunces',Georgia,serif;font-size:32px;margin-bottom:14px;color:#2b2118}
+  .intro p{max-width:680px;margin:0 auto;font-size:17px;color:#6f6255}
+  /* Offerings */
+  .menu{padding:44px 0 20px}
+  .menu h2{font-family:'Fraunces',Georgia,serif;font-size:32px;text-align:center;margin-bottom:8px;color:#2b2118}
+  .menu .sub{text-align:center;color:#6f6255;margin-bottom:32px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+  .card{background:#fff;border:1px solid #e5dcc8;border-radius:16px;padding:28px 26px}
+  .card .icon{font-size:34px}
+  .card h3{font-family:'Fraunces',Georgia,serif;font-size:24px;margin:10px 0 6px;color:#2b2118}
+  .card p{color:#6f6255;font-size:15px;margin-bottom:14px}
+  .card ul{list-style:none}
+  .card li{padding:8px 0 8px 26px;position:relative;border-top:1px dashed #e5dcc8;font-weight:600;font-size:15px}
+  .card li::before{content:"🍩";position:absolute;left:0;top:8px;font-size:14px}
+  .card.drinks li::before{content:"☕"}
+  .card.breakfast li::before{content:"🌯"}
+  /* Good to know strip */
+  .perks{background:#3a2a1c;color:#fdf6ec;padding:44px 0;margin-top:48px}
+  .perks h2{font-family:'Fraunces',Georgia,serif;font-size:30px;text-align:center;margin-bottom:26px}
+  .perk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;text-align:center}
+  .perk{background:#2b2118;border-radius:14px;padding:22px 16px}
+  .perk .icon{font-size:30px}
+  .perk h3{font-size:17px;margin:8px 0 4px}
+  .perk p{font-size:14px;color:#cfc4b2}
+  /* Visit */
+  .visit{padding:56px 0}
+  .visit h2{font-family:'Fraunces',Georgia,serif;font-size:32px;text-align:center;margin-bottom:30px;color:#2b2118}
+  .visit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+  .visit-box{background:#fff;border:1px solid #e5dcc8;border-radius:16px;padding:28px 26px}
+  .visit-box h3{font-family:'Fraunces',Georgia,serif;font-size:22px;margin-bottom:12px;color:#2b2118}
+  .visit-box p,.visit-box li{font-size:16px;color:#3a2a1c}
+  .visit-box ul{list-style:none}
+  .visit-box li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px dashed #e5dcc8}
+  .visit-box li span:last-child{font-weight:600;white-space:nowrap}
+  .visit-box a{color:#b07d2b;font-weight:600}
+  .fb-btn{display:inline-block;margin-top:14px;background:#1877f2;color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:999px;font-size:15px}
+  .fb-btn:hover{background:#0f5dc4}
+  .cta-band{background:#e75480;color:#fff;text-align:center;padding:44px 22px}
+  .cta-band h2{font-family:'Fraunces',Georgia,serif;font-size:30px;margin-bottom:10px}
+  .cta-band p{font-size:17px;margin-bottom:20px}
+  .cta-band .btn{background:#fff;color:#e75480}
+  .cta-band .btn:hover{background:#f3ead9}
+  footer{background:#2b2118;color:#cfc4b2;text-align:center;padding:30px 22px;font-size:14px}
+  footer a{color:#fdf6ec}
+  footer .demo-note{margin-top:10px;font-size:13px;color:#8f8578}
+  @media(max-width:640px){.top-contact{text-align:left}.brand{font-size:28px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap topbar">
+    <a class="brand" href="#">Lickin <span>Good</span> Donuts</a>
+    <div class="top-contact">
+      <a href="tel:+14236816165">(423) 681-6165</a>
+      <p>10043 Dayton Pike, Soddy-Daisy, TN 37379</p>
+    </div>
+  </div>
+  <nav>
+    <div class="wrap">
+      <a href="#donuts">Donuts</a>
+      <a href="#breakfast">Breakfast</a>
+      <a href="#drinks">Coffee &amp; Fraps</a>
+      <a href="#visit">Visit Us</a>
+      <a href="https://www.facebook.com/people/Lickin-Good-Donuts-of-Soddy-Daisy/100094324664053" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">Fresh Donuts &middot; Soddy-Daisy, Tennessee</p>
+    <h1>Start Your Day<br>The <em>Lickin Good</em> Way</h1>
+    <p>Fresh donuts, homemade breakfast burritos and bold iced coffees — made fresh every morning and ready at the drive-thru.</p>
+    <a class="btn" href="tel:+14236816165">Call (423) 681-6165</a>
+    <a class="btn ghost" href="#visit">Hours &amp; Directions</a>
+  </div>
+</section>
+
+<section class="intro">
+  <div class="wrap">
+    <h2>Good Mornings Start Here</h2>
+    <p>Lickin Good Donuts is Soddy-Daisy's neighborhood donut shop. Come in for a warm donut and a coffee, grab breakfast on your way to work, or pull through the drive-thru — and stay a while with free Wi-Fi and pet-friendly seating.</p>
+  </div>
+</section>
+
+<section class="menu" id="donuts">
+  <div class="wrap">
+    <h2>Fresh From the Fryer</h2>
+    <p class="sub">Made fresh every morning — when they're gone, they're gone.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">🍩</div>
+        <h3>Donuts</h3>
+        <p>Our fresh donuts, made every morning.</p>
+        <ul>
+          <li>Original Glazed Donut</li>
+          <li>Maple Bacon Donut</li>
+          <li>Apple Fritter</li>
+          <li>Cinnamon Roll</li>
+          <li>Cinnamon Twist</li>
+        </ul>
+      </div>
+      <div class="card breakfast" id="breakfast">
+        <div class="icon">🌯</div>
+        <h3>Breakfast</h3>
+        <p>A proper breakfast to go with your donut run.</p>
+        <ul>
+          <li>Homemade Breakfast Burritos</li>
+        </ul>
+      </div>
+      <div class="card drinks" id="drinks">
+        <div class="icon">☕</div>
+        <h3>Coffee &amp; Fraps</h3>
+        <p>Something to sip with your donut.</p>
+        <ul>
+          <li>Bold Iced Coffees</li>
+          <li>Creamy Fraps</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="perks">
+  <div class="wrap">
+    <h2>Good to Know</h2>
+    <div class="perk-grid">
+      <div class="perk"><div class="icon">🚗</div><h3>Drive-Thru</h3><p>Grab your donuts without leaving the car.</p></div>
+      <div class="perk"><div class="icon">📶</div><h3>Free Wi-Fi</h3><p>Stay a while — Wi-Fi is on us.</p></div>
+      <div class="perk"><div class="icon">🐾</div><h3>Pet-Friendly Seating</h3><p>Well-behaved pets are welcome to sit with you.</p></div>
+      <div class="perk"><div class="icon">🛵</div><h3>Now on DoorDash</h3><p>Your favorites delivered to your door.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <h2>Visit Us</h2>
+    <div class="visit-grid">
+      <div class="visit-box">
+        <h3>Find Us</h3>
+        <p>10043 Dayton Pike<br>Soddy-Daisy, TN 37379</p>
+        <p style="margin-top:12px">Phone: <a href="tel:+14236816165">(423) 681-6165</a></p>
+        <p style="margin-top:12px"><a href="https://maps.google.com/?q=Lickin+Good+Donuts+10043+Dayton+Pike+Soddy-Daisy+TN+37379" target="_blank" rel="noopener">Get directions on Google Maps &rarr;</a></p>
+        <a class="fb-btn" href="https://www.facebook.com/people/Lickin-Good-Donuts-of-Soddy-Daisy/100094324664053" target="_blank" rel="noopener">Follow us on Facebook</a>
+      </div>
+      <div class="visit-box">
+        <h3>Hours</h3>
+        <ul>
+          <li><span>Sunday</span><span>6:00 AM – 4:00 PM</span></li>
+          <li><span>Monday</span><span>6:00 AM – 1:00 PM</span></li>
+          <li><span>Tuesday</span><span>6:00 AM – 4:00 PM</span></li>
+          <li><span>Wednesday</span><span>6:00 AM – 4:00 PM</span></li>
+          <li><span>Thursday</span><span>6:00 AM – 4:00 PM</span></li>
+          <li><span>Friday</span><span>6:00 AM – 4:00 PM</span></li>
+          <li><span>Saturday</span><span>6:00 AM – 4:00 PM</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <h2>Hungry? Come Get a Donut.</h2>
+  <p>Fresh every morning — or order delivery on DoorDash.</p>
+  <a class="btn" href="tel:+14236816165">Call (423) 681-6165</a>
+</section>
+
+<footer>
+  <p>Lickin Good Donuts &middot; 10043 Dayton Pike, Soddy-Daisy, TN 37379 &middot; (423) 681-6165</p>
+  <p class="demo-note">Free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> — a sample of what a proper website for Lickin Good Donuts could look like.</p>
+</footer>
+
+</body>
+</html>
