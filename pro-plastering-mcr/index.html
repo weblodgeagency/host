@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plastering in Manchester | Pro Plastering MCR</title>
+<meta name="description" content="Pro Plastering MCR — plastering, skimming, plasterboarding, coving, damp proofing, dry lining, rendering, partition walls, patch repairs and ceilings across Manchester. Over 15 years experience.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#000000; --white:#ffffff; --off-white:#f5f5f5; --bg-alt:#f8f8f8;
+  --charcoal:#222222; --mid:#555555; --muted:#888888; --rule:#e0e0e0; --off-black:#111111;
+  --font-display:'Playfair Display',Georgia,serif; --font-body:'Inter',system-ui,sans-serif;
+  --header-height:60px; --max-width:1200px; --sp-sm:1rem; --sp-md:2rem; --sp-lg:4rem; --sp-xl:6rem;
+  --ease:cubic-bezier(0.25,0.1,0.25,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);color:var(--off-black);background:var(--white);line-height:1.7;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--max-width);margin:0 auto;padding:0 var(--sp-md)}
+/* ---- Header (Riley's: fixed white bar, 60px, 1px rule) ---- */
+.site-header{position:fixed;top:0;left:0;right:0;z-index:1000;height:var(--header-height);background:var(--white);border-bottom:1px solid var(--rule)}
+.header-inner{max-width:var(--max-width);margin:0 auto;padding:0 var(--sp-md);height:var(--header-height);display:flex;align-items:center;justify-content:space-between;gap:var(--sp-md)}
+.brand{display:flex;align-items:center;gap:.75rem}
+.brand-mark{width:34px;height:34px;background:var(--black);color:var(--white);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:900;font-size:1.05rem;flex-shrink:0}
+.brand-name{font-family:var(--font-display);font-weight:900;font-size:1.02rem;letter-spacing:.04em;line-height:1.1;color:var(--black)}
+.brand-name small{display:block;font-family:var(--font-body);font-weight:500;font-size:.6rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.nav{display:flex;align-items:center;gap:1.75rem}
+.nav-link{font-size:.82rem;font-weight:500;color:var(--mid);letter-spacing:.02em;transition:color 180ms var(--ease)}
+.nav-link:hover{color:var(--black)}
+.btn{display:inline-block;padding:.8rem 1.5rem;font-size:.82rem;font-weight:600;letter-spacing:.04em;border:1px solid var(--black);cursor:pointer;transition:background 180ms var(--ease),color 180ms var(--ease)}
+.btn--primary{background:var(--black);color:var(--white)}
+.btn--primary:hover{background:var(--charcoal);border-color:var(--charcoal)}
+.btn--outline{background:transparent;color:var(--black)}
+.btn--outline:hover{background:var(--black);color:var(--white)}
+.btn--white{background:var(--white);color:var(--black);border-color:var(--white)}
+.btn--white:hover{background:var(--bg-alt)}
+@media(max-width:820px){.nav-link{display:none}.brand-name{font-size:.9rem}}
+/* ---- Hero (Riley's: eyebrow, Playfair 900 title, mid-grey intro) ---- */
+.hero{padding:calc(var(--header-height) + var(--sp-xl)) 0 var(--sp-xl);border-bottom:1px solid var(--rule)}
+.eyebrow{font-size:.6875rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:.625rem}
+.hero-title{font-family:var(--font-display);font-size:clamp(2.1rem,5vw,3.6rem);font-weight:900;line-height:1.05;color:var(--black);max-width:20ch;margin-bottom:.875rem}
+.hero-intro{font-size:1.0625rem;color:var(--mid);max-width:52ch;line-height:1.7;margin-bottom:1.75rem}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.hero-meta{margin-top:var(--sp-lg);padding-top:var(--sp-md);border-top:1px solid var(--rule);display:flex;gap:2.5rem;flex-wrap:wrap}
+.hero-meta-item b{display:block;font-family:var(--font-display);font-size:1.5rem;font-weight:900;color:var(--black);line-height:1.1}
+.hero-meta-item span{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+/* ---- Plaster texture panel (CSS-only, no photos available) ---- */
+.texture{height:340px;background:
+  linear-gradient(115deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.08) 55%,rgba(0,0,0,0) 100%),
+  repeating-linear-gradient(178deg,rgba(255,255,255,.06) 0 2px,transparent 2px 9px),
+  repeating-linear-gradient(88deg,rgba(255,255,255,.04) 0 3px,transparent 3px 14px),
+  linear-gradient(160deg,#3a3a3a,#171717 60%,#0a0a0a);
+  display:flex;align-items:flex-end;padding:1.5rem;position:relative}
+.texture-label{position:relative;z-index:1;color:var(--white)}
+.texture-label small{display:block;font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:.3rem}
+.texture-label strong{font-family:var(--font-display);font-size:1.35rem;font-weight:700;line-height:1.25}
+/* ---- Section headings ---- */
+section{padding:var(--sp-xl) 0}
+.section-head{margin-bottom:var(--sp-lg);max-width:760px}
+.section-title{font-family:var(--font-display);font-size:clamp(1.75rem,4vw,2.6rem);font-weight:900;line-height:1.1;color:var(--black);margin-bottom:.75rem}
+.section-intro{font-size:1.0625rem;color:var(--mid);max-width:52ch;line-height:1.7}
+/* ---- Services (Riley's: numbered 3-col grid, 1px rule borders) ---- */
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--rule)}
+.service-card{padding:var(--sp-md);border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--white)}
+.service-card:nth-child(3n){border-right:none}
+.service-card:nth-last-child(-n+3){border-bottom:none}
+.service-num{font-size:.72rem;font-weight:500;letter-spacing:.14em;color:var(--muted);display:block;margin-bottom:.6rem}
+.service-card h3{font-family:var(--font-display);font-size:1.3rem;font-weight:700;color:var(--black);line-height:1.2;margin-bottom:.5rem}
+.service-card p{font-size:.92rem;color:var(--mid);line-height:1.65}
+@media(max-width:900px){.services-grid{grid-template-columns:repeat(2,1fr)}.service-card:nth-child(3n){border-right:1px solid var(--rule)}.service-card:nth-child(2n){border-right:none}.service-card:nth-last-child(-n+3){border-bottom:1px solid var(--rule)}}
+@media(max-width:560px){.services-grid{grid-template-columns:1fr}.service-card{border-right:none!important}}
+/* ---- Featured project (Riley's: split panel on #f8f8f8) ---- */
+.featured{display:grid;grid-template-columns:1fr 1fr;background:var(--bg-alt);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.featured-media{min-height:340px}
+.featured-media .texture{height:100%;min-height:340px}
+.featured-content{padding:var(--sp-lg) var(--sp-md);display:flex;flex-direction:column;justify-content:center}
+.featured-content h2{font-family:var(--font-display);font-size:clamp(1.6rem,3vw,2.2rem);font-weight:900;line-height:1.12;color:var(--black);margin-bottom:1rem}
+.featured-content p{color:var(--mid);margin-bottom:1.5rem;max-width:52ch}
+.featured-facts{list-style:none;margin-bottom:1.75rem}
+.featured-facts li{padding:.55rem 0;border-bottom:1px solid var(--rule);font-size:.95rem;color:var(--charcoal);display:flex;gap:.75rem}
+.featured-facts li span{color:var(--muted);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;padding-top:.3rem;width:74px;flex-shrink:0}
+@media(max-width:820px){.featured{grid-template-columns:1fr}}
+/* ---- Why us (Riley's: two columns divided by a rule) ---- */
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.why-col{padding:var(--sp-lg) var(--sp-md)}
+.why-col:first-child{padding-right:var(--sp-lg);border-right:1px solid var(--rule)}
+.why-col h2{font-family:var(--font-display);font-size:clamp(1.6rem,3vw,2.2rem);font-weight:900;line-height:1.12;color:var(--black);margin-bottom:1rem}
+.why-col p{color:var(--mid);margin-bottom:1rem;max-width:52ch}
+.checklist{list-style:none}
+.checklist li{padding:.6rem 0 .6rem 1.9rem;position:relative;border-bottom:1px solid var(--rule);color:var(--charcoal);font-size:.95rem}
+.checklist li::before{content:"✓";position:absolute;left:0;top:.6rem;color:var(--black);font-weight:600}
+@media(max-width:820px){.why-grid{grid-template-columns:1fr}.why-col:first-child{border-right:none;padding-right:var(--sp-md)}}
+/* ---- Recent work strip ---- */
+.work-strip{background:var(--off-black);color:var(--white)}
+.work-strip .section-title{color:var(--white)}
+.work-strip .section-intro{color:rgba(255,255,255,.6)}
+.work-card{border:1px solid rgba(255,255,255,.14);padding:var(--sp-md)}
+.work-card .eyebrow{color:rgba(255,255,255,.45)}
+.work-card h3{font-family:var(--font-display);font-size:1.4rem;font-weight:700;line-height:1.25;margin-bottom:.5rem}
+.work-card p{font-size:.92rem;color:rgba(255,255,255,.6);line-height:1.65}
+.work-card a{color:var(--white);font-weight:600;border-bottom:1px solid rgba(255,255,255,.4)}
+/* ---- FAQ ---- */
+.faq-item{padding:1.25rem 0;border-bottom:1px solid var(--rule)}
+.faq-item:first-of-type{border-top:1px solid var(--rule)}
+.faq-item h3{font-family:var(--font-display);font-size:1.2rem;font-weight:700;color:var(--black);margin-bottom:.4rem}
+.faq-item p{color:var(--mid);font-size:.95rem;max-width:70ch}
+.faq-item a{color:var(--black);font-weight:600;border-bottom:1px solid var(--rule)}
+/* ---- Contact band ---- */
+.contact-band{background:var(--bg-alt);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);text-align:center}
+.contact-band .section-head{margin:0 auto var(--sp-md);text-align:center}
+.contact-band .section-intro{margin:0 auto}
+.contact-rows{display:flex;justify-content:center;gap:2.5rem;flex-wrap:wrap;margin-bottom:1.75rem}
+.contact-rows b{display:block;font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:.25rem}
+.contact-rows a{font-weight:600;color:var(--black);border-bottom:1px solid var(--rule)}
+/* ---- Footer (Riley's: #111 off-black) ---- */
+.site-footer{background:var(--off-black);padding:var(--sp-xl) 0 var(--sp-md);color:var(--white)}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:var(--sp-lg);padding-bottom:var(--sp-lg);border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:var(--sp-md)}
+.footer-wordmark{font-family:var(--font-display);font-size:1.25rem;font-weight:700;letter-spacing:.06em;color:var(--white);margin-bottom:.75rem}
+.footer-brand-text{font-size:.8125rem;line-height:1.75;color:rgba(255,255,255,.35);margin-bottom:1.25rem;max-width:240px}
+.footer-contact-item{display:flex;gap:.75rem;margin-bottom:.625rem}
+.footer-contact-label{font-size:.625rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.25);width:44px;flex-shrink:0;padding-top:2px}
+.footer-contact-value{font-size:.8125rem;color:rgba(255,255,255,.5)}
+.footer-contact-value a{color:rgba(255,255,255,.65)}
+.footer-contact-value a:hover{color:var(--white)}
+.footer-col-title{font-size:.625rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--white);margin-bottom:.875rem}
+.footer-links{display:flex;flex-direction:column;gap:.4rem}
+.footer-link{font-size:.8125rem;color:rgba(255,255,255,.4)}
+.footer-link:hover{color:var(--white)}
+.footer-areas{font-size:.75rem;color:rgba(255,255,255,.2);line-height:1.8}
+.footer-bottom{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+.footer-legal{font-size:.6875rem;color:rgba(255,255,255,.2)}
+.footer-legal a{color:rgba(255,255,255,.35)}
+.footer-legal a:hover{color:rgba(255,255,255,.55)}
+@media(max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.footer-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark">P</span>
+      <span class="brand-name">PRO PLASTERING MCR<small>Plastering Service · Manchester</small></span>
+    </a>
+    <nav class="nav">
+      <a class="nav-link" href="#services">Services</a>
+      <a class="nav-link" href="#work">Recent Work</a>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#contact">Contact</a>
+      <a class="btn btn--primary" href="mailto:proplasteringmcr@outlook.com">Get a Quote</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Plastering Service · Manchester, UK</p>
+      <h1 class="hero-title">Plastering, skimming &amp; rendering across Manchester.</h1>
+      <p class="hero-intro">Pro Plastering MCR is a Manchester plastering service with over 15 years experience — from full ceilings and skim coats to plasterboarding, coving, damp proofing and rendering.</p>
+      <div class="hero-actions">
+        <a class="btn btn--primary" href="mailto:proplasteringmcr@outlook.com">Get a Quote →</a>
+        <a class="btn btn--outline" href="#work">See Recent Work</a>
+      </div>
+      <div class="hero-meta">
+        <div class="hero-meta-item"><b>15+ years</b><span>Experience</span></div>
+        <div class="hero-meta-item"><b>10</b><span>Services Offered</span></div>
+        <div class="hero-meta-item"><b>Manchester</b><span>Based · Urmston &amp; Beyond</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Services: numbered grid, Riley's style -->
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">What We Do</p>
+        <h2 class="section-title">Plastering &amp; finishing, done properly.</h2>
+        <p class="section-intro">Every job is finished to a smooth, paint-ready surface — whether it is a single room or a full ceiling.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card"><span class="service-num">01</span><h3>Plastering</h3><p>Full plastering for walls and ceilings in homes across Manchester — a smooth, even finish, ready to paint.</p></div>
+        <div class="service-card"><span class="service-num">02</span><h3>Skimming</h3><p>A fresh skim coat over existing walls and ceilings, leaving a clean, flat surface without a full re-plaster.</p></div>
+        <div class="service-card"><span class="service-num">03</span><h3>Plasterboarding</h3><p>Plasterboard fitted and finished for new walls, ceilings and stud partitions.</p></div>
+        <div class="service-card"><span class="service-num">04</span><h3>Coving</h3><p>Coving supplied and fitted to finish the join between wall and ceiling neatly.</p></div>
+        <div class="service-card"><span class="service-num">05</span><h3>Damp Proofing</h3><p>Damp proofing work to protect walls and keep rooms dry.</p></div>
+        <div class="service-card"><span class="service-num">06</span><h3>Dry Lining</h3><p>Dry lining for walls and ceilings — a fast, clean way to finish a room.</p></div>
+        <div class="service-card"><span class="service-num">07</span><h3>Rendering</h3><p>Rendering for interior and exterior walls, giving a durable, even finish.</p></div>
+        <div class="service-card"><span class="service-num">08</span><h3>Partition Walls</h3><p>Partition walls built to divide a room or create a new space.</p></div>
+        <div class="service-card"><span class="service-num">09</span><h3>Patch Repairs</h3><p>Patch repairs to damaged plaster — cracks, holes and blown areas made good and blended in.</p></div>
+        <div class="service-card"><span class="service-num">10</span><h3>Ceilings</h3><p>Ceiling plastering and full ceiling works, from repairs to complete re-plastering.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured project: verified 3 Dec 2026 ceiling job, Urmston -->
+  <section id="work" style="padding:0">
+    <div class="featured">
+      <div class="featured-media">
+        <div class="texture">
+          <div class="texture-label">
+            <small>Featured Project · Urmston, Manchester</small>
+            <strong>Full ceiling and plastering works, completed December 2026.</strong>
+          </div>
+        </div>
+      </div>
+      <div class="featured-content">
+        <p class="eyebrow">Featured Project · 3 December 2026</p>
+        <h2>Full ceiling and plastering works in Urmston.</h2>
+        <p>Our most recent job: a full ceiling and plastering works completed in Urmston, Manchester — finished to a smooth, paint-ready surface.</p>
+        <ul class="featured-facts">
+          <li><span>Where</span> Urmston, Manchester</li>
+          <li><span>When</span> 3 December 2026</li>
+          <li><span>Work</span> Full ceiling and plastering works</li>
+          <li><span>Contact</span> <a href="mailto:proplasteringmcr@outlook.com" style="font-weight:600;border-bottom:1px solid var(--rule)">proplasteringmcr@outlook.com</a></li>
+        </ul>
+        <div><a class="btn btn--primary" href="mailto:proplasteringmcr@outlook.com">Ask About Your Ceiling →</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why us -->
+  <section id="about" style="padding:0">
+    <div class="why-grid">
+      <div class="why-col">
+        <p class="eyebrow">Why Pro Plastering MCR</p>
+        <h2>Over 15 years of plastering experience.</h2>
+        <p>Pro Plastering MCR is a Manchester plastering service covering plastering, skimming, plasterboarding, coving, damp proofing, dry lining, rendering, partition walls, patch repairs and ceilings.</p>
+        <p>Recent work includes full ceiling and plastering works completed in Urmston, Manchester in December 2026.</p>
+      </div>
+      <div class="why-col">
+        <ul class="checklist">
+          <li>Over 15 years experience in plastering</li>
+          <li>Plastering, skimming, plasterboarding and coving</li>
+          <li>Damp proofing and dry lining</li>
+          <li>Rendering and partition walls</li>
+          <li>Patch repairs and full ceiling works</li>
+          <li>Based in Manchester — working in Urmston and across the city</li>
+          <li>Contact by email or message on Facebook</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recent work strip -->
+  <section class="work-strip">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Recent Work</p>
+        <h2 class="section-title">Latest from the job.</h2>
+        <p class="section-intro">See what we have been working on — follow us on Facebook for the latest photos and finished jobs.</p>
+      </div>
+      <div class="work-card">
+        <p class="eyebrow">3 December 2026 · Urmston, Manchester</p>
+        <h3>Full ceiling and plastering works completed.</h3>
+        <p>A full ceiling renovation and plastering works completed in Urmston, Manchester. See the finished job and more recent work on our <a href="https://www.facebook.com/people/Pro-Plastering-MCR/61588256967281/" target="_blank" rel="noopener">Facebook page</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ: only verified facts -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Questions</p>
+        <h2 class="section-title">Frequently asked questions.</h2>
+      </div>
+      <div class="faq-item">
+        <h3>What services do you offer?</h3>
+        <p>Plastering, skimming, plasterboarding, coving, damp proofing, dry lining, rendering, partition walls, patch repairs and ceilings.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Where are you based?</h3>
+        <p>Pro Plastering MCR is a Manchester plastering service. Recent work includes jobs in Urmston, Manchester.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How do I get a quote?</h3>
+        <p>Email <a href="mailto:proplasteringmcr@outlook.com">proplasteringmcr@outlook.com</a> or send a message on our <a href="https://www.facebook.com/people/Pro-Plastering-MCR/61588256967281/" target="_blank" rel="noopener">Facebook page</a>.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How experienced are you?</h3>
+        <p>Over 15 years experience in plastering.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact-band">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Get a Quote</p>
+        <h2 class="section-title">Tell us about your walls.</h2>
+        <p class="section-intro">Email us or message us on Facebook — tell us what needs plastering and where you are in Manchester.</p>
+      </div>
+      <div class="contact-rows">
+        <div><b>Email</b><a href="mailto:proplasteringmcr@outlook.com">proplasteringmcr@outlook.com</a></div>
+        <div><b>Facebook</b><a href="https://www.facebook.com/people/Pro-Plastering-MCR/61588256967281/" target="_blank" rel="noopener">Pro Plastering MCR</a></div>
+        <div><b>Area</b><span style="font-weight:600">Manchester, UK</span></div>
+      </div>
+      <a class="btn btn--primary" href="mailto:proplasteringmcr@outlook.com">Email Pro Plastering MCR →</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-wordmark">PRO PLASTERING MCR</p>
+        <p class="footer-brand-text">Plastering service in Manchester, UK. Plastering, skimming, plasterboarding, coving, damp proofing, dry lining, rendering, partition walls, patch repairs and ceilings. Over 15 years experience.</p>
+        <div class="footer-contact-item"><span class="footer-contact-label">Email</span><span class="footer-contact-value"><a href="mailto:proplasteringmcr@outlook.com">proplasteringmcr@outlook.com</a></span></div>
+        <div class="footer-contact-item"><span class="footer-contact-label">Social</span><span class="footer-contact-value"><a href="https://www.facebook.com/people/Pro-Plastering-MCR/61588256967281/" target="_blank" rel="noopener">Facebook — Pro Plastering MCR</a></span></div>
+      </div>
+      <div>
+        <p class="footer-col-title">Services</p>
+        <div class="footer-links">
+          <a class="footer-link" href="#services">Plastering</a>
+          <a class="footer-link" href="#services">Skimming</a>
+          <a class="footer-link" href="#services">Plasterboarding</a>
+          <a class="footer-link" href="#services">Coving</a>
+          <a class="footer-link" href="#services">Damp Proofing</a>
+          <a class="footer-link" href="#services">Dry Lining</a>
+          <a class="footer-link" href="#services">Rendering</a>
+          <a class="footer-link" href="#services">Partition Walls</a>
+          <a class="footer-link" href="#services">Patch Repairs</a>
+          <a class="footer-link" href="#services">Ceilings</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-col-title">Company</p>
+        <div class="footer-links">
+          <a class="footer-link" href="#about">About</a>
+          <a class="footer-link" href="#work">Recent Work</a>
+          <a class="footer-link" href="#contact">Contact &amp; Quote</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-col-title">Areas Served</p>
+        <p class="footer-areas">Manchester · Urmston</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-legal">© 2026 Pro Plastering MCR · Manchester, UK</p>
+      <p class="footer-legal">Free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a></p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
