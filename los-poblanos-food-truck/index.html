@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Los Poblanos Food Truck | Authentic Mexican Street Food — Ann Arbor, MI</title>
+<meta name="description" content="Los Poblanos Food Truck — tacos, burritos, tamales and Mexican drinks at 3267 S State St, Ann Arbor, MI. Open Mon–Sun 10am–9pm.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --orange:#e8641b;
+    --orange-dark:#c24e0e;
+    --sun:#f5a623;
+    --charcoal:#1c1713;
+    --cream:#fff8ef;
+    --paper:#ffffff;
+    --ink:#241a12;
+    --muted:#6b5d4f;
+    --line:#ead9c2;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Barlow',Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+  a{color:var(--orange-dark);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+
+  /* Top bar — like Rocket's header line: name, tagline, phone */
+  .topbar{background:var(--charcoal);color:#fff;font-size:14px}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+  .topbar a{color:var(--sun);font-weight:600}
+  .topbar .loc{letter-spacing:.04em}
+
+  /* Header — big title, tagline, phone (mirrors Rocket's header block) */
+  header.site{background:var(--paper);border-bottom:5px solid var(--orange);padding:34px 0 26px;text-align:center}
+  header.site h1{font-family:'Oswald',sans-serif;font-size:clamp(44px,8vw,84px);line-height:.95;font-weight:700;text-transform:uppercase;letter-spacing:.01em;color:var(--charcoal)}
+  header.site h1 span{color:var(--orange)}
+  header.site .sub{font-family:'Oswald',sans-serif;font-size:clamp(18px,3vw,26px);letter-spacing:.42em;text-transform:uppercase;color:var(--orange-dark);margin-top:6px}
+  header.site .tagline{margin-top:14px;font-size:19px;color:var(--muted)}
+  header.site .tagline strong{color:var(--ink)}
+  header.site .phone{margin-top:10px;font-family:'Oswald',sans-serif;font-size:22px;letter-spacing:.06em}
+  header.site .phone a{color:var(--charcoal)}
+  nav{margin-top:20px;display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+  nav a{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:15px;color:var(--charcoal);padding:8px 18px;border:2px solid var(--charcoal);border-radius:999px}
+  nav a:hover{background:var(--charcoal);color:#fff;text-decoration:none}
+  nav a.cta{background:var(--orange);border-color:var(--orange);color:#fff}
+  nav a.cta:hover{background:var(--orange-dark);border-color:var(--orange-dark)}
+
+  /* Hero */
+  .hero{background:var(--charcoal);color:#fff;padding:64px 0 58px;text-align:center;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,var(--sun) 0%,var(--orange) 55%,transparent 72%);opacity:.28;top:-260px;right:-120px}
+  .hero::after{content:"";position:absolute;width:380px;height:380px;border-radius:50%;border:34px solid rgba(245,166,35,.16);bottom:-220px;left:-110px}
+  .hero .wrap{position:relative;z-index:1}
+  .hero .kicker{font-family:'Oswald',sans-serif;letter-spacing:.34em;text-transform:uppercase;color:var(--sun);font-size:15px}
+  .hero h2{font-family:'Oswald',sans-serif;font-size:clamp(38px,6.5vw,64px);line-height:1.02;text-transform:uppercase;margin:14px 0 16px}
+  .hero h2 em{font-style:normal;color:var(--sun)}
+  .hero p{font-size:19px;max-width:640px;margin:0 auto;color:#f3e7d7}
+  .hero .buttons{margin-top:28px;display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-block;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.1em;font-size:17px;padding:13px 30px;border-radius:999px;border:2px solid var(--orange);background:var(--orange);color:#fff}
+  .btn:hover{background:var(--orange-dark);border-color:var(--orange-dark);text-decoration:none}
+  .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+  .btn.ghost:hover{background:#fff;color:var(--charcoal)}
+
+  section{padding:56px 0}
+  section h2.sec{font-family:'Oswald',sans-serif;font-size:clamp(30px,4.5vw,42px);text-transform:uppercase;line-height:1.05;color:var(--charcoal);text-align:center}
+  section h2.sec span{color:var(--orange)}
+  .rule{width:74px;height:5px;background:var(--orange);margin:16px auto 8px;border-radius:3px}
+  .sec-intro{text-align:center;color:var(--muted);max-width:620px;margin:0 auto 34px;font-size:18px}
+
+  /* Schedule — Rocket's site is built around weekly schedule posts */
+  .schedule{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .sched-card{max-width:680px;margin:0 auto;background:var(--cream);border:2px solid var(--charcoal);border-radius:14px;overflow:hidden;box-shadow:6px 6px 0 var(--orange)}
+  .sched-card header{background:var(--charcoal);color:#fff;padding:16px 24px;font-family:'Oswald',sans-serif;font-size:20px;letter-spacing:.08em;text-transform:uppercase;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+  .sched-card header .wk{color:var(--sun)}
+  .sched-rows{padding:8px 24px 18px}
+  .sched-row{display:flex;justify-content:space-between;gap:12px;padding:13px 4px;border-bottom:1px dashed var(--line);font-size:18px}
+  .sched-row:last-child{border-bottom:0}
+  .sched-row .day{font-weight:700;font-family:'Oswald',sans-serif;letter-spacing:.06em;text-transform:uppercase}
+  .sched-row .time{color:var(--orange-dark);font-weight:600}
+  .sched-note{padding:0 24px 20px;color:var(--muted);font-size:15px}
+
+  /* Menu */
+  .menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;margin-top:10px}
+  .dish{background:var(--paper);border:1px solid var(--line);border-top:6px solid var(--orange);border-radius:12px;padding:28px 24px}
+  .dish:nth-child(2){border-top-color:var(--sun)}
+  .dish:nth-child(3){border-top-color:var(--charcoal)}
+  .dish:nth-child(4){border-top-color:#7a9b3f}
+  .dish h3{font-family:'Oswald',sans-serif;font-size:26px;text-transform:uppercase;letter-spacing:.03em;color:var(--charcoal)}
+  .dish p{color:var(--muted);margin-top:8px;font-size:17px}
+  .dish .tag{display:inline-block;margin-top:14px;font-family:'Oswald',sans-serif;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--orange-dark);border:1px solid var(--orange);border-radius:999px;padding:4px 12px}
+
+  /* Visit / find us */
+  .visit{background:var(--charcoal);color:#fff}
+  .visit h2.sec{color:#fff}
+  .visit h2.sec span{color:var(--sun)}
+  .visit .rule{background:var(--sun)}
+  .visit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:36px}
+  .vcard{background:#2a231c;border:1px solid #453a2d;border-radius:12px;padding:26px}
+  .vcard h3{font-family:'Oswald',sans-serif;font-size:20px;letter-spacing:.1em;text-transform:uppercase;color:var(--sun);margin-bottom:10px}
+  .vcard p{font-size:17px;color:#f3e7d7}
+  .vcard a{color:var(--sun)}
+  .vcard .big{font-size:21px;font-weight:600}
+  .maplink{display:inline-block;margin-top:14px;font-family:'Oswald',sans-serif;letter-spacing:.08em;text-transform:uppercase;font-size:15px;color:#fff;border:2px solid var(--sun);border-radius:999px;padding:9px 20px}
+  .maplink:hover{background:var(--sun);color:var(--charcoal);text-decoration:none}
+
+  footer{background:#14100c;color:#b9a98f;text-align:center;padding:30px 0;font-size:15px}
+  footer a{color:var(--sun)}
+  footer .fine{margin-top:8px;font-size:13px;color:#8a7a63}
+
+  @media (max-width:600px){
+    section{padding:42px 0}
+    .hero{padding:48px 0 44px}
+    .sched-row{font-size:16px}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="loc">Ann Arbor, MI &mdash; 3267 S State St</span>
+    <span>Call us: <a href="tel:+16262345005">+1 626-234-5005</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <h1>Los <span>Poblanos</span></h1>
+    <div class="sub">Food Truck</div>
+    <p class="tagline">Authentic Mexican street food in Ann Arbor &mdash; <strong>tacos, burritos, tamales &amp; Mexican drinks</strong></p>
+    <p class="phone"><a href="tel:+16262345005">+1 626-234-5005</a></p>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#visit">Find Us</a>
+      <a class="cta" href="tel:+16262345005">Order by Phone</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="kicker">Mexican Food Truck &middot; Ann Arbor, Michigan</div>
+    <h2>Real Mexican flavour,<br><em>served street-side.</em></h2>
+    <p>Los Poblanos brings tacos, burritos, tamales and Mexican drinks to South State Street &mdash; seven days a week, 10am to 9pm.</p>
+    <div class="buttons">
+      <a class="btn" href="tel:+16262345005">Call +1 626-234-5005</a>
+      <a class="btn ghost" href="https://www.facebook.com/p/Los-Poblanos-Food-Truck-61575562852209/" target="_blank" rel="noopener">Follow us on Facebook</a>
+    </div>
+  </div>
+</section>
+
+<section class="schedule" id="schedule">
+  <div class="wrap">
+    <h2 class="sec">Our <span>Schedule</span></h2>
+    <div class="rule"></div>
+    <p class="sec-intro">Find the truck at the same spot, every day of the week.</p>
+    <div class="sched-card">
+      <header><span>This week</span><span class="wk">Open 7 days</span></header>
+      <div class="sched-rows">
+        <div class="sched-row"><span class="day">Monday</span><span class="time">10:00am &ndash; 9:00pm</span></div>
+        <div class="sched-row"><span class="day">Tuesday</span><span class="time">10:00am &ndash; 9:00pm</span></div>
+        <div class="sched-row"><span class="day">Wednesday</span><span class="time">10:00am &ndash; 9:00pm</span></div>
+        <div class="sched-row"><span class="day">Thursday</span><span class="time">10:00am &ndash; 9:00pm</span></div>
+        <div class="sched-row"><span class="day">Friday</span><span class="time">10:00am &ndash; 9:00pm</span></div>
+        <div class="sched-row"><span class="day">Saturday</span><span class="time">10:00am &ndash; 9:00pm</span></div>
+        <div class="sched-row"><span class="day">Sunday</span><span class="time">10:00am &ndash; 9:00pm</span></div>
+      </div>
+      <p class="sched-note">Hours as posted on our Facebook page. Holiday hours may vary &mdash; check our latest Facebook post before you head over.</p>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <h2 class="sec">What We <span>Serve</span></h2>
+    <div class="rule"></div>
+    <p class="sec-intro">Mexican street food, made fresh at the truck.</p>
+    <div class="menu-grid">
+      <div class="dish">
+        <h3>Tacos</h3>
+        <p>Classic Mexican tacos, served fresh from the truck.</p>
+        <span class="tag">Street favourite</span>
+      </div>
+      <div class="dish">
+        <h3>Burritos</h3>
+        <p>Hearty burritos, wrapped and ready to go.</p>
+        <span class="tag">Made to order</span>
+      </div>
+      <div class="dish">
+        <h3>Tamales</h3>
+        <p>Traditional tamales &mdash; ask about the Tamale Fiesta.</p>
+        <span class="tag">Tamale Fiesta</span>
+      </div>
+      <div class="dish">
+        <h3>Mexican Drinks</h3>
+        <p>Refreshing Mexican drinks to go with your meal.</p>
+        <span class="tag">Ice cold</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <h2 class="sec">Find <span>the Truck</span></h2>
+    <div class="rule"></div>
+    <div class="visit-grid">
+      <div class="vcard">
+        <h3>Where we are</h3>
+        <p class="big">3267 S State St<br>Ann Arbor, MI 48108</p>
+        <a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=3267+S+State+St+Ann+Arbor+MI+48108" target="_blank" rel="noopener">Get Directions</a>
+      </div>
+      <div class="vcard">
+        <h3>Call us</h3>
+        <p class="big"><a href="tel:+16262345005">+1 626-234-5005</a></p>
+        <p>Call ahead to order or ask what&rsquo;s on the truck today.</p>
+      </div>
+      <div class="vcard">
+        <h3>Follow us</h3>
+        <p>Daily updates, hours and specials on our Facebook page.</p>
+        <p style="margin-top:10px"><a href="https://www.facebook.com/p/Los-Poblanos-Food-Truck-61575562852209/" target="_blank" rel="noopener">Los Poblanos Food Truck on Facebook &rarr;</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Los Poblanos Food Truck &middot; 3267 S State St, Ann Arbor, MI 48108 &middot; <a href="tel:+16262345005">+1 626-234-5005</a></p>
+    <p class="fine">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>

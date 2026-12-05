@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Wiscorican — Puerto Rican Cuisine on Wheels | Madison, WI</title>
+<meta name="description" content="El Wiscorican brings Puerto Rican cuisine to Madison, Wisconsin — a snack van on Dayton Street, with catering Tue/Thu/Sat.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FBF6EC;
+    --cream-2:#F4EAD3;
+    --red:#9E1B1B;
+    --red-dark:#7C1414;
+    --green:#33523B;
+    --gold:#C89B3C;
+    --ink:#2B2622;
+    --muted:#6B6156;
+    --white:#FFFFFF;
+    --line:#E4D8BE;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Open Sans',Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65}
+  a{color:var(--red);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+
+  /* Announcement bar — like the example site's top banner */
+  .announce{background:var(--red);color:#FFF;text-align:center;font-size:14px;font-weight:600;letter-spacing:.4px;padding:11px 16px}
+  .announce span{font-weight:400;opacity:.92}
+
+  /* Header */
+  header{background:var(--cream);border-bottom:3px solid var(--red);padding:26px 0 20px;text-align:center}
+  .brand{font-family:'Playfair Display',Georgia,serif;font-size:52px;font-weight:800;color:var(--red);letter-spacing:.5px;line-height:1.05}
+  .brand .star{color:var(--gold)}
+  .tagline{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:20px;color:var(--green);margin-top:6px}
+  .place{font-size:13px;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted);margin-top:10px;font-weight:700}
+  nav{margin-top:20px}
+  nav a{display:inline-block;margin:0 16px;font-size:14px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--ink)}
+  nav a:hover{color:var(--red);text-decoration:none}
+
+  /* Hero */
+  .hero{background:var(--cream-2);border-bottom:1px solid var(--line);padding:58px 0 52px;text-align:center}
+  .hero h1{font-family:'Playfair Display',Georgia,serif;font-size:42px;font-weight:700;color:var(--ink);line-height:1.2;max-width:780px;margin:0 auto}
+  .hero h1 em{color:var(--red);font-style:italic}
+  .hero p{max-width:680px;margin:18px auto 0;font-size:17px;color:#4A4238}
+  .hero .cta{margin-top:28px}
+  .btn{display:inline-block;background:var(--red);color:#FFF;font-weight:700;font-size:15px;letter-spacing:.6px;padding:14px 30px;border-radius:4px;border:2px solid var(--red)}
+  .btn:hover{background:var(--red-dark);border-color:var(--red-dark);text-decoration:none;color:#FFF}
+  .btn.ghost{background:transparent;color:var(--red);margin-left:12px}
+  .btn.ghost:hover{background:var(--red);color:#FFF}
+
+  /* Sections */
+  section{padding:52px 0}
+  section h2{font-family:'Playfair Display',Georgia,serif;font-size:32px;font-weight:700;color:var(--red);text-align:center}
+  .rule{width:64px;height:3px;background:var(--gold);margin:14px auto 26px}
+  .lede{text-align:center;max-width:680px;margin:0 auto;font-size:16.5px;color:#4A4238}
+
+  /* Schedule */
+  .schedule{max-width:720px;margin:30px auto 0;background:var(--white);border:1px solid var(--line);border-radius:8px;overflow:hidden;box-shadow:0 2px 10px rgba(60,40,20,.06)}
+  .sched-row{display:flex;justify-content:space-between;gap:16px;padding:18px 26px;border-bottom:1px solid var(--line);font-size:16px}
+  .sched-row:last-child{border-bottom:none}
+  .sched-row .days{font-weight:700;color:var(--ink)}
+  .sched-row .what{color:var(--muted);text-align:right}
+  .sched-row .what b{color:var(--green)}
+  .note{text-align:center;font-size:14px;color:var(--muted);margin-top:16px}
+
+  /* What we do — three cards */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
+  .card{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:28px 24px;text-align:center;box-shadow:0 2px 10px rgba(60,40,20,.05)}
+  .card .icon{font-family:'Playfair Display',Georgia,serif;font-size:34px;color:var(--gold);line-height:1}
+  .card h3{font-family:'Playfair Display',Georgia,serif;font-size:21px;color:var(--ink);margin:12px 0 8px}
+  .card p{font-size:15px;color:#4A4238}
+
+  /* Visit / contact */
+  .visit{background:var(--green);color:#F4EFE4}
+  .visit h2{color:#FFF}
+  .visit .rule{background:var(--gold)}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:760px;margin:32px auto 0}
+  .contact-box{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);border-radius:8px;padding:24px 26px}
+  .contact-box h3{font-family:'Playfair Display',Georgia,serif;font-size:19px;color:var(--gold);margin-bottom:10px}
+  .contact-box p{font-size:15.5px;line-height:1.7}
+  .contact-box a{color:#FFF;font-weight:600;text-decoration:underline}
+  .contact-box a:hover{color:var(--gold)}
+
+  footer{background:#241F1B;color:#CFC6B8;text-align:center;padding:30px 18px;font-size:14px;line-height:1.8}
+  footer a{color:#E8D9A8;font-weight:600}
+  footer .demo{font-size:13px;color:#9A9081;margin-top:8px}
+
+  @media (max-width:720px){
+    .brand{font-size:38px}
+    .hero h1{font-size:30px}
+    .cards{grid-template-columns:1fr}
+    .contact-grid{grid-template-columns:1fr}
+    nav a{margin:0 9px;font-size:12.5px}
+    .btn.ghost{margin-left:0;margin-top:10px}
+    .sched-row{flex-direction:column;gap:2px}
+    .sched-row .what{text-align:left}
+  }
+</style>
+</head>
+<body>
+
+<div class="announce">Find the van on Dayton Street — Mon / Wed / Fri &nbsp;<span>· Catering Tue / Thu / Sat</span></div>
+
+<header>
+  <div class="wrap">
+    <div class="brand">El Wiscorican <span class="star">&#9733;</span></div>
+    <div class="tagline">Puerto Rican Cuisine on Wheels</div>
+    <div class="place">Dayton Street &middot; Madison, Wisconsin</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#find-us">Find Us</a>
+      <a href="#catering">Catering</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Madison&rsquo;s Puerto Rican <em>snack van</em> — real island flavour, roadside.</h1>
+    <p>El Wiscorican is a small, hardworking snack van bringing Puerto Rican cuisine to Madison, Wisconsin. Come find us on Dayton Street, or book us for your next event — it&rsquo;s not just food, it&rsquo;s a taste of home.</p>
+    <div class="cta">
+      <a class="btn" href="tel:+17873541436">Call (787) 354-1436</a>
+      <a class="btn ghost" href="#find-us">See Where We&rsquo;ll Be</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About El Wiscorican</h2>
+    <div class="rule"></div>
+    <p class="lede">We are a Puerto Rican snack van serving Madison from the roadside. No fixed restaurant — just good food, made with care, wherever the van parks. Follow us on Facebook for the latest updates on where we&rsquo;ll be each week.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">&#127869;</div>
+        <h3>Puerto Rican Cuisine</h3>
+        <p>Island dishes served fresh from the van — Puerto Rican flavour, Madison made.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#128663;</div>
+        <h3>Snack Van on Wheels</h3>
+        <p>We come to you. Find us parked on Dayton Street, Madison, on our regular days.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#127881;</div>
+        <h3>Catering</h3>
+        <p>Available for catering on Tuesdays, Thursdays and Saturdays — get in touch to book.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="find-us" style="background:var(--cream-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <h2>Find the Van</h2>
+    <div class="rule"></div>
+    <p class="lede">Our regular weekly schedule. Follow our Facebook page for any changes to the week&rsquo;s plans.</p>
+    <div class="schedule">
+      <div class="sched-row">
+        <span class="days">Monday &middot; Wednesday &middot; Friday</span>
+        <span class="what"><b>On Dayton Street</b>, Madison, WI — roadside collection</span>
+      </div>
+      <div class="sched-row">
+        <span class="days">Tuesday &middot; Thursday &middot; Saturday</span>
+        <span class="what"><b>Catering</b> — book the van for your event</span>
+      </div>
+      <div class="sched-row">
+        <span class="days">Sunday</span>
+        <span class="what">Check our Facebook page for the day&rsquo;s plans</span>
+      </div>
+    </div>
+    <p class="note">No fixed opening hours are published — check our Facebook page on the day for the latest update.</p>
+  </div>
+</section>
+
+<section id="catering">
+  <div class="wrap">
+    <h2>Catering</h2>
+    <div class="rule"></div>
+    <p class="lede">El Wiscorican caters on Tuesdays, Thursdays and Saturdays. To book the van for your gathering, call <a href="tel:+17873541436">(787) 354-1436</a> or email <a href="mailto:elwiscorican@gmail.com">elwiscorican@gmail.com</a>.</p>
+  </div>
+</section>
+
+<section id="contact" class="visit">
+  <div class="wrap">
+    <h2>Visit &amp; Contact</h2>
+    <div class="rule"></div>
+    <div class="contact-grid">
+      <div class="contact-box">
+        <h3>Find Us</h3>
+        <p>Dayton Street<br>Madison, WI, USA<br><br>Mon / Wed / Fri — roadside collection<br>Tue / Thu / Sat — catering</p>
+      </div>
+      <div class="contact-box">
+        <h3>Get in Touch</h3>
+        <p>Phone: <a href="tel:+17873541436">(787) 354-1436</a><br>
+        Email: <a href="mailto:elwiscorican@gmail.com">elwiscorican@gmail.com</a><br>
+        Facebook: <a href="https://www.facebook.com/elwiscorican" target="_blank" rel="noopener">facebook.com/elwiscorican</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 El Wiscorican — Puerto Rican Cuisine on Wheels, Madison, WI</p>
+    <p class="demo">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>

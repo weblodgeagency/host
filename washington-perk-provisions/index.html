@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Washington Perk &amp; Provisions — Cafe &amp; Market in Winston-Salem, NC</title>
+<meta name="description" content="Washington Perk & Provisions is a cafe and market in Winston-Salem, NC — coffee, holiday drinks, a deli counter and a locally focused market.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#faf5ee;
+    --cream-2:#f3e9dc;
+    --brown:#2e2118;
+    --brown-soft:#5b4636;
+    --rust:#c05a1e;
+    --rust-dark:#a34a15;
+    --gold:#d9a441;
+    --line:#e5d8c6;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'DM Sans',system-ui,sans-serif;background:var(--cream);color:var(--brown);line-height:1.6}
+  a{color:var(--rust);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  /* Header — Brio-style: simple top bar, centred wordmark, thin rule */
+  header{background:var(--cream);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+  .wordmark{font-family:'Fraunces',serif;font-weight:700;font-size:26px;letter-spacing:.02em;color:var(--brown);line-height:1.1}
+  .wordmark span{color:var(--rust)}
+  .wordmark small{display:block;font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--brown-soft);margin-top:2px}
+  nav a{margin-left:28px;font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--brown)}
+  nav a:hover{color:var(--rust);text-decoration:none}
+  .call-btn{background:var(--rust);color:#fff;padding:10px 20px;border-radius:999px;font-size:14px;font-weight:700;letter-spacing:.04em}
+  .call-btn:hover{background:var(--rust-dark);color:#fff;text-decoration:none}
+
+  /* Hero */
+  .hero{background:linear-gradient(160deg,#3a2a1d 0%,#5b3d24 55%,#7a4a22 100%);color:#fdf8f1;text-align:center;padding:96px 24px 88px}
+  .hero .kicker{font-size:13px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--gold)}
+  .hero h1{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(40px,6vw,64px);line-height:1.08;margin:18px auto 16px;max-width:760px}
+  .hero p{font-size:19px;max-width:620px;margin:0 auto 32px;color:#f3e6d4}
+  .hero .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:14px 30px;border-radius:999px;font-weight:700;font-size:16px}
+  .btn-light{background:#fdf8f1;color:var(--brown)}
+  .btn-light:hover{background:#fff;text-decoration:none}
+  .btn-outline{border:2px solid #fdf8f1;color:#fdf8f1}
+  .btn-outline:hover{background:rgba(255,255,255,.12);text-decoration:none}
+  .hero .season{margin-top:36px;display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:8px 20px;font-size:14px;font-weight:500}
+
+  /* Section headings — Brio-style: small caps kicker, serif heading, short rule */
+  section{padding:72px 0}
+  .kicker{font-size:12px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--rust);text-align:center}
+  h2{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(30px,4vw,42px);text-align:center;margin:12px 0 10px;line-height:1.15}
+  .rule{width:56px;height:3px;background:var(--rust);margin:0 auto 18px;border-radius:2px}
+  .lede{text-align:center;max-width:640px;margin:0 auto 44px;font-size:18px;color:var(--brown-soft)}
+
+  /* Offer cards */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:32px 26px;text-align:center}
+  .card .icon{font-family:'Fraunces',serif;font-size:34px;color:var(--rust);line-height:1}
+  .card h3{font-family:'Fraunces',serif;font-size:22px;margin:14px 0 8px}
+  .card p{font-size:15px;color:var(--brown-soft)}
+
+  /* Visit / about band */
+  .band{background:var(--cream-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+  .visit h2,.visit .kicker,.visit .rule{text-align:left;margin-left:0}
+  .visit .rule{margin-left:0}
+  .visit p{font-size:17px;color:var(--brown-soft);margin-bottom:16px}
+  .visit ul{list-style:none;margin-top:8px}
+  .visit li{padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}
+  .visit li strong{display:block;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--rust);margin-bottom:2px}
+  .visit li:last-child{border-bottom:none}
+  .visit .note{font-size:15px;color:var(--brown-soft)}
+
+  /* CTA */
+  .cta{text-align:center}
+  .cta .btn{background:var(--rust);color:#fff}
+  .cta .btn:hover{background:var(--rust-dark);text-decoration:none}
+  .cta p{margin-top:18px;color:var(--brown-soft)}
+
+  footer{background:var(--brown);color:#e9dcc9;padding:44px 0 34px;text-align:center}
+  footer .wordmark{color:#fdf8f1}
+  footer p{font-size:14px;margin-top:10px}
+  footer a{color:var(--gold)}
+  .demo-note{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.18);font-size:13px;color:#c9b8a3}
+
+  @media (max-width:720px){
+    nav{display:none}
+    .visit{grid-template-columns:1fr}
+    section{padding:52px 0}
+    .hero{padding:72px 20px 64px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap topbar">
+    <div class="wordmark">Washington Perk <span>&amp;</span> Provisions<small>Cafe &amp; Market</small></div>
+    <nav>
+      <a href="#visit">Visit Us</a>
+      <a href="#offerings">What We Offer</a>
+      <a class="call-btn" href="tel:+13364485197">Call Us</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="kicker">Winston-Salem, North Carolina</div>
+  <h1>Good coffee, good food, and a market full of local favourites.</h1>
+  <p>Washington Perk &amp; Provisions is your neighbourhood cafe and market — come for a coffee, stay for the deli counter, and take a little something local home with you.</p>
+  <div class="btns">
+    <a class="btn btn-light" href="tel:+13364485197">Call +1 336-448-5197</a>
+    <a class="btn btn-outline" href="https://www.facebook.com/washingtonperk" target="_blank" rel="noopener">Follow Us on Facebook</a>
+  </div>
+  <div class="season">Now pouring — holiday drink specials</div>
+</section>
+
+<section id="offerings">
+  <div class="wrap">
+    <div class="kicker">What We Offer</div>
+    <h2>Coffee, Provisions &amp; More</h2>
+    <div class="rule"></div>
+    <p class="lede">A cafe and market with a local focus — everything you need for a slow morning or a quick stop on the way home.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">&#9749;</div>
+        <h3>Coffee</h3>
+        <p>Freshly brewed coffee, made to order — the heart of the Perk.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#10052;</div>
+        <h3>Holiday Drinks</h3>
+        <p>Seasonal holiday drink specials, poured while they last.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#127828;</div>
+        <h3>Deli Counter</h3>
+        <p>A deli counter serving up something fresh for lunch or a snack.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#127812;</div>
+        <h3>Local Market</h3>
+        <p>A locally focused market — provisions from makers and growers nearby.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="visit">
+  <div class="wrap visit">
+    <div>
+      <div class="kicker">Visit Us</div>
+      <h2>Come Hang Out With Us</h2>
+      <div class="rule"></div>
+      <p>Washington Perk &amp; Provisions is a cafe and market in Winston-Salem, NC. Stop by for a coffee, browse the market, and say hello — we would love to see you.</p>
+      <p class="note">Follow us on Facebook for the latest — new drinks, market finds, and what is happening at the shop.</p>
+    </div>
+    <div>
+      <ul>
+        <li><strong>Phone</strong><a href="tel:+13364485197">+1 336-448-5197</a></li>
+        <li><strong>Facebook</strong><a href="https://www.facebook.com/washingtonperk" target="_blank" rel="noopener">facebook.com/washingtonperk</a></li>
+        <li><strong>Where</strong>Winston-Salem, NC, USA</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <div class="kicker">See You Soon</div>
+    <h2>Ready for a Coffee?</h2>
+    <div class="rule"></div>
+    <p class="lede">Give us a call or drop by — the coffee is on and the market is stocked.</p>
+    <a class="btn" href="tel:+13364485197">Call +1 336-448-5197</a>
+    <p>Or find us on Facebook: <a href="https://www.facebook.com/washingtonperk" target="_blank" rel="noopener">Washington Perk &amp; Provisions</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="wordmark">Washington Perk <span>&amp;</span> Provisions</div>
+    <p>Cafe &amp; Market — Winston-Salem, NC &nbsp;·&nbsp; <a href="tel:+13364485197">+1 336-448-5197</a> &nbsp;·&nbsp; <a href="https://www.facebook.com/washingtonperk" target="_blank" rel="noopener">Facebook</a></p>
+    <p class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>
