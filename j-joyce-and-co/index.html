@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>J. Joyce &amp; Co — Toys, Books &amp; Educational Supplies | Cork, Ireland</title>
+<meta name="description" content="J. Joyce & Co — a 3rd generation family educational supplies business in the heart of Cork since 1936. Toys, books and learning for every age.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --blue:#0057b8; --blue-dark:#00468f; --red:#e4022b; --yellow:#ffd200;
+    --green:#009444; --orange:#f58220; --purple:#7b2d8e; --pink:#e91e63;
+    --ink:#1d2b36; --muted:#5b6b78; --line:#e6edf2; --bg:#ffffff; --soft:#f4f8fc;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Nunito',Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+  a{text-decoration:none;color:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+  /* Fulfilment strip
+  .strip{background:var(--yellow);color:#1d2b36;font-weight:800;font-size:14px;text-align:center;padding:9px 16px}
+  .strip span{margin:0 10px;white-space:nowrap}
+
+  /* Blue header
+  header{background:var(--blue);color:#fff}
+  .head{display:flex;align-items:center;gap:22px;padding:16px 20px;flex-wrap:wrap}
+  .logo{font-family:'Baloo 2',cursive;font-weight:800;font-size:34px;line-height:1;color:#fff;letter-spacing:.2px}
+  .logo small{display:block;font-size:13px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--yellow);margin-top:3px}
+  .search{flex:1;min-width:220px;display:flex;background:#fff;border-radius:30px;overflow:hidden;height:46px}
+  .search input{flex:1;border:0;outline:0;padding:0 18px;font-family:'Nunito',sans-serif;font-size:15px;color:var(--ink)}
+  .search button{border:0;background:var(--red);color:#fff;font-weight:800;font-family:'Nunito',sans-serif;font-size:15px;padding:0 22px;cursor:pointer}
+  .head-links{display:flex;gap:8px;align-items:center}
+  .head-btn{background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.55);color:#fff;font-weight:800;font-size:14px;padding:9px 16px;border-radius:24px;white-space:nowrap}
+  .head-btn:hover{background:rgba(255,255,255,.26)}
+
+  /* Nav row
+  nav{background:#fff;border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;gap:4px;overflow-x:auto;padding:0 20px}
+  nav a{font-weight:800;font-size:15px;color:var(--ink);padding:13px 14px;white-space:nowrap;border-bottom:3px solid transparent}
+  nav a:hover{color:var(--blue);border-bottom-color:var(--red)}
+  nav a.hot{color:var(--red)}
+
+  /* Age circles
+  .ages{padding:30px 0 8px}
+  .ages h2{font-family:'Baloo 2',cursive;font-size:24px;text-align:center;margin-bottom:20px}
+  .circles{display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+  .circle{width:104px;height:104px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-family:'Baloo 2',cursive;font-weight:800;text-align:center;line-height:1.15;box-shadow:0 4px 10px rgba(0,0,0,.14)}
+  .circle b{font-size:19px}
+  .circle span{font-size:12px;font-weight:700;opacity:.95}
+  .c0{background:var(--red)} .c1{background:var(--orange)} .c2{background:var(--yellow);color:#1d2b36}
+  .c3{background:var(--green)} .c4{background:var(--blue)} .c5{background:var(--purple)}
+
+  /* Hero */
+  .hero{background:linear-gradient(120deg,#eaf3fb 0%,#fff6d6 55%,#ffe9ec 100%);padding:52px 0 56px;text-align:center}
+  .hero h1{font-family:'Baloo 2',cursive;font-size:44px;line-height:1.1;color:var(--blue-dark);max-width:760px;margin:0 auto 14px}
+  .hero h1 em{font-style:normal;color:var(--red)}
+  .hero p{font-size:18px;color:var(--muted);max-width:640px;margin:0 auto 26px}
+  .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;font-weight:800;font-size:16px;padding:14px 28px;border-radius:30px}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-yellow{background:var(--yellow);color:#1d2b36}
+  .btn-red:hover{background:#c00224}.btn-yellow:hover{background:#f0c400}
+  .hero-note{margin-top:22px;font-size:14px;color:var(--muted)}
+  .hero-note b{color:var(--ink)}
+
+  /* Category cards
+  .section{padding:44px 0 10px}
+  .section h2{font-family:'Baloo 2',cursive;font-size:28px;color:var(--blue-dark);margin-bottom:6px}
+  .section .sub{color:var(--muted);margin-bottom:22px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+  .card .art{height:150px;display:flex;align-items:center;justify-content:center;font-family:'Baloo 2',cursive;font-size:56px;font-weight:800;color:#fff}
+  .a-books{background:linear-gradient(135deg,#0057b8,#0090d9)}
+  .a-edu{background:linear-gradient(135deg,#009444,#4caf50)}
+  .a-toys{background:linear-gradient(135deg,#e4022b,#f58220)}
+  .a-games{background:linear-gradient(135deg,#7b2d8e,#b04ac9)}
+  .a-craft{background:linear-gradient(135deg,#f58220,#ffd200)}
+  .a-gifts{background:linear-gradient(135deg,#e91e63,#ff7bac)}
+  .card .body{padding:16px 18px 18px}
+  .card h3{font-family:'Baloo 2',cursive;font-size:20px;margin-bottom:5px}
+  .card p{font-size:15px;color:var(--muted)}
+  .card .tag{display:inline-block;margin-top:12px;font-size:13px;font-weight:800;color:var(--blue)}
+
+  /* Latest from the shop — verified newest post */
+  .latest{background:var(--soft);border-radius:16px;padding:28px;margin-top:44px;display:flex;gap:26px;align-items:center;flex-wrap:wrap}
+  .latest .book{flex:0 0 150px;height:190px;border-radius:10px;background:linear-gradient(150deg,#1d3557,#457b9d);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px;font-family:'Baloo 2',cursive;box-shadow:0 6px 16px rgba(0,0,0,.18)}
+  .latest .book b{font-size:19px;line-height:1.2}
+  .latest .book span{font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-top:8px;color:var(--yellow)}
+  .latest h2{font-family:'Baloo 2',cursive;font-size:26px;color:var(--blue-dark);margin-bottom:8px}
+  .latest p{color:var(--muted);max-width:560px}
+  .latest .date{display:inline-block;margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:6px 14px;font-size:13px;font-weight:800;color:var(--ink)}
+
+  /* Promo tiles
+  .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:44px}
+  .tile{border-radius:14px;padding:26px 22px;color:#fff;min-height:130px;display:flex;flex-direction:column;justify-content:flex-end}
+  .tile h3{font-family:'Baloo 2',cursive;font-size:22px;line-height:1.2}
+  .tile p{font-size:14px;opacity:.95;margin-top:4px}
+  .t-red{background:linear-gradient(135deg,#e4022b,#ff5a5a)}
+  .t-blue{background:linear-gradient(135deg,#0057b8,#0090d9)}
+  .t-green{background:linear-gradient(135deg,#009444,#66bb6a)}
+  .t-purple{background:linear-gradient(135deg,#7b2d8e,#b04ac9)}
+
+  /* About / heritage */
+  .about{padding:52px 0;text-align:center}
+  .about h2{font-family:'Baloo 2',cursive;font-size:30px;color:var(--blue-dark);margin-bottom:12px}
+  .about p{max-width:680px;margin:0 auto;color:var(--muted);font-size:17px}
+  .stats{display:flex;justify-content:center;gap:44px;flex-wrap:wrap;margin-top:30px}
+  .stat b{display:block;font-family:'Baloo 2',cursive;font-size:38px;color:var(--red);line-height:1}
+  .stat span{font-size:14px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
+
+  /* Visit / store finder
+  .visit{background:var(--blue);color:#fff;padding:48px 0}
+  .visit .wrap{display:flex;gap:36px;align-items:center;flex-wrap:wrap}
+  .visit h2{font-family:'Baloo 2',cursive;font-size:30px;margin-bottom:10px}
+  .visit p{opacity:.92;max-width:520px}
+  .visit .btn{margin-top:18px}
+  .map{flex:1;min-width:260px;height:210px;border-radius:14px;background:#fff;color:var(--blue-dark);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;position:relative;overflow:hidden}
+  .map::before{content:"";position:absolute;inset:0;background:
+    linear-gradient(#dbe9f5 1px,transparent 1px) 0 0/100% 34px,
+    linear-gradient(90deg,#dbe9f5 1px,transparent 1px) 0 0/34px 100%}
+  .map b{position:relative;font-family:'Baloo 2',cursive;font-size:22px}
+  .map span{position:relative;color:var(--muted);font-size:15px}
+  .pin{position:relative;font-family:'Baloo 2',cursive;font-size:44px;color:var(--red);line-height:1}
+
+  /* Footer */
+  footer{background:#12324f;color:#cfe0ee;padding:40px 0 26px;font-size:14px}
+  footer .cols{display:flex;gap:36px;flex-wrap:wrap;justify-content:space-between}
+  footer h4{font-family:'Baloo 2',cursive;color:#fff;font-size:18px;margin-bottom:10px}
+  footer p,footer a{color:#cfe0ee}
+  footer a:hover{color:#fff}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.18);margin-top:28px;padding-top:18px;text-align:center;font-size:13px;color:#9db4c8}
+  .foot-bottom a{color:#fff;font-weight:700}
+
+  @media (max-width:640px){
+    .logo{font-size:27px}
+    .hero h1{font-size:32px}
+    .circle{width:88px;height:88px}
+    .latest .book{flex-basis:120px;height:160px}
+  }
+</style>
+</head>
+<body>
+
+<div class="strip"><span>In the heart of Cork since 1936</span><span>·</span><span>3rd generation family business</span><span>·</span><span>Toys, books &amp; educational supplies</span></div>
+
+<header>
+  <div class="wrap head">
+    <a class="logo" href="#">J. Joyce &amp; Co<small>Toys · Books · Learning</small></a>
+    <div class="search"><input type="text" placeholder="Search toys, books &amp; learning…" aria-label="Search"><button type="button">Search</button></div>
+    <div class="head-links">
+      <a class="head-btn" href="https://www.instagram.com/j.joyceco_cork/" target="_blank" rel="noopener">Instagram</a>
+      <a class="head-btn" href="#visit">Visit us in Cork</a>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#shop">Toys</a>
+    <a href="#shop">Books</a>
+    <a href="#shop">Educational Supplies</a>
+    <a href="#shop">Games &amp; Puzzles</a>
+    <a href="#shop">Arts &amp; Crafts</a>
+    <a href="#shop">Gifts</a>
+    <a class="hot" href="#latest">New In</a>
+  </div>
+</nav>
+
+<section class="ages">
+  <div class="wrap">
+    <h2>Shop by age</h2>
+    <div class="circles">
+      <div class="circle c0"><b>0–3</b><span>years</span></div>
+      <div class="circle c1"><b>3–5</b><span>years</span></div>
+      <div class="circle c2"><b>5–8</b><span>years</span></div>
+      <div class="circle c3"><b>8–11</b><span>years</span></div>
+      <div class="circle c4"><b>11+</b><span>years</span></div>
+      <div class="circle c5"><b>Grown</b><span>Ups</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Toys, books &amp; learning — <em>in the heart of Cork since 1936</em></h1>
+    <p>A 3rd generation family educational supplies business. Pop in and browse — there is something for every age, from first toys to grown-up gifts.</p>
+    <div class="cta">
+      <a class="btn btn-red" href="#shop">Browse in store</a>
+      <a class="btn btn-yellow" href="https://www.instagram.com/j.joyceco_cork/" target="_blank" rel="noopener">Follow us on Instagram</a>
+    </div>
+    <p class="hero-note"><b>1,767 followers</b> on Instagram · New posts every week from our Cork shop</p>
+  </div>
+</section>
+
+<section class="section" id="shop">
+  <div class="wrap">
+    <h2>What you will find in store</h2>
+    <p class="sub">Toys, books and educational supplies — chosen by a family who have been doing this since 1936.</p>
+    <div class="grid">
+      <div class="card"><div class="art a-books">Aa</div><div class="body"><h3>Books</h3><p>Picture books, stories and learning books for every age — including our latest favourite, <i>The Book of Birds</i>.</p><span class="tag">Browse books →</span></div></div>
+      <div class="card"><div class="art a-edu">123</div><div class="body"><h3>Educational Supplies</h3><p>Learning resources and classroom supplies from a family business that has supplied schools and families for generations.</p><span class="tag">Browse supplies →</span></div></div>
+      <div class="card"><div class="art a-toys">★</div><div class="body"><h3>Toys</h3><p>Classic toys and new favourites for play at every age — from first toys to games for grown ups.</p><span class="tag">Browse toys →</span></div></div>
+      <div class="card"><div class="art a-games">?</div><div class="body"><h3>Games &amp; Puzzles</h3><p>Board games, puzzles and brain teasers to bring the whole family together.</p><span class="tag">Browse games →</span></div></div>
+      <div class="card"><div class="art a-craft">✎</div><div class="body"><h3>Arts &amp; Crafts</h3><p>Colouring, drawing and making — everything for little creators.</p><span class="tag">Browse crafts →</span></div></div>
+      <div class="card"><div class="art a-gifts">♥</div><div class="body"><h3>Gifts</h3><p>Thoughtful gifts for birthdays, Christmas and every occasion in between.</p><span class="tag">Browse gifts →</span></div></div>
+    </div>
+
+    <div class="latest" id="latest">
+      <div class="book"><b>THE BOOK OF BIRDS</b><span>New in store</span></div>
+      <div>
+        <h2>Latest from our shop</h2>
+        <p>Our newest post is a photo of <b>The Book of Birds</b> — just one of the beautiful books you will find on our shelves in Cork. Follow us on Instagram to see what arrives in store each week.</p>
+        <span class="date">Posted 3 December 2026 · Instagram @j.joyceco_cork</span>
+      </div>
+    </div>
+
+    <div class="tiles">
+      <a class="tile t-red" href="#shop"><h3>Find the perfect gift</h3><p>Tell us the age and we will help you choose.</p></a>
+      <a class="tile t-blue" href="https://www.instagram.com/j.joyceco_cork/" target="_blank" rel="noopener"><h3>Christmas Gift Guide</h3><p>See what is new in store on Instagram.</p></a>
+      <a class="tile t-green" href="#visit"><h3>Visit our Cork shop</h3><p>In the heart of Cork since 1936.</p></a>
+      <a class="tile t-purple" href="https://www.instagram.com/j.joyceco_cork/" target="_blank" rel="noopener"><h3>Follow us on Instagram</h3><p>@j.joyceco_cork — new arrivals every week.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap">
+    <h2>A family business since 1936</h2>
+    <p>J. Joyce &amp; Co is a 3rd generation family educational supplies business in the heart of Cork. For nearly ninety years, families across Cork have come to us for toys, books and learning — and we are still here, still family run, still mad about learning through play.</p>
+    <div class="stats">
+      <div class="stat"><b>1936</b><span>Trading since</span></div>
+      <div class="stat"><b>3rd</b><span>Generation family</span></div>
+      <div class="stat"><b>1,767</b><span>Instagram followers</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div>
+      <h2>Find us in Cork</h2>
+      <p>We are right in the heart of Cork city — pop in and say hello. Follow us on Instagram for new arrivals, opening news and what is on our shelves this week.</p>
+      <a class="btn btn-yellow" href="https://www.instagram.com/j.joyceco_cork/" target="_blank" rel="noopener">Follow @j.joyceco_cork</a>
+    </div>
+    <div class="map">
+      <div class="pin">⌖</div>
+      <b>J. Joyce &amp; Co</b>
+      <span>In the heart of Cork, Ireland</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>J. Joyce &amp; Co</h4>
+        <p>Toys, books &amp; educational supplies.<br>In the heart of Cork since 1936.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <p><a href="#shop">Toys</a><br><a href="#shop">Books</a><br><a href="#shop">Educational Supplies</a><br><a href="#shop">Games &amp; Puzzles</a></p>
+      </div>
+      <div>
+        <h4>Follow us</h4>
+        <p><a href="https://www.instagram.com/j.joyceco_cork/" target="_blank" rel="noopener">Instagram — @j.joyceco_cork</a><br>Cork, Ireland</p>
+      </div>
+    </div>
+    <div class="foot-bottom">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> for J. Joyce &amp; Co · © 2026 J. Joyce &amp; Co, Cork, Ireland</div>
+  </div>
+</footer>
+
+</body>
+</html>

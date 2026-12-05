@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sprinkles On Top — Frozen Yogurt &amp; Ice Cream | Kuna, ID</title>
+<meta name="description" content="Sprinkles On Top — frozen yogurt and hard scoop ice cream in Kuna, Idaho. Love in the cup.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400;1,6..72,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --red:#F0483E;
+    --ink:#3D3935;
+    --taupe:#7B6E64;
+    --cream:#FAF5EC;
+    --cream2:#F3EAD9;
+    --white:#ffffff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter',sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+  a{color:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+  /* ---- top strip ---- */
+  .topbar{background:var(--red);color:#fff;text-align:center;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:9px 16px}
+  .topbar span{opacity:.92}
+
+  /* ---- header ---- */
+  header{background:var(--cream);border-bottom:1px solid #EADFCB;position:sticky;top:0;z-index:20}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+  .wordmark{text-decoration:none;display:flex;align-items:center;gap:10px}
+  .wordmark .cherry{width:26px;height:26px;border-radius:50%;background:var(--red);position:relative;flex:0 0 auto;box-shadow:inset -3px -4px 0 rgba(0,0,0,.12)}
+  .wordmark .cherry::before{content:"";position:absolute;top:-9px;left:12px;width:3px;height:11px;background:#4C7A45;border-radius:2px;transform:rotate(24deg)}
+  .wordmark .cherry::after{content:"";position:absolute;top:-7px;left:15px;width:12px;height:7px;border:2px solid #4C7A45;border-left:none;border-bottom:none;border-radius:0 8px 0 0;transform:rotate(-8deg)}
+  .wordmark b{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:34px;letter-spacing:.06em;line-height:.9;color:var(--ink)}
+  .wordmark b em{font-style:normal;color:var(--red)}
+  .wordmark small{display:block;font-family:'Newsreader',serif;font-style:italic;font-size:12px;letter-spacing:.04em;color:var(--taupe);margin-top:1px}
+  nav.links{display:flex;gap:28px;align-items:center}
+  nav.links a.nl{text-decoration:none;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+  nav.links a.nl:hover{color:var(--red)}
+  .btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:700;font-size:14px;letter-spacing:.05em;padding:12px 26px;border-radius:999px;border:2px solid var(--red);transition:.2s}
+  .btn:hover{background:transparent;color:var(--red)}
+  .btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+  .btn.ghost:hover{background:var(--ink);color:#fff}
+
+  /* ---- hero ---- */
+  .hero{padding:64px 0 72px;background:var(--cream);overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+  .eyebrow{font-family:'Newsreader',serif;font-style:italic;font-size:20px;color:var(--red);margin-bottom:10px}
+  h1{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(64px,9vw,118px);line-height:.88;letter-spacing:.01em;text-transform:uppercase}
+  h1 .red{color:var(--red)}
+  .hero p.lede{font-family:'Newsreader',serif;font-size:22px;line-height:1.45;color:#5A5148;margin:22px 0 28px;max-width:520px}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-meta{margin-top:26px;font-size:14px;color:var(--taupe)}
+  .hero-meta strong{color:var(--ink)}
+  /* CSS ice cream cone */
+  .cone-art{display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .scoops{position:relative;width:230px;height:190px}
+  .scoop{position:absolute;border-radius:50%;box-shadow:inset -10px -12px 0 rgba(0,0,0,.07)}
+  .scoop.s1{width:150px;height:150px;background:#F6C9D4;left:40px;top:0}
+  .scoop.s2{width:120px;height:120px;background:#FFF3D6;left:8px;top:78px}
+  .scoop.s3{width:120px;height:120px;background:#BFE3C6;left:106px;top:78px}
+  .sprinkle{position:absolute;width:14px;height:4px;border-radius:2px}
+  .cone{width:0;height:0;border-left:78px solid transparent;border-right:78px solid transparent;border-top:150px solid #E8A85D;margin-top:-6px;position:relative}
+  .cone::before{content:"";position:absolute;left:-78px;top:-150px;width:156px;height:150px;background:
+    repeating-linear-gradient(45deg,transparent 0 14px,rgba(146,84,32,.35) 14px 18px),
+    repeating-linear-gradient(-45deg,transparent 0 14px,rgba(146,84,32,.35) 14px 18px)}
+  .cone::after{content:"";position:absolute;left:-78px;top:-150px;width:156px;height:150px;background:linear-gradient(rgba(232,168,93,0),rgba(232,168,93,0))}
+  .cone-cap{font-family:'Newsreader',serif;font-style:italic;font-size:17px;color:var(--taupe);margin-top:18px;text-align:center}
+
+  /* ---- section headings (Salt & Straw style) ---- */
+  section{padding:64px 0}
+  .kicker{font-family:'Newsreader',serif;font-style:italic;font-size:20px;color:var(--red);text-align:center}
+  h2{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(44px,6vw,64px);line-height:.95;text-transform:uppercase;text-align:center;letter-spacing:.01em}
+  .sub{text-align:center;max-width:620px;margin:14px auto 0;font-family:'Newsreader',serif;font-size:19px;color:#5A5148}
+
+  /* ---- flavor cards ---- */
+  .flavors{background:#fff;border-top:1px solid #EADFCB;border-bottom:1px solid #EADFCB}
+  .flavor-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:22px;margin-top:44px}
+  .flavor{text-align:center}
+  .flavor .disc{width:150px;height:150px;border-radius:50%;margin:0 auto 16px;position:relative;box-shadow:inset -12px -14px 0 rgba(0,0,0,.06);border:6px solid #fff;outline:1px solid #EFE6D2}
+  .flavor .disc::after{content:"";position:absolute;inset:22px;border-radius:50%;border:2px dashed rgba(255,255,255,.55)}
+  .flavor h3{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:26px;line-height:1;letter-spacing:.03em;text-transform:uppercase}
+  .flavor p{font-size:14px;color:var(--taupe);margin-top:6px}
+  .f-choc{background:#6B4226}.f-pom{background:#C94F6D}.f-cake{background:#F2D8A7}.f-marsh{background:#F5EFE3}.f-black{background:#4A3A5E}
+  .flavor .tag{display:inline-block;margin-top:10px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+
+  /* ---- marquee strip ---- */
+  .marquee{background:var(--red);color:#fff;overflow:hidden;padding:14px 0;white-space:nowrap}
+  .marquee span{font-family:'Bebas Neue',sans-serif;font-size:26px;letter-spacing:.08em;text-transform:uppercase;padding-right:18px}
+  .marquee .dot{color:#FFD9D5}
+
+  /* ---- favorites ---- */
+  .favs-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:44px}
+  .fav{background:#fff;border:1px solid #EFE6D2;border-radius:16px;padding:28px 22px;text-align:center}
+  .fav .n{font-family:'Bebas Neue',sans-serif;font-size:40px;color:var(--red);line-height:1}
+  .fav h3{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:24px;letter-spacing:.03em;text-transform:uppercase;margin-top:8px}
+  .fav p{font-size:14px;color:var(--taupe);margin-top:4px}
+
+  /* ---- visit ---- */
+  .visit{background:var(--ink);color:#F5EFE3}
+  .visit h2{color:#fff}
+  .visit .sub{color:#CFC4B4}
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:44px}
+  .visit h4{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:26px;letter-spacing:.05em;text-transform:uppercase;color:#fff;margin-bottom:12px}
+  .hours{width:100%;border-collapse:collapse;font-size:15px}
+  .hours td{padding:9px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+  .hours td:last-child{text-align:right;color:#fff;font-weight:600}
+  .visit p{font-size:15px;color:#D8CDBB}
+  .visit a{color:#fff}
+  .visit .btn{margin-top:18px}
+  .social-row{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}
+  .social-row a{display:inline-block;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:9px 20px;text-decoration:none;font-size:14px;font-weight:600}
+  .social-row a:hover{background:#fff;color:var(--ink)}
+
+  /* ---- footer ---- */
+  footer{background:#2A2521;color:#B7AA97;padding:34px 0;font-size:13px}
+  footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+  footer a{color:#fff;text-decoration:none;font-weight:600}
+  footer .demo-note{max-width:560px}
+
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr}
+    .flavor-grid{grid-template-columns:repeat(2,1fr)}
+    .favs-grid{grid-template-columns:repeat(2,1fr)}
+    .visit-grid{grid-template-columns:1fr}
+    nav.links{display:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar"><span>Frozen yogurt &amp; hard scoop ice cream &nbsp;·&nbsp; Kuna, Idaho</span></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="wordmark" href="#">
+      <span class="cherry" aria-hidden="true"></span>
+      <span><b>SPRINKLES <em>ON TOP</em></b><small>love in the cup</small></span>
+    </a>
+    <nav class="links">
+      <a class="nl" href="#flavors">Flavors</a>
+      <a class="nl" href="#favorites">Favorites</a>
+      <a class="nl" href="#visit">Visit Us</a>
+      <a class="btn" href="https://www.doordash.com/store/sprinkles-on-top-kuna-52010873/122217154/" target="_blank" rel="noopener">Order on DoorDash</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Your new Kuna wholesome hot spot</p>
+      <h1>Frozen yogurt &amp; ice cream, <span class="red">love in the cup.</span></h1>
+      <p class="lede">Sprinkles on Top serves frozen yogurt and hard scoop ice cream in Kuna, Idaho — a wide variety of flavors and toppings to choose from, in a fun, family-friendly shop.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#flavors">See This Week&rsquo;s Flavors</a>
+        <a class="btn ghost" href="#visit">Visit the Shop</a>
+      </div>
+      <p class="hero-meta"><strong>Kuna, Idaho</strong> &nbsp;·&nbsp; Open late for family evenings &nbsp;·&nbsp; <strong>(208) 615-4738</strong></p>
+    </div>
+    <div class="cone-art" aria-hidden="true">
+      <div class="scoops">
+        <div class="scoop s1"></div>
+        <div class="scoop s2"></div>
+        <div class="scoop s3"></div>
+        <span class="sprinkle" style="background:#F0483E;top:34px;left:70px;transform:rotate(30deg)"></span>
+        <span class="sprinkle" style="background:#3D9B4F;top:60px;left:130px;transform:rotate(-20deg)"></span>
+        <span class="sprinkle" style="background:#F2B705;top:100px;left:52px;transform:rotate(65deg)"></span>
+        <span class="sprinkle" style="background:#7C5CBF;top:120px;left:150px;transform:rotate(10deg)"></span>
+        <span class="sprinkle" style="background:#F0483E;top:20px;left:120px;transform:rotate(80deg)"></span>
+      </div>
+      <div class="cone"></div>
+      <p class="cone-cap">Build your own masterpiece — pick your flavors, pile on the toppings.</p>
+    </div>
+  </div>
+</section>
+
+<section class="flavors" id="flavors">
+  <div class="wrap">
+    <p class="kicker">Fresh on the menu</p>
+    <h2>This Week&rsquo;s Flavors</h2>
+    <p class="sub">Posted 4 December 2026 — five flavors scooping now at the shop in Kuna.</p>
+    <div class="flavor-grid">
+      <div class="flavor">
+        <div class="disc f-choc"></div>
+        <h3>Chocolate Fudge</h3>
+        <p>Rich, fudgy chocolate.</p>
+        <span class="tag">Frozen Yogurt</span>
+      </div>
+      <div class="flavor">
+        <div class="disc f-pom"></div>
+        <h3>Pomegranate Raspberry</h3>
+        <p>Tart pomegranate, sweet raspberry.</p>
+        <span class="tag">Frozen Yogurt</span>
+      </div>
+      <div class="flavor">
+        <div class="disc f-cake"></div>
+        <h3>Cake Batter</h3>
+        <p>Sweet birthday-cake batter.</p>
+        <span class="tag">Frozen Yogurt</span>
+      </div>
+      <div class="flavor">
+        <div class="disc f-marsh"></div>
+        <h3>Toasted Marshmallow Cheesecake</h3>
+        <p>Toasty marshmallow, creamy cheesecake.</p>
+        <span class="tag">Frozen Yogurt</span>
+      </div>
+      <div class="flavor">
+        <div class="disc f-black"></div>
+        <h3>Mt. Blackberry</h3>
+        <p>Bold, juicy blackberry.</p>
+        <span class="tag">Frozen Yogurt</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <span>Frozen Yogurt <span class="dot">•</span> Hard Scoop Ice Cream <span class="dot">•</span> Toppings Bar <span class="dot">•</span> Family Friendly <span class="dot">•</span> Kuna, Idaho <span class="dot">•</span> Frozen Yogurt <span class="dot">•</span> Hard Scoop Ice Cream <span class="dot">•</span> Toppings Bar <span class="dot">•</span> Family Friendly <span class="dot">•</span> Kuna, Idaho <span class="dot">•</span></span>
+</div>
+
+<section id="favorites">
+  <div class="wrap">
+    <p class="kicker">Loved by regulars</p>
+    <h2>Customer Favorites</h2>
+    <p class="sub">The cups Kuna keeps coming back for.</p>
+    <div class="favs-grid">
+      <div class="fav"><div class="n">01</div><h3>Strawberry Frozen Yogurt</h3><p>Fresh, fruity, a shop classic.</p></div>
+      <div class="fav"><div class="n">02</div><h3>Single Scoop Mint Chip</h3><p>Cool mint with chocolate chips.</p></div>
+      <div class="fav"><div class="n">03</div><h3>Vanilla Yogurt</h3><p>Simple, creamy, always a favorite.</p></div>
+      <div class="fav"><div class="n">04</div><h3>Birthday Cake</h3><p>Celebration flavor, any day of the week.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <p class="kicker" style="color:#FF8A80">Come say hi</p>
+    <h2>Visit the Shop</h2>
+    <p class="sub">Family-friendly, with games and tables inside — a great spot for a family evening out.</p>
+    <div class="visit-grid">
+      <div>
+        <h4>Hours</h4>
+        <table class="hours">
+          <tr><td>Monday – Thursday</td><td>2:00 – 8:30 PM</td></tr>
+          <tr><td>Friday – Saturday</td><td>12:00 – 9:00 PM</td></tr>
+          <tr><td>Sunday</td><td>12:00 – 8:00 PM</td></tr>
+        </table>
+        <p style="margin-top:18px">Open late — one of the only dessert spots in Kuna open into the evening.</p>
+      </div>
+      <div>
+        <h4>Find Us</h4>
+        <p>375 N Ave E<br>Kuna, ID 83634</p>
+        <p style="margin-top:10px">Phone: <a href="tel:+12086154738">(208) 615-4738</a></p>
+        <p style="margin-top:10px">Order delivery on <a href="https://www.doordash.com/store/sprinkles-on-top-kuna-52010873/122217154/" target="_blank" rel="noopener">DoorDash</a>.</p>
+        <div class="social-row">
+          <a href="https://www.instagram.com/sprinklesontopkuna" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.facebook.com/sprinklesontopkuna" target="_blank" rel="noopener">Facebook</a>
+        </div>
+        <a class="btn" href="https://www.doordash.com/store/sprinkles-on-top-kuna-52010873/122217154/" target="_blank" rel="noopener">Order on DoorDash</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="demo-note">Sprinkles On Top — frozen yogurt &amp; ice cream, Kuna, ID. This is a free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</p>
+    <p>© 2026 Sprinkles On Top · Kuna, Idaho</p>
+  </div>
+</footer>
+
+</body>
+</html>
