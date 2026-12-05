@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Body and Soul — Cultural Gift Shop, Winston-Salem</title>
+<link href="https://fonts.googleapis.com/css2?family=Ovo&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:#fff; color:#1a1a1a; font-family:'Jost',Helvetica,Arial,sans-serif; font-weight:300; line-height:1.6; }
+  a { color:#1a1a1a; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .wrap { max-width:1100px; margin:0 auto; padding:0 24px; }
+  header { text-align:center; padding:34px 0 0; }
+  header .logo img { width:210px; height:auto; display:block; margin:0 auto 6px; }
+  header .tagline { font-size:11px; letter-spacing:.28em; text-transform:uppercase; color:#666; }
+  nav { border-top:1px solid #e6e6e6; border-bottom:1px solid #e6e6e6; margin-top:26px; padding:12px 0; }
+  nav a { font-size:12px; letter-spacing:.22em; text-transform:uppercase; margin:0 18px; }
+  .hero { text-align:center; padding:64px 0 56px; }
+  .hero .eyebrow { font-size:11px; letter-spacing:.3em; text-transform:uppercase; color:#666; margin-bottom:18px; }
+  .hero h1 { font-family:'Ovo',Georgia,serif; font-weight:400; font-size:44px; line-height:1.2; margin-bottom:18px; }
+  .hero p { max-width:640px; margin:0 auto 28px; font-size:17px; color:#333; }
+  .btn { display:inline-block; background:#1a1a1a; color:#fff; font-size:12px; letter-spacing:.22em; text-transform:uppercase; padding:14px 34px; border:1px solid #1a1a1a; }
+  .btn:hover { background:#fff; color:#1a1a1a; text-decoration:none; }
+  .section { padding:56px 0; border-top:1px solid #e6e6e6; }
+  .section h2 { font-family:'Ovo',Georgia,serif; font-weight:400; font-size:30px; text-align:center; margin-bottom:8px; }
+  .section .sub { text-align:center; color:#666; font-size:14px; margin-bottom:40px; }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:40px 28px; }
+  .item { text-align:center; border:1px solid #e6e6e6; padding:34px 22px 28px; }
+  .item .brand { font-size:11px; letter-spacing:.24em; text-transform:uppercase; color:#666; margin-bottom:10px; }
+  .item h3 { font-family:'Ovo',Georgia,serif; font-weight:400; font-size:21px; margin-bottom:8px; }
+  .item p { font-size:14px; color:#444; }
+  .about { max-width:680px; margin:0 auto; text-align:center; font-size:17px; color:#333; }
+  .about p + p { margin-top:16px; }
+  .visit { display:grid; grid-template-columns:1fr 1fr; gap:32px; max-width:760px; margin:0 auto; }
+  .visit h3 { font-family:'Ovo',Georgia,serif; font-weight:400; font-size:20px; margin-bottom:10px; }
+  .visit p { font-size:15px; color:#333; }
+  footer { border-top:1px solid #e6e6e6; padding:34px 0 40px; text-align:center; font-size:13px; color:#666; }
+  footer .demo { margin-top:14px; font-size:12px; color:#999; }
+  @media (max-width:767px){
+    .hero h1 { font-size:32px; }
+    .grid { grid-template-columns:1fr 1fr; gap:20px 14px; }
+    .visit { grid-template-columns:1fr; }
+    nav a { margin:0 10px; }
+  }
+  @media (max-width:480px){ .grid { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo"><img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCADIAMgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD6pooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoopjuqIzSMFUdSeBQA+iuZ1Tx74S0r/AJCPiXR7dh/A95Hu/LOa5y6+OHw4tv8AWeKLRv8ArlHLJ/6CpoA9Joryc/tB/DT/AKGFv/AKf/4inL+0D8NH/wCZix9bKf8A+IoA9Worzyz+NHw7u/8AVeK9PX/rrui/9CUV0+l+LPD+rY/svXNLvM9re7jc/kDQBuUUZooAKKKKACiiigAooooAKKKKACiiigAooooAKKK8Q+MHx90fwY82l6GI9W11OGG79zbt/tsOp/2V/EigD2PU9RstKspbvUrqC0tI+ZJppAiL9SeK8Q8b/tMeFdG3weH4J9cuR/Gn7qD/AL7YZP4Lj3r5i8S6141+IzT6vq8l9fWVqw3yLGwtbTd9PlT69fU119v8FV0/U1i1vxBpsz2LQTatY2bN51vbOyjzFcrtOAw6dqdhpNieKP2jfHmtM0dhcW2kQH+Cziy//fbZP5YrjZLPx94yMc1zHr+qrNIkay3HmvGXY4UZb5eTXpc/h6z+HX7RGh+Xp1tb6K02IftkjrEvBRn8yRRuK/ez93dwD3pmt/Eq2tNOl07/AISC91OXRfE0d3psg+7cWafw8YXAI4/SixXL3OJsfg54vm1aTT72zttNaO2N4815cKsSxhthO9cjO7jHWrmmfCK6l0zQr7VNe0vTodZk2W/mCR/7wXO1cfMVwBnPNdXe/Hezt9bjvdJ0W58qOO6tDG115HmW8svmq3ycpIG6sDzXF6n8Vry+0TTdL/sm0SPTLwXVnJ5sjPGolMgQ/Ng9cbsZx3oH7qMDxr4Pk8OeKb3Q7G8XWZrMH7Q9pC/7tlyHUgjPy9z0rX8M/C/Udf8ABN14jhv7GGOOO4khtZWbzbhYFDSlcDAwD3rndb8U6lqnibVNcjmaxu9Rkkkn+ySNGvzn5l652n0JNdT4d+KupaJ4L/4RuKxtJLL7Nd22/LB/9Ixub0yo4H1oErDrr4L+Lo4bCS2gsrz7ZswlvdLuiZ4/MRZA2NhK9M1y2u+DPEegX01pqmj3ttcQQ/aJB5W7ZHkjeSuQFyDzXpOp/Ge21670Y6tpEtvaWGrw6g8NtPuV4o40QRkHG4gpkEnuRUeq/EXTrj4feK4IdQ1Ftf8AEepmeSAR7Uhg3t8pfPzKyn7vrQFkefaB498WeHiBpHiHVLRV/wCWa3DFP++Dlf0r1nwn+0/4s04pH4hs7LWIe77fIl/Nfl/8drc0rQPD7/DjTbTUbHQbnRoNHkmvNXEyfa4r59zpHHg7m6qu3FcZrfwhsrd9SH9sxaaNF0+0/tOS8+dft0y58pdv3V6DJ6UWFyn0j4D+O/gvxc0cBvf7K1Bv+Xa/xHk/7Mn3T+YPtXq6kHpX5weNfhz4l8GvH/a1jutpk8yK6tnE0MicfMGHb5h1x1FdD8L/AI1eKPAjxWomOp6KvBsbpyQq/wDTN+qfqvtSFY+/6K4v4b/EXQfiDpP2vQ7j9/Go+0WkuBLAfcdx6MMg/pXaUCCiiigAooooAKKKKACiivFv2m/iO/grwiun6VNs1vVN0cTr1giHDyfXnaPck9qAOD/aK+N7rcXHhLwZd7H3eVfahG23noYo27f7TfgO5rkPC3wp0jQtX8Ojxjd22pT6158drbwSk2qXCAbElmX72W+UqpHbrXgO6ut0zxBryeDLnRLSGSbS1u0vfMETO1tKo+8jj7me/wBKZUT6GvfFHhb4f2WoaZ+6/slrjzodLtp2dpFlXyry3lTqpUgld/4GvGvEnxW1DUNDl0nT7aC2gmtI9PmvXXddXNvGx2KzduMA464rzpnnv73LtJPczv1Ylmdie5PUk197/Db4R+HfDXgqLTb/AEqyvry5hH26a4iDtIxHK5PRR0GPrQVzHyX8OvBWrfFi5v7ZfEH/ABNLKFXihv3kffH0+VucYO3j3rL8ReDtb+HXiO0/4SzRPNtlkBw/zQXKjqA6+o+hFeweGPDf/Cr/ANqPTdNtt/8AZepK/wBmJ/55yK2F/wCAuuK+jNTHhnx5p+qaFdyW2oRwu0F3b7v3kLjvjqpHZqBHI+HPAPw88TeCFvvDnh7S44tRtG8qbyd0kTMpHU5IZW/UV8JX9pLY39xaTrtlgkaJx/tKcH9RX2F8Hje/DD4j3/w81afzdLv915o9y/8AF6p9SByP7y+9eD/tJ+H/AOwfi5rIjTbBfbb6L/tpy3/j26gGfSH7OPh7QtR+EOiXt/oulzXX71XnmtI2dtsrAZYjPSvBpPCl58ZPjBrv/CPxwWejwTbPtAjCxwQr8i4UdS23IFez3uqP8Nf2W9PT/V6ldWSwQr382fLH/vlWY/hW3+ypoMekfCayvCgFxqcr3Mjeo3bF/Rf1oAytP/Zi8FQWvl3tzq11P3l89Y/yAWuY8Vfsq2zQvJ4W12VJe0F+gZf++15H5Gsr4rftE6/Y+ML3TfCa2cFhYzNAZZovMadlOGPPRc+nPvWhJ+0iNQ+GGqjyhYeLERYofK+4+44MiehUc7T7UAfO2veHdX8MeJZdKuF/4mVo3P2WQS7WHOQV/wD1itsfErXrnTY9I1yf7dpL3i3l7CVVJrsh9xWSXG419h/AfwFbeEvBdpc3MIbXdRjF1e3D/NJufnZnrxn88157r3gTSP8Ahp+ygu9PtrjS9a0+W4ltnX5PMCsG4+qqfrQProc18OfiXo97rXiDWNSu5LbWtTuGk+ynGyO0hj3JbRs3y5kKqh46LWT4w+G2h3MQvLy7sfC/k/v9WuX3ypFcXJ8yGzjjX/nmnU1xf7QvhjSvCPxJudL0GA29iIIpfL3l8My5OM9qk03VvFvw1tdmsaLaaho2rpDdrHqkHn28xC5jkVs/eA9/wpgZ97pXiv4UeL5r2wkmSTTpUjGoWwLW8odQ6ru6EMhHymvs34NfEmw+JHhsXcO231S3wl7Z5/1b/wB5fVD2P1HavlRPiqdJ8EXCaXJDca/rt282qxTW3+i28KrtSKOM/LznOR024rjfhT44u/AXjWy1m33NBny7qEf8toWPzL9e49wKRLP0foqtp95BqFlb3dpIsttcRrNFIvRlYAgj6girNIkKKKKACiiigAr89P2gvFEnin4q61cBy1taS/Ybb/cjOOPq25v+BV+gOq3H2TTLu5/54xPJ/wB8qT/Svy7uJHnuJJZOXkJc/U80AegfBH4fyfELxnFp8hkj023Tz7yVOojB+6Pdjx+dfUvh/wCIehaH8UW+GNhosVpYxKsNvLD90yeXvZXX/wBmyeetUv2SPDC6N8Njq0sf+l6vK0u7/pknyoPz3H8a858O2Ju/2pvE2t3J2aboVxcXl1N/Ciqm0f59qZfkcx8TdG0nTv2lbPTtJgjgtGv7MyxJ9xXcoXwO3XpX2YNf0n+3jof9oW39seV5/wBk3jzdmfvY9K/Pi58Qza/8V49fn+/darHcf7q+YNo/AYru/i14ivfC/wC0rfazG7b7O7gf6x+WmV+hXNAHuvx/sfs3iv4beIF+/a61Fau/+xIwP/sprwj48X2peC/j3qup6HdS2l2/lXKyIf7yLkH1BI6Gvo749vHd/Diy1KH544NSsLuN/wDZ81efyavAf2yrTyPiZZXP/Pxpqf8AjruKY+h6B491tvHnwT0X4h6Wnka7oFylw2z+BlYLKv8Au/db6V1fi7wHp3xefwN4o8xEskRZbpO8sLDf5f4P8v0Y1y/wE01b39mjxDbz/cu/t3/osD+a1vfAjxEdF/Zyi1i/bMWnRXTj/dV22r+fFIDx79rfxd/a3jS28PWkn+haOmJAv3fPYDP/AHyu1fzr3f8AZe1qHV/hBpUEbfvtPZ7SZfQhiw/NWFfFMVvrHjLxLP8AZYJb7VL2R53VBkknLMfYD1PFegfC3xbrnwb8bLDrlpPDp94E+12z/wAUR+7Kh6HHPIPPIoEcT8S9IudF8fa/YXabZYr2Xr3VmJVvxBBqv4B03+2PGuhab/DdX0MR/wB0uM19dftAfDK2+InhqLxF4a8ubWILcSxPF0vIMZ2fXuv5V80/AS33/GXwvC4+5eZ/75Vj/SgXU+zZ/idoNt8TLfwP+9/tCSP/AFvHlq+3cIzznJFZfi9P+L/+AJf79jqCfkgP9a+U/E2ty2X7RN7qzNh7fX9//AVlA/8AQRX1V4vfHx8+Hw9bLUP1VaCkfNv7W3/JY7n/AK8oP/QTXrPx/u/sf7Nnhy2/iuUsY/8AvmPf/wCy15R+1z/yWK4/68rf/wBBNejftAxNqGg/Cjw3H968eHKf8AjT/wBmNAkecfEH4F6toPg3TvEmkk3lo9lHcX0H/LS2YoCzD1T9RXitfoh8btWi8PfCLxFN93Nm1pEP9p/kH86/O9qCWfdP7J3iFtb+E8FpM++bSbh7P32cOn6Nj/gNe018t/sPzs1p4ut/4EktZPxIlB/9BFfUlIQUUUUAFFFFAFXVbf7Xpl3bf89onj/76Uj+tfl5PE8M8kUnDxsVP1HFfqaa/Pb9oLwu/hT4q61B5ey0vJDfW3pskyTj6NuX/gNAH3L8O7CPTPAfh6zj4WGwgT/xwZ/U0/S/Cuj6cdW8izic6tO9xe+YN/nM3Y57AcAUeAr6PUvA2gXsLbkmsYH/APHBmvjHxz8R/GXhn4s+InsNfvh5GoSokLyb4dgbhfLPGMe1MrudR+0V8NrHwd4o0TX9AtxbaZe3SRzwJ92KYMD8voGHb1Wsr9r/AEg2XxPi1Hb+61Kyjkz/ALSfIf0C17d+0kHvPgZ9vuU/0mGS0uf91yRnH/fRrN/af8LHxR8LbHXrKPzLnS0W4+XvA6jf+Xyt+BoGVYNX/t/9ktLmRt0tpbxQN9YZ0H8lWuI/bST/AIqfw1N/esXH5Pn/ANmqT4a3L/8ADKfjFZPux3hSP/gRh/rXYfHLwo/jT4r/AA+0jYTA9tJLc/7MKspb/D8aorodHoMA8D/sxE3A8uVdIkmb/rpMCR+rivKvEN9Jon7HmhWn3X1W52fVPNd//ZBXVftgeLY7Dw5p/hOyb9/eMs9wg/hhT7i/i3/oNc1+0VpcmhfBH4daTJ96DHmf7/k5P6s1SSeT/CXVbHSJfFE2qQ/aIJtEng8n5x5rM8fyFl5QH+9096k+J2sabqvh/wAF/wBlW32RLaxmja23SSeV/pDkKJHHzdc8dOlO+DOuxeHrzxNfS/ZZP+JPIi21yfkucyxbosd9y7uKn+L8+hPo3g+Hwxdefp8dpO6Ru+ZbffcO/lSe67sZ79aY/snuv7H/AI2fVPD974Wv5d0+nfv7X/rix5X/AIC3/oVUvEPguPw1+1N4V1Kyi8uw1iWW429lmEb+Z+fDf8CryH9mHUJdP+MuiLH925823k/3TGT/ADAr61+KMUS+J/h5en78et+Sv/A4JB/QUhI+LvjXbNY/F3xVH/0/ySD/AIEdw/nX1A+pf2j8YPhNd/8APxok83/fUVeHftYaK+m/Fee98v8AdalbR3AP+0F2N+q16V4SmYfE/wCDcEn318NZ/wC+o3/+Jpj7nnf7V0f2j41NEvV7W2T881674ss/7S/aQ+H2kj/V6Rpv2p/wDf1Vaf8AEj4T6p4n+O+ia6sSf2CiQyXUu4fK0RJ2Y6nd8v61peFEGq/tN+NNQ/g0vToLNW/uswUn+TUhI4r9s/xT5dro3he3k+Zz9uufoPlQfnuNfKVdr8ZPE7eLviPreqhswNMYrf8A65J8q/mBn8a4xFZ22qMsaCWfXX7EmnPF4b8S6kfuXF1FAv8A2zQk/wDowV9LVwnwS8Jt4M+G2kaTMu288vz7r/rq/wAzD/gOQv8AwGu7pCCiiigAooooAK8a/aX+HB8ceEVvdLi8zXNL3SwIOs8f8cf14yPcY717LRQB89fskeN49U8KS+Fb1/8AiYaVuaFG6vAx/wDZWOPxFePfFfwtPeftLz6SsfGp38Eif7j7Sx/9Cr1X4zfDDVtB8R/8LB+Gu+LUoHM95ZQr9/8AvSIv8Wf4k79RW18MPGvgn4jeIdO16/gt7LxtZWzQeTLJj5fWPPDd/wDaGaZZb/axu47P4OT23/PzdQQJ+Dbv5LXY/B/U4PEvwo8PzyBZVexS3mU8/Mg2MD+VfOP7XPju113WbDw7pU6T22nbpbh0O5fObjbn/ZH6tXI/Bz406p8OLaXT/scep6VK/meQ7+W0bdyrc9e4IoEe4fHbSdG+HfwVbw/oaG3h1HUkwjNuYkv5jfgAoH0xXq3inVNF8JaJN4q1cRpJbWaw+Z/Gy9REv+83+eK+J/it8T9Q+I+v2lxewpZ6facW9sj7wmSMsT3Y1P8AGz4o3fxB1aOKHfb6FZ8W1uT944x5j/7R/QfjTH0L3gk3vxd+OtpdavzHcXP2qZP4Ugi5CD2wAte5ftlaY138ONOvY1/48r9d3srqV/ntr5l+E/ja88B+Kf7V062trm5kga2CXL7UG7HzE+2K+kYvhp44+JdiLr4g+L0g02dfMi07SdrRe2SPlP8A499aQHg3wLN5/aPij+yeNU/sOf7Jtxv83zI8bc96g+MhtvtOgef9i/4Sb7D/AMTr7Hs8vz9527tny+Zs27tveuz8V/szeL9NlY6HNZavB/Dtk8qX8Vbj8jXNaZ8A/iHfXYhk0L7Ih6zXE8aov5En9KA6WND9lLRX1T4uWNzt/dadDJdSH/gOxf1avfv2hfEkWj+IfhxbF/m/tuO7Yf7CYT/2pXQfCH4d6b8LPC1yZrmKW9lHnX163yLhR0GeiDmvkT44+Pm8b/EG61G1dv7PtcQWP+4p+9/wJvm/KgWx9ofE34a6F8RLW0h1xZ0e0k3xTQEK4U/eXkdDivG727gT9rzw9p9mdltptktiif3cQSHb/wCPV6H4d+NfhSb4dWuu6pq1rDdpbj7Rabx53nKPmVU6nJ6HpzXyXoPxBktfjHF421CFps3z3EsSddjZG1fop4+lA1pufobivF/gtaf2vqHxO1Q/INR1qa0ST/ZjUr/7NXI+N/2oNJXSnh8IafdzX8i4We8RY44j64BJYj04Fcx8GvjroHgnwG+m6tZ6lc6r9pluGMKJtlZ2z1LcflSEtEWdG/ZXvf7SL694htE09G/5dI2Mjr/wLhf1rP8A2d/hVHrXju91+8i3eH9HvXW038i5lRvl+qrwxPc4HrXWaJqnjT483bRkyeHfAkb4uDbt+8uv+mYfv744HueK+idF0qy0TSbTTtMto7aytYxHFEnRVH+c570xGgBS0UUhBRRRQAUUUUAFFFFACEZrwv4x/APTfF8lxq3h1otL10/Oy7cQXLf7QH3W/wBofiO9e60UAfmX4v8ACeueEdTax8Q6fPZz/wAO8fJIPVGHDD3Fc/X6g69oel6/p72OtWFtfWj9Y7iMOv1Geh9xzXz/AOO/2XNLvfMuPBupPp0v/Ppd5li/4C/3l/HdTA+PqK9I8WfBfx54ZLtd6FPd24/5b2P+kJ9fl+YfiBXnk0UkErJNG0br1Vxgj8DSAZXd/D/4p+KvAsu3RdQLWefmsrj95Cfw7fVSK4Sm0DufW/h/9qzT3iUeIPD1zDL3eylWRfybBH5mtbUf2p/CsUH+gaRrFxN/dfy4l/763H+VfGdFMLnq3xU+NniPx9G1kxTTtH/59Ldj8/8A10bq304HtXlOaSnAUgEzRmu08LfC/wAZ+KGX+x/D9/JEf+W8sfkxf99vgflXt/gj9leZ2jn8ZawsS9WtdOG5voZGGB+Cn60CPmnTNOvdVvorPTrWe7upeI4YIy7t9AK+mPhH+zXKzQ6n8QfkT76aXE/Lf9dXHT/dX8+1fQ3gvwL4c8FWnkeHNLgtMjDy7d0sn+855P0ziuooArWNnbWFpFaWUEdvbQqEjhiUKiKOgAHAFWaKKACiiigAooooAKKKKACiiigAooooAKKKKADFZGt+GtD1xdutaPp9+P8Ap5t0k/UiteigDy3VfgJ8OdR+ZvDyW7/3raeSL9A2P0rm7v8AZg8CT/6qfWrf/culYf8AjyGvdqKAPnv/AIZV8H/9BjXv+/kX/wAbq1a/sueBov8AXXeuTf71xGv8kr3qigDyXTP2fPhzYfM2iSXbetzdSN+gYCu40LwT4Z0EqdH0DS7Nh/HDbIH/AO+sZroqKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA//Z" alt="Body and Soul logo"></div>
+    <div class="tagline">Trade Street &middot; Arts District &middot; Winston-Salem</div>
+    <nav>
+      <a href="#shop">Shop</a>
+      <a href="#about">Our Story</a>
+      <a href="#visit">Visit</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="eyebrow">Cultural Gift Shop &middot; Winston-Salem, NC</div>
+    <h1>Four stores in one.</h1>
+    <p>Skincare &amp; aromatherapy, a boutique, a book room and a gallery — African-inspired gifts, books, art and beauty in the heart of the Arts District.</p>
+    <a class="btn" href="#shop">Browse the Shop</a>
+  </section>
+
+  <section class="section" id="shop">
+    <h2>From the Shop</h2>
+    <p class="sub">A few of the things you will find on our shelves</p>
+    <div class="grid">
+      <div class="item">
+        <div class="brand">Skincare</div>
+        <h3>Whipped Shea Butter</h3>
+        <p>Rich, whipped shea butter — a house favourite for soft, cared-for skin.</p>
+      </div>
+      <div class="item">
+        <div class="brand">Aromatherapy</div>
+        <h3>Scented Body Oils</h3>
+        <p>Fragrant body oils, blended for everyday wear.</p>
+      </div>
+      <div class="item">
+        <div class="brand">Bath &amp; Body</div>
+        <h3>Medina Soap Bars</h3>
+        <p>Traditional Medina soap bars, made for gentle daily cleansing.</p>
+      </div>
+      <div class="item">
+        <div class="brand">Bath &amp; Body</div>
+        <h3>Nubian Heritage Body Wash</h3>
+        <p>Nubian Heritage body wash, from our skincare shelves.</p>
+      </div>
+      <div class="item">
+        <div class="brand">Boutique</div>
+        <h3>Mud Cloth Clutch Bag</h3>
+        <p>A mud cloth clutch — bold pattern, handmade feel, ready for a night out.</p>
+      </div>
+      <div class="item">
+        <div class="brand">Gallery</div>
+        <h3>Deluxe Isis Chess Set</h3>
+        <p>A striking chess set for the collector — as beautiful on display as in play.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <h2>Our Story</h2>
+    <p class="sub">A downtown fixture for over two decades</p>
+    <div class="about">
+      <p>Body and Soul is an Afrocentric boutique and cultural gift shop on Trade Street in Winston-Salem&rsquo;s Arts District. Inside you will find four stores in one: a skincare &amp; aromatherapy area, a boutique area, a book room and a gallery.</p>
+      <p>We carry jewellery, accessories and bags sourced from around the world, apparel and gifts inspired by African culture, books by Black authors, and shea-based skincare — all at prices that keep it accessible to every shopper.</p>
+    </div>
+  </section>
+
+  <section class="section" id="visit">
+    <h2>Visit the Shop</h2>
+    <p class="sub">Come and see us in the Arts District</p>
+    <div class="visit">
+      <div>
+        <h3>Find Us</h3>
+        <p>545 N Trade Street, Suite 1H<br>Winston-Salem, NC 27101</p>
+        <p style="margin-top:10px;">Tuesday &ndash; Saturday<br>11:00 AM &ndash; 5:00 PM</p>
+      </div>
+      <div>
+        <h3>Get in Touch</h3>
+        <p>Phone: <a href="tel:+13367237685">(336) 723-7685</a><br>
+        Email: <a href="mailto:bodyandsoul1961@gmail.com">bodyandsoul1961@gmail.com</a><br>
+        Facebook: <a href="https://www.facebook.com/shopbodyandsoulnc">Body &amp; Soul</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Body and Soul &middot; 545 N Trade St, Winston-Salem, NC &middot; (336) 723-7685</p>
+    <p class="demo">This is a free preview demo made by <a href="https://weblodge.agency">WebLodge</a> — a sample of what your own website could look like.</p>
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metro Home Specialists — Kitchen &amp; Bathroom Remodeling | Kansas City, MO</title>
+<meta name="description" content="Metro Home Specialists is a Kansas City remodeling company specialising in high-end remodels, custom tile work, walk-in showers, full bathroom renovations and kitchen updates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter',system-ui,sans-serif;background:#fff;color:#1E2A33;line-height:1.6}
+  h1,h2,h3{font-family:'Poppins',system-ui,sans-serif;font-weight:700;line-height:1.2;color:#16324F}
+  a{color:#1E6FB8;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  /* Header */
+  header{position:sticky;top:0;background:#fff;border-bottom:1px solid #E5EAF0;z-index:10}
+  .head{display:flex;align-items:center;gap:16px;padding:12px 0}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand img{width:58px;height:58px;border-radius:50%;object-fit:cover;display:block;border:1px solid #E5EAF0}
+  .brand .name{font-family:'Poppins',system-ui,sans-serif;font-size:19px;font-weight:800;line-height:1.15;color:#16324F;letter-spacing:.02em}
+  .brand .tag{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#8A6D3B;font-weight:700}
+  nav{margin-left:auto;display:flex;gap:26px;align-items:center}
+  nav a{color:#16324F;font-weight:600;font-size:15px}
+  nav a:hover{color:#1E6FB8}
+  .btn{display:inline-block;background:#1E6FB8;color:#fff;padding:13px 28px;border-radius:6px;font-weight:700;font-size:15px;border:1px solid #1E6FB8;font-family:'Poppins',system-ui,sans-serif}
+  .btn:hover{background:#185A96;border-color:#185A96}
+  .btn.dark{background:#16324F;border-color:#16324F}
+  .btn.dark:hover{background:#0F2438}
+  .btn.gold{background:#C9A86A;border-color:#C9A86A;color:#16324F}
+  .btn.gold:hover{background:#B8934A}
+  /* Hero */
+  .hero{background:linear-gradient(180deg,#F4F6F8 0%,#fff 100%);padding:76px 0 60px}
+  .hero .grid2{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+  .eyebrow{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#1E6FB8;font-weight:700}
+  .hero h1{font-size:clamp(34px,4.6vw,54px);margin:14px 0 18px}
+  .hero h1 span{color:#1E6FB8}
+  .hero p.lede{font-size:18px;color:#4A5A68;max-width:560px;margin-bottom:28px}
+  .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .hero-card{background:#16324F;color:#fff;border-radius:12px;padding:32px 28px}
+  .hero-card h3{color:#fff;font-size:22px;margin-bottom:10px}
+  .hero-card p{color:#C7D3DE;font-size:15px;margin-bottom:8px}
+  .hero-card ul{list-style:none;margin:14px 0 20px}
+  .hero-card li{padding:7px 0;border-bottom:1px solid #2A4A66;font-size:15px}
+  .hero-card li:last-child{border-bottom:0}
+  .hero-card li b{color:#C9A86A}
+  /* Sections */
+  section{padding:68px 0}
+  section.alt{background:#F4F6F8}
+  .kicker{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#1E6FB8;font-weight:700}
+  h2{font-size:clamp(28px,3.4vw,38px);margin:10px 0 12px}
+  .sub{color:#4A5A68;max-width:640px;font-size:17px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;margin-top:34px}
+  .card{background:#fff;border:1px solid #E5EAF0;border-radius:10px;padding:28px 24px}
+  .card .icon{width:52px;height:52px;border-radius:10px;background:#EAF2F9;color:#1E6FB8;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:800;margin-bottom:16px;font-family:'Poppins',system-ui,sans-serif}
+  .card h3{font-size:19px;margin-bottom:8px}
+  .card p{color:#4A5A68;font-size:15px}
+  .card .more{display:inline-block;margin-top:14px;font-weight:700;font-size:14px}
+  /* Approach */
+  .approach{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:34px}
+  .ap{border-left:3px solid #C9A86A;padding:4px 0 4px 20px}
+  .ap h3{font-size:19px;margin-bottom:6px}
+  .ap p{color:#4A5A68;font-size:15px}
+  /* CTA band */
+  .cta-band{background:#16324F;border-radius:12px;padding:52px 32px;text-align:center;color:#fff}
+  .cta-band h2{color:#fff}
+  .cta-band h2 span{color:#C9A86A}
+  .cta-band p{color:#C7D3DE;max-width:560px;margin:0 auto 26px}
+  .cta-band .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .note{background:#FFF7E6;border:1px solid #F0D9A8;border-radius:10px;padding:20px 24px;margin-top:34px;font-size:15px;color:#5A4A22}
+  .note b{color:#8A6D3B}
+  /* Footer */
+  footer{background:#0F2438;color:#A9BCCB;padding:42px 0 28px;font-size:14px}
+  footer .fgrid{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}
+  footer strong{color:#fff;font-family:'Poppins',system-ui,sans-serif}
+  footer a{color:#C9A86A}
+  footer .fine{border-top:1px solid #24405A;margin-top:28px;padding-top:18px;color:#7E96A8;font-size:13px}
+  @media(max-width:760px){nav{display:none}.hero .grid2{grid-template-columns:1fr}section{padding:52px 0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap head">
+    <div class="brand">
+      <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/7QCEUGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAGgcAigAYkZCTUQwYTAwMGFlMjAxMDAwMDAyMDQwMDAwYmMwNjAwMDBkOTA2MDAwMDA1MDcwMDAwNjEwYzAwMDA4NTEyMDAwMDEzMTMwMDAwNDExMzAwMDA3ODEzMDAwMDA4MWEwMDAwAP/bAIQABQYGCwgLCwsLCw0LCwsNDg4NDQ4ODw0ODg4NDxAQEBEREBAQEA8TEhMPEBETFBQTERMWFhYTFhUVFhkWGRYWEgEFBQUKBwoICQkICwgKCAsKCgkJCgoMCQoJCgkMDQsKCwsKCw0MCwsICwsMDAwNDQwMDQoLCg0MDQ0MExQTExOc/8IAEQgAyADIAwEiAAIRAQMRAf/EAK0AAQACAgMBAAAAAAAAAAAAAAAFBwEEAgMGCBAAAQMBBgUDBAMAAAAAAAAAAwABAgQFEBESIDATFCEjMzI0UCJAcfAVMUQRAAIAAgQKBggFAwUAAAAAAAECABEDEiExECAiMkFRYXGRsTBCcqHB0RMzUoGC0uHwBJOisuIjQJJDYoPC8RIBAAECBAUEAgMBAAAAAAAAAREAITFBUWEQIHGB8DCRobHB0UDh8VD/2gAMAwEAAgADAAAAAblAAAI4kULk29Xe2iIxMDR3tXQJlC7JIgAAU1ctNFygAa2v1nRJbQAAAAau0IOT2YolUdIgCmrlpouUCO2NM7ZAAABBG/u+LrnOL7am3jIAEfiRiiVa2yKauWmi5SONSc1doAA0+Gh0sZloXcPOUf8AVlM8seS6Yxyx9Vdnh/cdfIGQIOc1egkaauWmi5YWahiZAAgp3rIPo4TrEJ6iBngqj1J5+oPq35y5Y8/btYfT4HHkAhZqGJmmrlpotfs0ZgAAA0O3p7iLnoGeKb9h7RnD5z+jPnNiM+n/AJf+oMg48gGrtDRqizayLOl4eYAAGptjyndjLEfMQ8zlI7cGwnPnK8YrKkfp/wAX6c3RjIAERWNm1kWv2bUMTIBFEqRRKnnSV3YrcNl5qQYlXRBM+kdfYEBLmwBq7UMbdUXLTRcsLNRxItXaFOXHX+cTdd9frCwaht6pD38xETeFa2B4mwMvOw0z4slZbPYYgJKNLGGMoWQ6CRpq5aaLlBBzmtpkrr89Q2HLX4t6L54xnu3OjWy2NjS4m21xz2dPgcN/jqcsSDqjzonNbZFNXLTRcoEdIiPkI7rJXGRhkAYZDGRhkCKO3CRAFNXLTRcoAGtsiDktqOJFC5Jlq7QAaugTOrH7JqSeyAAFNXLTRcqmhcqmhcqmhcqmhcqmha+rWQs7FZC196mhcqmhcqmhcqmhcqmhctNB/9oACAEBAAEFAtqdQOC5wa5uK5wahUDn9kSojBd6a5RnUAwhomGE1yjMu9BDqIz3SFiNsCGQxRHtEFEiwIFDLEjbJTZEMHXdIDqE2fYMXIghybBKiA9gwc6CXPqIRhxAN9iZ3m9aBh09BakqdCNEsdRxuhkYkdDd4mk74QYjRh9dQneAI10iECqSsnTSJUzlKP8AWl+yS+oJkiIfDjprTxhAFPmT1eUg6d3d2xVo2S477OtSJ9RRsSNOTPG71m0zO83kBhDgd5tSDyEvtGyMydsLrPtSWr0GupOraYxaLVLELEDYQD5kK2iSVmVsqqKtL3FN5NVX0ZVE8gwwyQ1VHjD6A+ZChVqyWK0VaXuKfyajQzwp55x1nj11PjD6A+bRaXuKfya6Px1fp1FDEiqKIbDHRCeIqMbl5ESEKI2utL3FP5NdJ6azx66ml+gdJ9IqXu8my5NlybLk2UrIDJ2sYDIQeHro/HUQzjDPPDYiLLLcNPJCnhkGqTo186sUJJqsTzUrSBFw1YjIpYjj/KU6DViMiEYbfydOoyaTIlogG4yRI19X1a70GvtMXEqB1rPT2eN41CoyghOlICalFpKvDBjwFCCtL29JAHAsT02qdxApbPEOAYcrV3+s11QPPEROJG7/AHyHJpEbCuVEQEZ0xgSutH3CtL28bLGWmss7FDadO5w01qilCmlzdTcUnDjTjyRvbsku4cc3Djm4ccyekE6GCA7pDjJ1KLSaMWi0RRhdOlFN2ZmvfvE0EGxIgI6lLBcZSlhHiLi4LiupywbiOmn1YnTifUxOjTxfO+VpdOMoyxRyOhjYcdJhZ0E2fThqw0mNkQRZNgoc6GfrukP1EHJtEFEjYkChliRtkhYjWJDIYojbcJTxmu9Bc2zKBoT0TNCC5tnXemh08YfZTpxzXJjXKRXJjUKccNv/2gAIAQMAAT8B+NfedNuOm3HTfBYLKsFgsFh8Z//aAAgBAgABPwH4DDdbdwTJ9yKluMn+0a5tx3wWdk8lm/fws37+Fm/fx8Z//9oACAEBAQY/AuiynUe8ReTuVjyEXP8Alv8ALF5G9WHMRkup94/spXt7Itbh5xoohty2+Ud8ZZZ95s4CQjJUDcJYmUoO8TjILJuNnAzEaKUbMhvlPdErm9k2Nw8ulmxlFs6JNXXPy84kol0UmE4snSpq64+bnE1M+iAArObl8TqG2K7ms/cuxR9k9NXQ1X7m2MPsiCCKri9fEaxt6AACbtmjxOwaYmcp2zm1/TUOgymA6CYyXXNbV9NYggiTrnDxGw6MYsdEF3z2/SNCj7tPQVKK06X6q+Z2cYptLFcpjefvVFVsqj1aRu8oDKZg44dM9f1DSp+7DAYacWfUojZtf+PPGci8KeUBmMhIEkxpo6Lg7/KO/dGhEWKVjkJVsU5zbTq3X68E1u0jQYY1mEyTKsdMDGn1KU27H/lzxLM42L2jd5wFGjGYdZlaQFpuhHpDWIAqr1V8zt4RSJnHJqKL7Rb7tpivSms+gdVN23bEjBeitTSulfphCNk0nc27yxip0xbnCxu0L/PDsohP4m8l541SitIzn6q+Z2cYpDazFGrMc5rPuyAlFoArP1Vs/UfsxTCZOZabSbMQ0lCLdKa923CEpgdjyP6vPG2Uon8S+a8sJf22J91w7gMaQEhFJfR0YDdp5DuHeYSVmSIp/g/bgpclP6aFtOgga9sMWAFUys3YKXteAij7a88cP7DA+649xOB21KeUKuoAcMd+y3KF7I5RT/B+3BTTD5hq2C+sPCH9LOdayeqWCl7XgIo+2vPHZdYI4wja1HKDtKjiwHQUnYblC9kcop/g/bi0va8BFH2159ANhYcGIgduj/euPJuZHKHMjmt121b4Ww3Drv5xTCRsqdZtW+Lj/m/zRJeZPPDS9rwEUfbXn0B7dJ+9oOwqeDA9BSGvSXNZXMrtULl0tw/1GimFeksqdc6o9ZS/mNHrKX8xo9ZS/mNHrKX8xomaxJ01jFzf5GDlM0/aYtjjaWPFiYddanlCtrAPHoXb25d3Ss2oE8IRdSjlgKewxHuvHcRiBGcBjKzfg9GHFfVuwEGlExBCOGlBZjJRpj1qwQjhpQWYyAvMetWJgzBwVWpBPjyiakMNYxAntsB7rz3A4dlKJfEvms+GI8r1oaw+GPTf7ZnePrFATnUiO5+Ktgp/TVPWGVYT1wfQ1LL6olEiJjbH4UBVALGdgtujJVV3ACKXswlcUeZbOrFJLM9IakMVvOTxgCorGWUSJzMejX1dMs5aiP8AzE2UQl8TeSy44bM4Wr2hd5QGGnD/AMUN+D0NTBh2JTihA0UR/wC2D8R6Wp6wyre+CKIptq4PwnaPhgpezCsq/wBUpOes/WBIAFMlhdb9YZVzhaPdArtUcZwOuPTD1dGtVTrP2cJY6Itzja3aN/liS6lKbNj/AMueGtVFa6crYrVRW1ytitVFYaZW4PVp/iIyUVdwlgBKglbjK7BIiYOiJASA0QSqgE3yF+CbUak6yBEhYMP+yiNu1/488UqdMFHz1/UNDD7sMXE7ozH4fWJ7IOi2VsA75+6F2z7sCytmIbZE7NF22Jfc4B3QRE7L4nGY/D6xcRvgIme36RpY/dpgKNGMCDJ1zT4HYdMSOS65y6vpqP8AYSGU7Zq6/prMEkzds4+A2DR0AINVxc3gdY2RUcVX7m2qfsjpqiCs/cu1j9kwSTWc3t4DUNnRSYTi2dKmvrj5ucTUz6KbGUWTok19c/LziSiXSzub2hY3HzjRSjbkN8p7oywybxZxExGSwO4zxMpgN5lGQGfcLOJkI0UQ2ZbfKO+J3t7Rtbj5f2WUin3CLiNzMORi9/zH+aLid7MeZjJRR7h0f//aAAgBAQIBPyH0rAjok+0zU+Hkm7wVR4+SbNWBHQZ9pn+Ete5Z/EwN4G9TgnkMCe5X7b/jdK+Ac+hyfAOfYr7b/jdKnFPIYV9yq17nn8zE3kb+raEYaquABdXIL1mGgfO3BsTuKMgnOMV1XFd1fSMgnKcR1HEdxKzDUPjbHQxuatCMNETERuJmN/S2yGtOqZOa6Etqi6h5T2Bq9RyPVm6h5R3Bo9Byd0hrxOCZuQ6MNvQ0xTVjFMsZdi6FXKYhMVoaDsdZXnix1FvoYuxu2oZuXHnsUxAYrR1Xc6wmmKaM4JnjLs3E5sMHRdVsAZq2DWhdR5nwAzdR0jnWCBZr65+M2zGFP0ufN5MXQyEBkUmSeZ2/4iiz4ZPp0dudXQeR8AcnQdZwwdVkSyJkjZNeXsA0Z70DBudOZXEIjoiihLhaDIqMWTlgN810x0umA6BsB9F2jKjUDGTo9B1DDhJO7Hwd99HGiSYzACWMcq+IfXNYaBoy3sIdhryMufD7PYYthosCCJzXNd1levMz5YLy3SxkGa2pgEgDTIQfd4ZDNoxO1ErqXKWNg62oCQML4rjqd9ILUZQEbI3EqNTiYm4a/I6YcAoBERofb/E82EIYnMck3GE6Uw59Ps9jg2Ti2j+yw9h5qwREJfb/ABm2Yo7ZmBB/GggMioPVEt7Cx9IwZsqOeON5C5V/BAZHJhwx4Ru0bMHriiRISyNkaJkjHKMZrpWv7VnjHXmLx/RY+4cfjvPNwUIMAIDtU4YDDjGZ7fUgsmYAIAICxlXk7uALbQRmumjZSjIRfoc140eJ08/jvPDkAYtOoo+a/wACwHP5bVXhdFeTu4RMWvtCxbG7GoamCyDY0340dNm9vP8A4FhKkDFr1RPzV5+DXz6CjyL68Loryd3NQJ8C30LT8Gvj0FQICgza57hoZCjDLELWNOTK+0FWBBa32t73vwsQoQWb3PVLyUeZ0+iqtfwa+PQBzLbkYyRtRrRTlGRRMDzA1l4ue1eCfmvBPzXgn5rwT80+PHk60sICMjhJQWLJkEaThz3v4NfNQBiU6qj5r/AsD6Jyqt0yIxb1f8CwtSBiV6gn54eO88nLbQjmXAbX4O2Co3zIl2twGBREvZLOVOpIlCbD2oE2MWBLH3XnP6p1JEoTY9qCgOUyKHt936oAK4EZHvwYhnEvDrBihLzgknJ47zx42n+y09zkUDgnXU/U0BeUTtJ3r+gMM+Ce/CfQW1LJlFnOpHJYMMWE2KERNiAR7NRMRgRdjIvUoqOLKexXzf4pOXU72F5cZpMco3Gmf4702EOBMs/xNK9EQSQvjloUGHpOWVh7uzGXIXn+i19jisufH7vY4tlosCGYzHMdxkenFJpBMyhvk+j2obUABsHBOkLaxtMokc6RaMCCFsCYDh4bXh+b/FRlgGbqRExoo5sISwZx7us1dIgPVy9yYqGMMSxhZi390imjkETTMe74niWBDMZrkG6wHWmHPr93sMGwcncBozzoCTY68dpOCs0nGKWFpIIrNJxilg0KCKBoOOfBJVlZVkV7UkrDZTkdjhdHAwVbOXB0awUSPUoAKwAQBsU1cNQCt4xx4bymJ94o0ADACA7ccBqNGWdjLuNOXDB0WRLiOSNx1pXUeR8AczUNJiz0Fz+Kl/QpIRwlD0pcWWHYkLvvSwwQshpmO8UQTAb20upTTEZY+H3TgGIz1PbHOlQyy5th1/FI4jqZjGiTy6+5NMKktJUO0sU1ltMZ4Rj74WrfFmhjGb+SpDitNs+k1L+hSLPQWP5oXQeZ8AMjQNYwwdV1W6rmrddebXFNGcQzwh3Lg1chgExWpqu51kOEVFIcqSeEGNRUVDSoqONiGADFaug7HWB1xTVjAMsId26vobZDXjUM3NdSG9TdA8o7g1OoZvqxdA8p7A0OgZm+Q1pjAMnIdWW/pWhGOiJgiXEyS9ZBoHzlgbkbGowTnGI6JiOyHpGQTlOK6BiuwNZBqHxlwbs7CrQjHVVxVbq5rf1VrXLf4mJtI2qMF8hkH2K/bffG518A59Hk+Ac+zX23zxudRivkMoexVa1z3+ZgbQNv4VwR1WfeJqPDyTZ4Kp8fJN2rgjqE+8T6f//aAAwDAQICAgMCAAAQ88888ks08888o884c88888a88o84c888U888Y8o8c88Xv1wf88co8884Hf8A1qvPPKNPPPKPpa1fPLINPPLJ0c1KvPPIPPOPPMM+PPPLKPPKWuN3fnBPPKPGvM81vHuNOHKPPGPLDHDPOHPKPPPHPNPNPHPPKMMMMMIIMMMMMIP/2gAIAQMCAT8Q/wCBP8pND+VxNCPTmp9B4PqEql5tP6olU/r5qf181+vz/wAz/9oACAECAgE/EP8AgXevT02FP+VFFKfTio9Jm4lZ+gNPxfMR9lAVH7/ao64T+33UfumPpR/wf//aAAgBAQIBPxD0kIM/aD6KPiS3uCv3lR+JLe4KQkz9IPo/hTMgSmxrTUzjc/sYf5VjndDebxdeTfaHJ5N9qVjndHebwNZRuf2MP8qiYAlMjX1WsjFKDHAznLkrIoukeaQd8PyvapOoz7ic65Tf0oOoz7CcaZTem6B5pB2wfle1AxSqxyM7LkDM9I2tPnShsH0IKJzNCxGMQVOks6FHrDuaEmM4AKNIY0KaBa0edLoB9CAo53Mt2XEugJ7GRgxaQNAMA6cLDV+gGQlI+sxMKgxSYmjIgARGRHBHM5zF5A0oxDp0sNDQcy3Jcy6AnuYCOVsGLASwzc5mkFPiIiMwN1bs5xgw9AnrY+VsRHturCdLVg3SKKy+NN27L5LfIQJuozDEM1CZ874iJjMjdWzOUYMKNgxYCWOTnckE5RKrs2h3/sKnm3rU8pdkp/wTAvMvV98q+yj5xln3TWyAAHyzBcAkwlq0x1vsBqwWsUNMnNGWhs3LVhn+ZyWRxRSnyrOYQlgbQ7Z9ir5FyCjMFb1Dpem7N1vmrNXM7JhCL5k4Q62Z+V71SNFqxM4GBz7UE3L+hZfgi71gUXQhCyI2RMRrGHQ51Gaenu8SwyRpGLfcr7GHLK0WJuts1ZIpcgAzAW1xHaymvFvsLmhdcuTnZHb3RGYwDVwXIVWQe43PueLPO4hneQiAWByBEMMRq8vU6WKEDOQECyI3EcRpi4uMTEtEXmcIvW0H2B5jtJRXi33Fx1Ol9P2d35iifBxthAXrIamswsl3JYpEEUltBCxxExEEq4PvCjDc5Sjc4i9PBJc/dj2W+v7O7cESR1KD6K8J9Pr0nZARon+xEzexV7GfNhEtRr4SphKw7Tn/AAj0+6S5OpQfZR/oaU+PQAhwF5kAI18JUwi6wzh6Gf6GhPin3nnIGVI9YmL1nBYpNCwlLuJXepxIWxjV0Yu/zAHhuQOox6QGzgtMcGvhKut7VZz/AFmh/wBDSnx6CWEsd1i9jbar2sYAG1Nq3MDBTGmHs5alSpUf9EtlESs3sUIewJUSJfEb0QO4EGa3TeMed/0NCfFEuToUH0V4T6ffok28JFzOq4yz6vhHp9UlidCg+zhc+JfX9HduTAK+iTo4li/AkGJswHDAxvwSNtr1wdKUbO11IgWRnUGNbywCYFug4JmztfSMCyM6uXmRAZsS0piXVH3Q9nQ4zmCROnBMOQNxogLUWsAIIN3MzMxM+Sx7rfT9Hd+Okprxb7A5Vwr6Hu/4K2DrxP2HBneNZritf+SjMSYabFRdasjMkgjcnCh3gHNlUO6nQghJBeFKSa8DrR/lMMHkLOpmvthwffc5zSqLdZmuNGMHJvTsxM14SxLA+6zw4viR+A5NZRXi33BxHICMwFvUOl6Lk2W2YslcQUbmXvXmXkSt7joKNkIE4Y+dZ6RBdriY0nsnJq8DrT32PRo9ktViQxhp3CH+SikkZ46Ybwt0VFbmIQ7hLlgwSv7WtnjDtrPGXpsTZb5izRQ5BBmCtrkHKVWZtDt/YVPHzVTs9iYpIrgadKOY2mm2QejZmDAusObwUPZDQlVxK40IZ5BgzChJPB8HSJ0XYlWMIw4BI6FG0SROtHs4FCYAWDpTmVuxCywSlMurw3QmT1UnvRsxgYGgIA6cVCbg2h3z7FXylgxYqWGTnMkBp9RETiRsLZjKMGVEj3IQFzZftwLKEhTCMkoYz1vU1wiyStl+2lOYGSMw3x9hpLJwOOAgnxyrGQkXQXd2ToQnWlsO6wYIW9oQmRlFQWLkDI+w/enMnnGURI3E99CrI2EF9wEjd1mzUFSGBmyXcmrJuR2EwdblLScSCW+tgPIy2mNjram4xDkmyDfKY4Fkn3KQFjYftT6iJnEDYW7GcYMqFgxYqWObnc0l5nMt2HMugJ7GAgxaQtKME68LDQ8BFIZIL471DQrEAxqFAISRyb1BQTYS5xf3oJkYzhnUNN6AwBecDGgCsEuLmxSUhBNItxMXkLQDFOvSw1dBzLchxLoCe5kY5za0+NKWwfYgIHM0LE5xBUayxoUesO5oSZxgAp1hnQpoNrR40ugH2YKr0UYpQY4mcZ8gZNFkDySDth+V71BlGPcTjXKbelJ1GPYTnTKbU2SPJIO+H5XvQMUqsczOz4KzfVmYAhMjSmtlG5fYw/2rDO6+ZvE15N9qcnk32hWGd18zeDrONy+xh/tUTIEJsafwmshJn7QfZR8SW9gV+sqPxJb2BSEGfpB9np//2Q==" alt="Metro Home Specialists logo">
+      <div>
+        <div class="name">METRO</div>
+        <div class="tag">Home Specialists</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#approach">Our Approach</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="#contact">Contact Us Today</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="grid2">
+      <div>
+        <div class="eyebrow">Kansas City, MO &middot; High-End Remodels</div>
+        <h1>Beautiful Kitchens &amp; Bathrooms, <span>Built to Last.</span></h1>
+        <p class="lede">Metro Home Specialists is a Kansas City-based company specialising in high-end remodels and custom tile work — walk-in showers, full bathroom renovations, and kitchen updates, finished with care.</p>
+        <div class="cta">
+          <a class="btn" href="#contact">Contact Us Today</a>
+          <a class="btn dark" href="#services">View Remodeling Services</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3>What we do best</h3>
+        <p>Every project is planned around careful layout, clean lines, and durable finishes.</p>
+        <ul>
+          <li><b>&#10003;</b>&nbsp; Walk-in showers</li>
+          <li><b>&#10003;</b>&nbsp; Full bathroom renovations</li>
+          <li><b>&#10003;</b>&nbsp; Kitchen updates</li>
+          <li><b>&#10003;</b>&nbsp; Custom tile work</li>
+        </ul>
+        <a class="btn gold" href="#contact">Start Your Project</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="kicker">Our Services</div>
+    <h2>Expert Kitchen &amp; Bathroom Fitting</h2>
+    <p class="sub">From a single shower to a full kitchen update, we bring the same care to every job — careful layout, clean lines, and finishes that last.</p>
+    <div class="grid">
+      <div class="card"><div class="icon">&#8962;</div><h3>Walk-In Showers</h3><p>Open, accessible walk-in showers with custom tile work and a clean, modern finish.</p><a class="more" href="#contact">Enquire about showers &rarr;</a></div>
+      <div class="card"><div class="icon">&#128705;</div><h3>Full Bathroom Renovations</h3><p>Complete bathroom renovations from layout to finishing touches — planned carefully and built to last.</p><a class="more" href="#contact">Enquire about bathrooms &rarr;</a></div>
+      <div class="card"><div class="icon">&#127858;</div><h3>Kitchen Updates</h3><p>Kitchen updates that refresh the heart of your home, with careful layout and durable finishes.</p><a class="more" href="#contact">Enquire about kitchens &rarr;</a></div>
+      <div class="card"><div class="icon">&#9638;</div><h3>Custom Tile Work</h3><p>High-end custom tile work that ties a remodel together — precise, clean, and made to be lived with.</p><a class="more" href="#contact">Enquire about tile work &rarr;</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="approach">
+  <div class="wrap">
+    <div class="kicker">Our Approach</div>
+    <h2>Trusted Remodeling in Kansas City</h2>
+    <p class="sub">A remodel should feel organised and predictable. Here is what we focus on in every project.</p>
+    <div class="approach">
+      <div class="ap"><h3>Careful Layout</h3><p>Every room is planned around how you actually use it, before any work begins.</p></div>
+      <div class="ap"><h3>Clean Lines</h3><p>Crisp, modern detailing throughout — no fuss, no clutter, just a beautiful finish.</p></div>
+      <div class="ap"><h3>Durable Finishes</h3><p>Materials and workmanship chosen to stand up to everyday life for years to come.</p></div>
+    </div>
+    <div class="note" id="projects"><b>Recent projects:</b> We are sharing photos of our recent kitchen and bathroom projects on Facebook over the coming weeks — follow Metro Home Specialists there to see the latest work.</div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="cta-band">
+      <h2>Thinking about a remodel? <span>Let&rsquo;s talk.</span></h2>
+      <p>Whether it is a walk-in shower, a full bathroom renovation, or a kitchen update, send us a message about your project and we will take it from there.</p>
+      <div class="btns">
+        <a class="btn gold" href="https://facebook.com/people/Metro-Home-Specialists/61596650910891/" target="_blank" rel="noopener">Message Us on Facebook</a>
+        <a class="btn" href="https://facebook.com/people/Metro-Home-Specialists/61596650910891/" target="_blank" rel="noopener">Follow Our Projects</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <strong>Metro Home Specialists</strong><br>
+        Kitchen &amp; Bathroom Remodeling<br>
+        Kansas City, MO
+      </div>
+      <div>
+        <strong>Contact</strong><br>
+        <a href="https://facebook.com/people/Metro-Home-Specialists/61596650910891/" target="_blank" rel="noopener">Facebook — Metro Home Specialists</a><br>
+        Send us a message about your project
+      </div>
+    </div>
+    <div class="fine">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> for Metro Home Specialists, to show how a proper business website could look.</div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DeFurr — Custom Cabinets | Richmond, VA</title>
+<meta name="description" content="DeFurr is a Richmond-area custom cabinet maker. In-home measurement, 3D layout, and careful installation by a local team. Free in-home design consultation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter',system-ui,sans-serif;background:#FAF6EF;color:#2B2015;line-height:1.6}
+  h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:600;line-height:1.15;color:#2B2015}
+  h1 em,h2 em{font-style:italic;color:#8C5A1E}
+  a{color:#8C5A1E;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  /* Header */
+  header{position:sticky;top:0;background:#FAF6EF;border-bottom:1px solid #E8DCC8;z-index:10}
+  .head{display:flex;align-items:center;gap:16px;padding:14px 0}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand img{width:56px;height:56px;border-radius:10px;object-fit:cover;display:block}
+  .brand .name{font-family:'Playfair Display',Georgia,serif;font-size:28px;font-weight:700;line-height:1;color:#2B2015}
+  .brand .tag{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#8C5A1E;font-weight:600}
+  nav{margin-left:auto;display:flex;gap:26px;align-items:center}
+  nav a{color:#2B2015;font-weight:500;font-size:15px}
+  nav a:hover{color:#8C5A1E}
+  .btn{display:inline-block;background:#8C5A1E;color:#FFFDF9;padding:12px 26px;border-radius:4px;font-weight:600;font-size:15px;border:1px solid #8C5A1E}
+  .btn:hover{background:#6F4717;border-color:#6F4717}
+  .btn.ghost{background:transparent;color:#8C5A1E}
+  .btn.ghost:hover{background:#8C5A1E;color:#FFFDF9}
+  /* Hero */
+  .hero{padding:84px 0 64px;text-align:center}
+  .eyebrow{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:#8C5A1E;font-weight:700}
+  .hero h1{font-size:clamp(38px,5.4vw,62px);margin:18px auto 20px;max-width:820px}
+  .hero p.lede{font-size:19px;color:#5B4C3C;max-width:680px;margin:0 auto 30px}
+  .hero .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .strip{border-top:1px solid #E8DCC8;border-bottom:1px solid #E8DCC8;padding:16px 0;text-align:center;font-size:14px;letter-spacing:.06em;color:#6B5B4A;font-weight:600}
+  .strip span{margin:0 10px;white-space:nowrap}
+  .strip b{color:#8C5A1E}
+  /* Sections */
+  section{padding:72px 0}
+  section.alt{background:#FFFDF9;border-top:1px solid #EFE6D6;border-bottom:1px solid #EFE6D6}
+  .kicker{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:#8C5A1E;font-weight:700}
+  h2{font-size:clamp(30px,3.6vw,42px);margin:12px 0 14px}
+  .sub{color:#5B4C3C;max-width:640px;font-size:17px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:36px}
+  .card{background:#FFFDF9;border:1px solid #E8DCC8;border-radius:8px;padding:28px 24px}
+  .card h3{font-size:22px;margin-bottom:8px}
+  .card p{color:#5B4C3C;font-size:15px}
+  .card .n{font-family:'Playfair Display',Georgia,serif;font-size:15px;color:#A67C52;font-weight:700;letter-spacing:.1em}
+  /* Process */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:36px;counter-reset:step}
+  .step{border-top:2px solid #8C5A1E;padding-top:18px}
+  .step .num{font-family:'Playfair Display',Georgia,serif;font-size:44px;color:#A67C52;line-height:1}
+  .step h3{font-size:21px;margin:10px 0 6px}
+  .step p{color:#5B4C3C;font-size:15px}
+  /* Service area */
+  .areas{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+  .area{background:#2B2015;color:#FAF6EF;padding:10px 20px;border-radius:999px;font-size:14px;font-weight:600}
+  /* CTA */
+  .cta-band{background:#2B2015;color:#FAF6EF;text-align:center;border-radius:12px;padding:56px 28px}
+  .cta-band h2{color:#FAF6EF}
+  .cta-band h2 em{color:#D9B36A}
+  .cta-band p{color:#D8CBB8;max-width:560px;margin:0 auto 28px}
+  .cta-band .btn{background:#D9B36A;border-color:#D9B36A;color:#2B2015}
+  .cta-band .btn:hover{background:#C9A25C}
+  /* Footer */
+  footer{background:#2B2015;color:#CBBFA9;padding:40px 0 28px;font-size:14px}
+  footer .fgrid{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}
+  footer a{color:#D9B36A}
+  footer .fine{border-top:1px solid #4A3A28;margin-top:28px;padding-top:18px;color:#9A8A72;font-size:13px}
+  @media(max-width:720px){nav{display:none}.hero{padding:56px 0 44px}section{padding:52px 0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap head">
+    <div class="brand">
+      <img src="data:image/png;base64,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" alt="DeFurr logo">
+      <div>
+        <div class="name">DeFurr</div>
+        <div class="tag">Custom Cabinets &middot; Richmond, VA</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#build">What We Build</a>
+      <a href="#process">Our Process</a>
+      <a href="#areas">Service Area</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="#contact">Book a Free Consultation</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Richmond &middot; Midlothian &middot; Chesterfield</div>
+    <h1>Custom Cabinets, <em>Built for Your Home.</em></h1>
+    <p class="lede">DeFurr is a Richmond-area custom cabinet maker. We start with an in-home measurement, build a 3D layout you can see before we build, and finish with careful installation by a local team.</p>
+    <div class="cta">
+      <a class="btn" href="#contact">Book a Free Consultation</a>
+      <a class="btn ghost" href="#process">See How It Works</a>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <span><b>&#10003;</b> Free In-Home Design Consultation</span>
+  <span><b>&#10003;</b> 3D Layout Before We Build</span>
+  <span><b>&#10003;</b> Local Installation Team</span>
+</div>
+
+<section id="build">
+  <div class="wrap">
+    <div class="kicker">What We Build</div>
+    <h2>Custom cabinetry, <em>made to fit.</em></h2>
+    <p class="sub">Every project is built specifically for your space — measured in your home, designed in 3D, and installed with care.</p>
+    <div class="grid">
+      <div class="card"><div class="n">01</div><h3>Custom Cabinets</h3><p>Cabinetry built for your kitchen, bathroom, or living space — sized and finished to fit your home, not a showroom shelf.</p></div>
+      <div class="card"><div class="n">02</div><h3>Kitchen Design</h3><p>Kitchen design inspiration and layouts that make the most of your space, planned around how you actually use it.</p></div>
+      <div class="card"><div class="n">03</div><h3>3D Layouts</h3><p>See your cabinets in 3D before anything is built, so you know exactly what you are getting.</p></div>
+      <div class="card"><div class="n">04</div><h3>Installation</h3><p>Careful installation by a local team that treats your home with respect from first measurement to final fit.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="process">
+  <div class="wrap">
+    <div class="kicker">Our Process</div>
+    <h2>Three steps. <em>One promise.</em></h2>
+    <p class="sub">Wondering how long a custom cabinet project takes? It starts in your home — and every step is handled by our local team.</p>
+    <div class="steps">
+      <div class="step"><div class="num">01</div><h3>In-Home Measurement</h3><p>We visit your home, take careful measurements, and talk through your goals for the space.</p></div>
+      <div class="step"><div class="num">02</div><h3>3D Layout</h3><p>We create a 3D layout so you can visualise your new cabinets before we build a single piece.</p></div>
+      <div class="step"><div class="num">03</div><h3>Installation</h3><p>Our local team installs your cabinets with care — and makes sure everything fits just right.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <div class="kicker">Service Area</div>
+    <h2>Proudly serving <em>Greater Richmond.</em></h2>
+    <p class="sub">DeFurr serves homeowners across the Richmond area.</p>
+    <div class="areas">
+      <span class="area">Richmond, VA</span>
+      <span class="area">Midlothian, VA</span>
+      <span class="area">Chesterfield, VA</span>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="cta-band">
+      <h2>Let&rsquo;s talk about <em>what you&rsquo;d like built.</em></h2>
+      <p>Book your free in-home design consultation and 3D layout. Message DeFurr on Facebook and ask for Mark — we&rsquo;ll take it from there.</p>
+      <a class="btn" href="https://facebook.com/people/DeFurr/61582555928294/" target="_blank" rel="noopener">Message DeFurr on Facebook</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <strong style="font-family:'Playfair Display',Georgia,serif;font-size:22px;color:#FAF6EF">DeFurr</strong><br>
+        Custom Cabinets &middot; Richmond, VA<br>
+        Serving Richmond, Midlothian &amp; Chesterfield
+      </div>
+      <div>
+        <strong style="color:#FAF6EF">Contact</strong><br>
+        <a href="https://facebook.com/people/DeFurr/61582555928294/" target="_blank" rel="noopener">Facebook — DeFurr</a><br>
+        Ask for Mark
+      </div>
+    </div>
+    <div class="fine">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> for DeFurr, to show how a proper business website could look.</div>
+  </div>
+</footer>
+</body>
+</html>
