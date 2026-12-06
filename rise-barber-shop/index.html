@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rise Barber Shop | Barbershop in Nashua, NH</title>
+<meta name="description" content="Rise Barber Shop — a barbershop in Nashua, New Hampshire. Call (603) 809-4857 or visit us at 136 West Pearl St, Nashua, NH.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--black:#111111;--ink:#1a1a1a;--white:#ffffff;--cream:#f7f4ef;--gold:#c9a227;--gold-dark:#a8861d;--grey:#555555;--line:#e3ddd2}
+  body{font-family:'Lato',Arial,Helvetica,sans-serif;color:var(--ink);background:var(--white);line-height:1.6}
+  h1,h2,h3,.wordmark{font-family:'Oswald',Arial,sans-serif;text-transform:uppercase;letter-spacing:.04em}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  /* Barber pole stripe */
+  .pole{height:10px;background:repeating-linear-gradient(-45deg,#b3202c 0 18px,#fff 18px 36px,#1c4f9c 36px 54px,#fff 54px 72px)}
+  /* Header */
+  header.site{background:var(--black);color:#fff;position:sticky;top:0;z-index:50}
+  .head-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 22px;max-width:1080px;margin:0 auto}
+  .wordmark{font-size:26px;font-weight:700;letter-spacing:.12em;line-height:1;text-decoration:none;color:#fff}
+  .wordmark span{color:var(--gold)}
+  .wordmark small{display:block;font-size:11px;letter-spacing:.42em;color:#bbb;font-weight:500;margin-top:3px}
+  nav a{color:#eee;text-decoration:none;font-family:'Oswald',sans-serif;text-transform:uppercase;font-size:14px;letter-spacing:.1em;margin-left:26px}
+  nav a:hover{color:var(--gold)}
+  .btn{display:inline-block;background:var(--gold);color:#111;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.08em;font-weight:600;font-size:16px;padding:13px 28px;text-decoration:none;border:2px solid var(--gold);border-radius:2px}
+  .btn:hover{background:var(--gold-dark);border-color:var(--gold-dark);color:#fff}
+  .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+  .btn.ghost:hover{background:#fff;color:#111;border-color:#fff}
+  .btn.dark{background:#111;color:#fff;border-color:#111}
+  .btn.dark:hover{background:#333;border-color:#333}
+  .nav-cta{margin-left:26px;padding:9px 20px;font-size:14px}
+  /* Hero */
+  .hero{background:var(--black);color:#fff;text-align:center;padding:96px 22px 90px}
+  .hero .kicker{font-family:'Oswald',sans-serif;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);font-size:14px}
+  .hero h1{font-size:clamp(52px,9vw,96px);line-height:1.02;font-weight:700;margin:18px 0 6px}
+  .hero h1 span{color:var(--gold)}
+  .hero .sub{font-size:clamp(18px,2.6vw,24px);color:#ddd;max-width:640px;margin:10px auto 0}
+  .hero .loc{margin-top:14px;color:#bbb;font-size:16px}
+  .hero .cta-row{margin-top:34px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .hero .phone-line{margin-top:26px;font-family:'Oswald',sans-serif;font-size:20px;letter-spacing:.06em}
+  .hero .phone-line a{color:var(--gold);text-decoration:none}
+  /* Sections */
+  section{padding:76px 0}
+  .sec-head{text-align:center;margin-bottom:44px}
+  .sec-head .eyebrow{font-family:'Oswald',sans-serif;letter-spacing:.35em;text-transform:uppercase;color:var(--gold-dark);font-size:13px}
+  .sec-head h2{font-size:clamp(32px,5vw,46px);margin-top:8px}
+  .sec-head p{color:var(--grey);max-width:620px;margin:12px auto 0;font-size:17px}
+  .rule{width:64px;height:3px;background:var(--gold);margin:16px auto 0}
+  /* About */
+  .about{background:var(--cream)}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+  .about h3{font-size:26px;margin-bottom:14px}
+  .about p{color:#333;font-size:17px;margin-bottom:14px}
+  .stats{display:flex;gap:28px;margin-top:26px;flex-wrap:wrap}
+  .stat b{font-family:'Oswald',sans-serif;font-size:34px;display:block;line-height:1;color:#111}
+  .stat span{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--grey)}
+  /* Services */
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .svc{border:1px solid var(--line);padding:34px 26px;text-align:center;background:#fff}
+  .svc .num{font-family:'Oswald',sans-serif;font-size:15px;color:var(--gold-dark);letter-spacing:.25em}
+  .svc h3{font-size:22px;margin:10px 0 8px}
+  .svc p{color:var(--grey);font-size:15px}
+  /* Community */
+  .community{background:var(--black);color:#fff}
+  .community .sec-head h2{color:#fff}
+  .community .sec-head p{color:#ccc}
+  .community-card{max-width:720px;margin:0 auto;background:#1e1e1e;border:1px solid #333;padding:40px 36px;text-align:center}
+  .community-card .tag{display:inline-block;font-family:'Oswald',sans-serif;letter-spacing:.25em;text-transform:uppercase;font-size:12px;color:var(--gold);border:1px solid var(--gold);padding:6px 14px;margin-bottom:18px}
+  .community-card h3{font-size:28px;margin-bottom:10px}
+  .community-card p{color:#ccc;font-size:17px}
+  .community-card .date{margin-top:16px;color:#999;font-size:14px}
+  /* Contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+  .contact-item{margin-bottom:26px}
+  .contact-item h3{font-size:15px;letter-spacing:.22em;color:var(--gold-dark);margin-bottom:6px}
+  .contact-item p,.contact-item a{font-size:18px;color:#222;text-decoration:none}
+  .contact-item a:hover{color:var(--gold-dark)}
+  .contact-note{background:var(--cream);border-left:4px solid var(--gold);padding:26px 28px}
+  .contact-note h3{font-size:22px;margin-bottom:10px}
+  .contact-note p{color:#333;font-size:16px;margin-bottom:18px}
+  .contact-note .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+  /* Footer */
+  footer{background:var(--black);color:#aaa;text-align:center;padding:44px 22px 34px;font-size:14px}
+  footer .wordmark{font-size:22px}
+  footer p{margin-top:12px}
+  footer a{color:var(--gold);text-decoration:none}
+  @media (max-width:760px){
+    nav{display:none}
+    .about-grid,.contact-grid{grid-template-columns:1fr}
+    .services-grid{grid-template-columns:1fr}
+    section{padding:56px 0}
+    .hero{padding:70px 22px}
+  }
+</style>
+</head>
+<body>
+
+<div class="pole" aria-hidden="true"></div>
+
+<header class="site">
+  <div class="head-in">
+    <a class="wordmark" href="#top">RISE <span>BARBER</span> SHOP<small>NASHUA &middot; NEW HAMPSHIRE</small></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#community">Community</a>
+      <a href="#contact">Contact</a>
+      <a class="btn nav-cta" href="tel:+16038094857">Call Now</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <p class="kicker">Barbershop &middot; Nashua, NH</p>
+    <h1>RISE<br><span>BARBER SHOP</span></h1>
+    <p class="sub">Sharp cuts, clean fades and classic barber care &mdash; right in the heart of Nashua.</p>
+    <p class="loc">136 West Pearl St, Nashua, NH</p>
+    <div class="cta-row">
+      <a class="btn" href="tel:+16038094857">Call (603) 809-4857</a>
+      <a class="btn ghost" href="mailto:Risebarbers@gmail.com">Email Us</a>
+      <a class="btn ghost" href="https://www.facebook.com/RiseBarbers/" target="_blank" rel="noopener">Facebook</a>
+    </div>
+    <p class="phone-line">Call us: <a href="tel:+16038094857">(603) 809-4857</a></p>
+  </div>
+</section>
+
+<div class="pole" aria-hidden="true"></div>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Our Story</p>
+      <h2>Welcome to Rise Barber Shop</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="about-grid">
+      <div>
+        <h3>A neighbourhood barbershop in Nashua</h3>
+        <p>Rise Barber Shop is a barbershop on West Pearl Street in Nashua, New Hampshire. We are here for the local community &mdash; a place to get a great cut, catch up, and leave looking sharp.</p>
+        <p>Our customers recommend us: 98% of reviewers on Facebook recommend Rise Barber Shop, and our page has grown to more than 1,700 followers.</p>
+      </div>
+      <div>
+        <h3>Giving back to Nashua</h3>
+        <p>We believe a barbershop is part of its community. That is why we take part in local efforts like the Toys for Tots donation drive &mdash; helping make the holidays brighter for children in our area.</p>
+        <div class="stats">
+          <div class="stat"><b>1.7K</b><span>Facebook followers</span></div>
+          <div class="stat"><b>98%</b><span>Recommend us</span></div>
+          <div class="stat"><b>29</b><span>Facebook reviews</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">What We Do</p>
+      <h2>Services</h2>
+      <div class="rule"></div>
+      <p>Classic barber services &mdash; call us to ask about what you need.</p>
+    </div>
+    <div class="services-grid">
+      <div class="svc"><p class="num">01</p><h3>Haircut</h3><p>A clean, sharp cut tailored to you.</p></div>
+      <div class="svc"><p class="num">02</p><h3>Fade</h3><p>Skin fades and blended tapers, done right.</p></div>
+      <div class="svc"><p class="num">03</p><h3>Beard Trim</h3><p>Shaped, lined up and looking tidy.</p></div>
+      <div class="svc"><p class="num">04</p><h3>Straight Razor Shave</h3><p>The classic hot-towel straight razor shave.</p></div>
+      <div class="svc"><p class="num">05</p><h3>Line Up</h3><p>Crisp edges and a clean finish.</p></div>
+      <div class="svc"><p class="num">06</p><h3>Hot Towel Service</h3><p>The traditional barbershop finish.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="community" id="community">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Community</p>
+      <h2>Part of Nashua</h2>
+      <div class="rule"></div>
+      <p>More than a barbershop &mdash; we are part of the neighbourhood.</p>
+    </div>
+    <div class="community-card">
+      <span class="tag">Community</span>
+      <h3>Toys for Tots Donation Drive</h3>
+      <p>Rise Barber Shop is supporting the Toys for Tots donation drive, helping bring toys to children in need this holiday season. Drop by the shop to find out how you can help.</p>
+      <p class="date">Shared on Facebook &mdash; 5 December 2026</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Find Us</p>
+      <h2>Contact Us</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <div class="contact-item">
+          <h3>Address</h3>
+          <p>136 West Pearl St<br>Nashua, NH, USA</p>
+        </div>
+        <div class="contact-item">
+          <h3>Phone</h3>
+          <p><a href="tel:+16038094857">(603) 809-4857</a></p>
+        </div>
+        <div class="contact-item">
+          <h3>Email</h3>
+          <p><a href="mailto:Risebarbers@gmail.com">Risebarbers@gmail.com</a></p>
+        </div>
+        <div class="contact-item">
+          <h3>Facebook</h3>
+          <p><a href="https://www.facebook.com/RiseBarbers/" target="_blank" rel="noopener">facebook.com/RiseBarbers</a></p>
+        </div>
+      </div>
+      <div class="contact-note">
+        <h3>Ready for a fresh cut?</h3>
+        <p>Call us, send us an email, or message us on Facebook &mdash; we will look after you.</p>
+        <div class="cta-row">
+          <a class="btn dark" href="tel:+16038094857">Call Now</a>
+          <a class="btn" href="https://www.facebook.com/RiseBarbers/" target="_blank" rel="noopener">Message on Facebook</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="pole" aria-hidden="true"></div>
+
+<footer>
+  <p class="wordmark">RISE <span>BARBER</span> SHOP</p>
+  <p>136 West Pearl St, Nashua, NH &middot; (603) 809-4857 &middot; Risebarbers@gmail.com</p>
+  <p>&copy; 2026 Rise Barber Shop. All rights reserved.</p>
+  <p>This is a free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</p>
+</footer>
+
+</body>
+</html>

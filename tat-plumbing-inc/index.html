@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plumbing Services in Mechanicsville, VA | T.A.T Plumbing Inc</title>
+<meta name="description" content="T.A.T Plumbing Inc — plumbing and gas services in Mechanicsville, VA. Call (804) 746-9109 or email tt6498@comcast.net.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#18881e;
+    --green-dark:#0d6111;
+    --ink:#1e2024;
+    --ink-2:#131313;
+    --body:#636b75;
+    --line:#dde1e6;
+    --bg-soft:#f9fafb;
+    --bg-soft-2:#edf0f3;
+    --bg-soft-3:#f3f3f3;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Poppins',sans-serif;color:var(--body);background:#fff;line-height:1.65;font-size:16px}
+  a{text-decoration:none}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+
+  /* ---- Top nav (like the example: white bar, wordmark left, links, green Book Now button) ---- */
+  header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:50}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px 24px;max-width:1140px;margin:0 auto}
+  .wordmark{font-weight:800;font-size:22px;color:var(--ink);letter-spacing:.5px;line-height:1.15;white-space:nowrap}
+  .wordmark span{color:var(--green)}
+  .wordmark small{display:block;font-size:11px;font-weight:600;letter-spacing:3px;color:var(--green)}
+  nav.links{display:flex;gap:28px;align-items:center}
+  nav.links a{color:var(--ink);font-weight:500;font-size:15px}
+  nav.links a:hover{color:var(--green)}
+  .btn{display:inline-block;background:var(--green);color:#fff;font-weight:600;font-size:16px;padding:13px 28px;border-radius:15px;border:1px solid transparent;transition:background .25s}
+  .btn:hover{background:var(--green-dark)}
+  .btn.ghost{background:#fff;color:var(--green);border:1px solid var(--green)}
+  .btn.ghost:hover{background:var(--green);color:#fff}
+  .btn.small{padding:10px 22px;font-size:15px}
+
+  /* ---- Hero ---- */
+  .hero{background:var(--bg-soft);padding:84px 0 72px}
+  .hero h1{font-size:52px;line-height:1.15;font-weight:700;color:var(--ink);max-width:760px}
+  .hero h1 .accent{color:var(--green)}
+  .hero p.lede{font-size:19px;margin:22px 0 30px;max-width:680px}
+  .hero .cta-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .hero .phone-line{margin-top:26px;font-size:17px;color:var(--ink);font-weight:500}
+  .hero .phone-line a{color:var(--green);font-weight:700}
+  .badges{display:flex;gap:12px;flex-wrap:wrap;margin-top:44px}
+  .badge{background:#fff;border:1px solid var(--line);border-radius:15px;padding:12px 18px;font-size:14px;font-weight:600;color:var(--ink)}
+  .badge span{color:var(--green);margin-right:6px}
+
+  /* ---- Sections ---- */
+  section{padding:72px 0}
+  section.alt{background:var(--bg-soft)}
+  h2{font-size:36px;font-weight:700;color:var(--ink);line-height:1.2;margin-bottom:14px}
+  .sub{max-width:680px;margin-bottom:40px}
+  .center{text-align:center}
+  .center .sub{margin-left:auto;margin-right:auto}
+
+  /* ---- Services grid (icon + heading + paragraph cards, like the example) ---- */
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:32px 28px}
+  .card .icon{width:56px;height:56px;border-radius:50%;background:#eaf5ea;color:var(--green);display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;margin-bottom:18px}
+  .card h3{font-size:20px;font-weight:600;color:var(--ink);margin-bottom:10px;line-height:1.35}
+  .card p{font-size:15px}
+  section.alt .card{background:#fff}
+
+  /* ---- About ---- */
+  .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:start}
+  .about-grid p{margin-bottom:16px}
+  .fact-box{background:var(--bg-soft);border:1px solid var(--line);border-radius:15px;padding:28px}
+  .fact-box h3{font-size:19px;font-weight:600;color:var(--ink);margin-bottom:14px}
+  .fact-box ul{list-style:none}
+  .fact-box li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .fact-box li:last-child{border-bottom:0}
+  .fact-box li strong{color:var(--ink)}
+  .fact-box a{color:var(--green);font-weight:600;word-break:break-all}
+
+  /* ---- CTA band ---- */
+  .cta-band{background:var(--green);color:#fff;text-align:center;padding:64px 24px}
+  .cta-band h2{color:#fff;font-size:36px;margin-bottom:12px}
+  .cta-band p{color:#eaf5ea;max-width:620px;margin:0 auto 28px}
+  .cta-band .btn{background:#fff;color:var(--green)}
+  .cta-band .btn:hover{background:var(--bg-soft-3)}
+  .cta-band .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+  .cta-band .btn.ghost:hover{background:#fff;color:var(--green)}
+
+  /* ---- Contact ---- */
+  .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .contact-card{background:var(--bg-soft);border:1px solid var(--line);border-radius:15px;padding:30px 26px;text-align:center}
+  .contact-card h3{font-size:18px;font-weight:600;color:var(--ink);margin-bottom:8px}
+  .contact-card a{color:var(--green);font-weight:600;word-break:break-all}
+  .contact-card p{font-size:15px}
+
+  /* ---- Footer ---- */
+  footer{background:var(--ink-2);color:#aaafb6;padding:48px 0 32px}
+  footer .foot-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
+  footer .wordmark{color:#fff}
+  footer p{font-size:14px;max-width:520px}
+  footer a{color:#fff;font-weight:600}
+  footer .foot-phone{font-size:19px;color:#fff;font-weight:700}
+  .demo-note{margin-top:28px;padding-top:20px;border-top:1px solid #333;font-size:13px;color:#838d95}
+  .demo-note a{color:#fff}
+
+  @media (max-width:860px){
+    .hero h1{font-size:36px}
+    nav.links{display:none}
+    .grid,.contact-grid{grid-template-columns:1fr}
+    .about-grid{grid-template-columns:1fr}
+    section{padding:52px 0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="wordmark" href="#">T.A.T <span>PLUMBING</span> INC<small>PLUMBING &amp; GAS</small></a>
+    <nav class="links">
+      <a href="#services">Our Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn small" href="tel:+18047469109">Call Now</a>
+  </div>
+</header>
+
+<!-- Hero -->
+<div class="hero">
+  <div class="wrap">
+    <h1>Plumbing Services <span class="accent">in Mechanicsville, VA</span></h1>
+    <p class="lede">Get your peace of mind. T.A.T Plumbing Inc provides plumbing and gas services for homes and businesses in Mechanicsville, Virginia. Call us today for your plumbing needs.</p>
+    <div class="cta-row">
+      <a class="btn" href="tel:+18047469109">Call (804) 746-9109</a>
+      <a class="btn ghost" href="mailto:tt6498@comcast.net">Email Us</a>
+      <a class="btn ghost" href="https://www.facebook.com/people/TAT-Plumbing-Inc/61558701445225/" target="_blank" rel="noopener">Facebook</a>
+    </div>
+    <p class="phone-line">Phone: <a href="tel:+18047469109">(804) 746-9109</a> &nbsp;·&nbsp; Email: <a href="mailto:tt6498@comcast.net">tt6498@comcast.net</a></p>
+    <div class="badges">
+      <div class="badge"><span>&#10003;</span> Plumbing &amp; Gas</div>
+      <div class="badge"><span>&#10003;</span> Serving Mechanicsville, VA</div>
+      <div class="badge"><span>&#10003;</span> Call Today</div>
+    </div>
+  </div>
+</div>
+
+<!-- Services -->
+<section id="services">
+  <div class="wrap">
+    <div class="center">
+      <h2>Our Services</h2>
+      <p class="sub">Plumbing and gas services for your home or business. If you have a plumbing problem, don't hesitate to call us.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div class="icon">&#128167;</div>
+        <h3>Drain Cleaning Service</h3>
+        <p>Blocked drains can be a nightmare. Water can quickly build up and cause a mess. We have the tools and expertise to clear blockages and restore your drains to complete working order.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#128269;</div>
+        <h3>Leak Detection &amp; Location Service</h3>
+        <p>We offer leak detection services to help determine if a leak has occurred in your water system. Our team is committed to finding the source of the leak and getting it fixed.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#9832;</div>
+        <h3>Water Heater Installations &amp; Service</h3>
+        <p>It is essential to have a reliable water heater so your home always has hot water. We offer water heater installation and maintenance to keep yours working correctly for years.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#128293;</div>
+        <h3>Gas Line Services</h3>
+        <p>Whether you have a gas leak or your appliances are not getting the gas they need, we can help. We offer a range of gas line services and will work quickly to get your problem resolved.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#128166;</div>
+        <h3>Water Lines Services</h3>
+        <p>Our water line services are designed to meet the needs of our customers, including repairs and replacements to help keep your water lines functioning correctly.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#9888;</div>
+        <h3>Emergency Plumbing Services</h3>
+        <p>No one likes dealing with a plumbing emergency. Whether it's a burst pipe or a clogged drain, it's always a headache. Call us today and we'll have your problem sorted out.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="alt">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <h2>About T.A.T Plumbing Inc</h2>
+        <p>T.A.T Plumbing Inc is a plumbing and gas business based in Mechanicsville, Virginia. We help homeowners and businesses with their plumbing and gas needs — from drain cleaning and leak detection to water heaters, water lines and gas line work.</p>
+        <p>We're here to make things easy. If you're dealing with a plumbing problem, call us today and we'll talk through what you need.</p>
+        <p>Follow us on Facebook to see what we're up to — our latest post wished our customers a Happy Thanksgiving on 26 November 2026.</p>
+      </div>
+      <div class="fact-box">
+        <h3>At a Glance</h3>
+        <ul>
+          <li><strong>Business:</strong> T.A.T Plumbing Inc</li>
+          <li><strong>Trade:</strong> Plumbing &amp; Gas</li>
+          <li><strong>Location:</strong> Mechanicsville, VA</li>
+          <li><strong>Phone:</strong> <a href="tel:+18047469109">(804) 746-9109</a></li>
+          <li><strong>Email:</strong> <a href="mailto:tt6498@comcast.net">tt6498@comcast.net</a></li>
+          <li><strong>Facebook:</strong> <a href="https://www.facebook.com/people/TAT-Plumbing-Inc/61558701445225/" target="_blank" rel="noopener">TAT Plumbing Inc on Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA band -->
+<div class="cta-band">
+  <div class="wrap">
+    <h2>Get Started Now!</h2>
+    <p>Call us today for all your plumbing needs in Mechanicsville, VA.</p>
+    <div class="cta-row" style="justify-content:center">
+      <a class="btn" href="tel:+18047469109">Call (804) 746-9109</a>
+      <a class="btn ghost" href="mailto:tt6498@comcast.net">Email Us</a>
+    </div>
+  </div>
+</div>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="wrap">
+    <div class="center">
+      <h2>Contact Us</h2>
+      <p class="sub">Reach out by phone, email or Facebook — we'd be happy to help with your plumbing or gas work.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Call Us</h3>
+        <p><a href="tel:+18047469109">(804) 746-9109</a></p>
+      </div>
+      <div class="contact-card">
+        <h3>Email Us</h3>
+        <p><a href="mailto:tt6498@comcast.net">tt6498@comcast.net</a></p>
+      </div>
+      <div class="contact-card">
+        <h3>Find Us</h3>
+        <p>Mechanicsville, VA<br><a href="https://www.facebook.com/people/TAT-Plumbing-Inc/61558701445225/" target="_blank" rel="noopener">TAT Plumbing Inc on Facebook</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="wordmark">T.A.T <span>PLUMBING</span> INC</div>
+        <p style="margin-top:10px">Plumbing &amp; Gas &middot; Mechanicsville, VA</p>
+      </div>
+      <div>
+        <p class="foot-phone"><a href="tel:+18047469109">(804) 746-9109</a></p>
+        <p style="margin-top:6px"><a href="mailto:tt6498@comcast.net">tt6498@comcast.net</a></p>
+      </div>
+    </div>
+    <p class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> for T.A.T Plumbing Inc.</p>
+  </div>
+</footer>
+
+</body>
+</html>
