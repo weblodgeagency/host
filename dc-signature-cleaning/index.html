@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carpet Cleaning in Wigan | DC Signature Cleaning</title>
+<meta name="description" content="DC Signature Cleaning — family-run husband-and-wife carpet cleaning in Wigan. Domestic and commercial cleaning, oven cleans and air fryer cleans across Leigh, Wigan, Atherton, Tyldesley, Astley, Lowton and Golborne.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --volt:#0055FF; --rgb:0,85,255; --volt2:#3D8FFF; --volt3:#0030AA;
+  --arc:#E0EDFF; --chrome1:#F2F7FC; --chrome2:#9FB0C2; --chrome3:#41505F;
+  --bg:#04070C; --bg2:#070B12; --panel:#0A0F18; --ink:#EAF4FF; --dim:#FFFFFF;
+  --line:rgba(var(--rgb),.16); --line2:rgba(var(--rgb),.07);
+  --grn:#2EE6A0; --amber:#FFB03A;
+  --sans:"Inter",system-ui,sans-serif;
+  --disp:"Chakra Petch",sans-serif;
+  --mono:"JetBrains Mono",monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1400px;margin:0 auto;padding:0 clamp(16px,4vw,54px);position:relative;z-index:3}
+.sec{padding:clamp(56px,10vh,130px) 0;position:relative;z-index:3}
+.chrome{background:linear-gradient(168deg,var(--chrome1),var(--chrome2) 42%,var(--chrome3) 58%,var(--chrome2) 74%,var(--chrome1));-webkit-background-clip:text;background-clip:text;color:transparent}
+.volt{background:linear-gradient(160deg,var(--volt2),var(--volt) 55%,var(--volt3));-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{font-family:var(--disp);font-size:clamp(38px,7.4vw,100px);font-weight:700;letter-spacing:-.035em;line-height:.92;text-transform:uppercase}
+h2{font-family:var(--disp);font-size:clamp(34px,6.4vw,82px);font-weight:700;letter-spacing:-.04em;line-height:.98;text-transform:uppercase;background:linear-gradient(168deg,var(--chrome1),var(--chrome2) 44%,var(--chrome3) 58%,var(--chrome2) 74%,var(--chrome1));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2 .volt{-webkit-background-clip:text;background-clip:text}
+.kicker{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--volt2);text-transform:uppercase;margin-bottom:18px}
+.lede{font-size:clamp(15px,1.65vw,18px);color:var(--arc);max-width:640px}
+.lede b{color:var(--ink)}
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:9px;font-weight:800;font-size:14.5px;border:none;cursor:pointer;font-family:var(--sans);white-space:nowrap;transition:transform .18s cubic-bezier(.2,.9,.3,1),box-shadow .18s}
+.btn-p{background:linear-gradient(160deg,var(--volt2),var(--volt) 50%,var(--volt3));color:#02121F;box-shadow:0 0 0 1px rgba(var(--rgb),.5),0 8px 30px -8px rgba(var(--rgb),.85)}
+.btn-p:hover{transform:translateY(-2px);box-shadow:0 0 0 1px rgba(var(--rgb),.8),0 14px 42px -8px rgba(var(--rgb),1)}
+.btn-g{background:rgba(var(--rgb),.07);color:var(--ink);border:1px solid var(--line)}
+.btn-g:hover{border-color:rgba(var(--rgb),.45)}
+.btn-lg{padding:16px 30px;font-size:16px}
+/* ---------- nav ---------- */
+.nav{position:sticky;top:0;z-index:70;-webkit-backdrop-filter:blur(20px) saturate(160%);backdrop-filter:blur(20px) saturate(160%);background:linear-gradient(180deg,rgba(4,7,12,.95),rgba(4,7,12,.6));border-bottom:1px solid var(--line)}
+.nav-in{max-width:1400px;margin:0 auto;padding:14px clamp(16px,4vw,54px);display:flex;align-items:center;gap:28px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-mark{width:42px;height:42px;border-radius:10px;background:linear-gradient(160deg,var(--volt2),var(--volt) 55%,var(--volt3));display:flex;align-items:center;justify-content:center;font-family:var(--disp);font-weight:700;font-size:20px;color:#02121F;flex:none}
+.logo-t b{display:block;font-family:var(--disp);font-weight:700;font-size:16px;letter-spacing:.03em;line-height:1}
+.logo-t s{display:block;font-family:var(--mono);font-size:8px;letter-spacing:.24em;color:var(--dim);text-decoration:none;margin-top:3px}
+.nav-l{display:flex;gap:26px;margin-left:auto;font-size:14.5px;font-weight:600;color:var(--arc)}
+.nav-l a:hover{color:#fff}
+.tels{display:flex;gap:18px}
+.tel{font-family:var(--mono);font-size:12.5px;color:var(--arc);text-align:right;line-height:1.4}
+.tel b{display:block;font-size:9px;letter-spacing:.2em;color:var(--volt2)}
+.nav-r{display:flex;align-items:center;gap:12px}
+@media(max-width:900px){.nav-l,.tels{display:none}}
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#04070C,#070C16 30%,#04070C);padding:clamp(48px,8vh,96px) 0 clamp(40px,6vh,72px)}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(720px 420px at 78% 18%,rgba(0,85,255,.28),transparent 65%),radial-gradient(520px 340px at 12% 88%,rgba(61,143,255,.12),transparent 60%);pointer-events:none}
+.hb{display:inline-flex;align-items:center;gap:9px;padding:8px 16px;border-radius:100px;background:rgba(var(--rgb),.09);border:1px solid rgba(var(--rgb),.35);font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--volt2);margin-bottom:26px}
+.hb i{width:7px;height:7px;border-radius:50%;background:var(--grn);display:inline-block;box-shadow:0 0 10px var(--grn)}
+.hero p.answer{margin-top:26px;font-size:clamp(15px,1.75vw,19px);color:var(--arc);max-width:620px}
+.hero p.answer b{color:var(--ink)}
+.hbtn{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hnote{margin-top:26px;font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--chrome2)}
+/* ---------- stats strip ---------- */
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
+.stats-in{max-width:1400px;margin:0 auto;padding:0 clamp(16px,4vw,54px);display:grid;grid-template-columns:repeat(3,1fr)}
+.stat{padding:26px 28px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:none}
+.stat s{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.2em;color:var(--chrome2);text-decoration:none;text-transform:uppercase}
+.stat b{display:block;font-family:var(--disp);font-size:clamp(26px,3vw,40px);font-weight:700;letter-spacing:-.02em;margin:6px 0 2px}
+.stat em{font-style:normal;font-family:var(--mono);font-size:11.5px;color:var(--arc)}
+@media(max-width:700px){.stats-in{grid-template-columns:1fr}.stat{border-left:none;border-top:1px solid var(--line)}.stat:first-child{border-top:none}}
+/* ---------- services ---------- */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:14px;margin-top:40px}
+.card{background:linear-gradient(180deg,rgba(var(--rgb),.05),rgba(var(--rgb),.01));border:1px solid var(--line);border-radius:14px;padding:28px 24px;transition:transform .18s ease,border-color .18s ease}
+.card:hover{transform:translateY(-3px);border-color:rgba(var(--rgb),.45)}
+.card .num{font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--volt2)}
+.card h3{font-family:var(--disp);font-size:22px;font-weight:700;letter-spacing:-.01em;margin:12px 0 8px;text-transform:uppercase}
+.card p{font-size:14.5px;color:var(--arc)}
+.card .tag{display:inline-block;margin-top:16px;font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--grn);border:1px solid rgba(46,230,160,.35);background:rgba(46,230,160,.07);padding:5px 10px;border-radius:100px}
+/* ---------- work ---------- */
+.work{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.work-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,4vw,64px);align-items:center}
+@media(max-width:800px){.work-grid{grid-template-columns:1fr}}
+.before-after{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ba{border-radius:14px;border:1px solid var(--line);padding:34px 22px;text-align:center;min-height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+.ba.before{background:linear-gradient(180deg,#080D16,#050810)}
+.ba.after{background:linear-gradient(160deg,rgba(0,85,255,.22),rgba(0,48,170,.08));border-color:rgba(var(--rgb),.45)}
+.ba s{font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-decoration:none;color:var(--chrome2)}
+.ba.after s{color:var(--volt2)}
+.ba b{font-family:var(--disp);font-size:20px;text-transform:uppercase;letter-spacing:.02em}
+.ba span{font-size:13px;color:var(--arc);max-width:220px}
+.work .lede{margin-top:20px}
+/* ---------- owners ---------- */
+.owners p.statement{font-family:var(--disp);font-size:clamp(22px,3vw,34px);font-weight:600;line-height:1.25;letter-spacing:-.01em;max-width:860px;margin-top:24px}
+.owners p.statement .volt{-webkit-background-clip:text;background-clip:text}
+.owners .who{margin-top:22px;font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--chrome2)}
+.owners .who b{color:var(--ink)}
+/* ---------- areas ---------- */
+.areas{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
+.chip{font-family:var(--mono);font-size:13px;letter-spacing:.08em;padding:11px 18px;border-radius:100px;border:1px solid var(--line);background:rgba(var(--rgb),.06);color:var(--ink)}
+.chip.home{border-color:rgba(var(--rgb),.5);background:linear-gradient(160deg,var(--volt2),var(--volt) 55%,var(--volt3));color:#02121F;font-weight:700}
+/* ---------- CTA ---------- */
+.cta{text-align:center}
+.cta h2{margin:0 auto}
+.cta .lede{margin:22px auto 0}
+.cta .hbtn{justify-content:center}
+.cta .hbtn{margin-top:36px}
+.cta-meta{margin-top:26px;font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;color:var(--chrome2);line-height:2}
+.cta-meta a{color:var(--volt2)}
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line);background:var(--bg2)}
+.foot-in{max-width:1400px;margin:0 auto;padding:56px clamp(16px,4vw,54px) 40px;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
+@media(max-width:800px){.foot-in{grid-template-columns:1fr}}
+footer h4{font-family:var(--mono);font-size:10px;letter-spacing:.24em;color:var(--volt2);text-transform:uppercase;margin-bottom:16px}
+footer p,footer li{font-size:14.5px;color:var(--arc);list-style:none;line-height:2}
+footer a:hover{color:#fff}
+footer .flogo b{font-family:var(--disp);font-size:20px;letter-spacing:.03em}
+footer .flogo s{display:block;font-family:var(--mono);font-size:8px;letter-spacing:.24em;color:var(--dim);text-decoration:none;margin-top:3px}
+.demo-note{border-top:1px solid var(--line);padding:22px clamp(16px,4vw,54px);text-align:center;font-size:13px;color:var(--chrome2)}
+.demo-note a{color:var(--volt2);font-weight:600}
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="nav">
+  <div class="nav-in">
+    <a class="logo" href="#">
+      <span class="logo-mark">DC</span>
+      <span class="logo-t"><b class="chrome">DC SIGNATURE</b><s>CLEANING &middot; WIGAN</s></span>
+    </a>
+    <div class="nav-l">
+      <a href="#services">Services</a>
+      <a href="#work">Our Work</a>
+      <a href="#areas">Areas</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="tels">
+      <a class="tel" href="tel:+447585507960"><b>CHRIS</b>07585 507960</a>
+      <a class="tel" href="tel:+447917375508"><b>DAWN</b>07917 375508</a>
+    </div>
+    <div class="nav-r">
+      <a class="btn btn-p" href="tel:+447585507960">Book Now</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="wrap">
+    <div class="hb"><i></i>FAMILY-RUN &middot; HUSBAND &amp; WIFE &middot; WIGAN</div>
+    <h1><span class="chrome">Family-Run</span><br><span class="volt">Carpet</span><br><span class="chrome">Cleaning.</span></h1>
+    <p class="answer">Carpet cleaning for homes and businesses in <b>Wigan</b> — plus domestic and commercial cleaning, oven cleans and air fryer cleans. Family-run by <b>Chris Brett and Dawn</b>, serving <b>Leigh, Wigan, Atherton, Tyldesley, Astley, Lowton and Golborne.</b></p>
+    <div class="hbtn">
+      <a class="btn btn-p btn-lg" href="tel:+447585507960">Call 07585 507960 &rarr;</a>
+      <a class="btn btn-g btn-lg" href="mailto:dcsignaturecleaning@outlook.com">Email Us</a>
+    </div>
+    <p class="hnote">FAMILY-RUN &middot; HUSBAND &amp; WIFE &middot; WIGAN &middot; 7 TOWNS SERVED</p>
+  </div>
+</header>
+
+<!-- ============ STATS ============ -->
+<div class="stats">
+  <div class="stats-in">
+    <div class="stat"><s>Who we are</s><b>Family-Run</b><em>Husband &amp; wife — Chris Brett &amp; Dawn</em></div>
+    <div class="stat"><s>What we clean</s><b>5 Services</b><em>Carpets, homes, workplaces, ovens &amp; air fryers</em></div>
+    <div class="stat"><s>Where we work</s><b>7 Towns</b><em>Wigan &amp; the surrounding towns</em></div>
+  </div>
+</div>
+
+<!-- ============ SERVICES ============ -->
+<section class="sec" id="services">
+  <div class="wrap">
+    <p class="kicker">Tap what needs cleaning.</p>
+    <h2>Everything we clean<br>gets the <span class="volt">DC Signature</span> standard.</h2>
+    <p class="lede" style="margin-top:20px">Five services, one family-run team — <b>call or email for a quote</b> and we will tell you honestly what we can do for your home or workplace.</p>
+    <div class="cards">
+      <div class="card">
+        <span class="num">01</span>
+        <h3>Carpet Cleaning</h3>
+        <p>Carpet cleaning for homes across Wigan and the surrounding towns — the service we are known for.</p>
+        <span class="tag">OUR SIGNATURE SERVICE</span>
+      </div>
+      <div class="card">
+        <span class="num">02</span>
+        <h3>Domestic Cleaning</h3>
+        <p>Cleaning for your home, carried out by the same family-run team that cleans your carpets.</p>
+      </div>
+      <div class="card">
+        <span class="num">03</span>
+        <h3>Commercial Cleaning</h3>
+        <p>Cleaning for workplaces and commercial premises in Wigan and the surrounding towns.</p>
+      </div>
+      <div class="card">
+        <span class="num">04</span>
+        <h3>Oven Cleans</h3>
+        <p>Oven cleaning for homes in Wigan and the surrounding towns — ask us when you call.</p>
+      </div>
+      <div class="card">
+        <span class="num">05</span>
+        <h3>Air Fryer Cleans</h3>
+        <p>Air fryer cleaning for homes in Wigan and the surrounding towns — ask us when you call.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REAL WORK ============ -->
+<section class="sec work" id="work">
+  <div class="wrap">
+    <div class="work-grid">
+      <div>
+        <p class="kicker">Real work — no stock</p>
+        <h2>Before,<br>then <span class="volt">after.</span></h2>
+        <p class="lede">Our latest carpet clean — a five-photo before &amp; after — was shared on our Facebook page on <b>1 December 2026</b>. That is real work, in real homes, not a stock library.</p>
+        <div class="hbtn">
+          <a class="btn btn-p" href="https://www.facebook.com/profile.php?id=61596301067595" target="_blank" rel="noopener">See It on Facebook &rarr;</a>
+        </div>
+      </div>
+      <div class="before-after">
+        <div class="ba before">
+          <s>BEFORE</s>
+          <b>Before</b>
+          <span>Carpet as we found it — see the photos on Facebook.</span>
+        </div>
+        <div class="ba after">
+          <s>AFTER</s>
+          <b>After</b>
+          <span>Carpet after our clean — see the photos on Facebook.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FROM THE OWNERS ============ -->
+<section class="sec owners">
+  <div class="wrap">
+    <p class="kicker">From the owners</p>
+    <h2>Family-run,<br><span class="volt">hands-on.</span></h2>
+    <p class="statement">DC Signature Cleaning is a <span class="volt">family-run, husband-and-wife business</span>. When you call, you speak to the people who will do the cleaning — in your home, or in your workplace.</p>
+    <p class="who"><b>CHRIS BRETT &amp; DAWN</b> &middot; OWNERS &middot; DC SIGNATURE CLEANING, WIGAN</p>
+  </div>
+</section>
+
+<!-- ============ AREAS ============ -->
+<section class="sec areas" id="areas">
+  <div class="wrap">
+    <p class="kicker">Service areas</p>
+    <h2>Seven towns.<br><span class="volt">One crew.</span></h2>
+    <p class="lede" style="margin-top:20px">Based in <b>Wigan</b>, working across the surrounding towns. Not a franchise, not a call centre — a family-run team.</p>
+    <div class="chips">
+      <span class="chip home">WIGAN &middot; HOME</span>
+      <span class="chip">LEIGH</span>
+      <span class="chip">ATHERTON</span>
+      <span class="chip">TYLDESLEY</span>
+      <span class="chip">ASTLEY</span>
+      <span class="chip">LOWTON</span>
+      <span class="chip">GOLBORNE</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="sec cta" id="contact">
+  <div class="wrap">
+    <p class="kicker">Ready when you are</p>
+    <h2>One call.<br><span class="volt">Booked in.</span></h2>
+    <p class="lede">Call or email us and tell us what needs cleaning — carpets, your home, your workplace, your oven or your air fryer.</p>
+    <div class="hbtn">
+      <a class="btn btn-p btn-lg" href="tel:+447585507960">Call 07585 507960 &rarr;</a>
+      <a class="btn btn-g btn-lg" href="mailto:dcsignaturecleaning@outlook.com">dcsignaturecleaning@outlook.com</a>
+    </div>
+    <p class="cta-meta">DAWN ALSO ON <a href="tel:+447917375508">07917 375508</a> &middot; WIGAN &middot; <a href="https://www.facebook.com/profile.php?id=61596301067595" target="_blank" rel="noopener">FACEBOOK</a></p>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="foot-in">
+    <div>
+      <div class="flogo"><b class="chrome">DC SIGNATURE</b><s>CLEANING &middot; WIGAN</s></div>
+      <p style="margin-top:16px">Family-run husband-and-wife carpet, domestic and commercial cleaning in Wigan — plus oven cleans and air fryer cleans.</p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li>Wigan, UK</li>
+        <li><a href="tel:+447585507960">07585 507960</a></li>
+        <li>Dawn: <a href="tel:+447917375508">07917 375508</a></li>
+        <li><a href="mailto:dcsignaturecleaning@outlook.com">dcsignaturecleaning@outlook.com</a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=61596301067595" target="_blank" rel="noopener">Facebook</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Areas</h4>
+      <ul>
+        <li>Leigh</li>
+        <li>Wigan</li>
+        <li>Atherton</li>
+        <li>Tyldesley</li>
+        <li>Astley</li>
+        <li>Lowton</li>
+        <li>Golborne</li>
+      </ul>
+    </div>
+  </div>
+  <div class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> — https://weblodge.agency</div>
+</footer>
+
+</body>
+</html>

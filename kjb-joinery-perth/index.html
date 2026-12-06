@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KJB Joinery Perth | Fitted Wardrobes, Joinery, Glazing &amp; Property Maintenance in Perth, Scotland</title>
+<meta name="description" content="K J B Joinery, Glazing & Property Maintenance — fitted wardrobes, joinery, glazing and property maintenance in Perth, Scotland. Call 07886 200110.">
+<style>
+  :root{
+    --green:#467c45;        /* verified: D A Ward brand green, from the example site's own logo/loader */
+    --green-deep:#2e5230;   /* darker shade of the verified green */
+    --green-soft:#eef3ec;   /* pale tint of the verified green */
+    --cream:#faf7f1;        /* warm off-white page ground, in the example's warm editorial spirit */
+    --ink:#23281f;          /* near-black green-charcoal text */
+    --ink-soft:#5a6152;     /* muted secondary text */
+    --line:#ddd8cc;         /* hairline rules */
+    --white:#ffffff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--cream);color:var(--ink);
+    font-size:17px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.serif{
+    font-family:Georgia,"Times New Roman",serif;
+    font-weight:400;line-height:1.12;letter-spacing:-.01em;
+  }
+  h1 em,h2 em{font-style:italic;color:var(--green)}
+  a{color:var(--green-deep);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+  /* ---- top strip ---- */
+  .topbar{background:var(--green-deep);color:#e9efe7;font-size:13.5px;letter-spacing:.04em;text-align:center;padding:9px 16px}
+  .topbar span{opacity:.85}
+
+  /* ---- header ---- */
+  header.site{background:var(--cream);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+  .header-in{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:18px 0}
+  .wordmark{font-family:Georgia,serif;font-size:26px;letter-spacing:.06em;color:var(--ink);line-height:1;white-space:nowrap}
+  .wordmark b{color:var(--green);font-weight:400}
+  .wordmark small{display:block;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:10.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--ink-soft);margin-top:5px}
+  nav.main{display:flex;gap:30px;font-size:15px}
+  nav.main a{color:var(--ink)}
+  nav.main a:hover{color:var(--green);text-decoration:none}
+  .header-cta{display:flex;align-items:center;gap:16px}
+  .phone-link{font-size:15px;font-weight:600;color:var(--ink);white-space:nowrap}
+  .btn{
+    display:inline-block;background:var(--green);color:#fff !important;
+    padding:13px 26px;border-radius:999px;font-size:15px;font-weight:600;
+    letter-spacing:.01em;border:1px solid var(--green);transition:background .2s;
+  }
+  .btn:hover{background:var(--green-deep);border-color:var(--green-deep);text-decoration:none}
+  .btn.ghost{background:transparent;color:var(--green-deep) !important;border-color:var(--green-deep)}
+  .btn.ghost:hover{background:var(--green-deep);color:#fff !important}
+
+  /* ---- hero ---- */
+  .hero{padding:84px 0 64px;text-align:center}
+  .eyebrow{font-size:13px;letter-spacing:.26em;text-transform:uppercase;color:var(--green);font-weight:700;margin-bottom:22px}
+  .hero h1{font-size:clamp(42px,6vw,72px);max-width:900px;margin:0 auto 22px}
+  .hero p.lede{font-size:20px;color:var(--ink-soft);max-width:640px;margin:0 auto 34px}
+  .hero-ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .hero-note{margin-top:26px;font-size:14px;color:var(--ink-soft)}
+  .hero-note a{font-weight:600}
+
+  /* ---- services strip ---- */
+  .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--white)}
+  .strip-in{display:flex;flex-wrap:wrap;justify-content:center;gap:0}
+  .strip-in div{padding:18px 34px;font-family:Georgia,serif;font-size:17px;color:var(--ink);display:flex;align-items:center;gap:12px}
+  .strip-in div::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green);flex:none}
+
+  /* ---- sections ---- */
+  section{padding:84px 0}
+  .section-head{max-width:720px;margin-bottom:52px}
+  .section-head.center{margin-left:auto;margin-right:auto;text-align:center}
+  .kicker{font-size:13px;letter-spacing:.26em;text-transform:uppercase;color:var(--green);font-weight:700;margin-bottom:14px}
+  .section-head h2{font-size:clamp(32px,4vw,48px);margin-bottom:16px}
+  .section-head p{font-size:18px;color:var(--ink-soft)}
+
+  /* ---- what we make cards ---- */
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+  .card{
+    background:var(--white);border:1px solid var(--line);border-radius:14px;
+    padding:38px 34px;position:relative;overflow:hidden;
+  }
+  .card::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--green)}
+  .card .num{font-family:Georgia,serif;font-size:15px;color:var(--green);letter-spacing:.14em;margin-bottom:14px}
+  .card h3{font-size:26px;margin-bottom:12px}
+  .card p{color:var(--ink-soft);font-size:16px}
+  .card .icon{width:52px;height:52px;border:1.5px solid var(--green);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+  .card .icon svg{width:26px;height:26px;stroke:var(--green);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+  /* ---- process ---- */
+  .process{background:var(--green-deep);color:#f2f5ef}
+  .process .kicker{color:#bcd6b8}
+  .process h2{color:#fff}
+  .process .section-head p{color:#cfd8c9}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .step{border-top:1px solid rgba(255,255,255,.35);padding-top:26px}
+  .step .n{font-family:Georgia,serif;font-size:15px;letter-spacing:.14em;color:#bcd6b8;margin-bottom:12px}
+  .step h3{font-size:24px;color:#fff;margin-bottom:10px}
+  .step p{color:#cfd8c9;font-size:16px}
+
+  /* ---- spotlight ---- */
+  .spotlight{background:var(--green-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .spot-in{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+  .spot-in h2{font-size:clamp(30px,3.6vw,44px);margin-bottom:16px}
+  .spot-in p{color:var(--ink-soft);font-size:18px;margin-bottom:22px}
+  .wardrobe-art{
+    background:var(--white);border:1px solid var(--line);border-radius:14px;
+    padding:34px 30px 26px;text-align:center;
+  }
+  .wardrobe-art svg{width:100%;max-width:300px;height:auto}
+  .wardrobe-art figcaption{font-size:13.5px;color:var(--ink-soft);margin-top:14px;letter-spacing:.04em}
+
+  /* ---- local ---- */
+  .local-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .local-grid h2{font-size:clamp(30px,3.6vw,44px);margin-bottom:16px}
+  .local-grid p{color:var(--ink-soft);font-size:18px;margin-bottom:18px}
+  .facts{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:34px}
+  .facts dl{display:grid;grid-template-columns:auto 1fr;gap:14px 22px;font-size:16px}
+  .facts dt{font-weight:700;color:var(--green-deep);white-space:nowrap}
+  .facts dd{color:var(--ink)}
+
+  /* ---- CTA ---- */
+  .cta{background:var(--cream);text-align:center}
+  .cta h2{font-size:clamp(34px,4.4vw,52px);max-width:700px;margin:0 auto 18px}
+  .cta p{font-size:18px;color:var(--ink-soft);max-width:600px;margin:0 auto 32px}
+  .cta .hero-ctas{margin-bottom:18px}
+  .cta small{color:var(--ink-soft);font-size:14px}
+
+  /* ---- footer ---- */
+  footer{background:var(--ink);color:#c9cec2;padding:56px 0 34px;font-size:15px}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:40px}
+  footer h3{font-family:Georgia,serif;color:#fff;font-size:22px;margin-bottom:14px}
+  footer p,footer li{color:#c9cec2}
+  footer ul{list-style:none}
+  footer li{margin-bottom:8px}
+  footer a{color:#e9efe7}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.16);padding-top:24px;font-size:13.5px;color:#9aa393;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+  .foot-bottom a{color:#bcd6b8}
+
+  @media (max-width:860px){
+    nav.main{display:none}
+    .cards,.steps,.spot-in,.local-grid,.foot-grid{grid-template-columns:1fr}
+    section{padding:60px 0}
+    .hero{padding:60px 0 48px}
+    .wordmark{font-size:22px}
+    .phone-link{display:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">KJB Joinery Perth &nbsp;·&nbsp; <span>Fitted wardrobes, joinery, glazing &amp; property maintenance — Perth, Scotland</span></div>
+
+<header class="site">
+  <div class="wrap header-in">
+    <a href="#" class="wordmark" style="text-decoration:none">KJB <b>JOINERY</b>
+      <small>Perth &middot; Scotland</small>
+    </a>
+    <nav class="main" aria-label="Main navigation">
+      <a href="#what-we-make">What we make</a>
+      <a href="#process">Our process</a>
+      <a href="#spotlight">Recent work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-cta">
+      <a class="phone-link" href="tel:+447886200110">07886 200110</a>
+      <a class="btn" href="#contact">Discuss your project</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO — mirrors the example's hero: headline, "From first sketch to final fitting", CTA -->
+  <div class="hero wrap">
+    <p class="eyebrow">K J B Joinery, Glazing &amp; Property Maintenance</p>
+    <h1>Fitted wardrobes &amp; joinery, <em>made for your home.</em></h1>
+    <p class="lede">From first sketch to final fitting. Fitted wardrobes, joinery, glazing and property maintenance — made to measure in Perth, Scotland.</p>
+    <div class="hero-ctas">
+      <a class="btn" href="tel:+447886200110">Call 07886 200110</a>
+      <a class="btn ghost" href="#contact">Discuss your project</a>
+    </div>
+    <p class="hero-note">See our latest work on <a href="https://www.facebook.com/kjbjoineryperth" target="_blank" rel="noopener">Facebook — KJB Joinery Perth</a></p>
+  </div>
+
+  <!-- SERVICES STRIP — mirrors the example's trust strip, using only verified services -->
+  <div class="strip">
+    <div class="wrap strip-in">
+      <div>Made to measure</div>
+      <div>Fitted wardrobes</div>
+      <div>Joinery</div>
+      <div>Glazing</div>
+      <div>Property maintenance</div>
+    </div>
+  </div>
+
+  <!-- WHAT WE MAKE — mirrors the example's "Explore what we make" -->
+  <section id="what-we-make">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">What we make</p>
+        <h2>Explore what we <em>make.</em></h2>
+        <p>A wardrobe planned around your room. Glazing that fits properly. Joinery and maintenance done with care. Choose what you have in mind.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1"/><line x1="12" y1="3" x2="12" y2="21"/><line x1="9.5" y1="12" x2="10.5" y2="12"/><line x1="13.5" y1="12" x2="14.5" y2="12"/></svg>
+          </div>
+          <p class="num">01</p>
+          <h3>Fitted wardrobes</h3>
+          <p>Made-to-measure wardrobes that make the most of your room, with storage planned around you — including built-in wardrobes fitted to awkward spaces.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M14 3l7 7-3 3-7-7z"/><path d="M11 6L4 13l3 3 7-7"/><path d="M4 13l-1 7 7-1"/></svg>
+          </div>
+          <p class="num">02</p>
+          <h3>Joinery</h3>
+          <p>Bespoke joinery made to your dimensions and your ideas — from individual pieces to complete rooms, fitted with care.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="1"/><line x1="12" y1="4" x2="12" y2="20"/><line x1="3" y1="12" x2="21" y2="12"/></svg>
+          </div>
+          <p class="num">03</p>
+          <h3>Glazing</h3>
+          <p>Glazing work carried out as part of our joinery and property maintenance service — measured, fitted and finished properly.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+          </div>
+          <p class="num">04</p>
+          <h3>Property maintenance</h3>
+          <p>Property maintenance for your home — joinery repairs and upkeep, done by the same hands that build the work.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS — mirrors the example's 01 Design / 02 Manufacture / 03 Install -->
+  <section class="process" id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">From the first sketch to the final fitting</p>
+        <h2>An idea, brought <em>beautifully to life.</em></h2>
+        <p>Every job follows the same careful steps — from the first conversation to the finishing touches.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <p class="n">01 — DESIGN</p>
+          <h3>Design</h3>
+          <p>It starts with listening. We talk through your ideas, your room and the way you want to use it, then work with you on a design that feels right for your home.</p>
+        </div>
+        <div class="step">
+          <p class="n">02 — MAKE</p>
+          <h3>Make</h3>
+          <p>Traditional craftsmanship, made to your specification — with care given to the materials, proportions and finish of every piece.</p>
+        </div>
+        <div class="step">
+          <p class="n">03 — INSTALL</p>
+          <h3>Install</h3>
+          <p>We fit your joinery with the same care that goes into making it, and take time over the finishing touches.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPOTLIGHT — their newest post (26 Nov 2026): fitted wardrobe installation -->
+  <section class="spotlight" id="spotlight">
+    <div class="wrap spot-in">
+      <div>
+        <p class="kicker">Recent work &middot; Fitted wardrobes</p>
+        <h2>A fitted wardrobe, <em>made to measure.</em></h2>
+        <p>Our most recent work: a fitted wardrobe installation, shared on our Facebook page. Built-in storage, planned around the room and fitted to fit.</p>
+        <p><a class="btn" href="https://www.facebook.com/kjbjoineryperth" target="_blank" rel="noopener">See it on Facebook</a></p>
+      </div>
+      <figure class="wardrobe-art">
+        <svg viewBox="0 0 300 220" role="img" aria-label="Illustration of a fitted wardrobe">
+          <rect x="30" y="10" width="240" height="200" rx="4" fill="none" stroke="#467c45" stroke-width="3"/>
+          <line x1="150" y1="10" x2="150" y2="210" stroke="#467c45" stroke-width="2"/>
+          <line x1="30" y1="70" x2="150" y2="70" stroke="#467c45" stroke-width="1.5"/>
+          <line x1="30" y1="130" x2="150" y2="130" stroke="#467c45" stroke-width="1.5"/>
+          <line x1="150" y1="90" x2="270" y2="90" stroke="#467c45" stroke-width="1.5"/>
+          <circle cx="140" cy="105" r="3.5" fill="#467c45"/>
+          <circle cx="160" cy="105" r="3.5" fill="#467c45"/>
+          <circle cx="140" cy="165" r="3.5" fill="#467c45"/>
+          <circle cx="160" cy="165" r="3.5" fill="#467c45"/>
+          <rect x="165" y="105" width="90" height="14" rx="2" fill="none" stroke="#467c45" stroke-width="1.5"/>
+          <rect x="165" y="135" width="90" height="14" rx="2" fill="none" stroke="#467c45" stroke-width="1.5"/>
+        </svg>
+        <figcaption>Fitted wardrobe — made to measure, fitted in Perth</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- LOCAL — mirrors the example's "From Bourne End to your home" -->
+  <section id="local">
+    <div class="wrap local-grid">
+      <div>
+        <p class="kicker">Based in Perth, Scotland</p>
+        <h2>From Perth <em>to your home.</em></h2>
+        <p>KJB Joinery is based in Perth, Scotland — making and fitting fitted wardrobes, joinery and glazing for homes in Perth and the surrounding area.</p>
+        <p>Get in touch to talk through your room, your ideas, and what you would like made.</p>
+      </div>
+      <div class="facts">
+        <dl>
+          <dt>Business</dt><dd>K J B Joinery, Glazing &amp; Property Maintenance</dd>
+          <dt>Phone</dt><dd><a href="tel:+447886200110">07886 200110</a></dd>
+          <dt>Address</dt><dd>18 Alder Dr, Perth, Scotland</dd>
+          <dt>Facebook</dt><dd><a href="https://www.facebook.com/kjbjoineryperth" target="_blank" rel="noopener">facebook.com/kjbjoineryperth</a></dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA — mirrors the example's "What would you like to make?" -->
+  <section class="cta" id="contact">
+    <div class="wrap">
+      <p class="kicker">Let&rsquo;s discuss your space</p>
+      <h2>What would you <em>like to make?</em></h2>
+      <p>A room to rethink, an awkward space to solve, or a wardrobe you&rsquo;ve been imagining. Tell us what you need and we&rsquo;ll talk through the next step.</p>
+      <div class="hero-ctas">
+        <a class="btn" href="tel:+447886200110">Call 07886 200110</a>
+        <a class="btn ghost" href="https://www.facebook.com/kjbjoineryperth" target="_blank" rel="noopener">Message us on Facebook</a>
+      </div>
+      <small>18 Alder Dr, Perth, Scotland &nbsp;·&nbsp; <a href="https://www.facebook.com/kjbjoineryperth" target="_blank" rel="noopener">facebook.com/kjbjoineryperth</a></small>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>KJB Joinery Perth</h3>
+        <p>K J B Joinery, Glazing &amp; Property Maintenance — fitted wardrobes, joinery, glazing and property maintenance in Perth, Scotland.</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+447886200110">07886 200110</a></li>
+          <li>18 Alder Dr, Perth, Scotland</li>
+          <li><a href="https://www.facebook.com/kjbjoineryperth" target="_blank" rel="noopener">Facebook — KJB Joinery Perth</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <ul>
+          <li>Fitted wardrobes</li>
+          <li>Joinery</li>
+          <li>Glazing</li>
+          <li>Property maintenance</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; KJB Joinery Perth, Perth, Scotland</span>
+      <span>This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> — <a href="https://weblodge.agency" target="_blank" rel="noopener">weblodge.agency</a></span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

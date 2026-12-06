@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fall Cleanup &amp; Lawn Care in Halifax, NS | Chebucto Lawn Co.</title>
+<meta name="description" content="Chebucto Lawn Co. — fall cleanup in Halifax, Nova Scotia. Leaves raked &amp; bagged, sticks bundled, shrubs trimmed, garden beds cleaned, perennials cut back. Call 902-266-3758.">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:"Montserrat",Arial,Helvetica,sans-serif;color:#1a1a1a;background:#F6F7F4;line-height:1.6}
+  h1,h2,h3{font-family:"Libre Baskerville",Georgia,"Times New Roman",serif;font-weight:700;line-height:1.2;color:#1a1a1a}
+  a{color:#496e59}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+  /* Top bar */
+  .topbar{background:#416350;color:#fff;font-size:.85rem}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar a{color:#fff;text-decoration:none;font-weight:700}
+  .topbar span{opacity:.9}
+  /* Header — like JMB: white, name left, nav + phone button right */
+  header{background:#fff;border-bottom:1px solid #d9e6dd;position:sticky;top:0;z-index:10}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand-mark{width:48px;height:48px;border-radius:50%;background:#496e59;color:#fff;display:flex;align-items:center;justify-content:center;font-family:"Libre Baskerville",Georgia,serif;font-size:1.7rem;font-weight:700;flex:none}
+  .brand-name{font-family:"Libre Baskerville",Georgia,serif;font-size:1.45rem;font-weight:700;color:#1a1a1a;line-height:1.1}
+  .brand-name small{display:block;font-family:"Montserrat",Arial,sans-serif;font-size:.68rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#496e59}
+  nav{display:flex;gap:26px;align-items:center;flex-wrap:wrap}
+  nav a{text-decoration:none;color:#1a1a1a;font-weight:700;font-size:.9rem;text-transform:uppercase;letter-spacing:.04em}
+  nav a:hover{color:#496e59}
+  .btn{display:inline-block;background:#496e59;color:#fff;text-decoration:none;font-weight:700;padding:13px 26px;border-radius:4px;border:2px solid #496e59;text-transform:uppercase;font-size:.88rem;letter-spacing:.04em}
+  .btn:hover{background:#416350;border-color:#416350}
+  .btn.light{background:#fff;color:#496e59;border-color:#fff}
+  .btn.light:hover{background:#d9e6dd;border-color:#d9e6dd}
+  .btn.outline{background:transparent;color:#fff;border-color:#fff}
+  .btn.outline:hover{background:rgba(255,255,255,.12)}
+  /* Hero — deep green like JMB */
+  .hero{background:#496e59;color:#fff;padding:84px 0 76px}
+  .hero .eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#fcd44d;margin-bottom:18px}
+  .hero h1{color:#fff;font-size:3rem;max-width:640px;margin-bottom:18px}
+  .hero p.lede{font-size:1.15rem;max-width:600px;opacity:.95;margin-bottom:30px}
+  .hero .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+  .hero .phone-note{margin-top:22px;font-size:.95rem;opacity:.9}
+  .hero .phone-note a{color:#fff;font-weight:700}
+  /* Before / After — CSS-only panels, no photos */
+  .before-after{padding:64px 0 8px}
+  .before-after h2{text-align:center;font-size:2rem;margin-bottom:8px}
+  .before-after .sub{text-align:center;color:#555;max-width:640px;margin:0 auto 32px}
+  .ba-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .ba-panel{border-radius:8px;padding:28px;min-height:220px;position:relative;overflow:hidden}
+  .ba-panel.before{background:#e8e2d4}
+  .ba-panel.after{background:#d9e6dd}
+  .ba-panel .tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:6px 12px;border-radius:20px;margin-bottom:16px}
+  .ba-panel.before .tag{background:#8a7d5a;color:#fff}
+  .ba-panel.after .tag{background:#496e59;color:#fff}
+  .ba-panel h3{font-size:1.4rem;margin-bottom:10px}
+  .ba-panel ul{list-style:none}
+  .ba-panel li{padding:4px 0 4px 24px;position:relative}
+  .ba-panel li::before{content:"\2713";position:absolute;left:0;color:#496e59;font-weight:700}
+  .ba-panel.before li::before{content:"\2715";color:#8a7d5a}
+  .ba-leaves{font-size:1.6rem;letter-spacing:.3em;opacity:.55;margin-top:14px}
+  /* Fall cleanup feature — mirrors JMB "Leaves down? We'll clear them." band */
+  .cleanup{background:#fff;padding:64px 0}
+  .cleanup .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+  .cleanup h2{font-size:2rem;margin-bottom:14px}
+  .cleanup p{color:#333;margin-bottom:16px}
+  .checklist{list-style:none;background:#F6F7F4;border:1px solid #d9e6dd;border-radius:8px;padding:28px}
+  .checklist h3{font-size:1.1rem;margin-bottom:14px;font-family:"Montserrat",Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#496e59}
+  .checklist li{padding:9px 0 9px 30px;position:relative;border-bottom:1px solid #d9e6dd;font-weight:600}
+  .checklist li:last-child{border-bottom:0}
+  .checklist li::before{content:"\2713";position:absolute;left:0;top:9px;color:#496e59;font-weight:700}
+  /* About */
+  .about{background:#d9e6dd;padding:64px 0}
+  .about .wrap{max-width:760px;text-align:center}
+  .about .kicker{font-size:.8rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#496e59;margin-bottom:12px}
+  .about h2{font-size:2rem;margin-bottom:16px}
+  .about p{color:#333;margin-bottom:14px}
+  /* Services grid — mirrors JMB services cards */
+  .services{padding:72px 0;background:#fff}
+  .services .sec-head{text-align:center;max-width:640px;margin:0 auto 40px}
+  .services .kicker{font-size:.8rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#496e59;margin-bottom:10px}
+  .services h2{font-size:2rem;margin-bottom:10px}
+  .services .sec-head p{color:#555}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{background:#F6F7F4;border:1px solid #d9e6dd;border-radius:8px;padding:28px}
+  .card .icon{width:52px;height:52px;border-radius:8px;background:#496e59;color:#fff;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+  .card .icon svg{width:28px;height:28px}
+  .card h3{font-size:1.25rem;margin-bottom:10px}
+  .card p{color:#444;font-size:.98rem}
+  /* CTA band — mirrors JMB "Ready to get started?" */
+  .cta-band{background:#496e59;color:#fff;text-align:center;padding:72px 0}
+  .cta-band h2{color:#fff;font-size:2.2rem;margin-bottom:12px}
+  .cta-band p{opacity:.95;margin-bottom:28px;font-size:1.1rem}
+  .cta-band .cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  /* Contact */
+  .contact{padding:72px 0;background:#fff}
+  .contact .wrap{max-width:760px;text-align:center}
+  .contact h2{font-size:2rem;margin-bottom:12px}
+  .contact p{color:#555;margin-bottom:24px}
+  .contact .phone-big{display:block;font-family:"Libre Baskerville",Georgia,serif;font-size:2.2rem;font-weight:700;color:#496e59;text-decoration:none;margin-bottom:8px}
+  .contact .phone-big:hover{color:#416350}
+  .contact .fb-link{display:inline-block;margin-top:18px;font-weight:700}
+  /* Footer */
+  footer{background:#416350;color:#fff;padding:48px 0 32px}
+  footer .wrap{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
+  footer h3{color:#fff;font-size:1.3rem;margin-bottom:10px}
+  footer p,footer a{color:rgba(255,255,255,.9);font-size:.95rem}
+  footer a{font-weight:700}
+  .demo-note{border-top:1px solid rgba(255,255,255,.25);margin-top:32px;padding-top:20px;font-size:.85rem;color:rgba(255,255,255,.85)}
+  .demo-note a{color:#fcd44d}
+  @media (max-width:820px){
+    .hero h1{font-size:2.1rem}
+    .cleanup .wrap{grid-template-columns:1fr}
+    .grid{grid-template-columns:1fr}
+    .ba-grid{grid-template-columns:1fr}
+    .contact .phone-big{font-size:1.7rem}
+    nav{gap:16px}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>Landscaping &amp; Lawn Care &mdash; Halifax, Nova Scotia</span>
+    <a href="tel:+19022663758">Call 902-266-3758</a>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">C</span>
+      <span class="brand-name">Chebucto Lawn Co.<small>Halifax, Nova Scotia</small></span>
+    </a>
+    <nav>
+      <a href="#cleanup">Fall Cleanup</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="tel:+19022663758">Call 902-266-3758</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Fall Cleanup &middot; Halifax, Nova Scotia</span>
+      <h1>Leaves down? We&rsquo;ll clear them.</h1>
+      <p class="lede">Chebucto Lawn Co. clears Halifax yards for winter &mdash; leaves raked &amp; bagged, sticks bundled, shrubs trimmed, and garden beds left clean and tidy.</p>
+      <div class="cta-row">
+        <a class="btn light" href="tel:+19022663758">Call 902-266-3758</a>
+        <a class="btn outline" href="#cleanup">See the Fall Cleanup</a>
+      </div>
+      <p class="phone-note">Serving Halifax, Nova Scotia &middot; <a href="https://www.facebook.com/reel/1116636524675379/" target="_blank" rel="noopener">See our work on Facebook</a></p>
+    </div>
+  </section>
+
+  <section class="before-after">
+    <div class="wrap">
+      <h2>A Real Halifax Cleanup</h2>
+      <p class="sub">Before and after a fall cleanup by Chebucto Lawn Co. &mdash; the yard, cleared and ready for winter.</p>
+      <div class="ba-grid">
+        <div class="ba-panel before">
+          <span class="tag">Before</span>
+          <h3>Leaves, sticks &amp; overgrown beds</h3>
+          <ul>
+            <li>Fallen leaves covering the lawn</li>
+            <li>Sticks scattered across the yard</li>
+            <li>Overgrown shrubs and tired garden beds</li>
+          </ul>
+          <div class="ba-leaves" aria-hidden="true">&#127810;&#127810;&#127810;</div>
+        </div>
+        <div class="ba-panel after">
+          <span class="tag">After</span>
+          <h3>Raked, bagged &amp; tidy</h3>
+          <ul>
+            <li>Leaves raked &amp; bagged</li>
+            <li>Sticks bundled and removed</li>
+            <li>Shrubs trimmed, beds cleaned, perennials cut back</li>
+          </ul>
+          <div class="ba-leaves" aria-hidden="true">&#127793;&#127793;&#127793;</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cleanup" id="cleanup">
+    <div class="wrap">
+      <div>
+        <h2>Fall Cleanup in Halifax</h2>
+        <p>When the leaves come down in Halifax, Chebucto Lawn Co. gets yards ready for winter. One visit covers the whole cleanup &mdash; so the lawn and garden beds go into the cold season clean, not buried.</p>
+        <p>See the cleanup in action on Facebook &mdash; including the &ldquo;Real Halifax Cleanup&rdquo; before-and-after reel.</p>
+        <a class="btn" href="https://www.facebook.com/reel/1116636524675379/" target="_blank" rel="noopener">Watch the Cleanup Reel</a>
+      </div>
+      <ul class="checklist">
+        <li><h3>Everything included</h3></li>
+        <li>Fall cleanup</li>
+        <li>Leaves raked &amp; bagged</li>
+        <li>Sticks bundled</li>
+        <li>Shrubs trimmed</li>
+        <li>Garden beds cleaned</li>
+        <li>Perennials cut back</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap">
+      <p class="kicker">About Us</p>
+      <h2>Chebucto Lawn Co. &mdash; Lawncare Halifax</h2>
+      <p>Chebucto Lawn Co. is a lawn care and landscaping business in Halifax, Nova Scotia. On Facebook the page is known as Lawncare Halifax, and its videos brand the business Chebucto Lawn Co.</p>
+      <p>Its fall work is the heart of the business: clearing leaves, bundling sticks, trimming shrubs, and cleaning garden beds so Halifax yards head into winter tidy.</p>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Our Services</p>
+        <h2>What we do</h2>
+        <p>Fall cleanup services for Halifax homes &mdash; everything below is part of the cleanup, done by hand and done properly.</p>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 4 13c0-4 3-8 9-9 0 0-1 2-1 4 3-1 5-1 7 1-2 1-3 2-3 4 2 0 3 1 4 2-2 3-6 5-9 5z"/></svg></div>
+          <h3>Fall Cleanup</h3>
+          <p>A full fall cleanup to get your Halifax yard ready for winter &mdash; leaves, sticks, shrubs, and beds, all in one visit.</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v10"/><path d="M12 13c-4 0-7-2-7-6 4 0 7 2 7 6z"/><path d="M12 13c4 0 7-2 7-6-4 0-7 2-7 6z"/><path d="M5 21h14"/></svg></div>
+          <h3>Leaves Raked &amp; Bagged</h3>
+          <p>Fallen leaves raked up and bagged, so the lawn underneath can breathe going into winter.</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20L20 4"/><path d="M7 21l3-1 9-9-2-2-9 9-1 3z"/><path d="M14 7l3 3"/></svg></div>
+          <h3>Sticks Bundled</h3>
+          <p>Sticks gathered and bundled, leaving the yard clear and tidy.</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 8.5L20 20"/><path d="M8.5 15.5L20 4"/></svg></div>
+          <h3>Shrubs Trimmed</h3>
+          <p>Shrubs trimmed back and shaped up as part of the fall cleanup.</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V10l7-6 7 6v11"/><path d="M9 21v-6h6v6"/></svg></div>
+          <h3>Garden Beds Cleaned</h3>
+          <p>Garden beds cleaned out for the season &mdash; debris removed and beds left tidy.</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V12"/><path d="M12 12c-3 0-5-2-5-5 3 0 5 2 5 5z"/><path d="M12 12c3 0 5-2 5-5-3 0-5 2-5 5z"/><circle cx="12" cy="7" r="2"/></svg></div>
+          <h3>Perennials Cut Back</h3>
+          <p>Perennials cut back for winter, so beds come back clean in the spring.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <h2>Ready to get started?</h2>
+      <p>Book your fall cleanup today.</p>
+      <div class="cta-row">
+        <a class="btn light" href="tel:+19022663758">Call 902-266-3758</a>
+        <a class="btn outline" href="https://www.facebook.com/reel/1116636524675379/" target="_blank" rel="noopener">Message Us on Facebook</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <p>Call Chebucto Lawn Co. to book a fall cleanup in Halifax, Nova Scotia &mdash; or message the business on Facebook.</p>
+      <a class="phone-big" href="tel:+19022663758">902-266-3758</a>
+      <p>Halifax, Nova Scotia, Canada</p>
+      <a class="fb-link" href="https://www.facebook.com/reel/1116636524675379/" target="_blank" rel="noopener">Chebucto Lawn Co. on Facebook &rarr;</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <h3>Chebucto Lawn Co.</h3>
+      <p>Landscaping &amp; lawn care in Halifax, Nova Scotia, Canada.</p>
+      <p>Phone: <a href="tel:+19022663758">902-266-3758</a></p>
+    </div>
+    <div>
+      <h3>Follow</h3>
+      <p><a href="https://www.facebook.com/reel/1116636524675379/" target="_blank" rel="noopener">Facebook &mdash; Lawncare Halifax</a></p>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="demo-note">This is a free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> &mdash; it is not the business&rsquo;s official website. Chebucto Lawn Co. currently has no website of its own.</p>
+  </div>
+</footer>
+
+</body>
+</html>
