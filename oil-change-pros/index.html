@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oil Change Pros — Oil Changes &amp; Auto Service in Amarillo, TX</title>
+<meta name="description" content="Oil Change Pros in Amarillo, TX — oil changes, fluid checks and tire checks to keep your car running smoothly and get you travel-ready.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Montserrat',Verdana,sans-serif;color:#434343;background:#fff;line-height:1.6}
+  a{color:#006B5B;text-decoration:none}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+  /* Top bar */
+  .topbar{background:#004E41;color:#fff;font-size:14px}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;padding-top:8px;padding-bottom:8px}
+  .topbar a{color:#fff;font-weight:700}
+  .topbar .gold{color:#F5A800;font-weight:700}
+  /* Header */
+  header{background:#fff;border-bottom:4px solid #F5A800;position:sticky;top:0;z-index:10}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-top:14px;padding-bottom:14px}
+  .brand{display:flex;align-items:center;gap:14px}
+  .brand img{width:64px;height:64px;border-radius:50%;object-fit:cover;display:block}
+  .brand .name{font-family:'Crimson Text',serif;font-size:30px;font-weight:700;color:#004E41;line-height:1.1}
+  .brand .tag{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#006B5B;font-weight:700}
+  nav{display:flex;gap:26px;flex-wrap:wrap}
+  nav a{color:#004E41;font-weight:700;font-size:15px}
+  nav a:hover{color:#FA6625}
+  .btn{display:inline-block;background:#FA6625;color:#fff;font-weight:700;padding:13px 28px;border-radius:4px;font-size:15px;border:none;cursor:pointer}
+  .btn:hover{background:#e0551a;color:#fff}
+  .btn.green{background:#006B5B}
+  .btn.green:hover{background:#004E41}
+  /* Hero */
+  .hero{background:#004E41;color:#fff;padding:78px 0 72px;position:relative;overflow:hidden}
+  .hero:after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:rgba(245,168,0,.14)}
+  .hero h1{font-family:'Crimson Text',serif;font-size:52px;line-height:1.12;font-weight:700;max-width:640px}
+  .hero h1 span{color:#F5A800}
+  .hero p.lead{font-size:19px;margin:20px 0 28px;max-width:600px;color:#EAF4F1}
+  .hero .cta-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .hero .phone-big{font-size:20px;font-weight:800;color:#fff}
+  .hero .phone-big small{display:block;font-size:13px;font-weight:600;color:#F5A800;letter-spacing:1px;text-transform:uppercase}
+  /* Trust strip */
+  .trust{background:#F9F4EC;border-bottom:1px solid #E3CEA7}
+  .trust .wrap{display:flex;justify-content:space-around;flex-wrap:wrap;gap:18px;padding-top:22px;padding-bottom:22px;text-align:center}
+  .trust b{display:block;font-family:'Crimson Text',serif;font-size:26px;color:#004E41}
+  .trust span{font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#006B5B}
+  /* Sections */
+  section{padding:64px 0}
+  h2{font-family:'Crimson Text',serif;font-size:38px;color:#004E41;line-height:1.2;margin-bottom:12px}
+  .sub{font-size:17px;max-width:720px;margin-bottom:36px}
+  .center{text-align:center}
+  .center .sub{margin-left:auto;margin-right:auto}
+  /* Services */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+  .card{background:#F9F4EC;border-top:5px solid #006B5B;border-radius:6px;padding:30px 26px}
+  .card:nth-child(2){border-top-color:#F5A800}
+  .card:nth-child(3){border-top-color:#FA6625}
+  .card .icon{font-size:40px;line-height:1}
+  .card h3{font-family:'Crimson Text',serif;font-size:26px;color:#004E41;margin:14px 0 8px}
+  .card p{font-size:15px}
+  /* Why choose us */
+  .why{background:#F9F4EC}
+  .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;margin-top:8px}
+  .feature{background:#fff;border-radius:6px;padding:26px 22px;box-shadow:0 2px 10px rgba(0,78,65,.08)}
+  .feature .num{font-family:'Crimson Text',serif;font-size:30px;color:#F5A800;font-weight:700}
+  .feature h3{font-family:'Crimson Text',serif;font-size:23px;color:#004E41;margin:6px 0}
+  .feature p{font-size:15px}
+  /* Travel ready banner */
+  .travel{background:#006B5B;color:#fff}
+  .travel h2{color:#fff}
+  .travel p{color:#EAF4F1;max-width:680px;font-size:17px}
+  .travel .btn{margin-top:22px}
+  /* Visit / hours */
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  @media(max-width:760px){.visit-grid{grid-template-columns:1fr}.hero h1{font-size:38px}}
+  .visit-grid h3{font-family:'Crimson Text',serif;font-size:26px;color:#004E41;margin-bottom:12px}
+  table.hours{width:100%;border-collapse:collapse;font-size:16px}
+  table.hours td{padding:10px 0;border-bottom:1px solid #DBDBDB}
+  table.hours td:last-child{text-align:right;font-weight:700;color:#004E41}
+  .contact-list{list-style:none;font-size:16px}
+  .contact-list li{margin-bottom:12px}
+  .contact-list b{color:#004E41}
+  /* Footer */
+  footer{background:#004E41;color:#fff;padding:44px 0 30px}
+  footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+  footer h4{font-family:'Crimson Text',serif;font-size:22px;margin-bottom:10px}
+  footer p,footer a{color:#D9EDE8;font-size:14px}
+  footer a:hover{color:#F5A800}
+  .demo-note{border-top:1px solid rgba(255,255,255,.25);margin-top:30px;padding-top:18px;font-size:13px;color:#BFDCD5;text-align:center}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>Amarillo, TX &nbsp;|&nbsp; <span class="gold">Open Mon&ndash;Fri 8am&ndash;6pm &middot; Sat 8am&ndash;2pm</span></span>
+    <span>Call us: <a href="tel:+18068033555">(806) 803-3555</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#">
+      <img src="data:image/jpeg;base64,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" alt="Oil Change Pros logo">
+      <span>
+        <span class="name">Oil Change Pros</span><br>
+        <span class="tag">Amarillo, Texas</span>
+      </span>
+    </a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#why">Why Choose Us</a>
+      <a href="#visit">Visit Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="tel:+18068033555">Book Service Now</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Dependable Oil Changes &amp; Auto Care in <span>Amarillo</span></h1>
+    <p class="lead">If you are tired of traditional auto care centers, look no further than Oil Change Pros. We keep your car running smoothly with honest, friendly service &mdash; and get you travel-ready for the road ahead.</p>
+    <div class="cta-row">
+      <a class="btn" href="tel:+18068033555">Book Service Now</a>
+      <a class="phone-big" href="tel:+18068033555"><small>Give us a call</small>(806) 803-3555</a>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="wrap">
+    <div><b>100%</b><span>Recommend Us</span></div>
+    <div><b>11</b><span>Facebook Reviews</span></div>
+    <div><b>412</b><span>Followers on Facebook</span></div>
+    <div><b>6 Days</b><span>Open Every Week</span></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap center">
+    <h2>Our Services</h2>
+    <p class="sub">Straightforward auto care for your car, done right &mdash; so you can drive safely every day.</p>
+    <div class="cards" style="text-align:left">
+      <div class="card">
+        <div class="icon">&#128663;</div>
+        <h3>Oil Changes</h3>
+        <p>Fast, dependable oil changes to keep your engine protected and your car running smoothly all year long.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#128295;</div>
+        <h3>Fluid Checks</h3>
+        <p>We check your vehicle&rsquo;s fluids so small issues are spotted early &mdash; before they turn into bigger problems on the road.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#128663;</div>
+        <h3>Tire Checks</h3>
+        <p>Tire checks to make sure your car is ready for the road &mdash; especially before a long trip.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap center">
+    <h2>Why Choose Us?</h2>
+    <p class="sub">A local Amarillo shop focused on honest service and cars that leave ready for the road.</p>
+    <div class="features" style="text-align:left">
+      <div class="feature">
+        <div class="num">01</div>
+        <h3>Honest, Friendly Service</h3>
+        <p>We will never pressure you into purchasing services your car does not need. We inform you of what needs attention and let you decide.</p>
+      </div>
+      <div class="feature">
+        <div class="num">02</div>
+        <h3>Travel-Ready Checks</h3>
+        <p>Oil changes, fluid checks and tire checks to get your car travel-ready &mdash; just in time for Christmas trips and the road ahead.</p>
+      </div>
+      <div class="feature">
+        <div class="num">03</div>
+        <h3>Recommended by Our Customers</h3>
+        <p>100% of reviewers on Facebook recommend Oil Change Pros. We will not rest until you are happy with your service.</p>
+      </div>
+      <div class="feature">
+        <div class="num">04</div>
+        <h3>Open Six Days a Week</h3>
+        <p>Monday to Friday 8am&ndash;6pm and Saturday 8am&ndash;2pm &mdash; easy to fit a visit around your week.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="travel">
+  <div class="wrap">
+    <h2>Get Travel-Ready for Christmas Trips</h2>
+    <p>Planning a Christmas trip? Stop by for an oil change, fluid check and tire check before you hit the road &mdash; so your car is ready for the journey.</p>
+    <a class="btn" href="tel:+18068033555">Call (806) 803-3555</a>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="visit-grid">
+      <div>
+        <h3>Business Hours</h3>
+        <table class="hours">
+          <tr><td>Monday &ndash; Friday</td><td>8:00 AM &ndash; 6:00 PM</td></tr>
+          <tr><td>Saturday</td><td>8:00 AM &ndash; 2:00 PM</td></tr>
+        </table>
+      </div>
+      <div id="contact">
+        <h3>Contact Us</h3>
+        <ul class="contact-list">
+          <li><b>Address:</b> 4203 Ridgecrest Cir, Amarillo, TX 79109</li>
+          <li><b>Phone:</b> <a href="tel:+18068033555">(806) 803-3555</a></li>
+          <li><b>Email:</b> <a href="mailto:oilchangeprosama@gmail.com">oilchangeprosama@gmail.com</a></li>
+          <li><b>Facebook:</b> <a href="https://www.facebook.com/oilchangeprosama" target="_blank" rel="noopener">facebook.com/oilchangeprosama</a></li>
+          <li><b>WhatsApp:</b> <a href="https://wa.me/18068033555">Chat on WhatsApp</a></li>
+        </ul>
+        <p style="margin-top:16px"><a class="btn green" href="https://www.google.com/maps/search/?api=1&amp;query=4203+Ridgecrest+Cir+Amarillo+TX+79109" target="_blank" rel="noopener">Get Directions</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <h4>Oil Change Pros</h4>
+      <p>4203 Ridgecrest Cir<br>Amarillo, TX 79109<br>(806) 803-3555</p>
+    </div>
+    <div>
+      <h4>Hours</h4>
+      <p>Mon &ndash; Fri: 8:00 AM &ndash; 6:00 PM<br>Sat: 8:00 AM &ndash; 2:00 PM</p>
+    </div>
+    <div>
+      <h4>Follow Us</h4>
+      <p><a href="https://www.facebook.com/oilchangeprosama" target="_blank" rel="noopener">Facebook &mdash; Oil Change Pros</a></p>
+    </div>
+  </div>
+  <div class="wrap demo-note">
+    This is a free preview demo website made by <a href="https://weblodge.agency">WebLodge</a> for Oil Change Pros.
+  </div>
+</footer>
+
+</body>
+</html>
