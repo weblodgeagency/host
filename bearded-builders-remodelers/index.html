@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bearded Builders &amp; Remodelers, LLC | Roofing &amp; Remodeling in Green Bay &amp; the Fox Valley</title>
+<meta name="description" content="Bearded Builders & Remodelers, LLC — roofing and interior and exterior home makeovers serving Green Bay and the Fox Valley. Based in Menasha, Wisconsin.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#14202b;
+    --navy-2:#1d2f3f;
+    --ink:#1a1a1a;
+    --muted:#5b6670;
+    --accent:#e8590c;
+    --accent-dark:#c94808;
+    --gold:#f5a623;
+    --light:#f4f1ec;
+    --line:#e3ded6;
+    --white:#ffffff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,.display{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.02em;line-height:1.05}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+  /* ---------- Top bar ---------- */
+  .topbar{background:var(--navy);color:#cfd8de;font-size:13px}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar a{color:#fff;font-weight:600}
+  .topbar a:hover{color:var(--gold)}
+  .topbar .sep{opacity:.4;margin:0 10px}
+
+  /* ---------- Header ---------- */
+  header.site{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
+  header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:14px;padding-bottom:14px}
+  .wordmark{font-family:'Oswald',sans-serif;font-weight:700;font-size:26px;line-height:1;text-transform:uppercase;color:var(--navy);letter-spacing:.01em}
+  .wordmark span{color:var(--accent)}
+  .wordmark small{display:block;font-family:'Inter',sans-serif;font-size:11px;font-weight:700;letter-spacing:.28em;color:var(--muted);margin-top:3px}
+  nav.main{display:flex;gap:30px;font-weight:600;font-size:14px;color:var(--navy)}
+  nav.main a{padding:6px 0;border-bottom:2px solid transparent}
+  nav.main a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+  .btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;font-size:15px;padding:13px 26px;border-radius:4px;border:2px solid var(--accent);transition:.2s;cursor:pointer;text-align:center}
+  .btn:hover{background:var(--accent-dark);border-color:var(--accent-dark)}
+  .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+  .btn.ghost:hover{background:#fff;color:var(--navy)}
+  .btn.dark{background:var(--navy);border-color:var(--navy)}
+  .btn.dark:hover{background:var(--navy-2)}
+  .header-cta{display:flex;align-items:center;gap:18px}
+  .header-phone{font-weight:800;color:var(--navy);font-size:16px;white-space:nowrap}
+  .header-phone small{display:block;font-size:11px;font-weight:600;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
+
+  /* ---------- Hero ---------- */
+  .hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-120px;top:-120px;width:520px;height:520px;border:70px solid rgba(255,255,255,.04);border-radius:50%}
+  .hero .wrap{position:relative;z-index:2;padding-top:84px;padding-bottom:84px}
+  .eyebrow{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+  .hero h1{font-size:clamp(44px,6.4vw,76px);font-weight:700;max-width:760px}
+  .hero h1 em{font-style:normal;color:var(--gold)}
+  .hero p.lead{font-size:19px;color:#d5dde2;max-width:640px;margin:22px 0 30px}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+  .trust{display:flex;gap:0;margin-top:44px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.16);padding-top:26px}
+  .trust div{flex:1;min-width:180px;padding:0 22px;border-left:1px solid rgba(255,255,255,.16)}
+  .trust div:first-child{padding-left:0;border-left:none}
+  .trust strong{display:block;font-family:'Oswald',sans-serif;font-size:19px;text-transform:uppercase;letter-spacing:.03em}
+  .trust span{font-size:13px;color:#aeb9c0}
+
+  /* ---------- Estimate strip ---------- */
+  .estimate{background:var(--accent);color:#fff}
+  .estimate .wrap{display:flex;align-items:center;justify-content:space-between;gap:28px;padding-top:34px;padding-bottom:34px;flex-wrap:wrap}
+  .estimate h2{font-size:30px}
+  .estimate p{opacity:.95;max-width:560px;margin-top:6px}
+  .estimate .btn{background:#fff;color:var(--accent-dark);border-color:#fff}
+  .estimate .btn:hover{background:var(--navy);border-color:var(--navy);color:#fff}
+
+  /* ---------- Sections ---------- */
+  section.block{padding:84px 0}
+  section.block.alt{background:var(--light)}
+  .kicker{font-size:13px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+  h2.section-title{font-size:clamp(32px,4vw,46px);font-weight:700;color:var(--navy);max-width:640px}
+  .section-intro{color:var(--muted);font-size:17px;max-width:640px;margin-top:14px}
+  .two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:start}
+  .about-copy p{color:#3d4750;font-size:16.5px;margin-bottom:16px}
+  .about-copy p strong{color:var(--navy)}
+  .checklist{list-style:none;margin-top:8px}
+  .checklist li{padding:10px 0 10px 34px;position:relative;font-weight:600;color:var(--navy);border-bottom:1px solid var(--line)}
+  .checklist li::before{content:"✓";position:absolute;left:2px;top:10px;color:var(--accent);font-weight:800;font-size:17px}
+  .about-card{background:var(--navy);color:#fff;border-radius:8px;padding:34px 30px}
+  .about-card h3{font-size:24px;margin-bottom:8px}
+  .about-card p{color:#c3ced4;font-size:15px}
+  .about-card .big-phone{display:block;font-family:'Oswald',sans-serif;font-size:32px;font-weight:700;color:var(--gold);margin:18px 0 4px}
+  .about-card .big-phone:hover{color:#fff}
+  .about-card .btn{margin-top:20px;width:100%}
+
+  /* ---------- Services / materials ---------- */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:34px 28px;transition:.2s}
+  .card:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:0 14px 30px rgba(20,32,43,.10)}
+  .card .num{font-family:'Oswald',sans-serif;font-size:15px;font-weight:700;color:var(--accent);letter-spacing:.14em}
+  .card h3{font-size:24px;color:var(--navy);margin:12px 0 10px}
+  .card p{color:var(--muted);font-size:15px}
+  .card .tag{display:inline-block;margin-top:16px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);border-bottom:2px solid var(--gold);padding-bottom:2px}
+
+  /* ---------- Service area ---------- */
+  .areas{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+  .areas span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 20px;font-weight:700;font-size:14px;color:var(--navy)}
+  .areas span.hot{background:var(--navy);color:#fff;border-color:var(--navy)}
+
+  /* ---------- Contact ---------- */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:48px}
+  .contact-item{display:flex;gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}
+  .contact-item:first-child{padding-top:0}
+  .contact-item .icon{flex:0 0 48px;height:48px;border-radius:8px;background:var(--light);display:flex;align-items:center;justify-content:center;font-size:22px}
+  .contact-item h3{font-size:19px;color:var(--navy);margin-bottom:2px}
+  .contact-item p,.contact-item a{color:var(--muted);font-size:15px}
+  .contact-item a{color:var(--accent);font-weight:700;word-break:break-all}
+  .contact-item a:hover{color:var(--accent-dark)}
+  .contact-form{background:var(--navy);color:#fff;border-radius:8px;padding:36px 32px}
+  .contact-form h3{font-size:26px;margin-bottom:6px}
+  .contact-form p{color:#c3ced4;font-size:15px;margin-bottom:22px}
+  .contact-form label{display:block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:14px 0 6px;color:#d5dde2}
+  .contact-form input,.contact-form textarea{width:100%;padding:12px 14px;border-radius:4px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font:inherit;font-size:15px}
+  .contact-form input::placeholder,.contact-form textarea::placeholder{color:#8fa0ab}
+  .contact-form .btn{margin-top:20px;width:100%}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--navy);color:#aeb9c0;border-top:1px solid rgba(255,255,255,.12)}
+  footer .wrap{padding-top:56px;padding-bottom:28px}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:40px}
+  footer .wordmark{color:#fff}
+  footer p{font-size:14px;margin-top:12px;max-width:380px}
+  footer h4{font-family:'Oswald',sans-serif;color:#fff;text-transform:uppercase;font-size:16px;letter-spacing:.08em;margin-bottom:14px}
+  footer ul{list-style:none}
+  footer ul li{margin-bottom:8px;font-size:14px}
+  footer ul a:hover{color:var(--gold)}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px}
+  .foot-bottom a{color:#fff;font-weight:600}
+  .foot-bottom a:hover{color:var(--gold)}
+
+  @media (max-width:900px){
+    nav.main{display:none}
+    .two-col,.contact-grid{grid-template-columns:1fr;gap:40px}
+    .cards{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .header-phone{display:none}
+    section.block{padding:60px 0}
+    .trust div{padding:0 14px}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div>Serving Green Bay &amp; the Fox Valley <span class="sep">|</span> Based in Menasha, WI</div>
+    <div><a href="tel:+19204453455">(920) 445-3455</a><span class="sep">|</span><a href="mailto:beardedbuilderswi@gmail.com">beardedbuilderswi@gmail.com</a></div>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="wordmark" href="#">Bearded <span>Builders</span><small>&amp; REMODELERS, LLC</small></a>
+    <nav class="main">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#areas">Service Areas</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-cta">
+      <a class="header-phone" href="tel:+19204453455"><small>Call Us</small>(920) 445-3455</a>
+      <a class="btn" href="#contact">Get a Free Estimate</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Green Bay &amp; Fox Valley Roofing Contractor</span>
+    <h1>Roofing &amp; Remodeling <em>Done Right</em></h1>
+    <p class="lead">Roofing and interior and exterior home makeovers from a local team serving Green Bay and the Fox Valley — based in Menasha, Wisconsin.</p>
+    <div class="hero-actions">
+      <a class="btn" href="#contact">Get a Free Estimate</a>
+      <a class="btn ghost" href="tel:+19204453455">Call (920) 445-3455</a>
+    </div>
+    <div class="trust">
+      <div><strong>Roofing</strong><span>Roofing done right, built to last</span></div>
+      <div><strong>Home Makeovers</strong><span>Interior &amp; exterior remodeling</span></div>
+      <div><strong>Always Open</strong><span>Reach out any time</span></div>
+      <div><strong>Local Team</strong><span>Green Bay &amp; the Fox Valley</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="estimate">
+  <div class="wrap">
+    <div>
+      <h2>Get a free estimate</h2>
+      <p>Tell us about your roof or your next home makeover and we will talk through what your project needs.</p>
+    </div>
+    <a class="btn" href="#contact">Get Started</a>
+  </div>
+</section>
+
+<section class="block" id="about">
+  <div class="wrap two-col">
+    <div class="about-copy">
+      <div class="kicker">About Us</div>
+      <h2 class="section-title">Built on Hard Work, Integrity &amp; Quality</h2>
+      <p style="margin-top:20px">Bearded Builders &amp; Remodelers, LLC is a roofing and remodeling contractor based in <strong>Menasha, Wisconsin</strong>, serving homeowners across <strong>Green Bay and the Fox Valley</strong>.</p>
+      <p>We take on <strong>roofing</strong> and <strong>interior and exterior home makeovers</strong> — the work that protects your home and the work that makes it feel like yours again.</p>
+      <ul class="checklist">
+        <li>Roofing</li>
+        <li>Interior home makeovers</li>
+        <li>Exterior home makeovers</li>
+        <li>Serving Green Bay &amp; the Fox Valley</li>
+      </ul>
+    </div>
+    <div class="about-card">
+      <h3>Talk to a Local Builder</h3>
+      <p>Call or email us about your roof or your next makeover — we are always open.</p>
+      <a class="big-phone" href="tel:+19204453455">(920) 445-3455</a>
+      <p><a href="mailto:beardedbuilderswi@gmail.com" style="color:#fff;font-weight:600">beardedbuilderswi@gmail.com</a></p>
+      <a class="btn" href="#contact">Request Your Free Estimate</a>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="services">
+  <div class="wrap">
+    <div class="kicker">Services</div>
+    <h2 class="section-title">Roofing &amp; Remodeling Built for Wisconsin Homes</h2>
+    <p class="section-intro">From a new roof over your head to a full interior or exterior makeover — one local team for the whole project.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="num">01 — ROOFING</div>
+        <h3>Roofing</h3>
+        <p>Roofing work for homes across Green Bay and the Fox Valley, from a local contractor you can reach any time.</p>
+        <span class="tag">Get a free estimate</span>
+      </div>
+      <div class="card">
+        <div class="num">02 — INTERIOR</div>
+        <h3>Interior Home Makeovers</h3>
+        <p>Interior makeovers that refresh the rooms you live in — planned and built by our local remodeling team.</p>
+        <span class="tag">Get a free estimate</span>
+      </div>
+      <div class="card">
+        <div class="num">03 — EXTERIOR</div>
+        <h3>Exterior Home Makeovers</h3>
+        <p>Exterior makeovers that give your home a fresh look from the street — and help protect it, too.</p>
+        <span class="tag">Get a free estimate</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="areas">
+  <div class="wrap">
+    <div class="kicker">Service Areas</div>
+    <h2 class="section-title">Green Bay &amp; the Fox Valley</h2>
+    <p class="section-intro">Bearded Builders &amp; Remodelers is based in Menasha, WI, and serves homeowners across the Green Bay and Fox Valley area.</p>
+    <div class="areas">
+      <span class="hot">Green Bay</span>
+      <span class="hot">Fox Valley</span>
+      <span>Menasha</span>
+      <span>Suamico</span>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="contact">
+  <div class="wrap">
+    <div class="kicker">Get In Touch</div>
+    <h2 class="section-title">Your Local Roofing &amp; Remodeling Experts</h2>
+    <p class="section-intro">Your local Wisconsin roofing and remodeling experts, dedicated to quality craftsmanship and long-term protection.</p>
+    <div class="contact-grid">
+      <div>
+        <div class="contact-item">
+          <div class="icon">☎</div>
+          <div>
+            <h3>Call Us</h3>
+            <p><a href="tel:+19204453455">(920) 445-3455</a></p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="icon">✉</div>
+          <div>
+            <h3>Email</h3>
+            <p><a href="mailto:beardedbuilderswi@gmail.com">beardedbuilderswi@gmail.com</a></p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="icon">⌖</div>
+          <div>
+            <h3>Mailing Address</h3>
+            <p>P.O. Box 125, Suamico, WI 54173</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="icon">◷</div>
+          <div>
+            <h3>Hours</h3>
+            <p>Always open</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="icon">ƒ</div>
+          <div>
+            <h3>Follow Us</h3>
+            <p><a href="https://facebook.com/people/Bearded-Builders-Remodelers/100093654905398/">Bearded Builders &amp; Remodelers on Facebook</a></p>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form">
+        <h3>Get a free estimate</h3>
+        <p>Tell us about your roof or your next home makeover and we will be in touch.</p>
+        <form onsubmit="return false;">
+          <label for="name">Your Name</label>
+          <input id="name" type="text" placeholder="Your name">
+          <label for="phone">Phone</label>
+          <input id="phone" type="tel" placeholder="(920) 000-0000">
+          <label for="msg">Tell Us About Your Project</label>
+          <textarea id="msg" rows="4" placeholder="Roofing, interior makeover, exterior makeover…"></textarea>
+          <button class="btn" type="submit">Request My Free Estimate</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="wordmark" href="#">Bearded <span>Builders</span><small>&amp; REMODELERS, LLC</small></a>
+        <p>Roofing and interior and exterior home makeovers serving Green Bay and the Fox Valley. Based in Menasha, Wisconsin.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+19204453455">(920) 445-3455</a></li>
+          <li><a href="mailto:beardedbuilderswi@gmail.com">beardedbuilderswi@gmail.com</a></li>
+          <li>P.O. Box 125, Suamico, WI 54173</li>
+          <li>Hours: Always open</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#areas">Service Areas</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="https://facebook.com/people/Bearded-Builders-Remodelers/100093654905398/">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 Bearded Builders &amp; Remodelers, LLC — Menasha, WI</div>
+      <div>This is a free preview demo website made by <a href="https://weblodge.agency">WebLodge</a>.</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

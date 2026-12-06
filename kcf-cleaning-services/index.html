@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KCF Cleaning Services — Trusted Cleaning Services in Sunderland | Satisfaction Guarantee</title>
+<meta name="description" content="KCF Cleaning Services — professional cleaning services in Sunderland, United Kingdom. Call +44 7565 645417 or email kcfcleaning@outlook.com for a free quote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0a1628;
+    --navy-deep:#0d141a;
+    --gold:#d4af37;
+    --white:#ffffff;
+    --ink:#1d1e20;
+    --body:#3c4043;
+    --muted:#4b5563;
+    --line:#e5e7eb;
+    --soft:#f2f3f6;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',Arial,sans-serif;color:var(--body);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:'Playfair Display',serif;color:var(--navy);line-height:1.2}
+  a{text-decoration:none}
+  .wrap{max-width:1224px;margin:0 auto;padding:0 24px}
+
+  /* ---------- Header ---------- */
+  header{background:var(--navy);position:sticky;top:0;z-index:50}
+  .nav{display:flex;align-items:center;justify-content:space-between;max-width:1224px;margin:0 auto;padding:18px 24px}
+  .wordmark{font-family:'Playfair Display',serif;font-weight:700;font-size:22px;letter-spacing:.05em;color:var(--white);white-space:nowrap}
+  .wordmark span{color:var(--gold)}
+  .nav-links{display:flex;align-items:center;gap:36px}
+  .nav-links a{color:var(--white);font-size:15px;font-weight:500}
+  .nav-links a:hover{color:var(--gold)}
+  .btn{display:inline-block;font-family:'Inter',sans-serif;font-weight:500;font-size:16px;line-height:1;padding:16px 32px;border-radius:28px;border:1px solid var(--white);background:rgba(255,255,255,0);color:var(--white);transition:all .2s ease;cursor:pointer}
+  .btn:hover{background:var(--white);color:var(--navy)}
+  .btn-gold{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+  .btn-gold:hover{background:#c39f2e;border-color:#c39f2e;color:var(--navy)}
+  .btn-dark{background:var(--navy);border-color:var(--navy);color:var(--white)}
+  .btn-dark:hover{background:#13233d;border-color:#13233d;color:var(--white)}
+  .btn-sm{padding:12px 26px;font-size:15px}
+
+  /* ---------- Hero ---------- */
+  .hero{background:var(--navy);background-image:radial-gradient(ellipse 80% 60% at 50% -10%,rgba(212,175,55,.14),transparent 60%),linear-gradient(180deg,#0a1628 0%,#0d1f38 100%);color:var(--white);text-align:center;padding:110px 24px 120px}
+  .hero h1{font-size:clamp(38px,6vw,64px);font-weight:700;letter-spacing:.025em;color:var(--white);margin-bottom:24px}
+  .hero h1 .gold{color:var(--gold);letter-spacing:.05em}
+  .hero .tagline{font-family:'Playfair Display',serif;font-size:clamp(22px,3vw,30px);color:var(--white);margin-bottom:14px}
+  .hero .sub{font-size:18px;color:rgba(255,255,255,.85);margin-bottom:40px}
+  .hero .cta-row{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+  .hero .phone-line{margin-top:28px;font-size:15px;color:rgba(255,255,255,.75)}
+  .hero .phone-line a{color:var(--gold);font-weight:600}
+
+  /* ---------- Sections ---------- */
+  section{padding:88px 0}
+  .eyebrow{font-family:'Inter',sans-serif;font-size:14px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+  .sec-title{font-size:clamp(30px,4vw,44px);margin-bottom:18px}
+  .sec-title .gold{color:var(--gold)}
+  .center{text-align:center}
+  .lead{font-size:18px;color:var(--muted);max-width:760px}
+  .center .lead{margin:0 auto}
+
+  /* ---------- About ---------- */
+  .about{background:var(--white)}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .about p{margin-bottom:18px;font-size:17px}
+  .about p strong{color:var(--navy)}
+  .about-card{background:var(--navy);border-radius:12px;box-shadow:0 25px 50px -12px rgba(0,0,0,.25);padding:48px 40px;color:var(--white);text-align:center}
+  .about-card h3{color:var(--white);font-size:26px;margin-bottom:8px}
+  .about-card .gold-rule{width:56px;height:3px;background:var(--gold);margin:16px auto 24px}
+  .about-card p{color:rgba(255,255,255,.85);font-size:16px;margin-bottom:26px}
+  .about-card .contact-big{display:block;font-size:22px;font-weight:600;color:var(--white);margin-bottom:8px}
+  .about-card .contact-big:hover{color:var(--gold)}
+  .about-card .contact-mail{display:block;font-size:16px;color:var(--gold);margin-bottom:30px;word-break:break-all}
+
+  /* ---------- Services ---------- */
+  .services{background:var(--soft)}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+  .card{background:var(--white);border-radius:12px;box-shadow:0 25px 50px -12px rgba(0,0,0,.25);padding:40px 32px;text-align:center}
+  .card .icon{width:72px;height:72px;margin:0 auto 22px;border-radius:50%;background:var(--navy);display:flex;align-items:center;justify-content:center}
+  .card .icon svg{width:34px;height:34px;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .card h3{font-size:24px;margin-bottom:12px}
+  .card p{font-size:16px;color:var(--muted);margin-bottom:24px}
+  .card .btn{border-color:var(--navy);color:var(--navy)}
+  .card .btn:hover{background:var(--navy);color:var(--white)}
+
+  /* ---------- Service area ---------- */
+  .areas{background:var(--white)}
+  .area-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:48px}
+  .area-card{background:var(--white);border:1px solid var(--line);border-radius:12px;box-shadow:0 25px 50px -12px rgba(0,0,0,.25);padding:40px 36px}
+  .area-card h3{font-size:26px;margin-bottom:6px}
+  .area-card .where{font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+  .area-card p{font-size:16px;color:var(--muted);margin-bottom:20px}
+  .area-card .tags{display:flex;flex-wrap:wrap;gap:10px}
+  .area-card .tags span{font-size:14px;background:var(--soft);border:1px solid var(--line);border-radius:28px;padding:7px 16px;color:var(--navy)}
+  .area-cta{background:var(--navy);border-radius:12px;box-shadow:0 25px 50px -12px rgba(0,0,0,.25);padding:40px 36px;color:var(--white)}
+  .area-cta h3{color:var(--white);font-size:26px;margin-bottom:12px}
+  .area-cta p{color:rgba(255,255,255,.85);font-size:16px;margin-bottom:26px}
+
+  /* ---------- Contact band ---------- */
+  .contact-band{background:var(--navy);background-image:radial-gradient(ellipse 70% 80% at 50% 120%,rgba(212,175,55,.16),transparent 60%);color:var(--white);text-align:center}
+  .contact-band h2{color:var(--white);font-size:clamp(30px,4vw,44px);margin-bottom:16px}
+  .contact-band p{color:rgba(255,255,255,.85);font-size:18px;max-width:640px;margin:0 auto 36px}
+  .contact-band .cta-row{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+  .contact-band .alt{margin-top:26px;font-size:15px;color:rgba(255,255,255,.75)}
+  .contact-band .alt a{color:var(--gold);font-weight:600}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--navy-deep);color:rgba(255,255,255,.7);padding:48px 0 32px}
+  .foot{display:flex;justify-content:space-between;align-items:flex-start;gap:32px;flex-wrap:wrap}
+  .foot .wordmark{font-size:20px}
+  .foot p{font-size:14px;max-width:420px;margin-top:12px}
+  .foot-links{display:flex;flex-direction:column;gap:10px}
+  .foot-links a{color:rgba(255,255,255,.85);font-size:15px}
+  .foot-links a:hover{color:var(--gold)}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:24px;font-size:13px;color:rgba(255,255,255,.55);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .foot-bottom a{color:var(--gold)}
+
+  @media (max-width:860px){
+    .nav-links a:not(.btn){display:none}
+    .about-grid,.area-grid{grid-template-columns:1fr;gap:32px}
+    .cards{grid-template-columns:1fr}
+    section{padding:64px 0}
+    .hero{padding:80px 20px 90px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <a href="#" class="wordmark"><span>KCF</span> CLEANING SERVICES</a>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact Us</a>
+      <a href="mailto:kcfcleaning@outlook.com?subject=Free%20cleaning%20quote%20—%20KCF%20Cleaning%20Services" class="btn btn-sm">Get a Free Quote</a>
+    </div>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <h1><span class="gold">KCF</span> CLEANING SERVICES</h1>
+  <p class="tagline">Professional Cleaning Excellence</p>
+  <p class="sub">Serving Sunderland &amp; the surrounding area</p>
+  <div class="cta-row">
+    <a class="btn" href="mailto:kcfcleaning@outlook.com?subject=Free%20cleaning%20quote%20—%20KCF%20Cleaning%20Services">Get a Free Quote</a>
+    <a class="btn" href="tel:+447565645417">Call +44 7565 645417</a>
+  </div>
+  <p class="phone-line">Prefer email? Write to us at <a href="mailto:kcfcleaning@outlook.com">kcfcleaning@outlook.com</a></p>
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <p class="eyebrow">About Us</p>
+      <h2 class="sec-title"><span class="gold">About</span> us</h2>
+      <p><strong>KCF Cleaning Services</strong> provides professional cleaning services in <strong>Sunderland, United Kingdom</strong>.</p>
+      <p>We take pride in a thorough, reliable clean — every time. Whether you need a one-off clean or a regular visit, we work around your needs and your schedule.</p>
+      <p>Get in touch today for a free, no-obligation quote.</p>
+      <a class="btn btn-dark" href="mailto:kcfcleaning@outlook.com?subject=Free%20cleaning%20quote%20—%20KCF%20Cleaning%20Services">Get a Quote</a>
+    </div>
+    <div class="about-card">
+      <h3>Book Your Clean</h3>
+      <div class="gold-rule"></div>
+      <p>Call or email us and we will get back to you with a free quote for your cleaning.</p>
+      <a class="contact-big" href="tel:+447565645417">+44 7565 645417</a>
+      <a class="contact-mail" href="mailto:kcfcleaning@outlook.com">kcfcleaning@outlook.com</a>
+      <a class="btn btn-gold" href="mailto:kcfcleaning@outlook.com?subject=Free%20cleaning%20quote%20—%20KCF%20Cleaning%20Services">Get a Free Quote</a>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="services" id="services">
+  <div class="wrap center">
+    <p class="eyebrow">What We Do</p>
+    <h2 class="sec-title">Our Cleaning <span class="gold">Services</span></h2>
+    <p class="lead">Tailored cleaning services designed around your needs and schedule.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg>
+        </div>
+        <h3>Cleaning Services</h3>
+        <p>Professional cleaning for your home or business in Sunderland — thorough, reliable and tailored to your needs.</p>
+        <a class="btn btn-sm" href="mailto:kcfcleaning@outlook.com?subject=Cleaning%20services%20enquiry%20—%20KCF%20Cleaning%20Services">Get a Quote</a>
+      </div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        </div>
+        <h3>Flexible Scheduling</h3>
+        <p>Book a clean at a time that suits you. Tell us what you need and when — we will fit around your schedule.</p>
+        <a class="btn btn-sm" href="mailto:kcfcleaning@outlook.com?subject=Cleaning%20booking%20enquiry%20—%20KCF%20Cleaning%20Services">Get a Quote</a>
+      </div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
+        </div>
+        <h3>Satisfaction Guaranteed</h3>
+        <p>We take pride in our work and aim to leave every space spotless. If something is not right, let us know.</p>
+        <a class="btn btn-sm" href="mailto:kcfcleaning@outlook.com?subject=Cleaning%20services%20enquiry%20—%20KCF%20Cleaning%20Services">Get a Quote</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Service area -->
+<section class="areas" id="areas">
+  <div class="wrap center">
+    <p class="eyebrow">Where We Work</p>
+    <h2 class="sec-title">Service <span class="gold">Area</span></h2>
+    <p class="lead">Proudly serving Sunderland with professional cleaning excellence.</p>
+    <div class="area-grid" style="text-align:left">
+      <div class="area-card">
+        <h3>Sunderland</h3>
+        <p class="where">United Kingdom</p>
+        <p>Serving homes and businesses across Sunderland with professional cleaning services. Contact us today to arrange your clean.</p>
+        <div class="tags">
+          <span>Sunderland</span>
+          <span>Surrounding areas</span>
+        </div>
+      </div>
+      <div class="area-cta">
+        <h3>Don&rsquo;t See Your Area Listed?</h3>
+        <p>We serve Sunderland and the surrounding area. Contact us today to check if we can serve your location.</p>
+        <a class="btn" href="mailto:kcfcleaning@outlook.com?subject=Do%20you%20cover%20my%20area%3F%20—%20KCF%20Cleaning%20Services">Contact Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="contact-band" id="contact">
+  <div class="wrap">
+    <h2>Ready for a Spotless Space?</h2>
+    <p>Contact KCF Cleaning Services today for a free quote — call, email or message us on Facebook.</p>
+    <div class="cta-row">
+      <a class="btn btn-gold" href="mailto:kcfcleaning@outlook.com?subject=Free%20cleaning%20quote%20—%20KCF%20Cleaning%20Services">Get a Free Quote</a>
+      <a class="btn" href="tel:+447565645417">Call +44 7565 645417</a>
+    </div>
+    <p class="alt">Email: <a href="mailto:kcfcleaning@outlook.com">kcfcleaning@outlook.com</a> &nbsp;·&nbsp; Facebook: <a href="https://www.facebook.com/KCFcleaning" target="_blank" rel="noopener">KCF Cleaning Services</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="#" class="wordmark"><span>KCF</span> CLEANING SERVICES</a>
+        <p>Professional cleaning services in Sunderland, United Kingdom.</p>
+      </div>
+      <div class="foot-links">
+        <a href="#">Home</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact Us</a>
+        <a href="https://www.facebook.com/KCFcleaning" target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <div class="foot-links">
+        <a href="tel:+447565645417">+44 7565 645417</a>
+        <a href="mailto:kcfcleaning@outlook.com">kcfcleaning@outlook.com</a>
+        <span>Sunderland, United Kingdom</span>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; 2026 KCF Cleaning Services. All rights reserved.</span>
+      <span>Free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a></span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

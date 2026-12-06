@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roofing Contractor in Green Bay, WI | Morales Konstruction LLC</title>
+<meta name="description" content="Morales Konstruction LLC — roofing contractor serving Green Bay, Wisconsin. Free estimates. Call (920) 264-7880.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0B0F19;
+    --ink:#1A1C1C;
+    --steel:#1F4D7A;
+    --blue:#136B9E;
+    --peach:#FFBC7D;
+    --grey:#44474D;
+    --light:#F4F6F8;
+    --white:#FFFFFF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{text-decoration:none;color:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+  /* ---------- Header ---------- */
+  header{position:sticky;top:0;z-index:50;background:var(--white);border-bottom:1px solid #E8EAED}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+  .wordmark{font-weight:900;font-size:22px;letter-spacing:-.02em;color:var(--navy);line-height:1.1}
+  .wordmark span{color:var(--steel)}
+  .wordmark small{display:block;font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--blue)}
+  .nav-links{display:flex;align-items:center;gap:34px;font-weight:600;font-size:15px;color:var(--grey)}
+  .nav-links a:hover{color:var(--steel)}
+  .nav-phone{font-weight:800;color:var(--navy);font-size:15px}
+  .btn{display:inline-block;background:var(--steel);color:#fff;font-weight:700;font-size:15px;padding:13px 26px;border-radius:6px;transition:background .2s}
+  .btn:hover{background:var(--blue)}
+  .btn-peach{background:var(--peach);color:var(--navy)}
+  .btn-peach:hover{background:#ffa95e}
+  .btn-sm{padding:11px 22px}
+  @media(max-width:900px){.nav-links{display:none}}
+
+  /* ---------- Hero ---------- */
+  .hero{background:var(--navy);color:#fff;padding:96px 0 110px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-140px;bottom:-220px;width:560px;height:560px;border:1px solid rgba(255,188,125,.25);border-radius:50%}
+  .hero::before{content:"";position:absolute;right:-40px;bottom:-120px;width:360px;height:360px;border:1px solid rgba(255,188,125,.18);border-radius:50%}
+  .hero-inner{position:relative;z-index:2;max-width:680px}
+  .eyebrow{font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--peach);margin-bottom:18px}
+  .hero h1{font-size:clamp(40px,5.4vw,64px);line-height:1.05;font-weight:900;letter-spacing:-.02em;margin-bottom:22px}
+  .hero h1 em{font-style:normal;color:var(--peach)}
+  .hero p.lede{font-size:18px;color:#C7CCD6;max-width:560px;margin-bottom:34px}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  .hero-phone{font-weight:800;font-size:18px;color:#fff}
+  .hero-phone small{display:block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#8A93A6}
+  .badges{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:48px;padding-top:28px;border-top:1px solid rgba(255,255,255,.14)}
+  .badge{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;color:#E8EAED}
+  .badge .tick{flex:none;width:24px;height:24px;border-radius:50%;background:var(--peach);color:var(--navy);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:900}
+  .roofline{margin-top:56px;position:relative;z-index:2}
+  .roofline svg{width:100%;height:auto;display:block}
+
+  /* ---------- Estimate band ---------- */
+  .estimate{background:var(--light);padding:64px 0}
+  .estimate-card{background:#fff;border-radius:14px;box-shadow:0 12px 40px rgba(11,15,25,.08);padding:48px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between}
+  .estimate-card h2{font-size:30px;font-weight:800;letter-spacing:-.01em;line-height:1.2;margin-bottom:10px}
+  .estimate-card h2 em{font-style:normal;color:var(--steel)}
+  .estimate-card p{color:var(--grey);max-width:520px;font-size:16px}
+  .estimate-actions{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+  .estimate-actions .note{font-size:13px;color:var(--grey)}
+
+  /* ---------- Sections ---------- */
+  section{padding:88px 0}
+  .kicker{font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--blue);margin-bottom:12px}
+  h2.section-title{font-size:clamp(30px,3.6vw,44px);font-weight:900;letter-spacing:-.02em;line-height:1.12;margin-bottom:18px}
+  .section-lede{color:var(--grey);font-size:17px;max-width:640px}
+
+  /* About */
+  .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:start}
+  .about-grid p{color:var(--grey);font-size:16px;margin-bottom:16px}
+  .about-stats{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .stat{background:var(--light);border-radius:12px;padding:28px 24px}
+  .stat b{display:block;font-size:15px;color:var(--navy);margin-bottom:6px}
+  .stat span{font-size:14px;color:var(--grey)}
+  @media(max-width:860px){.about-grid{grid-template-columns:1fr}}
+
+  /* Services */
+  .services{background:var(--navy);color:#fff}
+  .services .section-lede{color:#C7CCD6}
+  .service-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:48px}
+  .service{background:#141A28;border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:40px 36px}
+  .service .icon{width:56px;height:56px;border-radius:12px;background:var(--peach);display:flex;align-items:center;justify-content:center;margin-bottom:22px}
+  .service h3{font-size:22px;font-weight:800;margin-bottom:10px}
+  .service p{color:#C7CCD6;font-size:15px}
+  .service .tag{display:inline-block;margin-top:18px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--peach)}
+  @media(max-width:700px){.service-grid{grid-template-columns:1fr}}
+
+  /* Process strip */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+  .step{border-top:3px solid var(--peach);padding-top:22px}
+  .step b{display:block;font-size:18px;font-weight:800;margin-bottom:8px}
+  .step p{color:var(--grey);font-size:15px}
+  @media(max-width:700px){.steps{grid-template-columns:1fr}}
+
+  /* ---------- Contact ---------- */
+  .contact{background:var(--light)}
+  .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+  .contact-cards{display:grid;gap:16px}
+  .contact-card{background:#fff;border-radius:12px;padding:26px 28px;display:flex;gap:18px;align-items:flex-start;box-shadow:0 6px 24px rgba(11,15,25,.05)}
+  .contact-card .ic{flex:none;width:46px;height:46px;border-radius:10px;background:var(--steel);color:#fff;display:flex;align-items:center;justify-content:center}
+  .contact-card h3{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--grey);margin-bottom:4px}
+  .contact-card p,.contact-card a{font-size:17px;font-weight:700;color:var(--navy)}
+  .contact-card a:hover{color:var(--blue)}
+  .contact-card small{display:block;font-size:14px;font-weight:400;color:var(--grey);margin-top:2px}
+  .hours-box{background:var(--navy);color:#fff;border-radius:14px;padding:36px}
+  .hours-box h3{font-size:22px;font-weight:800;margin-bottom:6px}
+  .hours-box p{color:#C7CCD6;font-size:15px;margin-bottom:22px}
+  .hours-row{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:15px}
+  .hours-row:last-child{border-bottom:0}
+  .hours-row b{color:var(--peach)}
+  @media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--navy);color:#8A93A6;padding:56px 0 28px}
+  .foot-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,.1)}
+  .foot-top .wordmark{color:#fff}
+  .foot-top p{max-width:340px;font-size:14px;margin-top:12px}
+  .foot-links{font-size:15px;line-height:2.2}
+  .foot-links b{display:block;color:#fff;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+  .foot-links a:hover{color:#fff}
+  .foot-bottom{padding-top:24px;font-size:13px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+  .foot-bottom a{color:var(--peach)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="wordmark">Morales <span>Konstruction</span><small>Roofing &middot; Green Bay, WI</small></a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-phone" href="tel:+19202647880">(920) 264-7880</a>
+      <a class="btn btn-sm" href="#contact">Contact Us</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero -->
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-inner">
+      <p class="eyebrow">Green Bay&rsquo;s Roofing Contractor</p>
+      <h1>Roofing Done Right <em>in Green Bay</em></h1>
+      <p class="lede">Roofing work from a local contractor serving Green Bay, Wisconsin &mdash; with free estimates and a team that shows up when it says it will.</p>
+      <div class="hero-cta">
+        <a class="btn btn-peach" href="tel:+19202647880">Get a Free Estimate</a>
+        <a class="hero-phone" href="tel:+19202647880"><small>Call Us</small>(920) 264-7880</a>
+      </div>
+      <div class="badges">
+        <span class="badge"><span class="tick">&#10003;</span> Free Estimates</span>
+        <span class="badge"><span class="tick">&#10003;</span> Roofing Contractor</span>
+        <span class="badge"><span class="tick">&#10003;</span> Serving Green Bay, WI</span>
+      </div>
+    </div>
+    <div class="roofline" aria-hidden="true">
+      <svg viewBox="0 0 1180 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0 110 L295 20 L590 110 L885 20 L1180 110" stroke="#FFBC7D" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M0 118 L295 38 L590 118 L885 38 L1180 118" stroke="#1F4D7A" stroke-width="2" stroke-linejoin="round" opacity=".7"/>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<!-- Free estimate band -->
+<div class="estimate">
+  <div class="wrap">
+    <div class="estimate-card">
+      <div>
+        <h2>Get a <em>free</em> estimate</h2>
+        <p>Thinking about work on your roof? Call or email us and we&rsquo;ll talk through your project and arrange a free estimate &mdash; no obligation.</p>
+      </div>
+      <div class="estimate-actions">
+        <a class="btn" href="tel:+19202647880">Call (920) 264-7880</a>
+        <a class="btn btn-peach" href="mailto:moraleskonstructionllc@gmail.com">Email Us</a>
+        <span class="note">Always open &mdash; reach out any time.</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- About -->
+<section id="about">
+  <div class="wrap about-grid">
+    <div>
+      <p class="kicker">About Us</p>
+      <h2 class="section-title">Built On Hard Work &amp; Quality Roofing</h2>
+      <p>Morales Konstruction LLC is a roofing contractor based in Green Bay, Wisconsin. We focus on one thing: solid roofing work for the homes and businesses in our community.</p>
+      <p>Every project starts the same way &mdash; with a free estimate, a clear conversation about what your roof needs, and a straightforward plan to get it done right.</p>
+    </div>
+    <div class="about-stats">
+      <div class="stat"><b>Free Estimates</b><span>Know the cost before any work begins.</span></div>
+      <div class="stat"><b>Local to Green Bay</b><span>Based in Green Bay, WI 54302.</span></div>
+      <div class="stat"><b>Always Open</b><span>Reach out any time &mdash; we&rsquo;ll get back to you.</span></div>
+      <div class="stat"><b>Direct Contact</b><span>Call or email &mdash; you talk to us, not a call centre.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="services" id="services">
+  <div class="wrap">
+    <p class="kicker" style="color:var(--peach)">Services</p>
+    <h2 class="section-title">Roofing Services Built For Wisconsin Weather</h2>
+    <p class="section-lede">From Green Bay winters to summer storms, your roof takes a beating. We keep it simple: quality roofing work and honest, free estimates.</p>
+    <div class="service-grid">
+      <div class="service">
+        <div class="icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0B0F19" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 L12 3 L21 11"/><path d="M5 10 V21 H19 V10"/></svg>
+        </div>
+        <h3>Roofing</h3>
+        <p>Roofing work for homes and businesses in Green Bay and the surrounding areas. Get in touch to talk about your roof and what it needs.</p>
+        <span class="tag">Free estimates available</span>
+      </div>
+      <div class="service">
+        <div class="icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0B0F19" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2 H6 a2 2 0 0 0 -2 2 v16 a2 2 0 0 0 2 2 h12 a2 2 0 0 0 2-2 V8 z"/><path d="M14 2 v6 h6"/><path d="M9 13 h6 M9 17 h6"/></svg>
+        </div>
+        <h3>Free Estimates</h3>
+        <p>Wondering what a roofing job will cost? We&rsquo;ll take a look and give you a free estimate &mdash; no pressure, no obligation.</p>
+        <span class="tag">Call (920) 264-7880</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- How it works -->
+<section>
+  <div class="wrap">
+    <p class="kicker">How It Works</p>
+    <h2 class="section-title">Getting Started Is Simple</h2>
+    <div class="steps">
+      <div class="step"><b>1. Get in touch</b><p>Call (920) 264-7880 or email us about your roof.</p></div>
+      <div class="step"><b>2. Free estimate</b><p>We&rsquo;ll arrange a free estimate for your project.</p></div>
+      <div class="step"><b>3. We get to work</b><p>Clear plan, honest communication, quality roofing.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="kicker">Get In Touch</p>
+      <h2 class="section-title">Your Local Green Bay Roofing Experts</h2>
+      <p class="section-lede" style="margin-bottom:32px">Questions about your roof? Want a free estimate? Reach out &mdash; we&rsquo;d be glad to hear from you.</p>
+      <div class="contact-cards">
+        <div class="contact-card">
+          <div class="ic" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92 v3 a2 2 0 0 1 -2.18 2 19.79 19.79 0 0 1 -8.63-3.07 19.5 19.5 0 0 1 -6-6 19.79 19.79 0 0 1 -3.07-8.67 A2 2 0 0 1 4.11 2 h3 a2 2 0 0 1 2 1.72 c.12.9.34 1.79.66 2.63 a2 2 0 0 1 -.45 2.11 L8.09 9.91 a16 16 0 0 0 6 6 l1.45-1.23 a2 2 0 0 1 2.11-.45 c.84.32 1.73.54 2.63.66 A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div><h3>Call Us</h3><a href="tel:+19202647880">(920) 264-7880</a><small>Always open</small></div>
+        </div>
+        <div class="contact-card">
+          <div class="ic" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7 -10 6 L2 7"/></svg>
+          </div>
+          <div><h3>Email</h3><a href="mailto:moraleskonstructionllc@gmail.com">moraleskonstructionllc@gmail.com</a></div>
+        </div>
+        <div class="contact-card">
+          <div class="ic" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10 c0 7-9 12-9 12 s-9-5-9-12 a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div><h3>Our Location</h3><p>Green Bay, WI 54302</p><small>Serving Green Bay and surrounding areas</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="hours-box">
+      <h3>Hours</h3>
+      <p>We&rsquo;re always open &mdash; call or email any time and we&rsquo;ll get back to you.</p>
+      <div class="hours-row"><span>Monday &ndash; Sunday</span><b>Always open</b></div>
+      <div class="hours-row"><span>Phone</span><b>(920) 264-7880</b></div>
+      <div class="hours-row"><span>Email</span><b>moraleskonstructionllc@gmail.com</b></div>
+      <div style="margin-top:28px;display:flex;flex-direction:column;gap:12px">
+        <a class="btn btn-peach" href="tel:+19202647880" style="text-align:center">Call for a Free Estimate</a>
+        <a class="btn" href="https://facebook.com/people/Morales-Konstruction-LLC/61596622684454/" target="_blank" rel="noopener" style="text-align:center;background:#fff;color:var(--navy)">Find Us on Facebook</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <a href="#" class="wordmark">Morales <span>Konstruction</span></a>
+        <p>Roofing contractor serving Green Bay, Wisconsin. Free estimates &mdash; call (920) 264-7880.</p>
+      </div>
+      <div class="foot-links">
+        <b>Contact</b>
+        <a href="tel:+19202647880">(920) 264-7880</a><br>
+        <a href="mailto:moraleskonstructionllc@gmail.com">moraleskonstructionllc@gmail.com</a><br>
+        <a href="https://facebook.com/people/Morales-Konstruction-LLC/61596622684454/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <div class="foot-links">
+        <b>Visit</b>
+        Green Bay, WI 54302<br>
+        Always open
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; 2026 Morales Konstruction LLC. All rights reserved.</span>
+      <span>Free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a></span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

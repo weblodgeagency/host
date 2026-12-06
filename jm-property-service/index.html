@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JM Property Service — Property Service in Halifax, NS</title>
+<meta name="description" content="JM Property Service — fall clean up, junk removal, brush removal, demolition, material delivery and hauling in Halifax, Nova Scotia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --green: #496e59;
+    --green-dark: #3a5847;
+    --green-deep: #2e4639;
+    --sage: #f2f5f1;
+    --sage-line: #dde5dc;
+    --ink: #22302a;
+    --muted: #5b6b61;
+    --white: #ffffff;
+  }
+  body { font-family: 'Montserrat', Arial, sans-serif; color: var(--ink); background: var(--white); line-height: 1.6; }
+  h1, h2, h3 { font-family: 'Libre Baskerville', Georgia, serif; font-weight: 700; line-height: 1.2; color: var(--green-deep); }
+  a { color: var(--green); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+  /* Header — like JMB: simple wordmark left, nav + call button right */
+  header { background: var(--white); border-bottom: 1px solid var(--sage-line); position: sticky; top: 0; z-index: 10; }
+  .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 18px 0; }
+  .wordmark { font-family: 'Libre Baskerville', Georgia, serif; font-size: 26px; font-weight: 700; color: var(--green-deep); text-decoration: none; letter-spacing: 0.2px; }
+  .wordmark span { color: var(--green); }
+  nav { display: flex; align-items: center; gap: 28px; }
+  nav a { text-decoration: none; color: var(--ink); font-size: 14px; font-weight: 600; letter-spacing: 0.4px; }
+  nav a:hover { color: var(--green); }
+  .btn { display: inline-block; background: var(--green); color: #fff; text-decoration: none; font-weight: 700; font-size: 15px; padding: 13px 26px; border-radius: 4px; border: 2px solid var(--green); transition: background .2s, color .2s; }
+  .btn:hover { background: var(--green-dark); border-color: var(--green-dark); }
+  .btn-outline { background: transparent; color: var(--green); }
+  .btn-outline:hover { background: var(--green); color: #fff; }
+  .btn-sm { padding: 10px 20px; font-size: 14px; }
+
+  /* Hero — like JMB: big serif headline, short tagline, CTAs */
+  .hero { background: var(--sage); padding: 88px 0 84px; text-align: center; }
+  .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--green); margin-bottom: 18px; }
+  .hero h1 { font-size: 56px; margin-bottom: 18px; }
+  .hero p.lead { font-size: 19px; color: var(--muted); max-width: 680px; margin: 0 auto 34px; }
+  .hero-ctas { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+  .hero-meta { margin-top: 26px; font-size: 14px; color: var(--muted); }
+  .hero-meta strong { color: var(--ink); }
+
+  /* Seasonal banner — mirrors JMB's "Leaves down? We'll clear them." strip */
+  .seasonal { background: var(--green); color: #fff; padding: 58px 0; }
+  .seasonal-inner { display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+  .seasonal h2 { color: #fff; font-size: 34px; margin-bottom: 10px; }
+  .seasonal p { color: #dfe8e0; font-size: 17px; max-width: 560px; }
+  .seasonal .btn { background: #fff; color: var(--green-deep); border-color: #fff; }
+  .seasonal .btn:hover { background: var(--green-deep); color: #fff; border-color: var(--green-deep); }
+
+  /* About */
+  .about { padding: 78px 0; }
+  .section-label { font-size: 13px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--green); margin-bottom: 14px; }
+  .about h2, .services h2, .contact h2 { font-size: 38px; margin-bottom: 18px; }
+  .about p { font-size: 17px; color: var(--muted); max-width: 760px; margin-bottom: 16px; }
+  .about p strong { color: var(--ink); }
+
+  /* Services — grid of cards, like JMB's service list */
+  .services { background: var(--sage); padding: 78px 0; }
+  .services .intro { font-size: 17px; color: var(--muted); max-width: 700px; margin-bottom: 40px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .card { background: #fff; border: 1px solid var(--sage-line); border-radius: 6px; padding: 32px 28px; }
+  .card .num { font-family: 'Libre Baskerville', Georgia, serif; font-size: 15px; font-weight: 700; color: var(--green); letter-spacing: 1px; margin-bottom: 12px; }
+  .card h3 { font-size: 23px; margin-bottom: 10px; }
+  .card p { font-size: 15px; color: var(--muted); }
+  .card .icon { width: 46px; height: 46px; border-radius: 50%; background: var(--sage); display: flex; align-items: center; justify-content: center; margin-bottom: 18px; }
+  .card .icon svg { width: 24px; height: 24px; stroke: var(--green); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+  /* Ready to get started — like JMB's repeated CTA band */
+  .cta-band { padding: 78px 0; text-align: center; }
+  .cta-band h2 { font-size: 38px; margin-bottom: 14px; }
+  .cta-band p { font-size: 17px; color: var(--muted); margin-bottom: 30px; }
+  .cta-band .hero-ctas { justify-content: center; }
+
+  /* Contact */
+  .contact { background: var(--green-deep); color: #e6ede8; padding: 72px 0; }
+  .contact h2 { color: #fff; }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin-top: 8px; }
+  .contact p { font-size: 16px; color: #c9d6cc; margin-bottom: 14px; }
+  .contact a { color: #fff; }
+  .contact-item { margin-bottom: 22px; }
+  .contact-item .label { font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #9db8a4; margin-bottom: 4px; }
+  .contact-item .value { font-size: 18px; font-weight: 600; color: #fff; }
+  .contact-item .value a { text-decoration: none; }
+  .contact-item .value a:hover { text-decoration: underline; }
+
+  footer { background: #1f3227; color: #9db8a4; padding: 30px 0; font-size: 14px; }
+  .footer-inner { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+  footer a { color: #fff; }
+  footer .demo-note { max-width: 560px; }
+
+  @media (max-width: 860px) {
+    .hero h1 { font-size: 40px; }
+    .grid { grid-template-columns: 1fr 1fr; }
+    .contact-grid { grid-template-columns: 1fr; }
+    nav a { display: none; }
+    .seasonal h2 { font-size: 28px; }
+  }
+  @media (max-width: 560px) {
+    .grid { grid-template-columns: 1fr; }
+    .hero { padding: 60px 0; }
+    .hero h1 { font-size: 33px; }
+    .wordmark { font-size: 21px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-inner">
+    <a class="wordmark" href="#">JM <span>Property Service</span></a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-sm" href="tel:+19023336548">Call (902) 333-6548</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Property Service in Halifax, NS</p>
+    <h1>JM Property Service</h1>
+    <p class="lead">Property service in Halifax, Nova Scotia — fall clean up, junk removal, brush removal, demolition, material delivery and hauling.</p>
+    <div class="hero-ctas">
+      <a class="btn" href="tel:+19023336548">Call (902) 333-6548</a>
+      <a class="btn btn-outline" href="mailto:jmpropertyservice@outlook.com">Email Us</a>
+    </div>
+    <p class="hero-meta">Based in Eastern Passage, Halifax &middot; <strong>Halifax, NS B3G 1J7</strong></p>
+  </div>
+</section>
+
+<section class="seasonal">
+  <div class="wrap seasonal-inner">
+    <div>
+      <h2>Leaves down? We&rsquo;ll clear them.</h2>
+      <p>Fall clean up for Halifax homes and properties. Get on the schedule before the next wind.</p>
+    </div>
+    <a class="btn" href="tel:+19023336548">Call (902) 333-6548</a>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <p class="section-label">About Us</p>
+    <h2>Property service in Halifax, Nova Scotia</h2>
+    <p><strong>JM Property Service</strong> is a property service based in Eastern Passage, Halifax, Nova Scotia. We help keep properties clear and tidy — from fall clean up and junk removal to brush removal, demolition, material delivery and hauling.</p>
+    <p>Our focus is simple: reliable work, clear communication, and a property left clean when the job is done.</p>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <p class="section-label">What We Do</p>
+    <h2>Services</h2>
+    <p class="intro">Six services for homes and properties across Halifax — one crew, from the first clean-up to the last load.</p>
+    <div class="grid">
+
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 4 13c0-4 3-8 9-9 4-.7 7 1 7 1s-1 8-5 11c-2 1.6-4 4-4 4z"/><path d="M4 21c4-6 8-9 12-11"/></svg></div>
+        <p class="num">01</p>
+        <h3>Fall Clean Up</h3>
+        <p>Seasonal fall clean up to clear leaves and debris and leave your property tidy for winter.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 8h18M5 8v11a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8M9 8V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M10 12v6M14 12v6"/></svg></div>
+        <p class="num">02</p>
+        <h3>Junk Removal</h3>
+        <p>Junk removal for unwanted items and clutter — cleared away and hauled off your property.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 22V10M12 10C12 6 10 3 6 3c0 4 2 7 6 7zM12 10c0-4 2-7 6-7 0 4-2 7-6 7zM8 22c0-3 1.5-5 4-5s4 2 4 5"/></svg></div>
+        <p class="num">03</p>
+        <h3>Brush Removal</h3>
+        <p>Brush removal to clear overgrown brush and cut back what has taken over your yard.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg></div>
+        <p class="num">04</p>
+        <h3>Demolition</h3>
+        <p>Demolition work to take down what needs to come down — and clear it away afterwards.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M1 8h13v8H1zM14 11h4l3 3v2h-7z"/><circle cx="6" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></div>
+        <p class="num">05</p>
+        <h3>Material Delivery</h3>
+        <p>Material delivery — the materials your project needs, delivered to your property.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8zM3 8l9 5 9-5M12 13v8"/></svg></div>
+        <p class="num">06</p>
+        <h3>Hauling</h3>
+        <p>Hauling for loads that need moving — picked up, transported and taken where they need to go.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <p class="section-label">Ready to Get Started?</p>
+    <h2>Get in touch today</h2>
+    <p>Call or email JM Property Service to talk about your property.</p>
+    <div class="hero-ctas">
+      <a class="btn" href="tel:+19023336548">Call (902) 333-6548</a>
+      <a class="btn btn-outline" href="mailto:jmpropertyservice@outlook.com">jmpropertyservice@outlook.com</a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="section-label">Contact</p>
+    <h2>Get in Touch</h2>
+    <div class="contact-grid">
+      <div>
+        <div class="contact-item">
+          <p class="label">Phone</p>
+          <p class="value"><a href="tel:+19023336548">+1 (902) 333-6548</a></p>
+        </div>
+        <div class="contact-item">
+          <p class="label">Email</p>
+          <p class="value"><a href="mailto:jmpropertyservice@outlook.com">jmpropertyservice@outlook.com</a></p>
+        </div>
+        <div class="contact-item">
+          <p class="label">Address</p>
+          <p class="value">Eastern Passage, Halifax, NS B3G 1J7, Canada</p>
+        </div>
+      </div>
+      <div>
+        <div class="contact-item">
+          <p class="label">Find Us on Facebook</p>
+          <p class="value"><a href="https://www.facebook.com/people/JM-property-service/61592777837721/" target="_blank" rel="noopener">JM Property Service on Facebook</a></p>
+        </div>
+        <p>Message us on Facebook, call, or email — whichever is easiest — to talk about fall clean up, junk removal, brush removal, demolition, material delivery or hauling.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-inner">
+    <p class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> for JM Property Service.</p>
+    <p>&copy; JM Property Service — Halifax, NS</p>
+  </div>
+</footer>
+
+</body>
+</html>
