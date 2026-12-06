@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oblinger Construction &amp; Remodels | Roofing, Flooring &amp; Remodels in Goshen, IN</title>
+<meta name="description" content="Oblinger Construction & Remodels — roofing, flooring, siding, windows and new construction in Goshen, IN and the Michiana area. Call today for a free estimate: 574-350-0338.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter',sans-serif;color:#44474d;background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{text-decoration:none}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+  /* ---------- Top bar ---------- */
+  .topbar{background:#10263d;color:#c5d3de;font-size:13px;font-weight:500}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:8px;padding-bottom:8px;flex-wrap:wrap;gap:6px}
+  .topbar a{color:#fff;font-weight:600}
+  .topbar .area{letter-spacing:.02em}
+  /* ---------- Header ---------- */
+  header{background:#fff;border-bottom:1px solid #e6edf2;position:sticky;top:0;z-index:50}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px;gap:16px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:14px}
+  .brand-mark{width:52px;height:52px;border-radius:50%;background:#10263d;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:22px;letter-spacing:.02em;flex-shrink:0;border:3px solid #136b9e}
+  .brand-name{font-size:21px;font-weight:900;color:#10263d;line-height:1.1;letter-spacing:-.01em;text-transform:uppercase}
+  .brand-name span{color:#136b9e}
+  .brand-sub{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#6b7c8d}
+  nav{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+  nav a{color:#1a1c1c;font-weight:600;font-size:15px}
+  nav a:hover{color:#136b9e}
+  .btn{display:inline-block;background:#136b9e;color:#fff;font-weight:700;font-size:15px;padding:13px 28px;border-radius:999px;border:2px solid #136b9e;transition:.2s}
+  .btn:hover{background:#1f4d7a;border-color:#1f4d7a}
+  .btn.light{background:#fff;color:#136b9e;border-color:#fff}
+  .btn.light:hover{background:#f4f7f9;border-color:#f4f7f9}
+  .btn.outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+  .btn.outline:hover{border-color:#fff;background:rgba(255,255,255,.12)}
+  /* ---------- Hero ---------- */
+  .hero{background:linear-gradient(135deg,#10263d 0%,#1f4d7a 55%,#136b9e 100%);color:#fff;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:120px;background:linear-gradient(to top,rgba(16,38,61,.35),transparent);pointer-events:none}
+  .hero .wrap{padding-top:84px;padding-bottom:96px;position:relative;z-index:2}
+  .eyebrow{font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:#7eb8e0;margin-bottom:18px}
+  .eyebrow.dark{color:#136b9e}
+  .hero h1{font-size:52px;line-height:1.08;font-weight:900;letter-spacing:-.02em;max-width:720px}
+  .hero h1 em{font-style:normal;color:#ccc133}
+  .hero p.lede{font-size:19px;color:#dbe7f0;max-width:640px;margin:22px 0 30px;font-weight:500}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .hero-phone{font-size:19px;font-weight:800;color:#fff}
+  .hero-phone small{display:block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#7eb8e0}
+  .badges{display:flex;gap:12px;flex-wrap:wrap;margin-top:44px}
+  .badge{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:14px 20px;font-weight:700;font-size:14px;color:#fff;display:flex;align-items:center;gap:10px}
+  .badge i{font-style:normal;color:#ccc133;font-size:18px}
+  /* ---------- Estimate band ---------- */
+  .estimate{background:#f4f7f9;border-bottom:1px solid #e6edf2}
+  .estimate .wrap{display:flex;justify-content:space-between;align-items:center;gap:28px;padding-top:44px;padding-bottom:44px;flex-wrap:wrap}
+  .estimate h2{font-size:28px;font-weight:800;color:#10263d;letter-spacing:-.01em}
+  .estimate h2 em{font-style:normal;color:#136b9e}
+  .estimate p{color:#4a5a6a;max-width:560px;margin-top:6px}
+  /* ---------- Sections ---------- */
+  section{padding:76px 0}
+  section.alt{background:#f4f7f9}
+  .section-head{max-width:720px;margin-bottom:44px}
+  .section-head.center{margin-left:auto;margin-right:auto;text-align:center}
+  h2{font-size:38px;line-height:1.15;font-weight:900;color:#10263d;letter-spacing:-.02em}
+  h2 em{font-style:normal;color:#136b9e}
+  .section-head p{margin-top:14px;font-size:17px;color:#4a5a6a}
+  /* About */
+  .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+  .about-grid p{margin-bottom:16px;font-size:16.5px}
+  .about-list{list-style:none;margin-top:8px}
+  .about-list li{padding:10px 0 10px 34px;position:relative;font-weight:600;color:#1a1c1c;font-size:16px;border-bottom:1px solid #e6edf2}
+  .about-list li::before{content:"✓";position:absolute;left:2px;top:10px;color:#136b9e;font-weight:900}
+  .about-card{background:#10263d;color:#fff;border-radius:20px;padding:36px 32px}
+  .about-card h3{font-size:23px;font-weight:800;line-height:1.3;margin-bottom:12px}
+  .about-card p{color:#c5d3de;font-size:15.5px}
+  .about-card .big-phone{display:block;font-size:30px;font-weight:900;color:#fff;margin-top:20px;letter-spacing:-.01em}
+  .about-card .big-phone:hover{color:#7eb8e0}
+  .about-card small{color:#7eb8e0;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:12px}
+  /* Services */
+  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .service{background:#fff;border:1px solid #e6edf2;border-radius:20px;padding:32px 28px;transition:.2s}
+  .service:hover{border-color:#136b9e;box-shadow:0 14px 34px rgba(16,38,61,.10)}
+  .service .icon{width:56px;height:56px;border-radius:16px;background:#136b9e;color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:900;margin-bottom:20px}
+  .service h3{font-size:20px;font-weight:800;color:#10263d;margin-bottom:10px}
+  .service p{font-size:15px;color:#4a5a6a}
+  .service ul{list-style:none;margin-top:14px}
+  .service ul li{font-size:14.5px;font-weight:600;color:#1a1c1c;padding:5px 0 5px 22px;position:relative}
+  .service ul li::before{content:"—";position:absolute;left:0;color:#136b9e;font-weight:800}
+  /* Feature: flooring transformation */
+  .feature{background:#10263d;border-radius:24px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;color:#fff}
+  .feature-text{padding:52px 48px}
+  .feature-text h3{font-size:30px;font-weight:900;line-height:1.2;margin-bottom:16px}
+  .feature-text h3 em{font-style:normal;color:#ccc133}
+  .feature-text p{color:#c5d3de;margin-bottom:18px}
+  .feature-text ul{list-style:none}
+  .feature-text ul li{padding:8px 0 8px 30px;position:relative;font-weight:600;color:#fff}
+  .feature-text ul li::before{content:"✓";position:absolute;left:2px;color:#ccc133;font-weight:900}
+  .before-after{display:grid;grid-template-columns:1fr 1fr}
+  .ba{padding:36px 28px;display:flex;flex-direction:column;justify-content:flex-end;min-height:340px}
+  .ba.before{background:linear-gradient(160deg,#c9b8a3 0%,#a08b74 100%);color:#4a3a28}
+  .ba.after{background:linear-gradient(160deg,#6b4a2f 0%,#3d2a1a 100%);color:#f4e8d8}
+  .ba .tag{font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;background:rgba(255,255,255,.85);color:#1a1c1c;display:inline-block;padding:6px 12px;border-radius:999px;margin-bottom:auto;align-self:flex-start}
+  .ba.after .tag{background:#ccc133;color:#10263d}
+  .ba h4{font-size:22px;font-weight:800;line-height:1.25}
+  .ba p{font-size:14px;opacity:.9;margin-top:6px}
+  /* Service area */
+  .areas{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+  .area-chip{background:#fff;border:1px solid #dbe4ec;border-radius:999px;padding:10px 20px;font-weight:700;font-size:15px;color:#1f4d7a}
+  /* Contact */
+  .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .contact-card{background:#fff;border:1px solid #e6edf2;border-radius:20px;padding:32px 28px;text-align:center}
+  .contact-card .icon{width:52px;height:52px;border-radius:50%;background:#f4f7f9;color:#136b9e;display:flex;align-items:center;justify-content:center;font-size:23px;font-weight:900;margin:0 auto 16px}
+  .contact-card h3{font-size:18px;font-weight:800;color:#10263d;margin-bottom:8px}
+  .contact-card a{color:#136b9e;font-weight:700;font-size:16px;word-break:break-word}
+  .contact-card a:hover{color:#1f4d7a}
+  .contact-card p{font-size:14.5px;color:#6b7c8d;margin-top:6px}
+  /* CTA */
+  .cta{background:linear-gradient(135deg,#10263d,#136b9e);color:#fff;text-align:center}
+  .cta h2{color:#fff;font-size:40px}
+  .cta p{color:#dbe7f0;font-size:18px;max-width:620px;margin:16px auto 30px}
+  /* Footer */
+  footer{background:#10263d;color:#8fa8bd;font-size:14px}
+  footer .wrap{padding-top:44px;padding-bottom:44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-start}
+  footer .fbrand{color:#fff;font-weight:900;font-size:18px;text-transform:uppercase}
+  footer .fbrand span{color:#136b9e}
+  footer a{color:#c5d3de;font-weight:600}
+  footer a:hover{color:#fff}
+  footer .demo-note{max-width:420px}
+  footer .demo-note a{color:#7eb8e0}
+  @media(max-width:900px){
+    .hero h1{font-size:38px}
+    .about-grid,.feature{grid-template-columns:1fr}
+    .services,.contact-grid{grid-template-columns:1fr 1fr}
+    h2{font-size:30px}
+  }
+  @media(max-width:600px){
+    .services,.contact-grid{grid-template-columns:1fr}
+    .hero .wrap{padding-top:60px;padding-bottom:70px}
+    .feature-text{padding:36px 28px}
+    nav{display:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="area">Serving Goshen, South Bend &amp; the Michiana Area</span>
+    <span>Call today for a free estimate: <a href="tel:+15743500338">574-350-0338</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <div class="brand-mark">O</div>
+      <div>
+        <div class="brand-name">Oblinger <span>Construction</span></div>
+        <div class="brand-sub">&amp; Remodels</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#flooring">Flooring</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="tel:+15743500338">574-350-0338</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Goshen, Indiana — Construction &amp; Remodels</p>
+    <h1>Building better.<br>Remodeling <em>smarter.</em></h1>
+    <p class="lede">Oblinger Construction &amp; Remodels is a forward-thinking company delivering innovative solutions for your home — from roofing and flooring to siding, windows and new builds.</p>
+    <div class="hero-cta">
+      <a class="btn light" href="tel:+15743500338">Get a Free Estimate</a>
+      <a class="btn outline" href="#services">See Our Services</a>
+      <a class="hero-phone" href="tel:+15743500338"><small>Call or Text</small>574-350-0338</a>
+    </div>
+    <div class="badges">
+      <div class="badge"><i>✓</i> Free Estimates</div>
+      <div class="badge"><i>✓</i> Winter Roofing — We Don't Stop</div>
+      <div class="badge"><i>✓</i> Serving Goshen &amp; Michiana</div>
+    </div>
+  </div>
+</section>
+
+<div class="estimate">
+  <div class="wrap">
+    <div>
+      <h2>Get a <em>free</em> estimate</h2>
+      <p>Thinking about a new roof, new floors, or building in 2027? Give us a call and we'll come take a look — no cost, no pressure.</p>
+    </div>
+    <a class="btn" href="tel:+15743500338">Call 574-350-0338</a>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <p class="eyebrow dark">About Us</p>
+        <h2>Built on hard work, integrity &amp; quality</h2>
+        <div style="height:18px"></div>
+        <p>We are a forward-thinking company dedicated to delivering innovative solutions for our customers. From the ground up, we take pride in making sure everything is done right.</p>
+        <p>Whether it's a roof tear-off in the middle of winter, a Saturday flooring transformation, or a brand-new build, our crew shows up and gets the job done — we don't wait for perfect weather.</p>
+        <ul class="about-list">
+          <li>Roofing, flooring, siding &amp; windows</li>
+          <li>New construction — now scheduling 2027 builds</li>
+          <li>Free estimates — call or text anytime</li>
+          <li>Serving Goshen, South Bend &amp; the Michiana area</li>
+        </ul>
+      </div>
+      <div class="about-card">
+        <small>Ready to start?</small>
+        <h3>Call Oblinger Construction &amp; Remodels today for your free estimate.</h3>
+        <p>Roofing, flooring, siding, windows and new builds — one crew, done right.</p>
+        <a class="big-phone" href="tel:+15743500338">574-350-0338</a>
+        <p style="margin-top:10px"><a href="mailto:OblingerLLC@gmail.com" style="color:#7eb8e0;font-weight:700">OblingerLLC@gmail.com</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow dark">Our Services</p>
+      <h2>Construction &amp; remodels, <em>done right</em></h2>
+      <p>One crew for the whole home — roof to floors, inside and out.</p>
+    </div>
+    <div class="services">
+      <div class="service">
+        <div class="icon">⌂</div>
+        <h3>Roofing</h3>
+        <p>We don't wait for perfect weather to get the job done — even in winter.</p>
+        <ul>
+          <li>Complete roof tear-offs</li>
+          <li>New shingle roofs</li>
+          <li>Metal roofing</li>
+          <li>Leaks &amp; storm damage</li>
+        </ul>
+      </div>
+      <div class="service">
+        <div class="icon">▦</div>
+        <h3>Flooring</h3>
+        <p>From outdated carpet to a clean, durable, modern floor — we bring new life to your home.</p>
+        <ul>
+          <li>Flooring installation</li>
+          <li>Complete floor replacement</li>
+          <li>Carpet removal</li>
+          <li>Modern styles &amp; finishes</li>
+        </ul>
+      </div>
+      <div class="service">
+        <div class="icon">▤</div>
+        <h3>Siding &amp; Exteriors</h3>
+        <p>Tired siding, sagging soffit or rotted fascia lets in drafts and moisture. We tighten up your home's exterior.</p>
+        <ul>
+          <li>Brand-new vinyl siding</li>
+          <li>Metal siding</li>
+          <li>Siding repairs &amp; replacement</li>
+          <li>Soffit &amp; fascia</li>
+        </ul>
+      </div>
+      <div class="service">
+        <div class="icon">▣</div>
+        <h3>Windows</h3>
+        <p>Your windows should do more than just let the sunshine in.</p>
+        <ul>
+          <li>Window replacement</li>
+          <li>Modern black windows</li>
+          <li>A whole new look from the curb</li>
+        </ul>
+      </div>
+      <div class="service">
+        <div class="icon">⚒</div>
+        <h3>New Construction</h3>
+        <p>We're out on new builds right now — and they're coming together nicely.</p>
+        <ul>
+          <li>New home builds</li>
+          <li>Now scheduling 2027 builds</li>
+          <li>Done right from the ground up</li>
+        </ul>
+      </div>
+      <div class="service">
+        <div class="icon">✦</div>
+        <h3>Remodels</h3>
+        <p>Complete home remodels that make your home look as good as it feels.</p>
+        <ul>
+          <li>Kitchen &amp; bath updates</li>
+          <li>Whole-home remodels</li>
+          <li>Modern finishes throughout</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="flooring">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow dark">Recent Work</p>
+      <h2>Saturday flooring <em>transformations</em></h2>
+      <p>Out with the old and in with the new — from carpet removal to beautiful, modern flooring.</p>
+    </div>
+    <div class="feature">
+      <div class="feature-text">
+        <h3>Flooring transformations that <em>make a difference</em></h3>
+        <p>From outdated carpet to a clean, durable, modern floor — we take your floors from BEFORE to AFTER.</p>
+        <ul>
+          <li>Flooring installation</li>
+          <li>Complete floor replacement</li>
+          <li>Repairs &amp; more</li>
+        </ul>
+        <div style="height:22px"></div>
+        <a class="btn light" href="tel:+15743500338">Call for a Free Estimate</a>
+      </div>
+      <div class="before-after">
+        <div class="ba before">
+          <span class="tag">Before</span>
+          <h4>Worn, stained carpet</h4>
+          <p>Outdated floors that drag the whole room down.</p>
+        </div>
+        <div class="ba after">
+          <span class="tag">After</span>
+          <h4>Clean, modern wood-look flooring</h4>
+          <p>Durable, beautiful floors that transform the space.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow dark">Service Areas</p>
+      <h2>Proudly serving <em>Goshen &amp; Michiana</em></h2>
+      <p>Based in Goshen, Indiana — working across the Michiana area.</p>
+    </div>
+    <div class="areas">
+      <span class="area-chip">Goshen, IN</span>
+      <span class="area-chip">South Bend, IN</span>
+      <span class="area-chip">Michiana Area</span>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="section-head center">
+      <p class="eyebrow dark">Get In Touch</p>
+      <h2>Let's build something <em>better</em></h2>
+      <p>Call or text today for your free estimate — and follow our latest projects on Facebook.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="icon">☎</div>
+        <h3>Call Us</h3>
+        <a href="tel:+15743500338">574-350-0338</a>
+        <p>Call or text — hours: call for hours</p>
+      </div>
+      <div class="contact-card">
+        <div class="icon">✉</div>
+        <h3>Email</h3>
+        <a href="mailto:OblingerLLC@gmail.com">OblingerLLC@gmail.com</a>
+        <p>Send us your project details</p>
+      </div>
+      <div class="contact-card">
+        <div class="icon">f</div>
+        <h3>Facebook</h3>
+        <a href="https://www.facebook.com/people/Oblinger-Construction-Remodels/61589535471428/" target="_blank" rel="noopener">Oblinger Construction &amp; Remodels</a>
+        <p>See our latest projects &amp; updates</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Ready for a better home?</h2>
+    <p>Call Oblinger Construction &amp; Remodels today for your free estimate. Building better. Remodeling smarter.</p>
+    <a class="btn light" href="tel:+15743500338">Call 574-350-0338</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="fbrand">Oblinger <span>Construction</span> &amp; Remodels</div>
+      <p style="margin-top:10px">Goshen, IN · 574-350-0338 · OblingerLLC@gmail.com</p>
+    </div>
+    <div class="demo-note">
+      <p>This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> — <a href="https://weblodge.agency" target="_blank" rel="noopener">https://weblodge.agency</a></p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

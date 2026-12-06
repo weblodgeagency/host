@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Family Dentist in Des Moines | Southside Smiles Family Dentistry</title>
+<meta name="description" content="Southside Smiles Family Dentistry in Des Moines, IA — our team of dental professionals are committed to creating and maintaining healthy beautiful smiles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{
+  --primary:#91c73f;
+  --primary-dark:#7cab2e;
+  --secondary:#f26532;
+  --dark:#202833;
+  --body:#5f626c;
+  --light-gray:#7f8189;
+  --lighter-gray:#e1e2e5;
+  --light:#f6fbef;
+  --white:#ffffff;
+  --font-body:'Poppins',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:var(--font-body);font-size:16px;font-weight:300;line-height:1.7;color:var(--body);background:var(--white)}
+a{color:var(--primary);text-decoration:none}
+a:hover{color:var(--primary-dark)}
+h1,h2,h3{color:var(--dark);font-weight:600;line-height:1.3}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.script{font-family:'Great Vibes',cursive;font-weight:400;color:var(--primary);font-size:34px;line-height:1.2}
+
+/* ---------- Top bar ---------- */
+.topbar{background:var(--dark);color:#cfd3d8;font-size:14px}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.topbar a{color:#fff;font-weight:500}
+.topbar a:hover{color:var(--primary)}
+.topbar .t-left{font-weight:400}
+.topbar .t-right{display:flex;gap:22px;flex-wrap:wrap}
+.topbar .t-right span b{color:var(--primary);font-weight:600}
+
+/* ---------- Header ---------- */
+header{background:var(--white);border-bottom:1px solid var(--lighter-gray);position:sticky;top:0;z-index:50}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:18px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:14px}
+.brand-mark{width:56px;height:56px;flex:0 0 56px;border-radius:50%;background:var(--primary);display:flex;align-items:center;justify-content:center}
+.brand-mark svg{width:34px;height:34px}
+.brand-name{font-size:23px;font-weight:700;color:var(--dark);line-height:1.15}
+.brand-name em{font-style:normal;color:var(--primary)}
+.brand-sub{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--light-gray);font-weight:500}
+nav{display:flex;gap:26px;align-items:center;flex-wrap:wrap}
+nav a{color:var(--dark);font-weight:500;font-size:15px}
+nav a:hover{color:var(--primary)}
+.btn{display:inline-block;background:var(--secondary);color:#fff !important;font-weight:600;font-size:15px;padding:12px 26px;border-radius:50px;border:2px solid var(--secondary);transition:.2s}
+.btn:hover{background:#d95527;border-color:#d95527}
+.btn.green{background:var(--primary);border-color:var(--primary)}
+.btn.green:hover{background:var(--primary-dark);border-color:var(--primary-dark)}
+.btn.outline{background:transparent;color:var(--primary) !important;border-color:var(--primary)}
+.btn.outline:hover{background:var(--primary);color:#fff !important}
+
+/* ---------- Hero ---------- */
+.hero{background:var(--light);padding:64px 0 72px;overflow:hidden}
+.hero .wrap{display:flex;align-items:center;gap:48px;flex-wrap:wrap}
+.hero-text{flex:1 1 480px}
+.hero-text h1{font-size:46px;font-weight:700;margin:6px 0 18px}
+.hero-text h1 span{color:var(--primary)}
+.hero-text p{font-size:18px;margin-bottom:28px;max-width:560px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-art{flex:1 1 380px;display:flex;justify-content:center}
+.hero-card{background:#fff;border-radius:24px;box-shadow:0 18px 45px rgba(32,40,51,.12);padding:38px 30px 30px;text-align:center;max-width:420px;width:100%}
+.hero-card .tooth{width:150px;height:150px;margin:0 auto 10px}
+.hero-card h3{font-size:22px;margin-bottom:6px}
+.hero-card p{font-size:15px;margin-bottom:0}
+.hero-card .stars{color:var(--secondary);font-size:20px;letter-spacing:3px;margin:10px 0 4px}
+.hero-card .rec{font-size:14px;color:var(--light-gray)}
+
+/* ---------- Sections ---------- */
+section{padding:64px 0}
+.sec-head{text-align:center;max-width:720px;margin:0 auto 44px}
+.sec-head h2{font-size:34px;margin:8px 0 12px}
+.sec-head h2 span{color:var(--primary)}
+.sec-head p{font-size:17px}
+
+/* Treatments */
+.treat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px}
+.treat-card{border:1px solid var(--lighter-gray);border-radius:16px;padding:34px 28px;background:#fff;transition:.2s}
+.treat-card:hover{border-color:var(--primary);box-shadow:0 12px 30px rgba(145,199,63,.16)}
+.treat-card .icon{width:64px;height:64px;border-radius:50%;background:var(--light);display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+.treat-card .icon svg{width:34px;height:34px}
+.treat-card h3{font-size:21px;margin-bottom:10px}
+.treat-card p{font-size:15px}
+
+/* Why choose us */
+.why{background:var(--light)}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px}
+.why-item{background:#fff;border-radius:16px;padding:30px 26px;box-shadow:0 8px 24px rgba(32,40,51,.06)}
+.why-item .num{font-family:'Great Vibes',cursive;font-size:44px;color:var(--primary);line-height:1}
+.why-item h3{font-size:19px;margin:8px 0 8px}
+.why-item p{font-size:15px}
+
+/* New patients banner */
+.new-pat{background:var(--primary);border-radius:20px;padding:44px 40px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.new-pat h2{color:#fff;font-size:28px;margin-bottom:8px}
+.new-pat p{color:#f2f9e6;font-size:16px;max-width:560px}
+.new-pat .btn{background:#fff;color:var(--primary-dark) !important;border-color:#fff}
+.new-pat .btn:hover{background:var(--dark);border-color:var(--dark);color:#fff !important}
+
+/* FAQ */
+.faq{max-width:780px;margin:0 auto}
+.faq-item{border:1px solid var(--lighter-gray);border-radius:12px;margin-bottom:14px;overflow:hidden}
+.faq-item summary{cursor:pointer;padding:18px 22px;font-weight:600;color:var(--dark);font-size:16px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";color:var(--primary);font-size:24px;font-weight:700;flex:0 0 auto}
+.faq-item[open ] summary::after{content:"–"}
+.faq-item[open ] summary{background:var(--light)}
+.faq-item p{padding:0 22px 20px;font-size:15px}
+
+/* Contact */
+.contact{background:var(--dark);color:#cfd3d8}
+.contact h2{color:#fff}
+.contact h2 span{color:var(--primary)}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:36px;margin-top:36px}
+.contact h3{color:#fff;font-size:19px;margin-bottom:14px}
+.contact p,.contact li{font-size:15px;list-style:none}
+.contact a{color:var(--primary)}
+.contact a:hover{color:#fff}
+.contact .big-phone{font-size:24px;font-weight:700;color:#fff}
+.contact .big-phone:hover{color:var(--primary)}
+.social-btn{display:inline-block;margin-top:14px;background:#1877f2;color:#fff !important;font-weight:600;padding:10px 22px;border-radius:50px;font-size:14px}
+.social-btn:hover{background:#0d65d9}
+
+/* Footer */
+footer{background:#161c25;color:#8a9099;font-size:13px;padding:22px 0;text-align:center}
+footer a{color:var(--primary)}
+@media(max-width:640px){
+  .hero-text h1{font-size:34px}
+  .sec-head h2{font-size:28px}
+  .new-pat{padding:32px 24px}
+}
+</style>
+</head>
+<body>
+
+<!-- Top bar -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="t-left">Family Dentist in Des Moines, Iowa</div>
+    <div class="t-right">
+      <span>Call us: <a href="tel:+15152437641"><b>(515) 243-7641</b></a></span>
+      <span><a href="mailto:southsidesmilesdsm@gmail.com">southsidesmilesdsm@gmail.com</a></span>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header>
+  <div class="wrap">
+    <a class="brand" href="#">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none"><path d="M32 8c-4 0-6.5 1.6-8.6 3.4C20.6 13.6 18 14.5 15 13 10.5 10.8 6 13.4 5.6 18.6c-.3 4.4 1.4 7.4 2.9 11.4 1.5 4.2 2.3 8.6 3.3 13.2.9 4.3 1.8 9.4 4.3 12.4 1.6 1.9 4.4 1.7 5.7-.6 1.6-2.8 1.5-6.6 2.3-9.9.6-2.6 1.7-5 4.2-5.6 1.5-.4 3.2.2 4.7.2s3.2-.6 4.7-.2c2.5.6 3.6 3 4.2 5.6.8 3.3.7 7.1 2.3 9.9 1.3 2.3 4.1 2.5 5.7.6 2.5-3 3.4-8.1 4.3-12.4 1-4.6 1.8-9 3.3-13.2 1.5-4 3.2-7 2.9-11.4C58 13.4 53.5 10.8 49 13c-3 1.5-5.6.6-8.4-1.6C38.5 9.6 36 8 32 8Z" fill="#fff"/><path d="M22 30c1.8-1.6 4-1.6 5.8 0M36.2 30c1.8-1.6 4-1.6 5.8 0" stroke="#91c73f" stroke-width="3" stroke-linecap="round"/></svg>
+      </span>
+      <span>
+        <span class="brand-name">Southside <em>Smiles</em></span><br>
+        <span class="brand-sub">Family Dentistry</span>
+      </span>
+    </a>
+    <nav>
+      <a href="#treatments">Treatments</a>
+      <a href="#why-us">Why Choose Us</a>
+      <a href="#faq">FAQs</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="tel:+15152437641">Book an Appointment</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero -->
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <div class="script">Smile bright with</div>
+      <h1>Southside Smiles <span>Family Dentistry</span></h1>
+      <p>Our team of dental professionals are committed to creating and maintaining healthy beautiful smiles — for you and your whole family, right here in Des Moines.</p>
+      <div class="hero-cta">
+        <a class="btn" href="tel:+15152437641">Call (515) 243-7641</a>
+        <a class="btn outline" href="#contact">Find Our Practice</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="hero-card">
+        <svg class="tooth" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+          <circle cx="60" cy="60" r="58" fill="#f6fbef"/>
+          <path d="M60 22c-6.5 0-10.5 2.6-14 5.5-4.5 3.6-8.6 5-13.4 2.6C25.4 26.6 18.5 30.8 18 39c-.4 7.1 2.2 11.9 4.7 18.4 2.4 6.8 3.7 13.9 5.3 21.3 1.5 6.9 2.9 15.1 7 20 2.6 3.1 7.1 2.7 9.2-1 2.6-4.5 2.4-10.6 3.7-15.9 1-4.2 2.7-8.1 6.8-9 2.4-.6 5.1.3 7.5.3s5.1-.9 7.5-.3c4.1.9 5.8 4.8 6.8 9 1.3 5.3 1.1 11.4 3.7 15.9 2.1 3.7 6.6 4.1 9.2 1 4.1-4.9 5.5-13.1 7-20 1.6-7.4 2.9-14.5 5.3-21.3 2.5-6.5 5.1-11.3 4.7-18.4-.5-8.2-7.4-12.4-14.6-8.9-4.8 2.4-8.9 1-13.4-2.6C70.5 24.6 66.5 22 60 22Z" fill="#91c73f"/>
+          <path d="M44 62c3-2.7 6.6-2.7 9.6 0M66.4 62c3-2.7 6.6-2.7 9.6 0" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+          <path d="M48 78c3.5 3 8.5 3 12 0" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+        <h3>Healthy teeth for life</h3>
+        <div class="stars" aria-label="Rated highly by patients">★★★★★</div>
+        <p class="rec">96% of reviewers recommend Southside Smiles<br>(10 reviews on Facebook)</p>
+        <p style="margin-top:14px"><a class="btn green" href="tel:+15152437641">Book Your Visit</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Treatments -->
+<section id="treatments">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="script">Healthy teeth for life</div>
+      <h2>Explore Your <span>Treatment Options</span></h2>
+      <p>Here at Southside Smiles Family Dentistry we offer caring, family-focused dental treatment for patients of all ages.</p>
+    </div>
+    <div class="treat-grid">
+      <div class="treat-card">
+        <div class="icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none"><path d="M32 8c-4 0-6.5 1.6-8.6 3.4C20.6 13.6 18 14.5 15 13 10.5 10.8 6 13.4 5.6 18.6c-.3 4.4 1.4 7.4 2.9 11.4 1.5 4.2 2.3 8.6 3.3 13.2.9 4.3 1.8 9.4 4.3 12.4 1.6 1.9 4.4 1.7 5.7-.6 1.6-2.8 1.5-6.6 2.3-9.9.6-2.6 1.7-5 4.2-5.6 1.5-.4 3.2.2 4.7.2s3.2-.6 4.7-.2c2.5.6 3.6 3 4.2 5.6.8 3.3.7 7.1 2.3 9.9 1.3 2.3 4.1 2.5 5.7.6 2.5-3 3.4-8.1 4.3-12.4 1-4.6 1.8-9 3.3-13.2 1.5-4 3.2-7 2.9-11.4C58 13.4 53.5 10.8 49 13c-3 1.5-5.6.6-8.4-1.6C38.5 9.6 36 8 32 8Z" fill="#91c73f"/></svg>
+        </div>
+        <h3>General Dentistry</h3>
+        <p>Complete family dental care from our highly trained professionals you can trust — focused on keeping your smile healthy for life. Call us to talk about the care you need.</p>
+      </div>
+      <div class="treat-card">
+        <div class="icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="26" stroke="#f26532" stroke-width="4"/><path d="M20 32.5l8 8 16-18" stroke="#f26532" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+        </div>
+        <h3>Preventive Care</h3>
+        <p>Regular check-ups and care that help protect your smile — because looking after your teeth between visits matters. Our team will explain every step in plain language.</p>
+      </div>
+      <div class="treat-card">
+        <div class="icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="24" r="12" fill="#91c73f"/><path d="M12 56c2-10 10-14 20-14s18 4 20 14" fill="#91c73f"/></svg>
+        </div>
+        <h3>Care for the Whole Family</h3>
+        <p>From children to seniors, we welcome patients of all ages. A friendly, relaxed visit — and a team that takes the time to listen to your needs and concerns.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Why choose us -->
+<section class="why" id="why-us">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="script">A little TLC goes a long way</div>
+      <h2>Reasons to <span>Choose Us</span></h2>
+      <p>Our team of dental professionals are committed to creating and maintaining healthy beautiful smiles.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-item">
+        <div class="num">01</div>
+        <h3>We Listen First</h3>
+        <p>We will listen to your needs and concerns, answer all your questions and explain every step of your treatment in a language that is easy to understand.</p>
+      </div>
+      <div class="why-item">
+        <div class="num">02</div>
+        <h3>Friendly, Relaxed Visits</h3>
+        <p>We want every visit to feel comfortable and relaxed. Our team takes the time to listen, explain your options clearly, and let your visit move at a pace you feel comfortable with.</p>
+      </div>
+      <div class="why-item">
+        <div class="num">03</div>
+        <h3>Recommended by Our Patients</h3>
+        <p>96% of reviewers recommend Southside Smiles Family Dentistry. We work hard to earn that trust at every visit.</p>
+      </div>
+    </div>
+    <div style="margin-top:40px">
+      <div class="new-pat">
+        <div>
+          <h2>New Patients Welcome</h2>
+          <p>Looking for a family dentist in Des Moines? Call us today and we will help you arrange your first appointment and answer any questions you have before your visit.</p>
+        </div>
+        <a class="btn" href="tel:+15152437641">Call (515) 243-7641</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="script">Good to know</div>
+      <h2>Frequently Asked <span>Questions</span></h2>
+    </div>
+    <div class="faq">
+      <details class="faq-item">
+        <summary>Where is Southside Smiles Family Dentistry located?</summary>
+        <p>Our practice is at 3311 SW 9th St #200, Des Moines, IA 50315, United States.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How do I book an appointment?</summary>
+        <p>You can book an appointment by calling us on (515) 243-7641 or by emailing southsidesmilesdsm@gmail.com. If you are new to the practice, our team will help you arrange your first appointment and answer any questions you have before your visit.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Do you treat children and families?</summary>
+        <p>Yes. We are a family dental practice and welcome patients of all ages.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What are your opening hours?</summary>
+        <p>Please call us on (515) 243-7641 for our current opening hours.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Can I find you on Facebook?</summary>
+        <p>Yes — you can follow Southside Smiles Family Dentistry on Facebook for news and updates from the practice.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="script">We'd love to hear from you</div>
+    <h2>Get in Touch <span>With Us</span></h2>
+    <div class="contact-grid">
+      <div>
+        <h3>Address</h3>
+        <p>Southside Smiles Family Dentistry<br>3311 SW 9th St #200<br>Des Moines, IA 50315<br>United States</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p><a class="big-phone" href="tel:+15152437641">(515) 243-7641</a></p>
+        <p style="margin-top:8px">Email: <a href="mailto:southsidesmilesdsm@gmail.com">southsidesmilesdsm@gmail.com</a></p>
+        <a class="social-btn" href="https://www.facebook.com/southsidesmilesdsm/" target="_blank" rel="noopener">Follow us on Facebook</a>
+      </div>
+      <div>
+        <h3>Opening Hours</h3>
+        <p>Please call for hours.<br><br>Call <a href="tel:+15152437641">(515) 243-7641</a> to book your appointment.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 Southside Smiles Family Dentistry, Des Moines, IA &nbsp;|&nbsp; This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>
