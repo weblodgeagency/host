@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BA Handyman LLC | Reno-Area Home Repairs</title>
+<meta name="description" content="BA Handyman LLC — carpet installation, drywall, plumbing, painting and much more. Serving Reno, Fernley, Carson City, Stead and Sparks, NV. Quality work guaranteed.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --font-sans:"Archivo","Archivo Fallback Body",Arial,sans-serif;
+  --font-heading:"Archivo","Archivo Fallback Heading",Arial,sans-serif;
+  --font-hand:"Caveat","caveat Fallback",cursive;
+  --color-graphite:#1c2220; --color-slate:#4a5550; --color-pine:#1e4a36;
+  --color-brick:#9e3527; --color-heartwood:#b07a3f; --color-primer:#f2f4f1;
+  --orange:#d2700a; --orange-hover:#b85c08; --orange-text:#ad5607; --orange-tint:#fcecd9;
+  --paper:#f7f7f4; --pine-dark:#133325; --pine-tint:#e7efe9;
+  --ink:#15191b; --ink-soft:#5b6560; --hairline:#e3e6e3; --line:#d5dad6;
+  --radius:12px; --radius-lg:16px; --radius-sm:8px;
+  --shadow-sm:0 1px 2px rgba(19,51,37,.06),0 2px 8px rgba(19,51,37,.06);
+  --shadow-md:0 2px 4px rgba(19,51,37,.06),0 12px 32px rgba(19,51,37,.12);
+  --measure:68ch; --gutter:16px; --section:64px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--font-heading);font-stretch:110%;font-weight:800;line-height:1.05;letter-spacing:-.01em}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--orange-text)}
+.hand{font-family:var(--font-hand);font-size:28px;color:var(--color-pine);font-weight:600}
+
+/* header — 76px, sticky, hairline rule */
+header.site{position:sticky;top:0;z-index:50;height:76px;background:rgba(247,247,244,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--hairline)}
+header.site .wrap{height:76px;display:flex;align-items:center;gap:32px}
+.wordmark{font-family:var(--font-heading);font-stretch:118%;font-weight:900;font-size:22px;letter-spacing:-.01em;color:var(--color-pine);text-decoration:none;white-space:nowrap;line-height:1}
+.wordmark span{color:var(--orange)}
+nav.main{margin-left:auto;display:flex;gap:28px}
+nav.main a{font-size:15px;font-weight:600;color:var(--color-slate);text-decoration:none}
+nav.main a:hover{color:var(--ink)}
+.btn{display:inline-block;background:var(--orange);color:#fff;font-weight:700;font-size:16px;text-decoration:none;padding:13px 24px;border-radius:var(--radius);border:1px solid transparent;cursor:pointer;font-family:var(--font-sans);transition:background .15s}
+.btn:hover{background:var(--orange-hover)}
+.btn.ghost{background:transparent;color:var(--color-pine);border-color:var(--color-pine)}
+.btn.ghost:hover{background:var(--pine-tint)}
+.btn.dark{background:var(--color-pine)}
+.btn.dark:hover{background:var(--pine-dark)}
+.btn.light{background:#fff;color:var(--color-pine)}
+.btn.light:hover{background:var(--pine-tint)}
+header.site .btn{padding:10px 18px;font-size:15px}
+
+/* hero */
+.hero{padding:clamp(4rem,2.8rem + 4.5vw,7rem) 0 clamp(3rem,2.2rem + 3vw,5rem)}
+.hero h1{font-size:clamp(40px,6vw,68px);max-width:16ch;margin:18px 0 20px}
+.hero h1 em{font-style:normal;color:var(--color-pine)}
+.hero .lede{font-size:19px;color:var(--ink-soft);max-width:var(--measure);margin-bottom:28px}
+.hero .lede strong{color:var(--ink)}
+.checks{list-style:none;display:flex;flex-wrap:wrap;gap:10px 28px;margin-bottom:32px}
+.checks li{font-weight:600;font-size:16px;display:flex;align-items:center;gap:9px}
+.checks li::before{content:"";width:22px;height:22px;flex:0 0 22px;border-radius:50%;background:var(--pine-tint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231e4a36' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E") center/13px no-repeat}
+.hero .cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.hero .phone-note{font-size:15px;color:var(--ink-soft);font-weight:600}
+.hero .phone-note a{color:var(--color-pine);text-decoration:none;border-bottom:1px solid var(--color-pine)}
+.hero-band{margin-top:48px;background:var(--color-pine);border-radius:var(--radius-lg);padding:28px 32px;display:flex;flex-wrap:wrap;gap:18px 40px;align-items:center;color:#fff}
+.hero-band .stat{font-family:var(--font-heading);font-stretch:110%;font-weight:800;font-size:15px;letter-spacing:.02em}
+.hero-band .stat small{display:block;font-family:var(--font-sans);font-weight:400;font-size:13px;color:#cfe0d6;letter-spacing:0;margin-top:2px}
+.hero-band .sep{width:1px;height:40px;background:rgba(255,255,255,.25)}
+
+/* sections */
+section.block{padding:var(--section) 0}
+section.block h2{font-size:clamp(30px,4vw,44px);max-width:22ch;margin:14px 0 14px}
+section.block .sub{font-size:18px;color:var(--ink-soft);max-width:var(--measure);margin-bottom:36px}
+
+/* estimate */
+.estimate{background:#fff;border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline)}
+.estimate .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.badge{font-size:14px;font-weight:700;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--color-graphite)}
+.form-card{background:var(--paper);border:1px solid var(--hairline);border-radius:var(--radius-lg);padding:32px;box-shadow:var(--shadow-sm)}
+.form-card h3{font-size:22px;margin-bottom:6px}
+.form-card p{font-size:15px;color:var(--ink-soft);margin-bottom:22px}
+.form-card label{display:block;font-size:14px;font-weight:700;margin:0 0 6px}
+.form-card input,.form-card textarea,.form-card select{width:100%;font-family:var(--font-sans);font-size:16px;padding:12px 14px;border:1px solid var(--line);border-radius:var(--radius-sm);background:#fff;color:var(--ink);margin-bottom:16px}
+.form-card input:focus,.form-card textarea:focus{outline:2px solid var(--color-pine);outline-offset:1px;border-color:var(--color-pine)}
+.form-card textarea{min-height:110px;resize:vertical}
+.form-card .btn{width:100%;text-align:center}
+.form-note{font-size:13px;color:var(--ink-soft);text-align:center;margin-top:12px}
+.contact-lines{margin-top:28px;border-top:1px solid var(--hairline);padding-top:22px}
+.contact-lines p{font-size:16px;margin-bottom:10px}
+.contact-lines a{color:var(--color-pine);font-weight:700;text-decoration:none;border-bottom:1px solid var(--color-pine)}
+
+/* services */
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc{background:#fff;border:1px solid var(--hairline);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow-sm)}
+.svc .num{font-family:var(--font-heading);font-stretch:110%;font-weight:800;font-size:13px;letter-spacing:.12em;color:var(--orange-text);text-transform:uppercase}
+.svc h3{font-size:21px;margin:10px 0 8px}
+.svc p{font-size:15px;color:var(--ink-soft)}
+.svc.wide{grid-column:span 2;background:var(--pine-tint);border-color:transparent}
+.svc.wide h3{color:var(--color-pine)}
+
+/* better experience */
+.better{background:var(--color-primer)}
+.cards4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card4{background:#fff;border:1px solid var(--hairline);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow-sm)}
+.card4 h3{font-size:19px;margin-bottom:8px}
+.card4 p{font-size:15px;color:var(--ink-soft)}
+.card4 .tick{width:34px;height:34px;border-radius:50%;background:var(--orange-tint);display:flex;align-items:center;justify-content:center;margin-bottom:16px;font-family:var(--font-heading);font-weight:800;color:var(--orange-text);font-size:16px}
+
+/* areas */
+.areas-list{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.area{background:#fff;border:1px solid var(--hairline);border-radius:var(--radius);padding:20px;text-align:center}
+.area h3{font-size:18px}
+.area p{font-size:13px;color:var(--ink-soft);margin-top:4px}
+.areas-note{margin-top:22px;font-size:15px;color:var(--ink-soft)}
+.areas-note a{color:var(--color-pine);font-weight:700}
+
+/* trust */
+.trust{background:var(--pine-dark);color:#fff;border-radius:var(--radius-lg);padding:clamp(2.5rem,2rem + 3vw,4rem)}
+.trust h2{color:#fff}
+.trust p{color:#d7e4dc;max-width:var(--measure);font-size:18px;margin-top:14px}
+.trust p strong{color:#fff}
+.trust .hand{color:#f4c995;margin-top:18px;display:block}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:step}
+.step{border-top:3px solid var(--color-pine);padding-top:20px}
+.step .n{font-family:var(--font-heading);font-stretch:118%;font-weight:900;font-size:40px;color:var(--orange);line-height:1}
+.step h3{font-size:19px;margin:12px 0 8px}
+.step p{font-size:15px;color:var(--ink-soft)}
+
+/* faq */
+.faq-list{border-top:1px solid var(--hairline)}
+.faq-list details{border-bottom:1px solid var(--hairline);padding:20px 0}
+.faq-list summary{font-family:var(--font-heading);font-stretch:110%;font-weight:700;font-size:19px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"+";font-size:24px;color:var(--orange);font-weight:800;line-height:1}
+.faq-list details[open ] summary::after{content:"–"}
+.faq-list p{margin-top:12px;color:var(--ink-soft);max-width:var(--measure);font-size:16px}
+
+/* final cta */
+.final{background:var(--color-pine);color:#fff;border-radius:var(--radius-lg);padding:clamp(2.5rem,2rem + 3vw,4rem);text-align:center}
+.final h2{color:#fff;font-size:clamp(30px,4vw,44px)}
+.final p{color:#d7e4dc;font-size:18px;max-width:56ch;margin:16px auto 28px}
+.final .cta-row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.final .alt{margin-top:18px;font-size:15px;color:#cfe0d6}
+.final .alt a{color:#fff;font-weight:700}
+
+/* footer */
+footer.site{background:var(--ink);color:#b9c1bc;padding:48px 0 32px;margin-top:var(--section)}
+footer.site .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
+footer.site h4{color:#fff;font-family:var(--font-heading);font-size:17px;margin-bottom:12px}
+footer.site p,footer.site a{font-size:15px;color:#b9c1bc;text-decoration:none;line-height:1.9}
+footer.site a:hover{color:#fff}
+footer.site .wordmark{color:#fff;font-size:24px}
+footer.site .wordmark span{color:var(--orange)}
+.demo-note{border-top:1px solid #2b3230;margin-top:36px;padding-top:20px;font-size:13px;color:#697278;text-align:center}
+.demo-note a{color:#b9c1bc;text-decoration:underline}
+
+@media (max-width:900px){
+  nav.main{display:none}
+  .estimate .grid{grid-template-columns:1fr;gap:36px}
+  .services-grid{grid-template-columns:1fr 1fr}
+  .svc.wide{grid-column:span 2}
+  .cards4{grid-template-columns:1fr 1fr}
+  .areas-list{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:1fr 1fr}
+  footer.site .cols{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .services-grid,.cards4,.steps{grid-template-columns:1fr}
+  .svc.wide{grid-column:span 1}
+  .areas-list{grid-template-columns:1fr 1fr}
+  .hero-band .sep{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="wordmark" href="#top">BA Handyman <span>LLC</span></a>
+    <nav class="main">
+      <a href="#services">Services</a>
+      <a href="#why">Why us</a>
+      <a href="#areas">Areas we serve</a>
+      <a href="#how">How it works</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn" href="tel:+17758466430">Call (775) 846-6430</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Handyman services · Reno, NV</p>
+      <h1>Reno&rsquo;s handyman, for home repairs <em>big and small.</em></h1>
+      <p class="lede">Sticking door, sagging fence, or a wall that needs patching: it&rsquo;s the same phone number, the same standard, and a handyman who knows what&rsquo;s behind the drywall. <strong>Quality work guaranteed.</strong> Call or text and talk to the folks who actually do the work.</p>
+      <ul class="checks">
+        <li>Quality Workmanship</li>
+        <li>Quoted Before Work Starts</li>
+        <li>Call or Text</li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn" href="tel:+17758466430">Call (775) 846-6430</a>
+        <a class="btn ghost" href="#estimate">Request a Free Estimate</a>
+        <span class="phone-note">or email <a href="mailto:b.ahandyman93@gmail.com">b.ahandyman93@gmail.com</a></span>
+      </div>
+      <div class="hero-band">
+        <div class="stat">Carpet installation<small>New carpet, fitted right</small></div>
+        <div class="sep"></div>
+        <div class="stat">Drywall<small>Patch, repair &amp; finish</small></div>
+        <div class="sep"></div>
+        <div class="stat">Plumbing<small>Fixes &amp; fixture swaps</small></div>
+        <div class="sep"></div>
+        <div class="stat">Painting<small>Clean lines, tidy finish</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESTIMATE -->
+  <section class="block estimate" id="estimate">
+    <div class="wrap grid">
+      <div>
+        <p class="eyebrow">Request a Free Estimate</p>
+        <h2>Tell us about the job.</h2>
+        <p class="sub">Complete the form and we&rsquo;ll get back to you with a free estimate. A photo or two helps us price it right the first time.</p>
+        <div class="badges">
+          <span class="badge">Free Estimates</span>
+          <span class="badge">Local · Reno, NV</span>
+          <span class="badge">Reliable &amp; Professional</span>
+        </div>
+        <div class="contact-lines">
+          <p>Prefer to talk? Call or text <a href="tel:+17758466430">(775) 846-6430</a></p>
+          <p>Email <a href="mailto:b.ahandyman93@gmail.com">b.ahandyman93@gmail.com</a></p>
+          <p>Follow our work on <a href="https://www.facebook.com/p/BA-handyman-LLC-100093466887560/" target="_blank" rel="noopener">Facebook</a></p>
+        </div>
+      </div>
+      <form class="form-card" action="mailto:b.ahandyman93@gmail.com" method="post" enctype="text/plain">
+        <h3>Request a Free Estimate</h3>
+        <p>Complete the form below for a free estimate.</p>
+        <label for="f-name">Your name</label>
+        <input id="f-name" name="name" type="text" placeholder="Jane Smith" required>
+        <label for="f-phone">Phone</label>
+        <input id="f-phone" name="phone" type="tel" placeholder="(775) 555-0123" required>
+        <label for="f-service">What do you need?</label>
+        <select id="f-service" name="service">
+          <option>Carpet installation</option>
+          <option>Drywall</option>
+          <option>Plumbing</option>
+          <option>Painting</option>
+          <option>Something else</option>
+        </select>
+        <label for="f-job">Tell us about the job</label>
+        <textarea id="f-job" name="job" placeholder="Describe what needs doing — and add a photo or two if you can."></textarea>
+        <button class="btn" type="submit">Send estimate request</button>
+        <p class="form-note">Your details go straight to BA Handyman LLC — never to a lead list.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="block" id="services">
+    <div class="wrap">
+      <p class="eyebrow">What we do</p>
+      <h2>One call for the work on your list.</h2>
+      <p class="sub">Carpet installation, drywall, plumbing, painting and much more — from small fixes to bigger projects, across Reno and the towns around it.</p>
+      <div class="services-grid">
+        <div class="svc">
+          <p class="num">01 · Flooring</p>
+          <h3>Carpet Installation</h3>
+          <p>New carpet measured, cut and fitted — rooms, stairs and landings, finished clean.</p>
+        </div>
+        <div class="svc">
+          <p class="num">02 · Walls</p>
+          <h3>Drywall</h3>
+          <p>Holes patched, cracks repaired and seams finished so the wall looks like new.</p>
+        </div>
+        <div class="svc">
+          <p class="num">03 · Water</p>
+          <h3>Plumbing</h3>
+          <p>Leaks fixed, faucets and fixtures swapped, and the small plumbing jobs that pile up.</p>
+        </div>
+        <div class="svc">
+          <p class="num">04 · Finish</p>
+          <h3>Painting</h3>
+          <p>Interior painting with clean lines and a tidy finish — walls, trim and touch-ups.</p>
+        </div>
+        <div class="svc wide">
+          <p class="num">05 · And much more</p>
+          <h3>Got something else on the list?</h3>
+          <p>If it&rsquo;s a home repair, there&rsquo;s a good chance we do it. Send a photo with your estimate request and we&rsquo;ll tell you straight away whether it&rsquo;s a job for us.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BETTER EXPERIENCE -->
+  <section class="block better" id="why">
+    <div class="wrap">
+      <p class="eyebrow">A better handyman experience</p>
+      <h2>A clear scope, an upfront price, and help with the work on your list.</h2>
+      <div class="cards4">
+        <div class="card4">
+          <div class="tick">✓</div>
+          <h3>Upfront pricing</h3>
+          <p>Every job is priced and agreed with you before work starts.</p>
+        </div>
+        <div class="card4">
+          <div class="tick">✓</div>
+          <h3>Real local crew</h3>
+          <p>You work directly with the people who do the job — no call center in between.</p>
+        </div>
+        <div class="card4">
+          <div class="tick">✓</div>
+          <h3>Independent local business</h3>
+          <p>BA Handyman LLC — a local Reno business, serving the towns around it.</p>
+        </div>
+        <div class="card4">
+          <div class="tick">✓</div>
+          <h3>From small fixes to bigger projects</h3>
+          <p>One call for all the things your home needs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AREAS -->
+  <section class="block" id="areas">
+    <div class="wrap">
+      <p class="eyebrow">Areas we serve</p>
+      <h2>We work in Reno and the towns around it.</h2>
+      <p class="sub">Pick your town — we cover the Reno area and the communities nearby.</p>
+      <div class="areas-list">
+        <div class="area"><h3>Reno</h3><p>Home base</p></div>
+        <div class="area"><h3>Fernley</h3><p>East of Reno</p></div>
+        <div class="area"><h3>Carson City</h3><p>South of Reno</p></div>
+        <div class="area"><h3>Stead</h3><p>North Reno</p></div>
+        <div class="area"><h3>Sparks</h3><p>Next to Reno</p></div>
+      </div>
+      <p class="areas-note">Not sure if we cover your street? <a href="tel:+17758466430">Call (775) 846-6430</a> and ask — if it&rsquo;s in the Reno area, we&rsquo;ll tell you straight away.</p>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <section class="block">
+    <div class="wrap">
+      <div class="trust">
+        <p class="eyebrow" style="color:#f4c995">Not a call center. Not a lead list.</p>
+        <h2>A real local handyman.</h2>
+        <p>When you contact us, your name doesn&rsquo;t get sold to six strangers who all call during dinner. It goes to us. We&rsquo;re <strong>BA Handyman LLC</strong> — the people who show up, do the job, and pick up the phone if something isn&rsquo;t right.</p>
+        <span class="hand">— Quality work guaranteed.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="block" id="how">
+    <div class="wrap">
+      <p class="eyebrow">How a job works</p>
+      <h2>Simple, from first call to finished job.</h2>
+      <div class="steps">
+        <div class="step">
+          <p class="n">01</p>
+          <h3>Tell us the job</h3>
+          <p>Use the estimate form with a photo or two, or call.</p>
+        </div>
+        <div class="step">
+          <p class="n">02</p>
+          <h3>We follow up</h3>
+          <p>We get in touch the way you prefer, to ask anything the photos don&rsquo;t show.</p>
+        </div>
+        <div class="step">
+          <p class="n">03</p>
+          <h3>You get a quote</h3>
+          <p>The quote covers the work described, and nothing starts until you agree to it.</p>
+        </div>
+        <div class="step">
+          <p class="n">04</p>
+          <h3>The work is scheduled</h3>
+          <p>Once you&rsquo;ve agreed to the quote, the work goes on the calendar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <p class="eyebrow">Questions</p>
+      <h2>Before you call.</h2>
+      <div class="faq-list">
+        <details>
+          <summary>Will I know the price before work starts?</summary>
+          <p>Yes. Every job is priced and agreed with you before work starts. The quote is based on what you describe and the photos you send, and it covers the work it describes.</p>
+        </details>
+        <details>
+          <summary>Should I send photos with an estimate request?</summary>
+          <p>Yes, if you can. Photos show things a description can miss, such as the wall surface, the size of the damage and how easy the spot is to reach — so the quote can be more accurate and there are fewer questions afterward.</p>
+        </details>
+        <details>
+          <summary>How soon can work start?</summary>
+          <p>That depends on the job and on what is already booked when you ask, so this website doesn&rsquo;t promise a set response time. Ask about timing when you call or send the form, and say if you have a deadline, such as a closing date or a move-in day.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="block">
+    <div class="wrap">
+      <div class="final">
+        <p class="eyebrow" style="color:#f4c995">Have a project in mind?</p>
+        <h2>Tell us about the job.</h2>
+        <p>Describe what needs doing and add a photo or two. One call for all the things your home needs.</p>
+        <div class="cta-row">
+          <a class="btn light" href="#estimate">Request a Free Estimate</a>
+          <a class="btn" href="tel:+17758466430">Call (775) 846-6430</a>
+        </div>
+        <p class="alt">or email <a href="mailto:b.ahandyman93@gmail.com">b.ahandyman93@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="wordmark" href="#top">BA Handyman <span>LLC</span></a>
+        <p style="margin-top:12px">Quality work guaranteed. Carpet installation, drywall, plumbing, painting and much more.</p>
+        <p style="margin-top:12px">Serving Reno, Fernley, Carson City, Stead and Sparks, NV.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><a href="tel:+17758466430">(775) 846-6430</a><br>
+        <a href="mailto:b.ahandyman93@gmail.com">b.ahandyman93@gmail.com</a><br>
+        <a href="https://www.facebook.com/p/BA-handyman-LLC-100093466887560/" target="_blank" rel="noopener">Facebook</a></p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <p>Carpet installation<br>Drywall<br>Plumbing<br>Painting<br>And much more</p>
+      </div>
+    </div>
+    <p class="demo-note">Free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> — this is a sample website for BA Handyman LLC.</p>
+  </div>
+</footer>
+
+</body>
+</html>
