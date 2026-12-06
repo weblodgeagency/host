@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carpet &amp; Upholstery Cleaning in Preston | Sirius Carpet Cleaning</title>
+<meta name="description" content="Carpet and upholstery cleaning in Preston and surrounding areas. Professional deep cleaning, stain removal and odour neutralisation. Eco-friendly products, safe for kids and pets.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#04070C; --bg2:#070B12; --panel:#0A0F18;
+  --ink:#EAF4FF; --chrome1:#F2F7FC; --chrome2:#9FB0C2; --chrome3:#41505F;
+  --volt:#0055FF; --volt2:#3D8FFF; --amber:#FFB03A; --coral:#FF6B7A; --red:#E8323F; --grn:#2EE6A0;
+  --line:rgba(234,244,255,.12);
+  --disp:"Chakra Petch",sans-serif; --sans:"Inter",system-ui,sans-serif; --mono:"JetBrains Mono",monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.eye{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--volt2)}
+.eye b{color:var(--amber);font-weight:700}
+h1,h2,h3{font-family:var(--disp);font-weight:700;line-height:1.02;letter-spacing:-.01em}
+h2{font-size:clamp(34px,5.4vw,58px);margin:14px 0 16px}
+h2 .accent{color:var(--volt2)}
+.lede{color:var(--chrome2);font-size:17px;max-width:640px}
+.sec{padding:84px 0;border-top:1px solid var(--line)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(4,7,12,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px;max-width:1120px;margin:0 auto}
+.brand{font-family:var(--disp);font-weight:700;line-height:1}
+.brand .name{font-size:26px;letter-spacing:.06em}
+.brand .name span{color:var(--volt2)}
+.brand .sub{font-family:var(--mono);font-size:9.5px;letter-spacing:.3em;color:var(--chrome2);margin-top:4px}
+nav{display:flex;gap:26px;font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--chrome2)}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-block;font-family:var(--mono);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:14px 22px;border-radius:4px;border:1px solid transparent;transition:.15s}
+.btn-volt{background:var(--volt);color:#fff}
+.btn-volt:hover{background:var(--volt2)}
+.btn-ghost{border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--volt2);color:var(--volt2)}
+.btn-amber{background:var(--amber);color:#04070C}
+.btn-amber:hover{background:#ffc25e}
+.hd .btn{padding:11px 18px}
+@media(max-width:760px){nav{display:none}}
+/* hero */
+.hero{padding:96px 0 80px;background:radial-gradient(900px 480px at 85% -10%,rgba(0,85,255,.28),transparent 60%),radial-gradient(700px 400px at -10% 110%,rgba(255,176,58,.10),transparent 60%),var(--bg2)}
+.hero h1{font-size:clamp(44px,7.4vw,88px);margin:18px 0 20px;max-width:820px}
+.hero h1 em{font-style:normal;color:var(--volt2)}
+.hero h1 .ylw{color:var(--amber)}
+.hero p.lede{font-size:18px}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;margin:32px 0 40px}
+.notice{display:flex;gap:14px;align-items:flex-start;border:1px solid rgba(255,176,58,.4);background:rgba(255,176,58,.07);border-radius:6px;padding:16px 18px;max-width:680px}
+.notice .tag{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.14em;color:var(--amber);white-space:nowrap;padding-top:3px}
+.notice p{color:var(--chrome1);font-size:15px}
+.notice p b{color:var(--amber)}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:64px}
+.stat{padding:22px 20px;border-left:1px solid var(--line);background:var(--panel)}
+.stat:first-child{border-left:0}
+.stat .n{font-family:var(--disp);font-size:22px;font-weight:700;line-height:1.1}
+.stat .n span{color:var(--volt2)}
+.stat .l{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--chrome2);margin-top:8px}
+@media(max-width:760px){.stats{grid-template-columns:1fr 1fr}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}}
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.svc{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:26px 24px;transition:.15s}
+.svc:hover{border-color:var(--volt2)}
+.svc .num{font-family:var(--mono);font-size:12px;color:var(--volt2);letter-spacing:.14em}
+.svc h3{font-size:22px;margin:14px 0 10px}
+.svc p{color:var(--chrome2);font-size:15px}
+.svc .go{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--amber);display:block;margin-top:16px}
+@media(max-width:820px){.svc-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.svc-grid{grid-template-columns:1fr}}
+/* method */
+.phases{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
+.phase{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:28px}
+.phase .ph{font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--chrome3);text-transform:uppercase}
+.phase h3{font-size:26px;margin:10px 0 10px}
+.phase p{color:var(--chrome2);font-size:15px}
+.phase blockquote{margin-top:16px;padding-left:14px;border-left:3px solid var(--volt);color:var(--chrome1);font-size:15px;font-weight:500}
+@media(max-width:700px){.phases{grid-template-columns:1fr}}
+/* why */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.why{border:1px solid var(--line);border-radius:8px;padding:26px 24px;background:var(--bg2)}
+.why .ic{font-family:var(--disp);font-size:30px;color:var(--grn)}
+.why h3{font-size:20px;margin:12px 0 8px}
+.why p{color:var(--chrome2);font-size:15px}
+@media(max-width:760px){.why-grid{grid-template-columns:1fr}}
+/* recent work */
+.work-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
+.work{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--panel)}
+.work .art{height:190px;display:flex;align-items:flex-end;padding:20px;background:linear-gradient(135deg,#0A0F18 0%,#0d1b33 55%,#123a6b 100%);position:relative}
+.work .art::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent 0 14px,rgba(234,244,255,.03) 14px 15px)}
+.work .art .big{font-family:var(--disp);font-weight:700;font-size:30px;line-height:1.05;position:relative;z-index:1}
+.work .art .big span{color:var(--amber)}
+.work .body{padding:22px 24px}
+.work .body .d{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--volt2)}
+.work .body h3{font-size:21px;margin:10px 0 8px}
+.work .body p{color:var(--chrome2);font-size:15px}
+@media(max-width:700px){.work-grid{grid-template-columns:1fr}}
+/* booking strip */
+.book{background:var(--volt);border-radius:10px;padding:44px 40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+.book h2{color:#fff;margin:0 0 8px;font-size:clamp(28px,4vw,42px)}
+.book p{color:rgba(255,255,255,.85);max-width:520px}
+.book .btn-amber{font-size:14px;padding:16px 26px}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:16px;margin-top:40px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:30px}
+.card h3{font-size:22px;margin-bottom:18px}
+.row{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-top:1px solid var(--line);font-size:15px}
+.row:first-of-type{border-top:0}
+.row .k{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--chrome2);padding-top:3px;white-space:nowrap}
+.row .v{text-align:right;color:var(--chrome1)}
+.row .v a{color:var(--volt2)}
+.row .v a:hover{text-decoration:underline}
+@media(max-width:760px){.contact-grid{grid-template-columns:1fr}}
+/* footer */
+footer{border-top:1px solid var(--line);padding:56px 0 40px;background:var(--bg2)}
+.ft{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px}
+.ft .brand .name{font-size:34px}
+.ft p{color:var(--chrome2);font-size:14px;max-width:420px;margin-top:12px}
+.ft-links{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--chrome2);display:flex;flex-direction:column;gap:10px}
+.ft-links a:hover{color:var(--ink)}
+.demo-note{margin-top:40px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--chrome3)}
+.demo-note a{color:var(--volt2)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="hd">
+    <a class="brand" href="#">
+      <div class="name">SIRIUS<span>.</span></div>
+      <div class="sub">CARPET &amp; UPHOLSTERY CLEANING</div>
+    </a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#method">The Method</a>
+      <a href="#work">Recent Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-volt" href="tel:+447563933154">07563 933154</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eye"><b>///</b>&nbsp; Carpet &amp; Upholstery Cleaning — Preston &amp; Surrounding Areas</p>
+    <h1>Your carpet isn&rsquo;t dirty.<br>It&rsquo;s <em>holding years</em> of grime —<br>and a <span class="ylw">deep clean</span> is the only thing that gets it out.</h1>
+    <p class="lede">Sirius Carpet &amp; Upholstery Cleaning brings professional deep cleaning to homes across Preston and the surrounding areas — carpets, upholstery, rugs and leather, cleaned properly with eco-friendly products that are safe for kids and pets.</p>
+    <div class="cta-row">
+      <a class="btn btn-volt" href="tel:+447563933154">Call 07563 933154</a>
+      <a class="btn btn-ghost" href="https://www.facebook.com/people/Sirius-Carpet-Cleaning/61578755826937/" target="_blank" rel="noopener">Message us on Facebook →</a>
+    </div>
+    <div class="notice">
+      <span class="tag">◆ CHRISTMAS</span>
+      <p><b>Not many slots left before Christmas.</b> If you would like to book in before the holidays, send us a message on Facebook and we will get you in.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="n">Open <span>24 hours</span></div><div class="l">Message any time</div></div>
+      <div class="stat"><div class="n">Preston <span>&amp; beyond</span></div><div class="l">Surrounding areas covered</div></div>
+      <div class="stat"><div class="n">Fully <span>insured</span></div><div class="l">Professionally trained</div></div>
+      <div class="stat"><div class="n">Eco-<span>friendly</span></div><div class="l">Safe for kids &amp; pets</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <p class="eye"><b>///</b>&nbsp; The Services</p>
+    <h2>Everything we touch<br>gets the <span class="accent">Sirius standard.</span></h2>
+    <p class="lede">Six services. One proper process — pre-cleaning treatment, agitation, deep clean, then stain removal and odour neutralisation. No shortcuts, no residue left behind.</p>
+    <div class="svc-grid">
+      <div class="svc"><div class="num">01 / CARPET</div><h3>Carpet Cleaning</h3><p>Professional deep cleaning for lounge, bedroom and hallway carpets — including heavily stained carpets brought back to life.</p><span class="go">Book a carpet clean →</span></div>
+      <div class="svc"><div class="num">02 / UPHOLSTERY</div><h3>Upholstery Cleaning</h3><p>Sofas and chairs deep cleaned and refreshed, with the same care we give every carpet.</p><span class="go">Book an upholstery clean →</span></div>
+      <div class="svc"><div class="num">03 / RUGS</div><h3>Rug Cleaning</h3><p>Rugs cleaned properly — pre-treated, agitated and deep cleaned so the pile stands up again.</p><span class="go">Book a rug clean →</span></div>
+      <div class="svc"><div class="num">04 / LEATHER</div><h3>Leather Cleaning &amp; Conditioning</h3><p>Leather cleaned and conditioned to keep it soft, supple and looking its best.</p><span class="go">Book a leather clean →</span></div>
+      <div class="svc"><div class="num">05 / STAINS</div><h3>Stain Removal</h3><p>Stubborn stains treated and lifted — we tell you honestly what will come out and what will not, before we start.</p><span class="go">Ask about a stain →</span></div>
+      <div class="svc"><div class="num">06 / ODOUR</div><h3>Odour Neutralisation</h3><p>Odours neutralised at the source, not covered up — so the room smells clean after we leave, not just during the visit.</p><span class="go">Ask about odours →</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="method">
+  <div class="wrap">
+    <p class="eye"><b>///</b>&nbsp; The Standard</p>
+    <h2>The same four phases.<br>Every single job.</h2>
+    <p class="lede">There is no premium tier where you finally get the real cleaning. There is one process and everybody gets it — powered by the Enforcer Heavy Duty Performance 3 Stage Vacuum System.</p>
+    <div class="phases">
+      <div class="phase"><div class="ph">Phase 01</div><h3>Pre-cleaning treatment</h3><p>We start by treating the carpet or upholstery before anything gets properly wet. The treatment loosens the soil and oils bonded into the fibres so the clean that follows actually reaches them.</p><blockquote>Loosen it first. Clean second. Anything else is just rinsing the surface.</blockquote></div>
+      <div class="phase"><div class="ph">Phase 02</div><h3>Agitation</h3><p>We work the treatment down into the pile. Agitation drives the solution to the base of the fibres, where the soil actually lives — not just the top you can see.</p><blockquote>The dirt you can see is the least of it. The dirt at the base is the job.</blockquote></div>
+      <div class="phase"><div class="ph">Phase 03</div><h3>Deep clean</h3><p>The Enforcer Heavy Duty Performance 3 Stage Vacuum System does the heavy lifting — a proper deep clean that pulls soil and moisture back out of the carpet instead of leaving it in there.</p><blockquote>Heat and chemistry loosen the soil. The vacuum decides whether it leaves the building.</blockquote></div>
+      <div class="phase"><div class="ph">Phase 04</div><h3>Stain removal &amp; odour neutralisation</h3><p>We finish on the stains and the smells — treated properly, then neutralised, so the room is genuinely clean when we walk out.</p><blockquote>A clean carpet should smell of nothing. Fresh is not a fragrance.</blockquote></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <p class="eye"><b>///</b>&nbsp; Why Sirius</p>
+    <h2>Done properly,<br>or not at all.</h2>
+    <div class="why-grid">
+      <div class="why"><div class="ic">✓</div><h3>Professionally trained &amp; fully insured</h3><p>You are letting someone into your home. We are trained for the work and insured for it — so you can book with confidence.</p></div>
+      <div class="why"><div class="ic">◆</div><h3>Eco-friendly products</h3><p>Our cleaning products are eco-friendly and safe for kids and pets. A deep clean should not leave anything behind that worries you.</p></div>
+      <div class="why"><div class="ic">▲</div><h3>The Enforcer system</h3><p>We clean with the Enforcer Heavy Duty Performance 3 Stage Vacuum System — serious equipment for a serious deep clean.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="work">
+  <div class="wrap">
+    <p class="eye"><b>///</b>&nbsp; Real Work — Preston</p>
+    <h2>Recent work,<br>straight from the job.</h2>
+    <p class="lede">Real jobs in real Preston homes — not a stock library. Every clean below is a job we actually did.</p>
+    <div class="work-grid">
+      <div class="work">
+        <div class="art"><div class="big">Heavily stained<br><span>lounge carpet.</span></div></div>
+        <div class="body"><div class="d">08 November 2026 · Carpet Cleaning</div><h3>A lounge carpet, brought back</h3><p>A heavily stained lounge carpet, deep cleaned with the full four-phase process — pre-treatment, agitation, deep clean, stain removal and odour neutralisation.</p></div>
+      </div>
+      <div class="work">
+        <div class="art"><div class="big">Christmas bookings<br><span>now open.</span></div></div>
+        <div class="body"><div class="d">27 November 2026 · Booking Update</div><h3>Not many slots left before Christmas</h3><p>Our Christmas diary is filling fast. If you would like your carpets and sofas fresh for the holidays, message us on Facebook to book your slot.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="book">
+      <div>
+        <h2>Ready when you are.<br>One message. Cleanest carpets you&rsquo;ve had.</h2>
+        <p>Message us on Facebook or call — we are open 24 hours, and we will tell you honestly what we can do for your carpets before we start.</p>
+      </div>
+      <a class="btn btn-amber" href="https://www.facebook.com/people/Sirius-Carpet-Cleaning/61578755826937/" target="_blank" rel="noopener">Message on Facebook →</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="contact">
+  <div class="wrap">
+    <p class="eye"><b>///</b>&nbsp; Contact</p>
+    <h2>Get in touch.</h2>
+    <div class="contact-grid">
+      <div class="card">
+        <h3>Sirius Carpet &amp; Upholstery Cleaning</h3>
+        <div class="row"><span class="k">Phone</span><span class="v"><a href="tel:+447563933154">07563 933154</a></span></div>
+        <div class="row"><span class="k">Email</span><span class="v"><a href="mailto:Sirius.carpetcleaning@outlook.com">Sirius.carpetcleaning@outlook.com</a></span></div>
+        <div class="row"><span class="k">Facebook</span><span class="v"><a href="https://www.facebook.com/people/Sirius-Carpet-Cleaning/61578755826937/" target="_blank" rel="noopener">Sirius Carpet Cleaning</a></span></div>
+        <div class="row"><span class="k">Address</span><span class="v">Cottam Ave, Ingol,<br>Preston PR2 3XD, United Kingdom</span></div>
+        <div class="row"><span class="k">Hours</span><span class="v">Open 24 hours</span></div>
+      </div>
+      <div class="card">
+        <h3>Before you book</h3>
+        <div class="row"><span class="k">01</span><span class="v" style="text-align:left">Message us on Facebook with a photo of the carpet or sofa — we will tell you what we can do before we start.</span></div>
+        <div class="row"><span class="k">02</span><span class="v" style="text-align:left">We cover Preston and the surrounding areas.</span></div>
+        <div class="row"><span class="k">03</span><span class="v" style="text-align:left">Eco-friendly products, safe for kids and pets — professionally trained and fully insured.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div>
+        <a class="brand" href="#">
+          <div class="name">SIRIUS<span style="color:var(--volt2)">.</span></div>
+          <div class="sub">CARPET &amp; UPHOLSTERY CLEANING</div>
+        </a>
+        <p>Carpet and upholstery cleaning in Preston and surrounding areas. Professional deep cleaning, stain removal and odour neutralisation.</p>
+      </div>
+      <div class="ft-links">
+        <a href="#services">Services</a>
+        <a href="#method">The Method</a>
+        <a href="#work">Recent Work</a>
+        <a href="https://www.facebook.com/people/Sirius-Carpet-Cleaning/61578755826937/" target="_blank" rel="noopener">Facebook</a>
+        <a href="tel:+447563933154">07563 933154</a>
+      </div>
+    </div>
+    <p class="demo-note">Free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> — this is a sample website to show how a proper website could look for Sirius Carpet Cleaning.</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sarah Chiswell Interiors — Interior Designer in Plymouth</title>
+<meta name="description" content="A friendly boutique Interior Design studio with a timeless vibe. Interior design and home staging in Plymouth, UK.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#303030;
+    --ink-soft:#5d5d61;
+    --teal:#2b5672;
+    --sage:#737b70;
+    --cream:#fef6ed;
+    --cream-2:#fef3e5;
+    --line:#e2e2e2;
+    --white:#ffffff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Raleway',sans-serif;font-weight:300;color:var(--ink);background:var(--white);line-height:1.7;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif;font-weight:500;line-height:1.15}
+  a{color:var(--teal);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+  .eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--sage);font-weight:500}
+
+  /* Header */
+  header{border-bottom:1px solid var(--line);background:var(--white);position:sticky;top:0;z-index:10}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:18px 28px;max-width:1120px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:14px}
+  .monogram{width:52px;height:52px;border:1.5px solid var(--ink);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;letter-spacing:.04em;color:var(--ink);flex-shrink:0}
+  .brand-name{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:600;line-height:1.05;color:var(--ink)}
+  .brand-name small{display:block;font-family:'Raleway',sans-serif;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--sage);font-weight:500;margin-top:2px}
+  .nav-links{display:flex;gap:34px;align-items:center}
+  .nav-links a{color:var(--ink);font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:400}
+  .nav-links a:hover{color:var(--teal);text-decoration:none}
+  .btn{display:inline-block;background:var(--teal);color:#fff !important;padding:13px 30px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;border-radius:2px}
+  .btn:hover{background:#21455c;text-decoration:none}
+  @media(max-width:760px){.nav-links{display:none}}
+
+  /* Hero */
+  .hero{padding:88px 0 70px;text-align:center;background:var(--white)}
+  .hero h1{font-size:clamp(38px,6vw,66px);margin:26px auto 0;max-width:900px}
+  .hero h1 em{font-style:italic;color:var(--teal)}
+  .hero p.lead{max-width:680px;margin:28px auto 0;font-size:17px;color:var(--ink-soft)}
+  .hero .rule{width:64px;height:1px;background:var(--sage);margin:34px auto 0}
+
+  /* Intro band */
+  .intro{background:var(--cream);padding:74px 0}
+  .intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .intro h2{font-size:clamp(30px,3.6vw,42px);margin-top:14px}
+  .intro p{color:var(--ink-soft);font-size:16px;margin-top:18px}
+  .intro p strong{color:var(--ink);font-weight:500}
+  @media(max-width:760px){.intro-grid{grid-template-columns:1fr;gap:28px}}
+
+  /* Design panels (photo placeholders — design only, no stock images) */
+  .panel{border:1px solid var(--line);background:var(--white)}
+  .panel-art{height:230px;display:flex;align-items:flex-end;padding:22px;position:relative;overflow:hidden}
+  .panel-art span.big{font-family:'Cormorant Garamond',serif;font-size:120px;line-height:.8;color:rgba(255,255,255,.55);font-weight:500}
+  .panel-art span.tag{position:absolute;top:16px;left:20px;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:rgba(255,255,255,.9);font-weight:500}
+  .art-1{background:linear-gradient(135deg,#2b5672 0%,#5d7f92 55%,#8ba3ad 100%)}
+  .art-2{background:linear-gradient(135deg,#737b70 0%,#9aa292 55%,#c3c8b8 100%)}
+  .art-3{background:linear-gradient(135deg,#b98a5e 0%,#cbb391 55%,#e6d9c3 100%)}
+  .panel-body{padding:24px 24px 28px}
+  .panel-body h3{font-size:26px}
+  .panel-body p{color:var(--ink-soft);font-size:15px;margin-top:8px}
+  .panel-body .date{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--sage);font-weight:500;margin-top:14px}
+
+  /* Projects */
+  .projects{padding:84px 0}
+  .section-head{text-align:center;max-width:640px;margin:0 auto 54px}
+  .section-head h2{font-size:clamp(32px,4vw,46px);margin-top:14px}
+  .section-head p{color:var(--ink-soft);margin-top:14px;font-size:16px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  @media(max-width:820px){.cards{grid-template-columns:1fr}}
+
+  /* Services */
+  .services{background:var(--cream-2);padding:84px 0}
+  .services-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 64px;margin-top:48px}
+  .service{border-top:1px solid #d8cfc2;padding:26px 0}
+  .service h3{font-size:28px}
+  .service h3 span{color:var(--teal);font-style:italic}
+  .service p{color:var(--ink-soft);font-size:15px;margin-top:6px}
+  @media(max-width:760px){.services-grid{grid-template-columns:1fr}}
+
+  /* Process strip */
+  .process{padding:84px 0}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:48px}
+  .step{border:1px solid var(--line);padding:32px 28px;text-align:center}
+  .step .num{font-family:'Cormorant Garamond',serif;font-size:44px;color:var(--teal);line-height:1}
+  .step h3{font-size:24px;margin-top:12px}
+  .step p{color:var(--ink-soft);font-size:15px;margin-top:8px}
+  @media(max-width:760px){.steps{grid-template-columns:1fr}}
+
+  /* Contact */
+  .contact{background:var(--ink);color:#f2efe9;padding:84px 0}
+  .contact h2{font-size:clamp(32px,4vw,46px);color:#fff}
+  .contact .eyebrow{color:#b9c4bd}
+  .contact-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;margin-top:40px}
+  .contact p{color:#d8d5cd;font-size:16px}
+  .contact a{color:#fff}
+  .contact-list{list-style:none}
+  .contact-list li{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.16);font-size:16px}
+  .contact-list li span{display:block;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#b9c4bd;font-weight:500;margin-bottom:4px}
+  .contact .btn{margin-top:30px}
+  @media(max-width:760px){.contact-grid{grid-template-columns:1fr}}
+
+  footer{background:#1d1d1d;color:#9a9a9a;padding:34px 0;font-size:13px}
+  footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+  footer a{color:#cfcfcf}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <a class="brand" href="#" style="text-decoration:none">
+      <span class="monogram">SC</span>
+      <span class="brand-name">Sarah Chiswell<small>Interiors &middot; Plymouth</small></span>
+    </a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Interior Design Studio</p>
+    <h1>Interior Designer in Plymouth<br><em>Creating Timeless, Elegant Homes</em></h1>
+    <p class="lead">A friendly boutique Interior Design studio with a timeless vibe.</p>
+    <div class="rule"></div>
+  </div>
+</section>
+
+<section class="intro" id="about">
+  <div class="wrap intro-grid">
+    <div>
+      <p class="eyebrow">About the Studio</p>
+      <h2>Thoughtful interiors, designed around the way you live.</h2>
+    </div>
+    <div>
+      <p>Sarah Chiswell Interiors is a friendly boutique interior design studio based in Plymouth, with a timeless vibe that runs through every project.</p>
+      <p>From home design and home staging to holiday-let bathrooms and bespoke joinery, the studio creates calm, considered spaces that feel elegant yet effortless &mdash; homes designed to be lived in and loved.</p>
+      <p><strong>Based in Hartley, Plymouth</strong> &mdash; working with homeowners across Plymouth and the surrounding area.</p>
+    </div>
+  </div>
+</section>
+
+<section class="projects" id="projects">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Latest Projects</p>
+      <h2>Recent work from the studio</h2>
+      <p>A look at what Sarah Chiswell Interiors has been working on lately &mdash; transformations, bathrooms and bespoke pieces.</p>
+    </div>
+    <div class="cards">
+      <article class="panel">
+        <div class="panel-art art-1"><span class="tag">Before &amp; After</span><span class="big">T</span></div>
+        <div class="panel-body">
+          <h3>Project Totnes</h3>
+          <p>A before &amp; after transformation of a period home &mdash; living rooms, hallway and bathroom redesigned with natural materials and layered lighting.</p>
+          <p class="date">2 December 2026</p>
+        </div>
+      </article>
+      <article class="panel">
+        <div class="panel-art art-2"><span class="tag">Holiday Let</span><span class="big">B</span></div>
+        <div class="panel-body">
+          <h3>Holiday-Let Bathroom</h3>
+          <p>A fresh bathroom designed for a holiday let &mdash; practical, welcoming and finished with a timeless touch for guests.</p>
+          <p class="date">24 November 2026</p>
+        </div>
+      </article>
+      <article class="panel">
+        <div class="panel-art art-3"><span class="tag">Bespoke Joinery</span><span class="big">J</span></div>
+        <div class="panel-body">
+          <h3>Bespoke Bench</h3>
+          <p>A bespoke bench, made to measure &mdash; joinery designed to fit the home and the way its owners live.</p>
+          <p class="date">17 November 2026</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <p class="eyebrow">What We Do</p>
+    <h2 class="serif" style="font-size:clamp(32px,4vw,46px);margin-top:14px">Interior design &amp; home staging</h2>
+    <div class="services-grid">
+      <div class="service">
+        <h3>Interior <span>Design</span></h3>
+        <p>Full interior design for your home &mdash; considered schemes, colours, materials and furniture, designed around you.</p>
+      </div>
+      <div class="service">
+        <h3>Home <span>Staging</span></h3>
+        <p>Styling that helps a home show at its very best &mdash; calm, welcoming rooms that buyers and guests can picture themselves in.</p>
+      </div>
+      <div class="service">
+        <h3>Home <span>Design</span></h3>
+        <p>Thoughtful design for the rooms you live in every day, from a single space to a whole home.</p>
+      </div>
+      <div class="service">
+        <h3>Holiday-Let <span>Bathrooms</span></h3>
+        <p>Bathrooms designed for holiday lets &mdash; hard-wearing, easy to look after and beautiful for every guest.</p>
+      </div>
+      <div class="service">
+        <h3>Bespoke <span>Joinery</span></h3>
+        <p>Made-to-measure joinery, such as bespoke benches and storage, crafted to fit your home perfectly.</p>
+      </div>
+      <div class="service">
+        <h3>A Timeless <span>Vibe</span></h3>
+        <p>A friendly, boutique approach &mdash; elegant interiors that feel calm and considered, never overdone.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="process">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">How It Works</p>
+      <h2>Starting your project</h2>
+      <p>Every project begins with a conversation. Get in touch to talk about your home and what you would like to change.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="num">01</div>
+        <h3>Get in touch</h3>
+        <p>Email or call the studio to tell us about your home and your project.</p>
+      </div>
+      <div class="step">
+        <div class="num">02</div>
+        <h3>Talk it through</h3>
+        <p>We discuss your space, your style and how you live &mdash; and what a timeless finish could look like for you.</p>
+      </div>
+      <div class="step">
+        <div class="num">03</div>
+        <h3>Design &amp; deliver</h3>
+        <p>Your interior is designed around you, from first ideas through to the finished room.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="eyebrow">Get in Touch</p>
+    <h2>Have a project in mind?</h2>
+    <div class="contact-grid">
+      <div>
+        <p>We would love to hear about your home. Email or call Sarah Chiswell Interiors to start the conversation &mdash; or follow the studio on Facebook to see the latest projects.</p>
+        <a class="btn" href="mailto:hello@sarahchiswellinteriors.co.uk">Email the studio</a>
+        <p style="margin-top:26px;font-size:14px;color:#b9c4bd">Follow us: <a href="https://www.facebook.com/sarahchiswellinteriors" target="_blank" rel="noopener">Facebook &mdash; Sarah Chiswell Interiors</a></p>
+      </div>
+      <ul class="contact-list">
+        <li><span>Email</span><a href="mailto:hello@sarahchiswellinteriors.co.uk">hello@sarahchiswellinteriors.co.uk</a></li>
+        <li><span>Phone</span><a href="tel:+447740627903">+44 7740 627903</a></li>
+        <li><span>Address</span>Russell Ave, Hartley, Plymouth PL3 5RA, United Kingdom</li>
+        <li><span>Opening hours</span>Monday &ndash; Friday: 9 AM &ndash; 5 PM<br>Saturday &amp; Sunday: Closed</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Sarah Chiswell Interiors &middot; Plymouth, UK</span>
+    <span>Free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
