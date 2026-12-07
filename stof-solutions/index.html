@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stof Solutions — Kitchen &amp; Bathroom Fitters Manchester</title>
+<meta name="description" content="Stof Solutions — kitchen fitting, full kitchen installs and general renovations in Manchester. Carpentry, tiling, painting, flooring and more. Get a free quote today.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{ --primary:#446084; --dark:#001d39; --bronze:#985e23; --grey:#f1f1f1; --text:#444; --muted:#777; }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:"Lato",sans-serif;font-weight:400;color:var(--text);line-height:1.6;background:#fff}
+  a{color:var(--primary);text-decoration:none}
+  .wrap{max-width:1170px;margin:0 auto;padding:0 20px}
+  /* Top bar */
+  .topbar{background:var(--dark);color:#fff;font-size:14px}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;min-height:30px;flex-wrap:wrap;gap:4px 20px;padding-top:5px;padding-bottom:5px}
+  .topbar a{color:#fff}
+  .topbar a:hover{text-decoration:underline}
+  /* Header — like AH: white, 90px, logo left, bold nav right */
+  header{background:#fff;border-bottom:1px solid #ececec}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:90px;gap:20px;flex-wrap:wrap}
+  .logo{font-size:30px;font-weight:900;color:var(--dark);letter-spacing:.5px;line-height:1.1}
+  .logo span{color:var(--primary)}
+  .logo small{display:block;font-family:"Dancing Script",cursive;font-weight:400;font-size:19px;color:var(--bronze);letter-spacing:0}
+  nav ul{list-style:none;display:flex;gap:28px;flex-wrap:wrap}
+  nav a{font-weight:700;color:#333;font-size:15px}
+  nav a:hover{color:var(--primary)}
+  .btn{display:inline-block;background:var(--primary);color:#fff;font-weight:700;padding:13px 28px;border-radius:4px;font-size:16px;border:2px solid var(--primary)}
+  .btn:hover{background:#38506e;border-color:#38506e}
+  .btn-outline{background:transparent;color:#fff;border-color:#fff}
+  .btn-outline:hover{background:#fff;color:var(--primary)}
+  .btn-bronze{background:var(--bronze);border-color:var(--bronze)}
+  .btn-bronze:hover{background:#7d4c1c;border-color:#7d4c1c}
+  /* Hero — navy banner like AH's image hero, headline + subtext + CTA */
+  .hero{background:linear-gradient(135deg,#001d39 0%,#446084 100%);color:#fff;text-align:center;padding:84px 20px 90px}
+  .hero h1{font-size:44px;font-weight:700;line-height:1.2;max-width:900px;margin:0 auto 18px}
+  .hero p{font-size:19px;max-width:760px;margin:0 auto 30px;color:#e8edf3}
+  .hero .cta-row{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+  /* Intro */
+  section{padding:64px 0}
+  .section-title{text-align:center;font-size:32px;font-weight:700;color:var(--dark);margin-bottom:12px}
+  .section-sub{text-align:center;max-width:760px;margin:0 auto 40px;font-size:17px}
+  .script{font-family:"Dancing Script",cursive;font-size:26px;color:var(--bronze);text-align:center;margin-bottom:6px}
+  /* Three feature blocks — mirrors AH's three-column intro */
+  .features{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+  .feature{border-top:4px solid var(--primary);padding:26px 6px 0;text-align:left}
+  .feature h3{font-size:22px;font-weight:700;color:var(--dark);margin-bottom:10px}
+  .feature p{margin-bottom:18px}
+  .feature a{font-weight:700}
+  /* Services grid */
+  .grey{background:var(--grey)}
+  .services{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .service{background:#fff;border:1px solid #e3e3e3;border-radius:4px;padding:28px 20px;text-align:center}
+  .service .num{font-size:15px;font-weight:900;color:var(--bronze);letter-spacing:1px}
+  .service h3{font-size:19px;font-weight:700;color:var(--dark);margin:10px 0 8px}
+  .service p{font-size:15px;color:var(--muted)}
+  /* About / why */
+  .about{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:start}
+  .about h2{font-size:30px;font-weight:700;color:var(--dark);margin-bottom:14px}
+  .about p{margin-bottom:14px}
+  .hours-box{background:var(--grey);border-radius:4px;padding:28px}
+  .hours-box h3{font-size:20px;font-weight:700;color:var(--dark);margin-bottom:14px}
+  .hours-box table{width:100%;border-collapse:collapse;font-size:16px}
+  .hours-box td{padding:8px 0;border-bottom:1px solid #ddd}
+  .hours-box td:last-child{text-align:right;font-weight:700;color:var(--dark)}
+  /* Quote CTA — mirrors AH's dark quote section */
+  .quote{background:var(--dark);color:#fff;text-align:center}
+  .quote h2{font-size:32px;font-weight:700;margin-bottom:12px}
+  .quote p{max-width:720px;margin:0 auto 28px;color:#dbe3ec;font-size:17px}
+  .quote .cta-row{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+  .quote .phone-big{font-size:24px;font-weight:900;color:#fff}
+  /* Footer */
+  footer{background:#111;color:#bbb;padding:44px 0 20px;font-size:15px}
+  footer .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-bottom:30px}
+  footer h4{color:#fff;font-size:17px;font-weight:700;margin-bottom:12px}
+  footer a{color:#ddd}
+  footer a:hover{color:#fff;text-decoration:underline}
+  footer .bottom{border-top:1px solid #333;padding-top:18px;text-align:center;font-size:14px}
+  @media (max-width:900px){
+    .features{grid-template-columns:1fr}
+    .services{grid-template-columns:repeat(2,1fr)}
+    .about{grid-template-columns:1fr}
+    footer .cols{grid-template-columns:1fr}
+    .hero h1{font-size:32px}
+    header .wrap{min-height:70px}
+  }
+  @media (max-width:520px){ .services{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>Manchester, UK &nbsp;|&nbsp; Mon&ndash;Fri 8am&ndash;5pm &nbsp;&middot;&nbsp; Sat 8am&ndash;12pm</span>
+    <span><a href="tel:+447480469406">07480 469406</a> &nbsp;&middot;&nbsp; <a href="mailto:Tarazmostofi@gmail.com">Tarazmostofi@gmail.com</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#">STOF <span>SOLUTIONS</span><small>Kitchen &amp; Bathroom Fitters</small></a>
+    <nav>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#hours">Opening Hours</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="tel:+447480469406">Call 07480 469406</a>
+  </div>
+</header>
+
+<div class="hero">
+  <h1>Expert Kitchen &amp; Bathroom Fitters in Manchester | Stof Solutions</h1>
+  <p>Kitchen fitting, full kitchen installs and general renovations across Manchester — quality workmanship, fitted with care.</p>
+  <div class="cta-row">
+    <a class="btn btn-bronze" href="tel:+447480469406">Contact Us Today</a>
+    <a class="btn btn-outline" href="#services">View Our Services</a>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <p class="script">Quality work, fitted with care</p>
+    <h2 class="section-title">Professional Home Renovations</h2>
+    <p class="section-sub">Our friendly, professional team takes pride in every home refurbishment we do. We provide high-quality home improvements across Manchester — from a single room refresh to a full renovation.</p>
+    <div class="features">
+      <div class="feature">
+        <h3>Trusted Kitchen Installers</h3>
+        <p>We are expert kitchen installers. From full kitchen installations to the finishing touches, we fit kitchens properly — no shortcuts, just reliable, quality craftsmanship.</p>
+        <a href="#contact">Get a Free Quote &rarr;</a>
+      </div>
+      <div class="feature">
+        <h3>Full Renovations &amp; Rip-Outs</h3>
+        <p>From rip-out to refit, we manage the whole job. Our team handles the strip-out, the rebuild and the finish, so your renovation is completed with as little disruption as possible.</p>
+        <a href="#contact">Discuss Your Project &rarr;</a>
+      </div>
+      <div class="feature">
+        <h3>Carpentry &amp; Handyman Work</h3>
+        <p>Alongside kitchens and bathrooms, we take on carpentry and general handyman work — the skilled finishing jobs that make a home feel complete.</p>
+        <a href="#services">See All Services &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="grey" id="services">
+  <div class="wrap">
+    <h2 class="section-title">Our Services</h2>
+    <p class="section-sub">Everything your home needs, fitted by one trusted team in Manchester.</p>
+    <div class="services">
+      <div class="service"><span class="num">01</span><h3>Kitchen Installations</h3><p>Full kitchen installs, fitted properly from start to finish.</p></div>
+      <div class="service"><span class="num">02</span><h3>Carpentry &amp; Handyman Work</h3><p>Skilled carpentry and general handyman jobs around the home.</p></div>
+      <div class="service"><span class="num">03</span><h3>Painting &amp; Decorating</h3><p>Fresh paint and decorating to finish your rooms beautifully.</p></div>
+      <div class="service"><span class="num">04</span><h3>Tiling &amp; Dry Lining</h3><p>Neat tiling and dry lining for kitchens, bathrooms and more.</p></div>
+      <div class="service"><span class="num">05</span><h3>Minor Plumbing &amp; Electrics</h3><p>Small plumbing and electrical work as part of your renovation.</p></div>
+      <div class="service"><span class="num">06</span><h3>Full Renovations &amp; Rip-Outs</h3><p>Complete rip-outs and full home renovations, managed end to end.</p></div>
+      <div class="service"><span class="num">07</span><h3>Flooring</h3><p>New flooring fitted to complete your kitchen or home renovation.</p></div>
+      <div class="service"><span class="num">08</span><h3>Blinds &amp; Shutters</h3><p>Blinds and shutters fitted to finish the room in style.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <h2>Kitchen Fitting &amp; Renovations in Manchester</h2>
+      <p>Stof Solutions is a Manchester-based kitchen and bathroom fitter, specialising in kitchen fitting, full kitchen installs and general renovations.</p>
+      <p>Whether it is a brand-new kitchen, a bathroom refresh, or a full rip-out and renovation, we bring the same care to every job — tidy work, clear communication, and a finish you will be proud of.</p>
+      <p>Take a look at our recent work on <a href="https://www.facebook.com/people/StofSolutions/61585387751546/" target="_blank" rel="noopener">Facebook</a>, then get in touch for a free, no-obligation quote.</p>
+      <p><a class="btn" href="tel:+447480469406">Call 07480 469406</a></p>
+    </div>
+    <div class="hours-box" id="hours">
+      <h3>Opening Hours</h3>
+      <table>
+        <tr><td>Monday &ndash; Friday</td><td>8am &ndash; 5pm</td></tr>
+        <tr><td>Saturday</td><td>8am &ndash; 12pm</td></tr>
+        <tr><td>Sunday</td><td>Closed</td></tr>
+      </table>
+      <p style="margin-top:16px;font-size:15px">Based in Manchester, UK.<br>Call or email any time — we will get back to you as soon as we can.</p>
+    </div>
+  </div>
+</section>
+
+<section class="quote" id="contact">
+  <div class="wrap">
+    <h2>Get a Free No Obligation Quote Today</h2>
+    <p>Let&rsquo;s discuss your kitchen, bathroom, or home improvement project in Manchester. Call us or send an email — we will get back to you promptly.</p>
+    <div class="cta-row">
+      <a class="btn btn-bronze" href="tel:+447480469406">Call 07480 469406</a>
+      <a class="btn btn-outline" href="mailto:Tarazmostofi@gmail.com">Email Us</a>
+    </div>
+    <p style="margin-top:22px"><a class="phone-big" href="tel:+447480469406">07480 469406</a><br>
+    <a href="mailto:Tarazmostofi@gmail.com" style="color:#fff">Tarazmostofi@gmail.com</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Stof Solutions</h4>
+        <p>Kitchen &amp; bathroom fitters in Manchester, UK. Kitchen fitting, full kitchen installs and general renovations.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Phone: <a href="tel:+447480469406">07480 469406</a><br>
+        Email: <a href="mailto:Tarazmostofi@gmail.com">Tarazmostofi@gmail.com</a><br>
+        Facebook: <a href="https://www.facebook.com/people/StofSolutions/61585387751546/" target="_blank" rel="noopener">Stof Solutions on Facebook</a></p>
+      </div>
+      <div>
+        <h4>Opening Hours</h4>
+        <p>Mon&ndash;Fri: 8am &ndash; 5pm<br>Sat: 8am &ndash; 12pm<br>Sun: Closed</p>
+      </div>
+    </div>
+    <div class="bottom">
+      &copy; 2026 Stof Solutions, Manchester, UK. This is a free preview demo made by <a href="https://weblodge.agency">WebLodge</a>.
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HandyHermRVA | Handyman Services in Richmond, VA</title>
+<meta name="description" content="HandyHermRVA — home repairs, mounting, assembly and Govee permanent outdoor lights in Richmond, VA. Call (219) 808-2691.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f7f7f4; --sand:#f7f5f0; --cream:#fdf6ea;
+  --pine:#1e4a36; --pine-dark:#133325; --pine-deep:#142320;
+  --orange:#d2700a; --orange-strong:#b85c08;
+  --brick:#9e3527; --heartwood:#b07a3f;
+  --graphite:#1c2220; --charcoal:#212727; --slate:#4a5550;
+  --line:#d5dedb;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Archivo',Arial,sans-serif;background:var(--paper);color:var(--graphite);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:'Archivo',Arial,sans-serif;letter-spacing:-.02em;line-height:1.12}
+.hand{font-family:'Caveat',cursive;color:var(--orange-strong);font-size:1.5rem;line-height:1}
+
+/* ---------- header ---------- */
+header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
+.header-in{display:flex;align-items:center;gap:28px;min-height:72px}
+.logo{font-weight:900;font-size:1.45rem;letter-spacing:-.03em;text-decoration:none;white-space:nowrap}
+.logo em{font-style:normal;color:var(--pine)}
+.logo span{color:var(--orange-strong)}
+nav.main{display:flex;gap:26px;margin-left:auto}
+nav.main a{text-decoration:none;font-weight:600;font-size:.95rem;color:var(--charcoal)}
+nav.main a:hover{color:var(--orange-strong)}
+.head-cta{display:flex;align-items:center;gap:16px}
+.head-phone{font-weight:800;text-decoration:none;font-size:.98rem;white-space:nowrap}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;min-height:52px;padding:12px 26px;border-radius:8px;border:1.5px solid transparent;font-family:'Archivo',Arial,sans-serif;font-weight:700;font-size:1rem;letter-spacing:-.005em;text-decoration:none;cursor:pointer;text-align:center}
+.btn-pine{background:var(--pine);color:#fff}
+.btn-pine:hover{background:var(--pine-dark)}
+.btn-orange{background:var(--orange);color:#fff}
+.btn-orange:hover{background:var(--orange-strong)}
+.btn-outline{background:#fff;border-color:var(--pine);color:var(--pine)}
+.btn-outline:hover{background:var(--pine);color:#fff}
+.btn-sm{min-height:44px;padding:9px 20px;font-size:.95rem}
+
+/* ---------- hero ---------- */
+.hero{background:var(--cream);border-bottom:1px solid var(--line);padding:72px 0 64px}
+.eyebrow{font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:var(--orange-strong)}
+.hero h1{font-size:clamp(2.4rem,5.4vw,4rem);font-weight:900;margin:14px 0 18px;max-width:760px}
+.hero h1 .accent{color:var(--pine)}
+.hero p.lede{font-size:1.2rem;color:var(--slate);max-width:680px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 26px}
+.hero-note{font-size:.95rem;color:var(--slate)}
+.hero-note a{font-weight:700;color:var(--pine)}
+.trust{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:34px;padding-top:26px;border-top:1px solid #e5ddd0}
+.trust div{display:flex;align-items:center;gap:9px;font-weight:700;font-size:.95rem}
+.trust svg{flex:none}
+
+/* ---------- sections ---------- */
+section{padding:72px 0}
+.section-head{max-width:680px;margin-bottom:40px}
+.section-head h2{font-size:clamp(1.8rem,3.4vw,2.5rem);font-weight:800;margin:10px 0 12px}
+.section-head p{color:var(--slate);font-size:1.08rem}
+.kicker{font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:var(--pine)}
+
+/* services */
+.services{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:30px 28px}
+.card .icon{width:58px;height:58px;border-radius:12px;background:var(--pine);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.card:nth-child(2) .icon{background:var(--orange)}
+.card:nth-child(3) .icon{background:var(--brick)}
+.card:nth-child(4) .icon{background:var(--heartwood)}
+.card h3{font-size:1.3rem;font-weight:800;margin-bottom:8px}
+.card p{color:var(--slate)}
+.card .tag{display:inline-block;margin-top:16px;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--pine)}
+
+/* why */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.why{background:var(--sand);border:1px solid var(--line);border-radius:14px;padding:28px}
+.why h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+.why p{color:var(--slate);font-size:.98rem}
+.why .num{font-family:'Caveat',cursive;font-size:1.6rem;color:var(--orange-strong);line-height:1}
+
+/* how it works */
+.how{background:var(--pine-dark);color:#fff}
+.how .kicker{color:#f5c98a}
+.how h2{color:#fff}
+.how p.lede{color:#c9d4cd}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:8px}
+.step{border-top:3px solid var(--orange);padding-top:20px}
+.step .n{font-size:2.4rem;font-weight:900;color:#f5c98a;line-height:1}
+.step h3{color:#fff;font-size:1.12rem;margin:12px 0 8px}
+.step p{color:#c9d4cd;font-size:.96rem}
+
+/* area + hours */
+.area-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:stretch}
+.area-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:34px 32px}
+.area-card h3{font-size:1.4rem;font-weight:800;margin-bottom:10px}
+.area-card p{color:var(--slate)}
+.hours-card{background:var(--pine);color:#fff;border-radius:14px;padding:34px 32px}
+.hours-card h3{color:#fff;font-size:1.4rem;font-weight:800;margin-bottom:16px}
+.hours-card table{width:100%;border-collapse:collapse;font-size:1rem}
+.hours-card td{padding:9px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.hours-card td:last-child{text-align:right;font-weight:700}
+.hours-card tr:last-child td{border-bottom:0}
+.hours-card .closed{color:#f5c98a}
+
+/* estimate / contact */
+.contact{background:var(--cream);border-top:1px solid var(--line)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.contact h2{font-size:clamp(1.8rem,3.4vw,2.4rem);font-weight:800;margin:10px 0 14px}
+.contact p{color:var(--slate)}
+.contact-lines{margin-top:26px;display:grid;gap:16px}
+.contact-lines a{display:flex;gap:14px;align-items:center;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.contact-lines a:hover{border-color:var(--pine)}
+.contact-lines .ic{width:44px;height:44px;flex:none;border-radius:10px;background:var(--pine);display:flex;align-items:center;justify-content:center}
+.contact-lines .ic.orange{background:var(--orange)}
+.contact-lines .ic.brick{background:var(--brick)}
+.contact-lines b{display:block;font-size:1.05rem}
+.contact-lines small{color:var(--slate)}
+form.estimate{background:#fff;border:1px solid var(--line);border-radius:14px;padding:32px 30px}
+form.estimate h3{font-size:1.3rem;font-weight:800;margin-bottom:6px}
+form.estimate>p{color:var(--slate);font-size:.97rem;margin-bottom:22px}
+label{display:block;font-weight:700;font-size:.92rem;margin-bottom:6px}
+input,textarea{width:100%;font-family:'Archivo',Arial,sans-serif;font-size:1rem;padding:13px 14px;border:1.5px solid var(--line);border-radius:8px;background:var(--paper);margin-bottom:16px;color:var(--graphite)}
+input:focus,textarea:focus{outline:2px solid var(--pine);border-color:var(--pine)}
+textarea{min-height:110px;resize:vertical}
+form.estimate .btn{width:100%}
+.fineprint{font-size:.85rem;color:var(--slate);margin-top:14px;text-align:center}
+
+/* footer */
+footer.site{background:var(--pine-deep);color:#c9d4cd;padding:44px 0 30px}
+.foot-in{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start;justify-content:space-between}
+.foot-brand{font-weight:900;font-size:1.3rem;color:#fff;letter-spacing:-.02em}
+.foot-brand em{font-style:normal;color:#f5c98a}
+footer.site p{font-size:.95rem;max-width:520px}
+footer.site a{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:30px;padding-top:20px;font-size:.88rem;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.foot-bottom a{color:#f5c98a;text-decoration:none;font-weight:700}
+
+@media (max-width:860px){
+  nav.main{display:none}
+  .cards,.why-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .area-grid,.contact-grid{grid-template-columns:1fr}
+  section{padding:52px 0}
+  .hero{padding:52px 0 48px}
+  .head-phone{display:none}
+}
+@media (max-width:520px){
+  .steps{grid-template-columns:1fr}
+  .header-in{gap:14px}
+}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap header-in">
+    <a class="logo" href="#">Handy<em>Herm</em><span>RVA</span></a>
+    <nav class="main">
+      <a href="#services">Services</a>
+      <a href="#how">How It Works</a>
+      <a href="#hours">Hours</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="head-cta">
+      <a class="head-phone" href="tel:+12198082691">(219) 808-2691</a>
+      <a class="btn btn-pine btn-sm" href="#contact">Request a Free Estimate</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Handyman Services &middot; Richmond, VA</div>
+    <h1>Small repairs, done right. <span class="accent">One call to HandyHermRVA.</span></h1>
+    <p class="lede">Home repairs, mounting, assembly and Govee permanent outdoor lights across Richmond, VA. One handyman, one number &mdash; call, text or email and tell us what needs doing.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-orange" href="tel:+12198082691">Call (219) 808-2691</a>
+      <a class="btn btn-outline" href="mailto:Handyhermrva@gmail.com">Email Us</a>
+    </div>
+    <p class="hero-note">Rather text? <a href="sms:+12198082691">(219) 808-2691</a> &nbsp;&middot;&nbsp; <a href="https://www.facebook.com/p/Handyhermrva-61580721053017/">Find us on Facebook</a></p>
+    <div class="trust">
+      <div><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#1e4a36"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Richmond, VA &mdash; local handyman</div>
+      <div><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#1e4a36"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Mon&ndash;Fri 8am&ndash;5pm &middot; Sat 9am&ndash;3pm</div>
+      <div><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#1e4a36"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Call, text or email to get started</div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Our Services</div>
+      <h2>What needs doing?</h2>
+      <p>From a sticking door to a full set of permanent outdoor lights, each job gets the same care &mdash; and the same phone number.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 5.6L3 17.6V21h3.4l5.7-5.7a4.5 4.5 0 0 0 5.6-6l-3 3-2.5-.5-.5-2.5 3-3z"/></svg></div>
+        <h3>Home Repairs</h3>
+        <p>Everyday fixes around the house &mdash; the small jobs that keep a home working properly, handled carefully and finished tidy.</p>
+        <span class="tag">Repairs &amp; fixes</span>
+      </div>
+      <div class="card">
+        <div class="icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 20h6M12 16v4"/></svg></div>
+        <h3>Mounting</h3>
+        <p>TVs, shelves and wall fixtures mounted straight, level and secure &mdash; no wobble, no guesswork, no holes in the wrong place.</p>
+        <span class="tag">TVs &middot; Shelves &middot; Fixtures</span>
+      </div>
+      <div class="card">
+        <div class="icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 6.5a2.5 2.5 0 0 1-2.5 2.5h-1L16 9v2l-1.5 1.5V15l-2 1v2H9v-2l-2-1v-2.5L5.5 11V9L4 9H3A2.5 2.5 0 0 1 .5 6.5"/></svg></div>
+        <h3>Assembly</h3>
+        <p>Flat-pack furniture and equipment put together properly &mdash; so it stands square, feels solid and is ready to use.</p>
+        <span class="tag">Furniture &amp; equipment</span>
+      </div>
+      <div class="card">
+        <div class="icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.8.7 1 1.5 1 2.5h6c0-1 .2-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg></div>
+        <h3>Govee Permanent Outdoor Lights</h3>
+        <p>Permanent outdoor lighting, installed neatly along your roofline &mdash; ready for every season and every celebration.</p>
+        <span class="tag">Outdoor lighting</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">A Better Handyman Experience</div>
+      <h2>One handyman. One number. No runaround.</h2>
+      <p>When you contact HandyHermRVA, you talk to the person who shows up and does the work.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why">
+        <div class="num">Local to Richmond</div>
+        <h3>Serving Richmond, VA</h3>
+        <p>A local handyman for homes across Richmond, Virginia &mdash; not a call center, not a lead list.</p>
+      </div>
+      <div class="why">
+        <div class="num">Straightforward hours</div>
+        <h3>Easy to plan around</h3>
+        <p>Monday to Friday 8am&ndash;5pm and Saturday 9am&ndash;3pm. Sundays closed.</p>
+      </div>
+      <div class="why">
+        <div class="num">Easy to reach</div>
+        <h3>Call, text or email</h3>
+        <p>Reach out on (219) 808-2691 or Handyhermrva@gmail.com &mdash; and follow the latest work on Facebook.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">How a Job Works</div>
+      <h2>Start with a call or a message.</h2>
+      <p class="lede">Four simple steps from &ldquo;something needs fixing&rdquo; to done.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="n">01</div>
+        <h3>Tell us the job</h3>
+        <p>Call, text or email with a photo or two of what needs doing.</p>
+      </div>
+      <div class="step">
+        <div class="n">02</div>
+        <h3>We follow up</h3>
+        <p>We get in touch the way you prefer, to ask anything the photos don&rsquo;t show.</p>
+      </div>
+      <div class="step">
+        <div class="n">03</div>
+        <h3>You get a quote</h3>
+        <p>The quote covers the work described &mdash; and nothing starts until you agree to it.</p>
+      </div>
+      <div class="step">
+        <div class="n">04</div>
+        <h3>The work is scheduled</h3>
+        <p>Once you&rsquo;ve agreed to the quote, the work goes on the calendar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="hours">
+  <div class="wrap">
+    <div class="area-grid">
+      <div class="area-card">
+        <div class="kicker">Service Area</div>
+        <h3>We work in Richmond, VA</h3>
+        <p>HandyHermRVA serves homes across Richmond, Virginia &mdash; home repairs, mounting, assembly and permanent outdoor lighting, all from one local handyman.</p>
+        <p style="margin-top:14px"><span class="hand">Richmond&rsquo;s handyman, for home repairs big and small.</span></p>
+      </div>
+      <div class="hours-card">
+        <h3>Opening Hours</h3>
+        <table>
+          <tr><td>Monday &ndash; Friday</td><td>8:00am &ndash; 5:00pm</td></tr>
+          <tr><td>Saturday</td><td>9:00am &ndash; 3:00pm</td></tr>
+          <tr><td>Sunday</td><td class="closed">Closed</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <div class="kicker">Get in Touch</div>
+      <h2>Request a free estimate.</h2>
+      <p>Complete the form or reach out directly &mdash; call, text or email, whichever suits you best.</p>
+      <div class="contact-lines">
+        <a href="tel:+12198082691">
+          <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></span>
+          <span><b>(219) 808-2691</b><small>Call or text anytime during opening hours</small></span>
+        </a>
+        <a href="mailto:Handyhermrva@gmail.com">
+          <span class="ic orange"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+          <span><b>Handyhermrva@gmail.com</b><small>Send photos of the job with your message</small></span>
+        </a>
+        <a href="https://www.facebook.com/p/Handyhermrva-61580721053017/">
+          <span class="ic brick"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></span>
+          <span><b>HandyHermRVA on Facebook</b><small>See the latest work &mdash; newest post 30 Nov 2026</small></span>
+        </a>
+      </div>
+    </div>
+    <form class="estimate" action="mailto:Handyhermrva@gmail.com" method="post" enctype="text/plain">
+      <h3>Request My Estimate</h3>
+      <p>Have photos? Add them to your email after sending &mdash; or message us on Facebook.</p>
+      <label for="fname">First Name *</label>
+      <input id="fname" name="First Name" type="text" required>
+      <label for="lname">Last Name *</label>
+      <input id="lname" name="Last Name" type="text" required>
+      <label for="email">Email Address *</label>
+      <input id="email" name="Email" type="email" required>
+      <label for="phone">Phone Number *</label>
+      <input id="phone" name="Phone" type="tel" required>
+      <label for="job">How can we help? *</label>
+      <textarea id="job" name="How can we help" required></textarea>
+      <button class="btn btn-pine" type="submit">Request My Estimate</button>
+      <p class="fineprint">We don&rsquo;t sell your information.</p>
+    </form>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-in">
+      <div>
+        <div class="foot-brand">Handy<em>Herm</em>RVA</div>
+        <p style="margin-top:10px">Handyman services in Richmond, VA &mdash; home repairs, mounting, assembly and Govee permanent outdoor lights.</p>
+      </div>
+      <div>
+        <p><strong style="color:#fff">Contact</strong></p>
+        <p style="margin-top:8px">Phone: <a href="tel:+12198082691">(219) 808-2691</a><br>
+        Email: <a href="mailto:Handyhermrva@gmail.com">Handyhermrva@gmail.com</a><br>
+        Facebook: <a href="https://www.facebook.com/p/Handyhermrva-61580721053017/">HandyHermRVA</a><br>
+        Richmond, VA</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; 2026 HandyHermRVA &middot; Richmond, VA</span>
+      <span>Free preview demo made by <a href="https://weblodge.agency">WebLodge</a></span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
