@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>So Fresh 'n' So Clean — Professional Carpet &amp; Upholstery Cleaning in Birmingham</title>
+<meta name="description" content="Professional carpet and upholstery cleaning in Birmingham. Call 07516 606793.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#04070C; --panel:#0A0F18; --panel2:#0E1725; --line:rgba(0,85,255,.16);
+  --ink:#EAF4FF; --muted:#C4D8EE; --dim:#A9BED4; --faint:#5F80A8;
+  --red:#E8323F; --coral:#FF6B7A; --gold:#E8B93B; --amber:#FFB03A; --blue:#3D8FFF; --volt:#0055FF; --green:#2EE6A0;
+  --disp:"Chakra Petch",sans-serif; --sans:"Inter",system-ui,sans-serif; --mono:"JetBrains Mono",monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.eyebrow{font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--coral)}
+.eyebrow::before{content:"";display:inline-block;width:28px;height:2px;background:var(--red);vertical-align:middle;margin-right:10px}
+h1,h2,h3{font-family:var(--disp);text-transform:uppercase;letter-spacing:-.03em;line-height:.95}
+.btn{display:inline-block;font-family:var(--mono);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:16px 26px;border-radius:4px;transition:.2s}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--coral)}
+.btn-ghost{border:1px solid rgba(234,244,255,.35);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--ink)}
+/* top strip */
+.topstrip{background:var(--panel);border-bottom:1px solid var(--line);font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.topstrip .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:9px;padding-bottom:9px;gap:16px;flex-wrap:wrap}
+.topstrip a{color:var(--ink);font-weight:700}
+.topstrip .dot{color:var(--green)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(4,7,12,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:18px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{width:58px;height:58px;border-radius:8px;display:block}
+.brand .name{font-family:var(--disp);font-weight:700;font-size:19px;letter-spacing:-.02em;line-height:1.05;text-transform:uppercase}
+.brand .name span{display:block;font-family:var(--mono);font-size:10px;font-weight:500;letter-spacing:.22em;color:var(--faint);margin-top:3px}
+nav{margin-left:auto;display:flex;gap:26px;font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+nav a{color:var(--dim)}
+nav a:hover{color:var(--ink)}
+header .btn{padding:12px 20px}
+/* hero */
+.hero{padding:96px 0 72px;background:radial-gradient(900px 480px at 85% -10%,rgba(0,85,255,.28),transparent 60%),radial-gradient(700px 420px at -10% 110%,rgba(232,50,63,.16),transparent 55%),var(--bg)}
+.hero h1{font-size:clamp(46px,8vw,104px);font-weight:700;margin:22px 0 26px}
+.hero h1 .accent{color:var(--coral)}
+.hero p.lede{font-size:clamp(18px,2.2vw,23px);color:var(--muted);max-width:640px}
+.hero .cta{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
+.hero .note{margin-top:26px;font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.hero .note b{color:var(--gold)}
+/* stats */
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--panel)}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.stat{padding:28px 24px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:none}
+.stat .num{font-family:var(--disp);font-size:clamp(28px,3.4vw,44px);font-weight:700;line-height:1}
+.stat .num em{font-style:normal;color:var(--coral)}
+.stat .lbl{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);margin-top:8px}
+/* sections */
+section{padding:84px 0}
+section h2{font-size:clamp(32px,5vw,60px);font-weight:700;margin:16px 0 18px}
+section .sub{color:var(--muted);max-width:640px;font-size:18px}
+.kicker{font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--coral)}
+/* services */
+.services{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:44px}
+.card{background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:36px 32px}
+.card .no{font-family:var(--mono);font-size:13px;font-weight:700;color:var(--faint);letter-spacing:.16em}
+.card h3{font-size:28px;margin:14px 0 12px}
+.card p{color:var(--muted)}
+.card .tag{display:inline-block;margin-top:20px;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(232,185,59,.4);padding:7px 12px;border-radius:3px}
+/* about */
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;margin-top:40px;align-items:start}
+.about-grid p{color:var(--muted);font-size:18px}
+.about-grid p+p{margin-top:16px}
+.about-grid p strong{color:var(--ink)}
+.latest{background:var(--panel2);border:1px solid var(--line);border-left:3px solid var(--red);border-radius:6px;padding:28px}
+.latest .date{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--coral)}
+.latest p{margin-top:12px;color:var(--muted);font-size:16px}
+.latest a{color:var(--ink);font-weight:600;border-bottom:1px solid var(--coral)}
+/* answers */
+.answers{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.qa{margin-top:40px;border-top:1px solid var(--line)}
+.qa-row{display:grid;grid-template-columns:1fr 1.4fr;gap:32px;padding:26px 0;border-bottom:1px solid var(--line)}
+.qa-row h3{font-size:20px;line-height:1.15;text-transform:none;letter-spacing:0}
+.qa-row p{color:var(--muted)}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:44px}
+.contact-card{background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:32px}
+.contact-card .lbl{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--faint)}
+.contact-card .big{font-family:var(--disp);font-size:clamp(22px,2.6vw,30px);font-weight:700;margin-top:10px;line-height:1.15}
+.contact-card .big a{color:var(--ink)}
+.contact-card .big a:hover{color:var(--coral)}
+.contact-card p{color:var(--muted);margin-top:10px}
+.contact-card .btn{margin-top:22px}
+/* final cta */
+.final{padding:96px 0;text-align:center;background:radial-gradient(800px 400px at 50% 0,rgba(0,85,255,.25),transparent 65%),var(--bg)}
+.final h2{font-size:clamp(36px,6vw,72px)}
+.final p{color:var(--muted);margin:18px auto 0;max-width:560px;font-size:18px}
+.final .cta{display:flex;gap:14px;justify-content:center;margin-top:36px;flex-wrap:wrap}
+.final .mono-line{margin-top:28px;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+/* footer */
+footer{border-top:1px solid var(--line);background:var(--panel);padding:36px 0 30px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-start}
+footer .fbrand{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:17px}
+footer p{color:var(--faint);font-size:14px;max-width:520px;margin-top:8px}
+footer .demo-note{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);text-align:right}
+footer .demo-note a{color:var(--muted);border-bottom:1px solid var(--faint)}
+@media(max-width:760px){
+  nav{display:none}
+  .stats .wrap{grid-template-columns:1fr}
+  .stat{border-left:none;border-top:1px solid var(--line)}
+  .stat:first-child{border-top:none}
+  .cards,.about-grid,.contact-grid{grid-template-columns:1fr}
+  .qa-row{grid-template-columns:1fr;gap:8px}
+  section{padding:60px 0}
+  .hero{padding:64px 0 56px}
+  footer .demo-note{text-align:left}
+}
+</style>
+</head>
+<body>
+
+<div class="topstrip">
+  <div class="wrap">
+    <span><span class="dot">&#9679;</span>&nbsp; Professional carpet &amp; upholstery cleaning &middot; Birmingham, UK</span>
+    <span>Call us: <a href="tel:+447516606793">07516 606793</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCADwAPADASIAAhEBAxEB/8QAHAABAAIDAQEBAAAAAAAAAAAAAAYHAQMFBAII/8QARxAAAQMDAgQCBwQGBwYHAAAAAQACAwQFEQYSBxMhMUFRFCIyU2FxgRVCkaEIFiNScsEXGIKxs9HxJTM3YmOiQ3SSstPh8P/EABkBAQADAQEAAAAAAAAAAAAAAAABAgMEBv/EACsRAQACAQQCAAQFBQAAAAAAAAABAhEDEiExE0EEIjJhI0KBkaFRcbHB8P/aAAwDAQACEQMRAD8AqlERemSIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIu5YtM1N0rqQTxyw0ktVDTyvaAJGCToxwa77pPQO7ZICra0VjMjhk4XaotJXituDKIUwgnkgNQxk7wwuaMAD4EktABxkkL23q0WOitTYWXemfXU75G5p2mQ1DT1aH4OI3sduaepBGCNy9tvqdTanqqqbTtikbXVrdlZW0bXh0vs59cnbHktBIaRk58OixnUmYzX+R92vh22to7XUz3CWIVkkbJIxCA6Le6RhHV2QWujIJc0N64BJ6LTUaXssenK270tZV10VNIGHkkEN/Zte4bmsLSQXEbstacKUwcGuIN3k9IuVwgpZHN2l09W578Z3YOwEd+vfv17rZ/V/u4BYdS2tpPduH9fzXP5YzzcQi46YomatntFFVVEcNLA6eomqWNcWtbGJHbWs74BxjxPkFz5NPVD5KAW+QVzblI+OlAaY3v2YBJafZGSR3x6p8FYMvAnWltmbWWy5UNRPGcsfDO+J4+RI/muLWt1zo+qp6m92eSQUnMbHUyxB20Sbt2J4+o9tx6noTlaRq5+m0SINV0s9DUup6qJ0MzcZY7v1GQfiCPFalNKbUOnbhapaGuojb4jUR1c0jHCR9UGbnPbkMG1x6MbjDQD2zkn7v+gjHUTyWaQVDN0kjYWnIEYBkO13iI4zGHOP3nhoycrSNbE4vGBCETB8QR49RhFuCIikEREBERAREQEREBERAREQEREBEXf05ZYaoPuFzhlNtaJI9zGOfmQNGMtaQXNBc3OCOrmjxVbWisZkezTuncCprK9tO10FO6RsFUxzxHuaDHNIwdXRdwcdW5a5w2rqT32+6huFPpvSr5pIxGIgylkfyy0hpc0b/AGY2v3FrjggEDPQLFdLddVXmHSNmqZK/mSMe+aQtBa4Mw7cYwGYbk7njJd0BJwMzC+X+08HLKdOaaEdVqKZoNZWvaCYyR0J+P7rOwHU58eG1pmeszPUf7GiLRWi+G1JHXa3rG3e7OG+O3w+s0H+Hpu/idgfBce+cc79VR+i2CmprFRNG1jYmB8gHzI2t+g+qrarq6mvrJaurnkqKiZ26SWR25zj5krStq6ETzqcz/A6Vx1He7u8vuF3rqsn3lQ4j8M4XOz1zk581hF0RWI6HtorzdLZIH0NyrKVw6gxTuZ/cVObBxv1ZaSIq+WK80vZzKpuHkfxt/mCq5/0Q9AqX0qW+qBdTbZw94rNd9kn9WtRPG7kFoDJXfwj1X/NuHfBQmpi1JwxvrKK6UvOpwS4QucTBVNAd0Du+3LyS3p17jOCorW0VbaLi+lrIZaSrgLS5jvVew4BB+HQgq2NHa9oNaWwaN13tnE2GUle84eH9mhzvB/k7x7Hv15rUnTjjmv8A3Qh2phb7uKR9uZFW3G4SN5boJHOnedo3c1nsty4kNa0N2hni0gqJ1NNPR1MlPUxPhmiO17HjBafipjd7PcuFWtxHUwRVkJw+CV7SGzMDgQ4EYLXAgZAPmOocvRqTTlPX2ptdZ4Jp2wAgVssoAqwGk7I2k9drGgtazq1rXNd6zQr0vFMR6n2ICiIusEREBERAREQEREBERAREQEREG6lpZq6shpaZhknneI42jxcTgBTm53Uab0zQfYdbHG6ZvLmbG8VMErmAAyMcBgSNf62XAPBc3BLQFxtC2+lrL2+prXyQ09Cxs3OaZGNjdvaA50jGkswNzgTgEgAnGVILDbTrbi1Q2uRxnt9G90sg2whrmtO55/YgMO920EjOc91yatom3PUciTWZsfCLhYb5NG06lvjdtOyQZMTSMgH4Aes7zJAVLzzzVVRJUTyvlmlcXvkecuc4nJJPmptxg1K7UfECqjjfuo7bmkhAPTLT67vq7P0AUFVtCnG+3cgiKYWzR9LbrdFe9YTyW6gkG6nomdKut/hafYZ/zFbWvFexydO6VuGpZpTTCOno6YbqmtqHbIKdvm53n8B1K7vJ4dyTGzsmukTgMNvjzmNz/N0GMiP453eK5l91TXamMFqoKMUNridiltdG0loP7xx1kf8AEr0Q8L9bTwc5mm60N74eGsd/6SQVjM55vOBruthvtkfS6fqjEaGvqWSU9TC1skM5dhgeyQDJGD2zkeSklNpi2abul3rLHqIV9400ySompau14hcI3BrwHEkdz0I6+IwuBbr/AKi0LIbVc7YZKQvExttyhdy94ORIzxa4EZy0r26Qr57xWa4qZhvrLjZ6qYtYPacZGvdgfj+Cztvxn1/keTiJrqTXN99JFLFTUsIDYW8tolxgZ3v7nrnAzgKIKxuFto0Xc4Lw7UVY9tQyjkcI3tDY44setIx3UueOnTAx8VAK1lLHXTNoZpZ6UOIikljEb3N8CWgnB+q205rEzp1joXLpqrj4ucOanTNykadQWlnNo6h/tSADDST/ANjvmCoBpG6yWyuntVfUy0cW53MibE975ntBa2nO3Lms3OcSGjJ6+a52jtRS6U1db7vGTsgkAmaPvRHo8fh1+YCmfGe0Cw8QKe+0Dnsp7owVTXwvLDvGA/a4dQSC05H7xWE022nT9TzH9xBNQ2iazXZ0E2MyNEoHJMOA7w5Z6sx4A46YXLU61XbKmqss1yMNtjhZMJ6ZsAYydtM4Mw17WAg45kZy5xd62fEqCro0rbqgiItgREQEREBERAREQEREBERB2rDqWaxQVNOKKlrIKkkvbNva4ZY5h2ua4Eeq9w8e6sbgg2O12rVupi0N9BpdkYPYdHSEfk0Kn1bWhn8r9H/W72j1i8tJ+BjYP5rk+IrEV49zAqZz3yuMkhLpHnc4nuSep/NYWT3WF1Cc2dtt0noel1O+ljr73cKiWGgZO3dDTCPAdKW/edkjGegyFF5Z7pqi/NdPNNcLlXStjDpHZc9xOAPgOvbsF3b4wf0VaSf4+k17f+9hW3hHFHLxUs3MaHBjpZBn95sTyPzXNE4ra/vke69XuLh9zNOaXka25RjZcru0Ayvk+9HET7DG9sjqSFCJbpcJ5zPNX1ckpOS907y7PzytM8r56mWWRxe+R7nucfEkkk/mta1ppxEc9iZWLXkrom2bVnMvNhlO17ZyXzUv/UiefWBHfGeq8V6t9x4fazAoK5wfDtqKKti6c2Jwy148Oo6EduhUazjqeymuvWPptP6Mo6sEV8NqJla72mMdITG0+WG+CpNYreIjqRm8mi1Xo6r1PFQxW67UFRFT1zKYbYalsuQ2QN+67IIIHQ91CVMrF/wg1b/5yh/9zlDVbS4zH9JD59lcGrXfrB+jrpy7PO+otszad7vHA3RH+5ip9XDZWCp/RavTX9oatzm/DEkZ/mVnr8bZ+4qOWpnmaxss0j2saGNDnEgADAGPgAAtSIunGAREUgiIgIiICLX6RF7xqekRe8aq7oGxFr9Ii941PSIveNTdA2ItfpEXvGp6RF7xqboGxFr9Ii941PSIveNTdA2K3uGLPtLg5rm1swZWsMoHnmLp+bFTvpEXvGqz+At9p6bXM9omkaYbtTOi2nsXt9YD6t3hYfEc6czHoVpnIz59UXQ1LbP1b1RcbPO7a+jndGM+Lc5afq0grmMqKd0jQ+YMaTguxnA88eK2i8TGRLLxUxScMNLwNe0yRVdcXtDgS3Lo8ZHhlevhF/xRtX8M/wDgvXzrOzaPtOm7DVWS/emVlVT7pGckjmjcQZD7sg5btOfZ/HHCCaN/FO1BrwTtn/wXrn3VnStj7iHnuu1pjS1XqitljhmhpKSlZzaqsqHbYqdnm4+fkPFcA1EPX9oFZ1mNjs/B6aPU89TQi6VzaqGngAE9dCxo2gZ9lm77xGOnTKvqam2vHY0UVRouwVzYrBa6/WF5Yf2MlRGW04eOzmwt9Zw+f4rx3XRutr7cp7vfIIqWoqnb3yXCqipvkA1zsgAdAMdFzKviLVx076GwNi07bj05VESJZB/1JvbefqB8FF5auKV5kmmD3u7ueck/Uqla2znPP35RCYV9ov8ApvSVdAZbfU2mvnhFRJR1MdSGSMy5gJafVz1+eFE1KLJPEeE+rHBzdoq6DJH8UiifpEXvGrXTnvKWxW+M2r9Fg7/Vdc631fiDL/lGqfhcKieOCAh80rgxjB3c4nAH4lW9xoqKfTul9LaLjlaHUkAnmAPcgbAfqS8rLWmLWrX75/YVEi1+kRe8anpEXvGrp3QNiLX6RF7xqekRe8am6BsRa/SIveNT0iL3jU3QNiLX6RF7xqekRe8am6BzERFzIEREBERAREQF67VcqmzXekudG/ZU0czZoz/zNOfwPb6ryIkxngXTxmtFNqrTlp4kWRm6nqomRVrW94z2aXfEHLD/AGVSys7hDr2jsk9TpjUWyXT13yx4l9iF7hgk+TXDAPkcHzXI4l8OKzQN7w0PqLPVOJpKrv077HH94fmOvnjDTnZPjn9Bq4XVGmqfXlA/U8cz4BK3kODgIWS59Uyg9S3OOxx55CmmjKW0XH9IL0vSFBWm005qXSvcN0bHOje3LcD1WFxw0OOfJVHWVbKikpoo6OGF8EbmuezOZSSTl2SevUDp5K6qWu0ZarALNaa/S77fLyp5nVlyq455ZgzBL+W3AxkgAHCrq8cx7SqixWl0evrVarvRyxE3CCGop5mFrsGRoLSD5gqTzW39ddaauq7vUzmWiqI2RctwAa01jYAzBB9VrD0A8V29d3fT9bbYtQU1xsf6z2+emFKbZVTTc2Nh/wDEbI0ZLcA57kd17hrzQtqs9ZfqOz26oul2ijM9C2WcSekiQSOLwctbEHtDgW9T0Hmqze0xmI5Qjd94a2+2Ut2qIa2qLaKmuFQxrg059Hq2wMaTjxaST8V0IqGl0cya30gtVLPb4IJLtebjR+mOE0w3MggiwegGcnGTgklaKzjRDcKWopqrRVrkhqmTRygVMrS5ssgkkGR1G54Dis/rXatV3KpuDKm12Csq4Y4a2gvETqmgq2x9I3tcBua9oA6EfI9So/E/MPVep4ajhxqyhfbbdS3WB1BWy1NtYY6eup3P/ZytZ2afX64A79uiqJT3VGoqGC0XC3UdzZebldnxen10MBhpo4ov93TwNIB2ggZOAOgAXC0Zo26a41BHa7bHgdHTzuHqQM/ed/IeJWun8tZmRNOBmko7lqSXVFzDY7RYQZjI/o0ygZH0aPWP9lQzXWqJNZa0uF6dubHO/bAx33Im9GD8Op+JKsPipqm2aa05Dw10q4Clphi4ztOTI/uWE+JJ6u+jfMKnE04m0zqT+gwiItwREQEREBERAREQEREBERAREQEREBWvoDipRx2b9UdcwfaOn5W8uOZ4L3U48AfEtHgR6zfDp2qhFW9IvGJFq6y4J11DT/bOkJvt+ySjmM5Lg+Zjfp/vB8R18wqsc18b3MeHNew4c1wwWnyI8FItJ691Foqp5lmr3RwuOZKaQb4X/Np7H4jBVk/0o8P9bsazXOlPRqwjBraQF313Nw8fL1llm9O+YFJ5Pmiun+jThZfjvsXEAUee0VS9hI+GH7HLP9X+3Obvj4gW10X73Kb/APIp89PYpRM48cK6jwn4dWbEl94jwytHtR07omk/gXlbGa44UaF9bS2nZb3cGdG1VSDgHz3SdR/ZaE82fpiZEV0Rwbv+rCytrWOs9nA3vqqlu1zm+Oxh7/M4HzUl1RxIseibDJpHhwA3OW1V1B3Oc7GCWu+87w3dh934QnWfFPU+t90NdVimoCelHTZZGf4vF/16fBQxRFLXnN/2GSS4kkkknJJOSVhEW4IiICIiAiIgIiICIiAiLIwCMjI8R5oM8t/KEmx2wnAfg7c/PssxxSTP2RRvkfjO1jS4/gF+iZLtX6jfI7Rt0sV+09JRiL9Vpw2nljbswQBjOQcnOR/cVCaa813D3g3ZK2wObR3O/VlR6VV8sOlayJxaIxuBx/r5rnjVmeMciqiC1xaQQQcEEYIWQxzhkNcR8ASrH4lyfbujdH6vqYo2XW6xTQVj42BgmdE7AkIHj3//AAXd4T1NfR8LNRzW2+0FiqRcYA2srscpo2jIOQepHQdFadT5d2BTex+cbHZ8tpWC0h20gg+RGFfejbpf7hrzUz59TWu7XGm0+W01xg2Np2HeHNydoHqk9SQl8N5m0rp+p1VV2683J+oqZlJW28MeyKMFu9j5GADr16f5Knm5xgULy3gdWPHzaUbG9zHPDHljfacGkgfM+Cv3iVf9QUtTqOnh4hWNlG0SRi08ppqNhbgxZ253HJ8fFatKXyortOacpNE6istK+ipmxV1grg2M1s2fXO8gl274f/SnzTjOBQ204zg48/BCCACQQD2JHdXPbLFFX8NtZW65zUWlS2/xl7agl0VOQGnlgjqR4D6Lk8UaCntnDrQNJTXCnuUUUFSG1VPnly+u3qM9fh9FaNWJnArDlSOiMnLe6MHbu2ktz5Z7ZXxyhu28oZ8tvVS7S+opI7dQac/aNikvdNW+qGlr8Oa3Ds9RjAIx3yQfBXu+zUV442UGqLTH+0t9VPbLrFgZa8QuMUuPIggZ+Xkovq7JxMD8umJ8cbX8pzGO9l20gH5HsVhrXPeGsa5zj2DRkn6LvXbUclbpO2WAmR8duqKiYF4aA3e72W46kdySeuXY7BSrhTe6G3W2+0Ud8pNO3+s5XoVxqog5jWAnfHuPs58/8lebTFc4FbEFpIcMEdCD0wvt8MscbXvikYx/sucwgH5HsVeIsFxv3FzSMeraC21QfBLIbjRPEkV0ETS4FwAAyDjIx1B8l5NGa5vPEbV9fpfUToaqz3OnqAynMLQKUsaSwsIGQRjGT49VTzcZiEqVX3yZeTzuVJys437Tt/Hsuhp23R3XVNqtk7sRVVXFBI4dPVc8A/llWlqTindrDxFulhFvp6zTVG59ALNyWtjfGG4yCGkg56q9rzE4iEKb2nbuwceayGOd7LXH5AlWFqEN/oH0uWRmNv2rWYaTktGXYBPwUh4TVVZQ8MNSz0F9orDUNr6cCsrWh0bQWjIIIPU9gqzqYruwKbLS04cCPmMIQRjIIz5hWDqaG76z4h2S0VupbfqOap2QMqqBgbHGxzzuacAdQAXfIhS3jPDHftHm60tA6lbpy4yWrBjczfTlrQx4yOrdwAB+KeXmIn2KR2kEAggntkIQQcEEHyK/RWobNRaps2lqaji/29YqG33AMA6z0ry0SAee0tz/AKqruNIxxhvo7evH/hMSmrvnGBBURFsCIiAsg4II7jqsIgs+LitZYrwzUjNFwM1QyLa2rZVubTh+3bzOSB3x4fmuPp/X9FT6dksGp7Ay/wBt9IdVw4nMEsErvaLXDwOT06dyoQiz8VRKNa6zdq2ehhp7dDarVbIeRR0UTi4RtPck+JOB+H1XnotVOo9BXTTPoge24VUVSajmY5ezHTbjrnHfKj6K2yMYEg0tqp2mYL3G2jbVfa1vkoCS/byw4+12Ofl0XqtGtnWnSFNYW29sjYLxFdubzNuSwAcvGPHHf8lFUUTSs9ixb5xF0vfqiuq6nh5Rmvrdzn1Jr5C4PIxuxjHTp+C+KDiHYX0VofftHx3O6WaNkVPVw1RpxIGdWcxgGHEEd/FV6ir4q4wJjdOIlXeNP3631dHGZr1cWXCSdjyBEWgAMDcdRhoGcrn3zVbr1pPT1jdRthFkjljEwk3Gbe4HOMdMY+KjyK0UrHQ9Nuq/s+6UlaGcw00zJtucbtrg7GfDsp1ZOLtfYuIl51NBQNdBdyTPQumIb4bTux3Bz1x2JCrxFNqVt2Pp7t8jnYxuJP4lSjSmrqKyWu4Wi8WOK82uvLXvj5phlie3s5jwCR4dPh81FUUzWLRiRO6/ibLFc9PSactkdnoNOlxo6Z0pmLi8/tN7jgnd1GPiV0JeKVloYrjV6b0ZBZ71co3RS1vpJlEYf7ZjYQA0k9fBVoip4qjZBNJS1EU8DzHLC5r2PHdrgcg/iFZruL1vFa/UEWj6SPVz4jGbmJ3GMOLdpkEWMbsf6qrkU2pFuxPbRxFtdPo6jsF80lBfWUk8tQ2WarfGd8hJJw0d+vmvu18RbJbqO825+i6aotNzqY6htEax7WwljQAM4yeo3fVV+ijxVE+oOIdmsuraS+2XRtNbpKWnlibEyrc5pkeABISW/dGRj4rTHxUv1Xp29WbUFRNfKa6U4iZz5Q007wch7cN69cdPgFB0TxVE4PE6vi1jYdQUdI2mls9FDQmLmFwnYwEOz06BwPbwwCuHrPUrtX6vrr66lFIawtPJD9+3awN74Ge3kuGimKVrOYBERXBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREH//Z" alt="So Fresh 'n' So Clean logo">
+      <span class="name">So Fresh &rsquo;n&rsquo; So Clean<span>Carpet &amp; Upholstery Cleaning</span></span>
+    </a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-red" href="tel:+447516606793">Call 07516 606793</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Carpet &amp; Upholstery Cleaning &mdash; Birmingham</p>
+      <h1>So fresh.<br><span class="accent">So clean.</span></h1>
+      <p class="lede">Professional carpet and upholstery cleaning in Birmingham. One call, and your carpets and sofas look &mdash; and feel &mdash; fresh again.</p>
+      <div class="cta">
+        <a class="btn btn-red" href="tel:+447516606793">Call 07516 606793</a>
+        <a class="btn btn-ghost" href="https://www.facebook.com/sofreshnsoclean2020/" target="_blank" rel="noopener">Message us on Facebook</a>
+      </div>
+      <p class="note">&#9733; Christmas slots available &mdash; message us on Facebook to book</p>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="wrap">
+      <div class="stat"><div class="num">98<em>%</em></div><div class="lbl">Recommend us on Facebook</div></div>
+      <div class="stat"><div class="num">102</div><div class="lbl">Facebook reviews</div></div>
+      <div class="stat"><div class="num">1.4<em>K</em></div><div class="lbl">Followers on Facebook</div></div>
+    </div>
+  </div>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <p class="kicker">The Services</p>
+      <h2>Everything we clean<br>gets the same care.</h2>
+      <p class="sub">Two services. One standard &mdash; professional carpet and upholstery cleaning, done properly, in Birmingham.</p>
+      <div class="cards">
+        <div class="card">
+          <span class="no">01</span>
+          <h3>Carpet Cleaning</h3>
+          <p>Professional carpet cleaning for homes in Birmingham &mdash; lifting everyday dirt and marks so your carpets look fresh again.</p>
+          <span class="tag">Carpets &middot; Birmingham</span>
+        </div>
+        <div class="card">
+          <span class="no">02</span>
+          <h3>Upholstery Cleaning</h3>
+          <p>Professional upholstery cleaning for sofas and soft furnishings &mdash; the same careful clean, for the furniture you sit on every day.</p>
+          <span class="tag">Sofas &amp; Upholstery &middot; Birmingham</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <p class="kicker">About Us</p>
+      <h2>Professional carpet<br>cleaning, Birmingham.</h2>
+      <div class="about-grid">
+        <div>
+          <p><strong>So Fresh &rsquo;n&rsquo; So Clean</strong> is a professional carpet and upholstery cleaning service based in Birmingham.</p>
+          <p>We clean carpets and upholstery for homes across the city &mdash; and our customers recommend us: <strong>98% recommend us on Facebook, from 102 reviews.</strong></p>
+          <p>See our latest jobs and before-and-after results on our Facebook page.</p>
+        </div>
+        <div class="latest">
+          <span class="date">Latest &mdash; 3 December 2026</span>
+          <p>One of the day&rsquo;s jobs, showing the before-and-after difference &mdash; and Christmas slots are available now.</p>
+          <p><a href="https://www.facebook.com/sofreshnsoclean2020/" target="_blank" rel="noopener">See the post on Facebook &rarr;</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="answers">
+    <div class="wrap">
+      <p class="kicker">Straight Answers</p>
+      <h2>The questions we<br>actually get asked.</h2>
+      <div class="qa">
+        <div class="qa-row">
+          <h3>What do you clean?</h3>
+          <p>Carpets and upholstery. That is what we do &mdash; professional carpet cleaning and professional upholstery cleaning in Birmingham.</p>
+        </div>
+        <div class="qa-row">
+          <h3>Where are you based?</h3>
+          <p>Birmingham, UK &mdash; 17 Wychwood Cres, Birmingham B26 1LY.</p>
+        </div>
+        <div class="qa-row">
+          <h3>How do I book?</h3>
+          <p>Call us on <strong>07516 606793</strong>, or message us on Facebook. Christmas slots are available now.</p>
+        </div>
+        <div class="qa-row">
+          <h3>Can I see your recent work?</h3>
+          <p>Yes &mdash; our Facebook page shows recent jobs, including before-and-after results, and our customers&rsquo; reviews: 98% recommend us, from 102 reviews.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <p class="kicker">Contact</p>
+      <h2>Ready when you are.<br>One call.</h2>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <span class="lbl">Call Us</span>
+          <div class="big"><a href="tel:+447516606793">07516 606793</a></div>
+          <p>Call to book your carpet or upholstery clean &mdash; Christmas slots available now.</p>
+          <a class="btn btn-red" href="tel:+447516606793">Call Now</a>
+        </div>
+        <div class="contact-card">
+          <span class="lbl">Find Us Online</span>
+          <div class="big"><a href="https://www.facebook.com/sofreshnsoclean2020/" target="_blank" rel="noopener">Facebook</a></div>
+          <p>17 Wychwood Cres, Birmingham B26 1LY.<br>Message us on Facebook to book or ask a question.</p>
+          <a class="btn btn-ghost" href="https://www.facebook.com/sofreshnsoclean2020/" target="_blank" rel="noopener">Visit Our Facebook Page</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="final">
+    <div class="wrap">
+      <h2>So fresh.<br>So clean.</h2>
+      <p>Professional carpet and upholstery cleaning in Birmingham. One call &mdash; and it is done.</p>
+      <div class="cta">
+        <a class="btn btn-red" href="tel:+447516606793">Call 07516 606793</a>
+        <a class="btn btn-ghost" href="https://www.facebook.com/sofreshnsoclean2020/" target="_blank" rel="noopener">Message on Facebook</a>
+      </div>
+      <p class="mono-line">Birmingham &middot; 17 Wychwood Cres, B26 1LY</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="fbrand">So Fresh &rsquo;n&rsquo; So Clean</div>
+      <p>Professional carpet and upholstery cleaning in Birmingham. Call 07516 606793 or message us on Facebook.</p>
+    </div>
+    <div class="demo-note">Free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a><br>weblodge.agency</div>
+  </div>
+</footer>
+
+</body>
+</html>

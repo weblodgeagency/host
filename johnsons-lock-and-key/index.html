@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Johnson's Lock &amp; Key — Locksmith in Franklin, TN | Serving Middle Tennessee Since 1977</title>
+<meta name="description" content="Johnson's Lock & Key — locksmith serving Middle Tennessee since 1977. Key cutting, transponder key programming, and a retail key store in Franklin, TN. Call (615) 790-3269.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Nunito',sans-serif;color:#222222;background:#ffffff;line-height:1.6}
+  h1,h2,h3{font-family:'Montserrat',sans-serif;color:#0A4B7C;line-height:1.25}
+  a{text-decoration:none}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+  /* Top bar */
+  .topbar{background:#09394D;color:#fff;font-size:14px}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar a{color:#FFBC7D;font-weight:800}
+  .topbar .since{color:#fff;font-weight:700}
+  /* Header */
+  header{background:#fff;border-bottom:3px solid #0A4B7C;position:sticky;top:0;z-index:50}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px;gap:16px;flex-wrap:wrap}
+  .wordmark{font-family:'Montserrat',sans-serif;font-weight:900;font-size:26px;color:#0A4B7C;line-height:1.1;letter-spacing:.5px}
+  .wordmark span{display:block;font-size:13px;font-weight:700;letter-spacing:4px;color:#09394D}
+  nav a{font-family:'Montserrat',sans-serif;font-weight:700;font-size:15px;color:#222222;margin-left:26px}
+  nav a:hover{color:#0F74B8}
+  .btn{display:inline-block;background:#0A4B7C;color:#fff;font-family:'Montserrat',sans-serif;font-weight:800;font-size:16px;padding:13px 28px;border-radius:4px}
+  .btn:hover{background:#0F74B8}
+  .btn.orange{background:#FFBC7D;color:#09394D}
+  .btn.orange:hover{background:#f7a94e}
+  /* Hero */
+  .hero{background:#0A4B7C;color:#fff;padding:64px 0 56px;text-align:center}
+  .hero h1{color:#fff;font-size:42px;font-weight:900;max-width:820px;margin:0 auto 14px}
+  .hero h1 em{font-style:normal;color:#FFBC7D}
+  .hero p.lede{font-size:19px;color:#F1F1F0;max-width:720px;margin:0 auto 26px}
+  .hero .callnow{display:inline-block;background:#09394D;border:2px solid #FFBC7D;color:#fff;font-family:'Montserrat',sans-serif;font-weight:800;font-size:17px;padding:12px 26px;border-radius:4px;margin-bottom:22px}
+  .hero .callnow strong{color:#FFBC7D}
+  .hero .hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  /* Emergency strip */
+  .emergency{background:#FFBC7D;color:#09394D;text-align:center;padding:16px 20px}
+  .emergency strong{font-family:'Montserrat',sans-serif;font-size:20px;font-weight:900;letter-spacing:.5px}
+  .emergency a{color:#09394D;text-decoration:underline;font-weight:800}
+  /* Intro */
+  .intro{padding:56px 0 20px;text-align:center}
+  .intro h2{font-size:30px;font-weight:800;margin-bottom:14px}
+  .intro p{max-width:820px;margin:0 auto 14px;font-size:17px;color:#2E2E2E}
+  /* Services */
+  .services{padding:44px 0 56px}
+  .services h2{text-align:center;font-size:30px;font-weight:800;margin-bottom:8px}
+  .services .sub{text-align:center;color:#78848A;font-size:16px;margin-bottom:34px}
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+  .card{background:#F8F8F8;border-top:5px solid #0A4B7C;border-radius:4px;padding:30px 28px}
+  .card .icon{width:64px;height:64px;border-radius:50%;background:#0A4B7C;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+  .card .icon svg{width:34px;height:34px;fill:#FFBC7D}
+  .card h3{font-size:21px;font-weight:800;margin-bottom:10px}
+  .card ul{list-style:none}
+  .card ul li{font-size:16px;color:#2E2E2E;padding:5px 0 5px 22px;position:relative}
+  .card ul li:before{content:"–";position:absolute;left:0;color:#0F74B8;font-weight:800}
+  .card p{font-size:16px;color:#2E2E2E}
+  .card .note{margin-top:12px;font-size:15px;color:#78848A}
+  /* Why choose */
+  .why{background:#F1F1F0;padding:56px 0}
+  .why h2{text-align:center;font-size:30px;font-weight:800;margin-bottom:34px}
+  .features{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;text-align:center}
+  .feature .icon{width:72px;height:72px;border-radius:50%;background:#fff;border:2px solid #0A4B7C;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+  .feature .icon svg{width:36px;height:36px;fill:#0A4B7C}
+  .feature h3{font-size:17px;font-weight:800;margin-bottom:6px}
+  .feature p{font-size:15px;color:#2E2E2E}
+  /* About */
+  .about{padding:56px 0}
+  .about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  .about h2{font-size:30px;font-weight:800;margin-bottom:14px}
+  .about p{font-size:17px;color:#2E2E2E;margin-bottom:12px}
+  .about .badge{background:#0A4B7C;color:#fff;border-radius:4px;padding:26px;text-align:center}
+  .about .badge .big{font-family:'Montserrat',sans-serif;font-size:52px;font-weight:900;color:#FFBC7D;line-height:1}
+  .about .badge p{color:#fff;font-size:17px;margin-top:8px}
+  /* Contact */
+  .contact{background:#09394D;color:#fff;padding:56px 0;text-align:center}
+  .contact h2{color:#fff;font-size:30px;font-weight:800;margin-bottom:10px}
+  .contact p{color:#F1F1F0;font-size:17px;max-width:640px;margin:0 auto 18px}
+  .contact .phone{font-family:'Montserrat',sans-serif;font-size:30px;font-weight:900;color:#FFBC7D}
+  .contact .phone:hover{color:#fff}
+  .contact .details{margin-top:22px;font-size:16px;color:#F1F1F0}
+  .contact .details a{color:#FFBC7D;font-weight:700}
+  /* Footer */
+  footer{background:#222222;color:#ccc;padding:30px 0 22px;font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  footer strong{color:#fff;font-family:'Montserrat',sans-serif}
+  footer a{color:#FFBC7D}
+  footer .demo-note{margin-top:16px;border-top:1px solid #444;padding-top:14px;color:#999}
+  @media(max-width:820px){
+    .hero h1{font-size:30px}
+    .cards,.about .wrap{grid-template-columns:1fr}
+    .features{grid-template-columns:repeat(2,1fr)}
+    nav a{margin-left:14px}
+    .wordmark{font-size:22px}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="since">Locksmith serving Middle Tennessee since 1977</span>
+    <span>Call us: <a href="tel:+16157903269">(615) 790-3269</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a href="#" class="wordmark">JOHNSON'S LOCK &amp; KEY<span>FRANKLIN, TENNESSEE</span></a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="tel:+16157903269" class="btn" style="margin-left:26px;padding:10px 20px;">Call Now</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>A Trusted Franklin Locksmith Serving All of <em>Middle Tennessee</em></h1>
+    <p class="lede">Locksmith services, key cutting, and transponder key programming — from our retail key store in Franklin, Tennessee, since 1977.</p>
+    <div><span class="callnow">LOCKED OUT? NEED A KEY? &nbsp;<strong>CALL NOW: (615) 790-3269</strong></span></div>
+    <div class="hero-btns">
+      <a class="btn orange" href="tel:+16157903269">Call (615) 790-3269</a>
+      <a class="btn" href="#services" style="background:#fff;color:#0A4B7C;">Our Services</a>
+    </div>
+  </div>
+</section>
+
+<div class="emergency">
+  <strong>LOCKED OUT OF YOUR CAR OR HOUSE? LET US HELP!</strong><br>
+  Call <a href="tel:+16157903269">(615) 790-3269</a> — Johnson's Lock &amp; Key is ready to help.
+</div>
+
+<section class="intro">
+  <div class="wrap">
+    <h2>Your Local Locksmith in Franklin, TN</h2>
+    <p>Johnson's Lock &amp; Key has been serving Middle Tennessee since 1977. Visit our retail store for a large selection of keys, or call us for locksmith services and key programming.</p>
+    <p>No job is too big or too small. Our team is ready to help get you back on the road or into your home.</p>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <h2>Our Locksmith Services</h2>
+    <p class="sub">Professional locksmith services from a shop Franklin has trusted since 1977.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5zm-3 8V7a3 3 0 1 1 6 0v3H9zm3 4a1.5 1.5 0 0 1 .9 2.7V19a1 1 0 1 1-1.8 0v-2.3A1.5 1.5 0 0 1 12 14z"/></svg></div>
+        <h3>Locksmith Services</h3>
+        <ul>
+          <li>Lockout help for your car or home</li>
+          <li>Locksmith services for Middle Tennessee</li>
+          <li>Help from a shop serving the area since 1977</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M14.5 3a6 6 0 0 0-5.6 8.1L3 17v4h4l1.5-1.5v-2h2L12 16v-2h2l1.9-1.9A6 6 0 1 0 14.5 3zm0 4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg></div>
+        <h3>Key Cutting</h3>
+        <ul>
+          <li>Keys cut at our retail store</li>
+          <li>A large selection of keys in store</li>
+          <li>Visit us at Independence Square, Franklin</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm8 1.5V8h4.5L14 3.5zM12 12a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm-1 2h2v1.5l1.5 1.5-1.4 1.4L12 16.8 10.9 18 9.5 16.6 11 15V14z"/></svg></div>
+        <h3>Transponder Key Programming</h3>
+        <ul>
+          <li>Remote-headed transponder keys programmed</li>
+          <li>Car keys made for most makes and models</li>
+        </ul>
+        <p class="note">Most recent work: programmed a remote-headed transponder key for a 2012 Subaru Legacy.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 9l1.5-5h15L21 9v11a1 1 0 0 1-1 1h-3v-4H7v4H4a1 1 0 0 1-1-1V9zm4.5-3L6.6 9h10.8L16.5 6h-9zM8 12a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm8 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></svg></div>
+        <h3>Retail Key Store</h3>
+        <ul>
+          <li>A large selection of keys in our store</li>
+          <li>595 Hillsboro Road, Suite 413, Independence Square</li>
+          <li>Franklin, TN 37064</li>
+        </ul>
+        <p class="note">Stop by the shop — call first at (615) 790-3269.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <h2>Why Choose Johnson's Lock &amp; Key?</h2>
+    <div class="features">
+      <div class="feature">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 7.7l5.4-.8L12 2z"/></svg></div>
+        <h3>SERVING SINCE 1977</h3>
+        <p>Locksmiths serving Middle Tennessee for decades.</p>
+      </div>
+      <div class="feature">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5zm-3 8V7a3 3 0 1 1 6 0v3H9z"/></svg></div>
+        <h3>RETAIL KEY STORE</h3>
+        <p>A large selection of keys at our Franklin shop.</p>
+      </div>
+      <div class="feature">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M14.5 3a6 6 0 0 0-5.6 8.1L3 17v4h4l1.5-1.5v-2h2L12 16v-2h2l1.9-1.9A6 6 0 1 0 14.5 3zm0 4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg></div>
+        <h3>KEY PROGRAMMING</h3>
+        <p>Transponder and remote-headed keys programmed.</p>
+      </div>
+      <div class="feature">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-10 10c0 7 10 10 10 10s10-3 10-10A10 10 0 0 0 12 2zm0 14a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm0-6a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg></div>
+        <h3>MIDDLE TENNESSEE</h3>
+        <p>Based in Franklin, serving the surrounding area.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div>
+      <h2>About Johnson's Lock &amp; Key</h2>
+      <p>Johnson's Lock &amp; Key is a locksmith serving Middle Tennessee since 1977. From our retail store in Franklin, we offer locksmith services, key cutting, and transponder key programming — with a large selection of keys in store.</p>
+      <p>Whether you are locked out of your car or home, or you need a new transponder key programmed, our team is ready to help.</p>
+      <p>Find us at 595 Hillsboro Road, Suite 413, Independence Square, Franklin, TN 37064 — or call us at (615) 790-3269.</p>
+    </div>
+    <div class="badge">
+      <div class="big">1977</div>
+      <p>Serving Middle Tennessee<br>for decades</p>
+      <p style="margin-top:14px;font-size:15px;">Find us on Facebook:<br><a href="https://www.facebook.com/p/Johnsons-Lock-Key-100039615535724/" style="color:#FFBC7D;font-weight:700;">Johnson's Lock &amp; Key</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Need a Locksmith? Call Us</h2>
+    <p>Locked out of your car or house, or need a key cut or programmed? Call Johnson's Lock &amp; Key today.</p>
+    <a class="phone" href="tel:+16157903269">(615) 790-3269</a>
+    <div class="details">
+      595 Hillsboro Road, Suite 413, Independence Square, Franklin, TN 37064<br>
+      <a href="https://www.facebook.com/p/Johnsons-Lock-Key-100039615535724/">Message us on Facebook</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <strong>Johnson's Lock &amp; Key</strong><br>
+      Locksmith serving Middle Tennessee since 1977<br>
+      595 Hillsboro Road, Suite 413, Independence Square, Franklin, TN 37064
+    </div>
+    <div>
+      <strong>Contact</strong><br>
+      Phone: <a href="tel:+16157903269">(615) 790-3269</a><br>
+      <a href="https://www.facebook.com/p/Johnsons-Lock-Key-100039615535724/">Facebook</a>
+    </div>
+  </div>
+  <div class="wrap demo-note">This is a free preview demo website made by <a href="https://weblodge.agency">WebLodge</a>.</div>
+</footer>
+
+</body>
+</html>

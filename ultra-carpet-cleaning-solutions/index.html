@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ultra Carpet Cleaning Solutions — Carpet Cleaning in Birmingham</title>
+<meta name="description" content="Professional carpet cleaning in Birmingham. Fast, reliable, eco-friendly. Cleaning carpets since 2007.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --volt:#0055FF; --volt2:#3D8FFF; --volt3:#0030AA;
+  --bg:#04070C; --bg2:#070B12; --panel:#0A0F18;
+  --ink:#EAF4FF; --chrome1:#F2F7FC; --chrome2:#9FB0C2; --chrome3:#41505F;
+  --grn:#2EE6A0; --amber:#FFB03A; --red:#FF6B7A;
+  --line:rgba(0,85,255,.16); --line2:rgba(0,85,255,.07);
+  --disp:"Chakra Petch",sans-serif; --sans:"Inter",system-ui,sans-serif; --mono:"JetBrains Mono",monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.mono{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--chrome2)}
+/* NAV */
+.nav{position:sticky;top:0;z-index:50;background:rgba(4,7,12,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line2)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand img{width:46px;height:46px;border-radius:50%;border:2px solid #fff;flex:none;background:#0B7EDB}
+.brand-name{font-family:var(--disp);font-weight:700;font-size:15px;line-height:1.15;letter-spacing:.02em;color:var(--chrome1);text-transform:uppercase}
+.brand-name span{display:block;font-family:var(--mono);font-weight:400;font-size:9.5px;letter-spacing:.22em;color:var(--volt2);text-transform:uppercase;margin-top:3px}
+.nav-r{display:flex;align-items:center;gap:14px}
+.tel{text-align:right;line-height:1.2}
+.tel b{display:block;font-family:var(--mono);font-size:8.5px;letter-spacing:.2em;color:var(--chrome2);font-weight:500;text-transform:uppercase}
+.tel span{font-family:var(--disp);font-weight:700;font-size:17px;color:var(--ink)}
+.btn{display:inline-block;font-family:var(--disp);font-weight:700;font-size:14px;letter-spacing:.04em;text-transform:uppercase;padding:13px 24px;border-radius:6px;border:1px solid transparent;transition:.15s}
+.btn-blue{background:var(--volt);color:#fff}
+.btn-blue:hover{background:var(--volt2)}
+.btn-ghost{border-color:var(--line);color:var(--ink);background:transparent}
+.btn-ghost:hover{border-color:var(--volt2);color:var(--volt2)}
+/* HERO */
+.hero{padding:84px 0 64px;background:radial-gradient(900px 480px at 85% -10%,rgba(0,85,255,.22),transparent 60%),radial-gradient(700px 400px at 0% 110%,rgba(61,143,255,.10),transparent 60%),var(--bg);border-bottom:1px solid var(--line2)}
+.hero .mono{color:var(--volt2)}
+.hero h1{font-family:var(--disp);font-weight:700;font-size:clamp(38px,6.2vw,68px);line-height:1.02;letter-spacing:-.01em;color:var(--chrome1);margin:18px 0 20px;text-transform:uppercase}
+.hero h1 em{font-style:normal;color:var(--volt2)}
+.hero p.lede{font-size:18px;color:var(--chrome2);max-width:640px;margin-bottom:30px}
+.hero p.lede b{color:var(--ink);font-weight:600}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero-note{margin-top:22px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--chrome3)}
+.hero-note b{color:var(--grn);font-weight:700}
+/* STATS */
+.stats{border-bottom:1px solid var(--line2);background:var(--bg2)}
+.stats-in{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line2)}
+.stat{background:var(--bg2);padding:26px 22px}
+.stat b{display:block;font-family:var(--disp);font-weight:700;font-size:30px;line-height:1;color:var(--chrome1)}
+.stat b small{font-size:16px;color:var(--volt2)}
+.stat span{display:block;margin-top:8px;font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--chrome2)}
+/* SECTIONS */
+section{padding:72px 0}
+.sec-head{margin-bottom:36px}
+.sec-head h2{font-family:var(--disp);font-weight:700;font-size:clamp(28px,4vw,42px);line-height:1.05;color:var(--chrome1);text-transform:uppercase;margin-top:14px}
+.sec-head p{color:var(--chrome2);max-width:640px;margin-top:12px;font-size:16px}
+/* SERVICES */
+.service-grid{display:grid;grid-template-columns:1fr;gap:16px}
+.service-card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:34px 30px;position:relative;overflow:hidden}
+.service-card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--volt),var(--volt2))}
+.service-card .num{font-family:var(--mono);font-size:12px;letter-spacing:.2em;color:var(--volt2);text-transform:uppercase}
+.service-card h3{font-family:var(--disp);font-weight:700;font-size:28px;color:var(--chrome1);text-transform:uppercase;margin:12px 0 10px}
+.service-card p{color:var(--chrome2);max-width:560px;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chip{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--grn);border:1px solid rgba(46,230,160,.35);background:rgba(46,230,160,.07);padding:8px 14px;border-radius:100px}
+.chip.blue{color:var(--volt2);border-color:rgba(61,143,255,.4);background:rgba(61,143,255,.08)}
+.chip.amber{color:var(--amber);border-color:rgba(255,176,58,.35);background:rgba(255,176,58,.07)}
+/* ABOUT */
+.about{background:var(--bg2);border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+.about h2{font-family:var(--disp);font-weight:700;font-size:clamp(28px,4vw,42px);line-height:1.05;color:var(--chrome1);text-transform:uppercase;margin-top:14px}
+.about p{color:var(--chrome2);font-size:16px;margin-top:16px}
+.about p b{color:var(--ink);font-weight:600}
+.about-quote{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--volt);border-radius:8px;padding:26px 28px}
+.about-quote p{margin-top:0;font-size:17px;color:var(--ink)}
+.about-quote .mono{margin-top:16px;display:block}
+/* CONTACT */
+.contact-card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:40px 36px;display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.contact-card h3{font-family:var(--disp);font-weight:700;font-size:24px;color:var(--chrome1);text-transform:uppercase;margin-bottom:8px}
+.contact-card p{color:var(--chrome2);font-size:15px}
+.contact-rows{margin-top:22px;display:grid;gap:14px}
+.contact-row{display:flex;gap:12px;align-items:flex-start}
+.contact-row .k{font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--volt2);width:74px;flex:none;padding-top:4px}
+.contact-row a,.contact-row span.v{font-size:16px;color:var(--ink);font-weight:500;word-break:break-word}
+.contact-row a:hover{color:var(--volt2)}
+.contact-cta{display:flex;flex-direction:column;gap:12px;justify-content:center}
+/* FOOTER */
+footer{border-top:1px solid var(--line2);padding:34px 0 44px;background:var(--bg)}
+.foot{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.foot .brand-name{font-size:13px}
+.foot p{font-size:13px;color:var(--chrome3)}
+.foot a{color:var(--volt2)}
+@media(max-width:760px){
+  .stats-in{grid-template-columns:1fr 1fr}
+  .about-grid{grid-template-columns:1fr;gap:28px}
+  .contact-card{grid-template-columns:1fr;padding:30px 24px}
+  .tel{display:none}
+  .hero{padding:60px 0 48px}
+  section{padding:56px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#">
+      <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/7QCEUGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAGgcAigAYkZCTUQwYTAwMGFlMDAxMDAwMGJlMDQwMDAwNzUwODAwMDA4MjBiMDAwMDcwMGYwMDAwNjcxNjAwMDA3MTFlMDAwMGZlMWUwMDAwNzAyMTAwMDA1NDIzMDAwMDJiMmIwMDAwAP/bAIQABQYGCwgLCwsLCw0LCwsNDg4NDQ4ODw0ODg4NDxAQEBEREBAQEA8TEhMPEBETFBQTERMWFhYTFhUVFhkWGRYWEgEFBQUKBwoICQkICwgKCAsKCgkJCgoMCQoJCgkMDQsKCwsKCw0MCwsICwsMDAwNDQwMDQoLCg0MDQ0MExQTExOc/8IAEQgAyADIAwEiAAIRAQMRAf/EAKsAAAIDAQEBAAAAAAAAAAAAAAAFAwQGAgEHEAACAgECBQMFAQEAAAAAAAABAwIEABESBRMgMjMQITAUFSIjMTQkEQABAgMDBwkFBgUCBwAAAAABAhEAAyESMVEEIjJBYXGBEBMgUpGhscHRMEJygvAUIzNic+FTkqLCw7LSQEODo7Pi8RIAAQMCBAYDAQEAAAAAAAAAAQARITFRQWFx8BAggZGhsTDB0eHx/9oADAMBAAIBAwEAAAFQBqEIAAHQc97G1VnVNcuoPd95gw83vmDA3vuBA1OZZ6jz3Am0xs8XIEnAAA3UNwUAAA656r7OthKs99eFuuHJ750cgdHAe9ngeenPQMNr869glYrd5nefUoFmEbqG4KA6BhqrPzunZ8AuVgAMt156oY+XKegmjynd+lWm5bK7nfMWnzWluVgC3XN5g/YpGK36L88565bqG88KjaY7d1Z8ivCzCAe+AAZf2z0rvU9Akmk5jgZx+erRj3z6i2ihrYh6At1wAGGkxe+qWMC3VtLddks1GBq2AC1XAA6jvJKNq/Cx8rT2EbRaeMVjGjH3fX2qXnrxLdhmjuVfPWlEA65Gynzn3VLdPmIZdNgt5g+fQC1AABcStFq+3oFlpfUsypdWp49v5fYJT1kjeJrELSGzzJxCAypAAAAb3M6XNLrmmwW8wc8QBagJI6sEt62rYUbVeSKrZhZc8L4+3EVjLeGnkhrx99zZfRhGUGHXkQDOiABvczpc0kaabBb7AMaXoFqAr2KtK00qTy1Z61F3QljYVrqCGS/SsdQSsKSlt50ufrFng19rTyxgDxWB4G+zOnzFSwyWLN2GBAt1/Ik1Oja0nWW9rT6j3Ka+aMMt1x7sKuTunum8xnXHWt9yEXXOrM7F57rOs/oGNMbKd9z6qWq2knKjaYvrwvL/AKL8746XqGdGvNBbUNoJVWzxuysRZbrnqtLau07lqDON1LarYVRS2opPYInssd6fM6djTv6Rj88h75bqG9yuoABlqsG6rTZhP9hwnHaxbpCThRT0YCTtwe+L57JJypo6Qi7Vy3zvlNU0nsfa/wClmdhkrrQvVRuob++KAAAAZbP511BLeX7S1H3gRspswAHXgAAAANtRBLkdquxsUjBaFuuAe+DdQ3BQNwFA3AUDcBR20AZNcwVptN5mivPpvM0VZ9N7mBhTZZloWIlA3O+FA3AUDcBQ3AP/2gAIAQEAAQUC64xMsVwxks+jrqz6irDPucBn3fPucDn1FWefR1243hjI5KJj8oGuJ4b7SvLTjbbGfAq2xeRvLdjuG+xGnxV60nEzVSDrE3fImxNOCarosVpJPXVqF5sWwkeuvprmuajNeuvbDhaqFB6a1culbsBI6E+WfmX5n192JRzMZDVhBTO4fxqe0uipYDhZrlMvUDXJkUldKvLPzL8zO2ljZbW7udO17yH4u6YEXVEaevDUjLDudPpV5Z+ZfmZ20sl5rA0m+X7ZTO/pruKZ8SSPSMdxvS5K+ptc7lVyDKtLdBMxldRXhQeY5BmYpPMsJLMHVRlzlyjtPDFbmW28xnQBrnMlKUJbw9/KyIEppc1oqyi/Eua0InFoU1rIkT5cXNlJg6ajeWziatrKf6q/SjvqeM7NwjunTO6PDxqqh7z4fAyVVOsqhBTKO3B5uq5+2vY/Cr0o76njguJnTdDOG9tOstkKJOtWvCcFaRFVS+VKWuR83VX/ADq8T9odMJbSP+c1hPVSYrXUQVuqwlBVRUg6suUErGpRKUFkfjy5BvVwz3hxfpEdcjtnkARmpyegP9Es2y3dw5R1ETLO7DE4dI5p7dHCM4n7w6LI1FpP42v9GRhGTdREWU8wrO7KECMV/p4f3UIkFY1sKAnKKCufRwz2hY/Or0PyRIlPy4OZzhEyyv8Asymdy1nSrHT6rh/cr/JEg26I1K2bj0V/wq0/21+iwdMuymmFv/RyJ4obmwXKGUw6MOHjSNSO5PCu7h/dQGquF+zK0ScHn6Ln6q/DG7WW1ctnrzFzEVKUZSU/FxQmTEpnJPJgDOOQsJjKLYRCpqjKD1JIMYxElbpxU471qAOvrUVzGcTbuZGW03o85fpcPtOvpF8iQ9IXlg6+iPLLzPQFhSBog7YpQJhMvwrS0nA6MQoMypqPWjHkrlLcc4a4ZYSUzx6t4Q7Zlvuufx38xHll5rnavxq7KnYnt/kU+7SCiUJiYyukunxJw9QdMmBdVj3cvLYGjTlz+O9EeWXmudq/Grsq9ie2EdVVjoYT50aZ98gBSUTr0VrBTK3XDg1XMAqHGoEwKhx1ffgqHG1txTX2FyuYIx0ilGzDUORRtipWwKr7CahxKeXlSuEizYLpdNW2UGxUDh89eoEi3bLz117MkkwVdDq80n4015uIgqkLFmTj8IOmJ4l7SordjajF/AqoxmRorTjuJexOvyxkY4ribI59ZXbn09WefbIHPtGfbIDPp6sM+srqxvE2SyUjL4P/2gAIAQMBAT8B5RJaqzY8eyLaE3Ifar0j7QrUw3CPtK8e4Rz76SEnuPbFlCrjYOBu7YXLKLx6dFKSosItCVRNVa1ahugl769JE0pppJwMLl0tJqnvTv6Cvugw0laRwGHKdI/pRNWUqQ3VTFsmYsYJNnfSDpyn0gHVGU1IPWSDyS5lg+IxETUMxGiq705JIZ1n3PHVBL1x5badK17lmzreJllVlVsUApujnBbmF7007oTNSyS7kJUG7InLCghqM4bDDllZwKMap3j15F5qEDHOPlyyAAlamdrnhCUKWSGIYbnMJQBzmYFMqgbGFISm2QgFmo2MKlhIUQgK2M8IUFBby0iwMIUXJLNs5EliDhE8Mo/mr2xlGk2AA5ZAtJmJF5aLKZYVhR2xiYbIWoflPlEw2Qsi+npEoqUhTHOJv7IlggT3vavYehzXOJQdjdkZTpnh4ckmXbU0JydKmIdi/dEmWFBZU+bhEuUmYSzsB3wnJ3Ey90kgcI+zprfcnvheTAPfouN8LydItAE2kh9nLIXZQnj4xPrYVinvF/JkmnwMZPKbOxenGMndImU1XEX3xKuUoshynYKRoWtqh3sIV725PiYKn5z8vmHiYAecdNyXB5Z9LKeqkPvhOcgjWio3a+SVL0VWrJUc394D5rzM5TgMA1ImTFpCTavfUNULBUSkqcBNq4Qsul+cJBuoLxCnFu0ssGFwc6/OChX3udXXQVDekEFjaWbICdVaxMRZJDvElNpQwFTuELVaJOMS12CD9NE1Fm7RVURKqAlQzVvZOBgBjJGFoRlFyPn8YOkr9KD+Gj4jE+6Z8SfAQpTE/EkdoaJhKCaOhkhUTkWFEQr7tNn3laWwYcstY0VaJ/pOMFS5VHpqPpCZ6khgYE9QDP3Rz6msvS7hFssBqFYE9TkvffBmEu5vLmPtCnd79kaOeuqjcPMwS9T0ETWoRaTh6RzIVoF/ymh/eCki8N0EyVK1MMTQRaTL0c5XW1DdBL1PTE9Q12t9YlWZl6BwpC5CE+73mOfbRSlO1qwpZVeX6P8A/9oACAECAQE/AeU5S9JaecONyRxjmpitKZZ2I9Y+xo12lb1GPsUvq959Y+zNozFp42h2Rbmo0kiYMU0V2ekS5yZlx3jWOHRWsJBJLAQEqn1Vmo1J1q3wlITQBuV+WbICqjNVqUPPGJU4vYXRWrBW0dBI59Vo6CdEdY48o0B+tEmWFomAh89R7o5tIlS1NpLFrcHgFpc6zokgI43xkdEqT1FKTyTpQmBriLjgYkTSp0q0kUVt28eTKS9mWL5l+xIvhKbIAGrlEpehZ/5lu1qaJNpFpPNnOUovvjmlc3JFmqVgkYBzC5KipQAYKmJL7A9YyeWpCpgNQSCFY48uUCwUzRqorak+nJKzpkxXVzB58uVElctAUUhTu0TVzEy0gkhVo662QIWsq5n7wpdFS+sP6QmYpfNgzCl3q+EImqWUBUwpDGr74myykywJyjzhx3QhNkAO7azr5FJtAg66RkqnQAb0uk8IyPQfrKUe/lyo2JkpRuD1gLXOUjWWUz0DGmqJICzKSdVoeJiSm2ZSVVGd6xPSiXMQCMwJu7fOJqgo5MU3WqcCB0Of5lc0YqftEZF+Gnj48mUzebSVC+4QvK1ptJUEuG3MfoRlM1SDLCGddK8InT1ykh7Nok3XN6wvKykyrmWElXG+PtaqXXqF3VFIRlqiE3aYBpqPnfEvK1kpJAsrVZ2jlylBVMW2zwEZNTnE9VR7FXcmX/h8RGVzrQKQNEpznvpGWEKVJztZqDddGUXoSHmMlX5jnP4Q1sIGCFf0uYR7m9fgICWMr8zdyiIkqIEplmq2KX2jlyWttXWUW3CFZk1KtUwWT8Qu9OTKJxJWgICwkAqfbhCrItWZQKE2SpyXrd2RKky1lYsUTZap97jEtSUALSgAldi83RLBSthKAKb843GEsRLsyhaNpWkWGrvaBNQeYFimqpzTa9cYSRaFiULZKtdM3ziTMtpCmbZGUrspLXnNTvMSkWEpTgInS+cSR2HA6okTbQY6SaKHnxifQqWgsuW1saiDBU4yk42D2xkelM/6fhCdBP60D8aZ8AjJb5XwK/1GEJtBPwLI4KeJIExIrZmWlKR58IyebziAo8eEI++Xa91FE7TrPLOlF7aNIausMDARLn5xFRRQuPGF5KhRcp8roVkqFFyKnaY+zItWmrfsfFo5sOVayGMHJUEANo3VxhMlIYgaIYboOSIZmurfjfH4n3cuiBpK8hCUhIAFAOhNkWjaSbCusNe/GBlBRSalvzCqT6QlQVcX3dBeUpTrc9UVMWFztLMR1Red5hKQkMAwHTVkqDUCycUlonhcm6ao72MIymYotb7h6R9lfSWtWx2EIlJRopA6P//aAAgBAQEGPwLpsA5irI8Yz5j8W7hWKIf5fWKSvAR+H3/tFZXgYqhvl9IzJjcX7jWKMvxhiGPtWFTFqabIw9TDSU8bh6mKqpgKD2FFUwNRDTk8bx6iLUo2hh6GGND7JhxOoQwzpn1fhGceGr2maeGqGObM+rsYY8DqPsMEi8xzUnVecP39hf7Dmp2u44/vGKTcekw4nARzMqmJw/fon5oHCD80FT6vCDVmizuHdArHGFD6p0eZm1wOP7wx4HEdBheYYfiK+n4dI/NA4QfmhW4wrhD4ekDVCB9Vjf5jpMfxE/T8YY3jlM1VybvMwVdm7pH5oHCD80K3GFcI4jwgNs8YpVmgKIa7pBXbugTU3Kv8jyAC8wmSnjuHqenaSYtKNYJBEF1PQi8wX1xa1QCGgrO2A2rpqkq4bj6GCDeIfqDvhR1XDcOi2MKTJQghFCtes8S24Qp02Fyyyk6q6+2EhMtKsy0om1rOwjZCKZqglTb0v4w6ZEsi7WK/zwDZssoBadVX46odMiWRdeRXiuFKssUWrSC7aJI23iLSZMprr2u3rhJ5qVzlouLfu6vfhSBJl2kaV4bV12hNADZFoAuHrtPRSdVx3GH6474mLxfuoO/pI+IeMTf1R4KiasWnmNRgwqDjsjKxhLEsbwl/7Iyc7Cn+UnyMaqTXLkBhZETV+6uaLO2qj4RQP97/AGiMsIuNr++Ei0gEKXQqAvs4x9G+Mr+vfHTlrwbvoe+EDGz69JHxDxib+qPBUFAU6kFNoWWvIF7wtSlpTanWi5bNY/7jAHUmn+pP/rFpYL27NCzUGyDLUX5hYCTschu0PBUor0rLJbB9cFKAybKziSbBvMJUpAUSpV5VqbAjGLmYAAbBSMr+vfHTWMLXrEofVB0gcCD2QtKkKXLWq0lSePC41wifNKSFTASlGuld97DbCLUpJUQSbQL307hE5ISQhwpNC1DSu5UC0Cn73WG90RPdJDzA1D1zGckp+81hvdg/Cv8A0GAhUiaWJLhxe35ThCVWVIe1RWxtgxjKiUkA3FqaY6c0fVREvj5dE3AC8mgEMhaVnAO/BwHhLLCSu4WmJ1RtghU2W4oXVBKZgUzXKeBamJDhxaVVosv30xgkLStr2U7PDBSbQagNRaZvGKTAWLFl3GvpBIWlbXsp4OeCQAoptVYtq4xnrSh8b+wAw4IUnEVHRmcPOJR+qjoyEalzC/8ASPMwTLlsqXMAFgG6t/ZfGTfF4r5MqKkhVlVH2rghKEpe9n1cYyg/wJcsDfR/OEK60p/+2R5QOrOStI3or4xO3SvGXE79Uf5ISfdm25fFgfFoWMZMv/HGUTFAKNthaqKlWrg0TmQRKKAodV800PE9GafqghBws+nRyb9Q/wCpEKZ7zdvjJN/+Tkyjm7GkbVtm0qX7YQFWLZU2ZhRvOJ5/jTFj+hTeIiXsE1PcT/dEpYvlTLfC0x8ontd90261Lid+qP8AJAIvlzOcHCyD4xMIuMuWRx5uJwP8Uf5IWhUqwpKX0lbNra+is42vSJiMH76jv6OTnUJin7UGFMSgqmUYs4zu66Mm+L++NExlYF9r/JFsiiAVdgPnCbK5SQSSm0HOHVOETEG+Wo96Fg94iWjriantNO9oXuR/5ExO/VH+SEJ1LMxP8wSIU+pPgtEZQi9VsFtdCv1ifslgccwePRloxbuqe+G6474UNV43HoWCygdTsXxBi0yiRdbIYcAITadRD3KZ3L4GEqANoVDrH+2CopW6i+mNfyxMSkH7wWTnh2/lhKRSyGAdzjExWuZpZ4bhSEJRSw7Zzm99kKUgVUQ+c40rWGyC1CpVourfs2wkIolLlyXvbYMImKSM6Y75zipc0bzh1Pb1lBFd4OuLCc3Fy6jv6CRqvO4Q3UHfAIvEJnJ47j6HlAxgEOTCAcIBEIP5eQ/NHEeEBoCtbRMOyCYmDZA20iYdioLmCDdyqnK4bh6mCTeeQylXKu8xBT2buTbqiyr/AOQN3nA3xL+HkPzQN48IG+B8MTNwg74mfDCVYKhW142Q45Ant3QJSbk3+Q5XF4hx+In6bjyCjvAVEv4fOE74l/DyH5o4jwgb4HwxM3CDv8omfDCt8E4JMFxCuRz+Ir6bhDm89BxxGIjnpVcRj+/JVVIAua6KqpAqzCNKHBaHJcxhFnY0Fy7xRVIKdZ1w18O70iiqRtjnptMBh+8OeAwHSxSbxHOydd4x/f8A4DnZ2q4YfvGCRcPYOOI1GHGbM+r8Yzhx1e0zRx1Q5zpn1dhDngNQ9k4oYszRaGPqIeSrhePURVNMRUewommJoIecrhcPUxZlCyMfQQ5qfauCxirL8Yz5bcH7xWKLb5vWKTfAx+J3fvFZvgIqt/m9IzJb8G7zWKMjxhyXPsP/2gAIAQECAT8h5yDomADlSbTOewfquJZmwzXs+Xk1/begHg39t7AF7Ph5NXEsxBJtMo7D9FEHQMCGPynMAJKASSmINlhD+gdEGalAq+Ngb7PwVfOwP9FBmoQHJNlxD+g9UcyAgqDBHxMZgVdj5JoLwm/VgyH9Rh3hgEBoPuvyGHaGJSWo2U0FoRfqwZH+pjMGjsfL4N1XgM/SjgKA9zXuP3Ql5Mk8WXCcXCZcIgMR3WU7hMuO4QLolkCDQvxBaRBCjgaC9j2sP3XdV4HP3zAcQruJssMgMLwe7E/dOTy0871XmIAozUNYhDYMHqqurJ0IKB1MnBLMQmAF/RSm3t/eXHIDG8HswP3UjmFdxN+Q5gDkYC5KCGji546KB/qJeTJPL56ed6rzE2Kyo1ehTs13At0KpsMY2nuUeY/YBScx5QFpEEIoaGLnhooP+I5kDEYixHECmeDtPAI7opGhgLBQfufN56ed6rzE2Kyo1ehVFAR4NBRdCSB0Q0lFOq9woc+YIaCAuVR+ZoiuaDLt5BHbgSREAGpQsWDnAXBEzVpyKmawYzclGghySJIM9FRANYSRmgjgMKZImUSBzgMjUQArkXQpAMYXmnhFCICVVQHq3MLBgQCQIhB1Ck9HOqB9q14+A/TynMBUgBqSyBqLcRUIwAcgsB2klUa4E8CIYCSQwMQ5EghGei0SRDzUQDeSNDMWGrBV2limHscRCx2AIkljgiEg+pMDCCYByBBMHGxENjoB2DJJayiBroTgVBhroIJcEVlAxIyXE5seicQmofBaMAAfrL4rCMwTUYiNRumJFyMQ9zGw2J5b3j4D8Kg9HOiD9LMMHRzDa7OAdoqQ5AMVAInoQNwoOpLaCY+BYgEhiAyREIm6jFkNbQg+oU2mA7B2xDZAOngnAu8eAnJQiVtBBCxRyYsYBBBAEA4IIinwfzDJ0fQXdd1c+ba7OActGRAGKM49bI4kY4HkCIlBu8fwP3RyiTJCw87EnLlH9cVJehgLShlmIAKZMKBssc5gN2BhAAAARQi64ER0GJRWAQI7ALKkmgv8D+y7owrvnwD75sZ/MHQEWQxdmCSDJgKkFAOmjES5mhCiTkLAeJ8eAqG0MUeTCNBAFB1kNj0poZrImhiCIARglmNRRNAkYA2DcBGAAJJGAJJKW0LwMmYqCLzmBr4RzcixvKCBWyQx5+2fIPrmKYeQKYZn0KnBATM2AtHSBKahVZ6a+AZwpHcuxcv3qgGAYgK4IgiiEAcwOxywiMUwCiwJUIdmNlmsPU6BJ7NKMCjZB4EFBwQcmtgOjJjijxBsLwXMXd2UAwkFwYBLPIo5CZAXRARiHsIW4A4BlwNC4AHB2fBGIyFgeS2BByIHMXfPgP1y4GQPFiPsGNUNrThGDB3IIl0oGjats3T5KFev2nyOsewdBoRghGT3C4ucVLFBnKI0XdFdf2QJ8kibrs2h8A2vGeke1MJfCB9acygB6tQCbAAMdAoIWCfk1GNUTlmxNI5e2fIftd13Rz5alRwAXhGKyMl+t6CvX7WPgykf1EETZKLPa5odDZaPQE8lPu8dAfCYmMPQ8xXSzwDxwSfjV6n1J6LwEwEY9oYo4MLs+APqij7G4QXbBKQ5XZd1YVmGDo+xyidw4LfglFMN3kIQMs1ZSpIRVzme4l5Qfzsv1HlBQGhImSQTGGD4eiLYxKZJeXgc3ImNDG1Mr+2b9SmOrwNIB6p95Ugp9OMuUpEBAwTLADFSxB9VI4kFWoyLsI6cuYZOj6Ck9GOiR9q94+Q/RxJZAwUsCxgFJTFooQRUIcGSuRhQsHY0BLXCbmM45I3BmcoTWWhrUYnVIEzDk5ZXZeKwAXj2Q9HGYNQuMCSS9EFIqsxkllNS0mqJCwicDxsChrIo98hFFgAFpZVMXIEIzSkMLV1dA6JjJnUcAYIcRNUYG2AA1CREYRFkOAdRDPiHTswBIJvkUcAAAHgAC8oAOC4uONrx8h+BQejHVJ+kSBEBGoQsGDiA4wRF+iE7wz41GDJ2QVF7u0oYYXdpuMQpdUgfPDdZqmgQCJctLWQT0yloaQUcBUC3lGcS7kDs8o1gHjrVdaNuqYCoIn2Zw1LnEoDiEVBwRNOIsWBAJIiEnU8CK54u08gnuihoJK5UP7nwgxRO2aKVMCAT4HJeOTz3peB98N1nwQ2WS3GRW6XXkvQ4WAy1IPRHpMsQ7SQnMJPsRY5hDFD0bcAhoZKwVP5mgKZos08AntxOYIxHBsQghoYOeOiof6iGgwQi5wxaiKxxjUEP4RCCNngl5z0qNH3w2WaoobLJbjIrdro+69OFNaxHsyxecdmQhQAUq+DujMYMD1dAPAklFDRwc8NFR/xHMkcjk3J5AOYU3E2WOQHF5NZiPuomCWIkFFkMMs/h4CCCUdFkcRMFndutE5IADDMgSC2DY/qcXwydbghaJDJ0YABgX8JudSRMhAAgUa6DJrLv5aqGGMM7YJ7MyJ8p/IAJBmuhiYiu/wBVQAMuVSsMgObya7AfdCOIU3E35t1XiM/ajgag9zWuH3UhoMEfMA8CSVHAVF7HvYPumyrxOfr4HMwaux808FoTfowZj+JoNDAJLQ/VfkaDwxKA1P1VPBeEX6MGZ/iczAo7Hz+I5ghBQiCE5JsMAf0HogzUIFXzsDfY+Cr42B/oIM1KAxBsOAf0DqjmSElSZJ+Ug6BiCxUG0zjuH4riXYg9Hw8Cv5b0EcG/lvYSvR8vAq4l2IINplPcfxEHRMSXPwf/2gAMAwECAgIDAgAAEAwx2xEUwUjQwwwxoQRQRAywbwwx4QwtFqQqw0pA2wQw21bPbww0iwAw5cE+WdigxwSQwx2MysBQwwySw0UdlJTpngwyBQxhidh3KCgxwigyTGq2ANeigyFQTRZPd8gKiFww58EkQcAckjoQww5SgwwwwzoQwwww0w0EAkAwww//2gAIAQMCAT8Q4sgCBoDJ6frsvcr9IX5N/q1Ov4L8B8RYv1H8uqJM09DUtDs8oAByaDeCNEa5k580cnIkcTKZMmNuM4krS6WKHLuDEtkz5Cs1qWHO/HyiIRM4uhKZM4REF+7oHxI6Eii2U2b64EcEgwSlgoNbky3LMcBMjgHAudH32RiJSSc9eJwpzsGCeAg95KUVY4K5aCAMCTEkksCJ7CAg4BxG9/U/IqLrH6vDiQYm1gOJQxKGaBrdFUYxBDIHQrUYU6PaNrHDXDf6jyUca6YMZKADi7KDIcCiKkCOiGQKAB3zdbnU/vHKQBRYuDhqFk4o0UJYPZKd5XQ+9AtmQUvdRJyHIXmLufo4CEZYSS1YT1xFilybtVRQABlq/pPUbKmXH0hTKha4HV5Alby+GSLNLHSYLxSiBSByattxA5x+xdAvTwUNlEYwRpGLM38WQkiZg2AUNiutFWvtVH/j8CRoGYdAocaGQjI04uZQw1JKzedb9K8BAEMgGBwGirBPkjCSi53ZVUZ8B7WRo+AyR9IT4paE9BOCdD4eOjBAnz2FociaUqGB1uia1gMxuDKlFztIfxZ/n6YeEQLLVFyqN4p8DKRytqEMnEkBwVbJbyQXno8otwz4S3vg80de04UKvR1TIyAzaGV0BPg6jjxbHLDjYZXULlloEF8SVCGagEh6sUPDAZDXNO2rAHyPVlUMjA2KDqDaAxakXQ8HO8BB1UAAwYtSLrvEfD0AYBHMkcmSeRrOKnhmWBRk9uP0hliFYhuSYzEZ1P0vYQdpic0cyRyak81EMYgFh/35RUH1ehQB56/opWZMDu4qv+qnanL/AP/aAAgBAgIBPxDgSyekwFQ7g47VuvTt954FmiW34NS2Rh1oId4ipGpsOXETA7xVUdPzDtkgDABgE+acXTLhPwKvN5r8FAd9h+zLiSyvF6ZjytyLFSdUjrYhmfw2X+R9Kp4wR0MQOuER9qkD8gOXAV5YjFqD7RnKBAADDjiPd9V4XhStSBAWT3jhHleIBbAdeSBeRiujft8+MmwA2McwuyJRulxMGOMeMpANNicAqGEl1Rqgdrk3IZZ54lCPgRIG02ArZXBCCiTsvv4FGHcHKObqTB+YSrFIOj3wLuLINUp/N6YXLGX/AKSRAMwNl+NtyW/VTgrbqodRBsPaBgHE6zfD4DNAju/sAsAGR39cBbxg8+AAExJiaqMRe/IqPWfaZCUVvNhbrfIyXRuCQ1HA6XRyHS72EFuy0czEwhsxVbYjj5QSMEzYKt4J6h66+iGG1EGzPnpwNzwU+HW6ZcNueusNliDEQSCEvkeC6j7dYYcWDP8AB7yy1kxIGwHFVNIoSBwOAizpQ+1rNi+gdAbauHwGSp3uqPiM2RVp7kTHTIhJxmWXZ8eNz4k4lACoAOSiB/gHAtgONUCOMbk/JF5OWNmFDqvY1+cMkAYIAcxDwZRRxuHDwtxEzT+NSDIL7/iBf2R715f/2gAIAQECAT8Q5wmgw43QSmDVPd5gjhZ3iUX3Gw6VkhJdhd0hJX3QQxs7xHknDVPd5iKajDhdCx+UlEWCJGQEqKswKZsA45o/0u8n5ap8cn+dI9T4Gxif50h0EP6XeT9tVHWINM2gYc0SiLBEixBn4oCsqGd7AnQSiyuRG43khNN5vU+b5JTTeb1DZkGVyI3G8khWVDK1xTqJ+DGBGzqf6OALfC4gdc7rRBDJCQ5JLkk1JJkniCFgQ2cP2qiItJZw/aqBC0lnD9qqEIDmA+1sb7RHUWy6BQQdCD6QJEgC5LKiGgg+uJjBCQ4ILEEUIIkFN8LgB1zstUYwI2dB/QxA5YInI3NVAvkCh+RjA6vcsLnEXbdYrEBEZ6j4o4mgUuYcwgUR0S0zdEyaF+pCG19pP4jMIPvyg/kPBLKdyxkSRORuaKBfIjkJYEBVIYDujH1LR2TKHMkJBJJLkkySTcnnxdt1it4v4MOkgx0B+YKDUDgLo60tpZQWHsHvlKYISAQRBBEgg3BRj6Fo7JlCWDBVSGI78abSbQ4+kMykUpNvV8w/Bi7brFbxfwYA+6ghIH4JmLXiSXOTOKZ4sLQVuZMLses8gKm0m0O+0MxwCgY3crDyj+U/YfbB5zIY5wcYuzFHZUOdYeFg63maEPUxVgkDLkbPAbgIRimk9gbyhPAEII+AVRQQBNjAhJUAGeLEUBQEWA+rT55j+V/QbbIQoGN2Kx8qApm75uibAv4Ou57nKA1xVcIPJWTRbpCz7AShtR2oSqpaDThhhXTDbqmnqVQ6FGJH1sHh16YLr0sHTkc8YxJj8o2aDRBrhoRWQ9BwDTTRMTHID8imyN/jrAw2Rg6MUJjakbmFhcufAt5Oux7CgKJu+bqjwmb2Ujz9gWX1A2cYoR4LvpMpTlxb6exDh4QBwxxqqXdA9IZlUxGeR2piida4tjtAKKo6eZTIgS+DZ4y9PZQS1zuFfn7GstJ4qCYBWOWEWRsAWHIutbulkreBjObyyciGkbaoAUpsSLwmZwy1LkR9YbEg3KLtAxWbAWAikFiAQuYzPgLzvuFdZGHMZD1CXZZ1bhSZJqYmveu7F7CoAY2DDXlgvFSXaQsORUwKCbJopjPrjm77EReUEkMhuFBDmgcGQAJJRp/4MzBmXQDCquF4CHO3C+qGRijOzy5AKDgLKFg7cwByQBVqGMTzG1bApI8P8YidXrJnT1ISqIEbcToUZnG1VskCVO1rjAC7lWbsyjLELCuhB6ARAGBIZ0NQBkxEDGl/AmFGQqrCwx0IZnwEfiBROqxpBjUFHXxQ97gPfWnYDiQQ3OqDkOThnl0aRHL2V5GPKZMh24D68InuwA3EGqjFXsuUMjFHSlSkgTES4RJhEBq+uRwYgo7iTqAFLsT7+qli3SXAw1tvVk5GCAfFAni9WX+Pp06K286sGouZLlZGCMvc7hX5tuPe6ITElzVqjpSllGUArhxdbWcnG8ZzTu8E9UAzxEccaYbXfVuCOJFTv8MFsHYqJv8AqZmVyu1zuFdDiLUdlDlAScnLFp30iTQGasJaYTlgZnqdNPscUDLjAHMiqrq+SKLJqCbXDh69jCilyqUm9FOhRY7hmG+hs8+3SkFBkH/4BljuzAPYUEIMQnZA58pA4C1HZSSYpm75OqbAN4Oux7HEAEkgASSYAWGOsl2IE7AFBv7wxewOBqIVCtc5AswmemmSudEdV1t49IEIorSyg4RtUnwiAuOKEinqF8CSSEAmngrDPSDCqHG3ZDmlqKKBU/PGjwjsaTFNhxVfMFMPMjXbN87H9wBhLkLhhMynk6gAEShHB6ji+Afyddz3FIUTd8nRGgc3Yrjyh+U/YfbJ4hJUMzQw8qk4kM07Dhk+wFvC97PKcZzmQeCiNjDNUHAILB6t5wwC7U8QrOoyeooIJeDBcSXIj15UJkIe5TwR6QV0KzzITLUqoRsYCTme44j8r+htwCNA5u5XPnhTaRaHP0hmEmF2PWWQeGBxXDR8QdClUZiBbGWi2S7jaUOIctznXl+IsO3GaLuDt3I8U3AWVv8AR/jP6IjUqg1xCz4Ri7HrLMCptItDj7QzPESwICqQ4PdCPqWjsmUKZASCCDBBEEEXBUBG5JkMjdY6obIKaiZoPSPuCitAKKCSxuc68ugFLpLqNzmVe4D3/TqAKHvIh21RoGRl/AUM9IpgBIAAAckmAALkoR9C0dkyhLBgqpDknrySRORsaKlfIlD8jGBlexYyJLBi2OljighrhLICENHGcZmSYiwDmQKENLSojjFFRQB0Sh3H7BfyAK4bg7YhcyShjasQTiGCKzCaJFCHZO2KQCgJV1QQCMgLWoI4RKBB2ixGCbgSA0AA0o8gkwQz6TEWAYLWNCC6ixtSgAsj+RjA6nYsJEETkbGqpXyA5sYEbOg/g4EP8LgB1jutUGMgJDEEMQRUEGQfmIYASGAAckmgAEkp/hcQOsdlojEBGzqf4GJPPIVlQztYE6iEWUyI3G8kopvN6myfJGKbzeh8iDKZEbjeSArKhle4p0EfESiLlEjIiVBWYNM2hYckf63MdP20T4QT/ekOh8DYST/ekeoh/W7wflooqxApmwLjkiURcokZkz8oTQYcLqJTBonu8yRxs1P1HwV9zsOldISXYXZISV9xsOkMLNB9x8E4aJ7vIEU1GHG6mfg//9k=" alt="Ultra Carpet Cleaning Solutions logo" width="46" height="46">
+      <span class="brand-name">Ultra Carpet<br>Cleaning Solutions<span>Carpet Cleaning · Birmingham</span></span>
+    </a>
+    <div class="nav-r">
+      <a class="tel" href="tel:+447539524771"><b>Call us now</b><span>07539 524771</span></a>
+      <a class="btn btn-blue" href="tel:+447539524771">Call Now</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="mono">Carpet Cleaning — Birmingham, B24 · Since 2007</p>
+    <h1>Carpets cleaned properly.<br><em>Since 2007.</em></h1>
+    <p class="lede"><b>Ultra Carpet Cleaning Solutions</b> provides professional carpet cleaning across Birmingham. Fast, reliable and eco-friendly — from a team that has been cleaning carpets since 2007.</p>
+    <div class="hero-cta">
+      <a class="btn btn-blue" href="tel:+447539524771">Call 07539 524771</a>
+      <a class="btn btn-ghost" href="https://www.facebook.com/UltraCarpetCleaningSolutions/" target="_blank" rel="noopener">Message us on Facebook</a>
+    </div>
+    <p class="hero-note"><b>●</b>&nbsp; Fast · Reliable · Eco-friendly</p>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="stats-in">
+      <div class="stat"><b>2007</b><span>Cleaning carpets since</span></div>
+      <div class="stat"><b>2.3<small>K</small></b><span>Followers on Facebook</span></div>
+      <div class="stat"><b>B24</b><span>Birmingham, UK</span></div>
+      <div class="stat"><b>100<small>%</small></b><span>Eco-friendly approach</span></div>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="mono">Tap what needs cleaning</p>
+      <h2>One service.<br>Done properly.</h2>
+      <p>We do one thing and we do it well — professional carpet cleaning for homes across Birmingham.</p>
+    </div>
+    <div class="service-grid">
+      <div class="service-card">
+        <p class="num">01 — Our service</p>
+        <h3>Carpet Cleaning</h3>
+        <p>Professional carpet cleaning in Birmingham. Fast, reliable and eco-friendly — carpets left clean and fresh, by a team cleaning carpets since 2007.</p>
+        <div class="chips">
+          <span class="chip">Fast</span>
+          <span class="chip blue">Reliable</span>
+          <span class="chip amber">Eco-friendly</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap about-grid">
+    <div>
+      <p class="mono">About us</p>
+      <h2>Cleaning carpets<br>since 2007.</h2>
+      <p><b>Ultra Carpet Cleaning Solutions</b> is a professional carpet cleaning business based in Birmingham. We have been cleaning carpets since 2007, and we keep it simple: fast, reliable and eco-friendly carpet cleaning, done properly.</p>
+      <p>Whether it is a single room or the whole house, we turn up, clean your carpets and leave them fresh — no fuss.</p>
+    </div>
+    <div class="about-quote">
+      <p>&ldquo;Professional carpet cleaning in Birmingham — fast, reliable, eco-friendly. Cleaning carpets since 2007.&rdquo;</p>
+      <span class="mono">— Ultra Carpet Cleaning Solutions · Birmingham, B24</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="mono">Get in touch</p>
+      <h2>Book your carpet clean.</h2>
+      <p>Call, email or message us on Facebook — we will get back to you as soon as we can.</p>
+    </div>
+    <div class="contact-card">
+      <div>
+        <h3>Contact us</h3>
+        <p>Ultra Carpet Cleaning Solutions<br>Birmingham, B24, United Kingdom</p>
+        <div class="contact-rows">
+          <div class="contact-row"><span class="k">Phone</span><a href="tel:+447539524771">+44 7539 524771</a></div>
+          <div class="contact-row"><span class="k">Email</span><a href="mailto:ultracarpetcleaningsolutions@gmail.com">ultracarpetcleaningsolutions@gmail.com</a></div>
+          <div class="contact-row"><span class="k">Facebook</span><a href="https://www.facebook.com/UltraCarpetCleaningSolutions/" target="_blank" rel="noopener">facebook.com/UltraCarpetCleaningSolutions</a></div>
+          <div class="contact-row"><span class="k">Area</span><span class="v">Birmingham, B24</span></div>
+        </div>
+      </div>
+      <div class="contact-cta">
+        <a class="btn btn-blue" href="tel:+447539524771">Call 07539 524771</a>
+        <a class="btn btn-ghost" href="mailto:ultracarpetcleaningsolutions@gmail.com">Email us</a>
+        <a class="btn btn-ghost" href="https://www.facebook.com/UltraCarpetCleaningSolutions/" target="_blank" rel="noopener">Message on Facebook</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <span class="brand-name">Ultra Carpet Cleaning Solutions</span>
+    <p>Free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> · Birmingham, B24 · <a href="tel:+447539524771">07539 524771</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fresh 'N' Clean — Carpet &amp; Upholstery Cleaning in Sheffield</title>
+<meta name="description" content="Fresh 'N' Clean — a small family-run carpet and upholstery cleaning business serving Sheffield for 32 years, est. 1987.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#04070C; --bg2:#070B12; --panel:#0A0F18;
+  --ink:#EAF4FF; --arc:#E0EDFF; --mut:#C4D8EE; --dim:#9FB0C2;
+  --volt:#0055FF; --volt2:#3D8FFF; --volt3:#0030AA;
+  --coral:#FF6B7A; --red:#E8323F; --amber:#FFB03A; --grn:#2EE6A0;
+  --line:rgba(0,85,255,.16); --line2:rgba(0,85,255,.07);
+  --disp:"Chakra Petch",sans-serif; --sans:"Inter",system-ui,sans-serif; --mono:"JetBrains Mono",monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--volt2)}
+.eyebrow::before{content:"— ";color:var(--coral)}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(4,7,12,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line2)}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand img{width:56px;height:56px;border-radius:10px;object-fit:cover;border:1px solid var(--line)}
+.brand-name{font-family:var(--disp);font-weight:700;font-size:22px;line-height:1.05;letter-spacing:.01em;text-transform:uppercase}
+.brand-name span{color:var(--volt2)}
+.brand-sub{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+.btn{display:inline-block;font-family:var(--disp);font-weight:600;font-size:15px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;padding:13px 26px;border-radius:999px;border:1px solid transparent;transition:.2s}
+.btn-blue{background:var(--volt);color:#fff}
+.btn-blue:hover{background:var(--volt2)}
+.btn-ghost{border-color:var(--line);color:var(--arc);background:rgba(255,255,255,.02)}
+.btn-ghost:hover{border-color:var(--volt2)}
+.btn-call{padding:10px 20px;font-size:14px;white-space:nowrap}
+
+/* hero */
+.hero{background:linear-gradient(160deg,#0B121D,#060A11);border-bottom:1px solid var(--line2);padding:84px 0 72px}
+.hero h1{font-family:var(--disp);font-weight:700;font-size:clamp(38px,6vw,64px);line-height:1.02;text-transform:uppercase;letter-spacing:-.01em;margin:18px 0 20px}
+.hero h1 .hl{color:var(--volt2)}
+.hero h1 .hl2{color:var(--coral)}
+.hero p.lede{font-size:19px;color:var(--mut);max-width:640px;margin-bottom:30px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.hero-note{margin-top:26px;font-family:var(--mono);font-size:13px;color:var(--dim)}
+.hero-note b{color:var(--amber);font-weight:700}
+
+/* stats */
+.stats{border-bottom:1px solid var(--line2);background:var(--bg2)}
+.stats-in{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.stat{padding:28px 20px;border-left:1px solid var(--line2)}
+.stat:first-child{border-left:none}
+.stat b{display:block;font-family:var(--disp);font-weight:700;font-size:34px;line-height:1;color:var(--ink)}
+.stat b em{font-style:normal;color:var(--volt2)}
+.stat span{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+
+/* sections */
+section{padding:72px 0}
+section h2{font-family:var(--disp);font-weight:700;font-size:clamp(28px,4vw,40px);line-height:1.08;text-transform:uppercase;margin:14px 0 12px}
+section .sub{color:var(--mut);max-width:640px;margin-bottom:40px}
+.panel{background:var(--panel);border:1px solid var(--line2);border-radius:16px}
+
+/* services — numbered like the example */
+.services-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.service{padding:34px 30px;position:relative;overflow:hidden}
+.service::after{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--volt),var(--volt2))}
+.service:nth-child(2)::after{background:linear-gradient(90deg,var(--coral),var(--amber))}
+.service .num{font-family:var(--mono);font-weight:700;font-size:15px;color:var(--volt2)}
+.service:nth-child(2) .num{color:var(--coral)}
+.service h3{font-family:var(--disp);font-weight:600;font-size:26px;text-transform:uppercase;margin:12px 0 10px}
+.service p{color:var(--mut);font-size:16px}
+.service .tag{display:inline-block;margin-top:18px;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--grn);border:1px solid rgba(46,230,160,.35);border-radius:999px;padding:6px 14px}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:20px;align-items:stretch}
+.about-text{padding:38px 34px}
+.about-text p{color:var(--mut);font-size:17px;margin-bottom:16px}
+.about-text p strong{color:var(--ink)}
+.about-text blockquote{border-left:3px solid var(--amber);padding:4px 0 4px 18px;margin:22px 0 0;font-family:var(--disp);font-weight:600;font-size:20px;line-height:1.35;text-transform:uppercase}
+.about-text blockquote span{color:var(--amber)}
+.about-side{padding:38px 34px;background:linear-gradient(160deg,#0B121D,#060A11)}
+.about-side .big{font-family:var(--disp);font-weight:700;font-size:64px;line-height:1;color:var(--volt2)}
+.about-side .big small{font-size:28px;color:var(--coral)}
+.about-side p{color:var(--mut);margin-top:10px}
+.about-side hr{border:none;border-top:1px solid var(--line2);margin:26px 0}
+.review-line{font-family:var(--disp);font-weight:600;font-size:22px;text-transform:uppercase}
+.review-line span{color:var(--grn)}
+.review-line small{display:block;font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--dim);margin-top:6px;text-transform:uppercase}
+
+/* christmas banner */
+.banner{background:linear-gradient(90deg,var(--volt3),#0B121D 60%);border:1px solid var(--line);border-radius:16px;padding:30px 34px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.banner h3{font-family:var(--disp);font-weight:700;font-size:24px;text-transform:uppercase;line-height:1.2}
+.banner h3 span{color:var(--amber)}
+.banner p{color:var(--mut);font-size:15px;margin-top:6px}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.contact-card{padding:28px 30px}
+.contact-card .lbl{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim)}
+.contact-card a.big, .contact-card .big{font-family:var(--disp);font-weight:600;font-size:22px;text-decoration:none;color:var(--ink);display:block;margin-top:8px;word-break:break-word}
+.contact-card a.big:hover{color:var(--volt2)}
+.contact-card p{color:var(--mut);margin-top:6px;font-size:15px}
+.contact-wide{grid-column:1 / -1;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+/* footer */
+footer{border-top:1px solid var(--line2);background:var(--bg2);padding:36px 0;text-align:center}
+footer p{font-family:var(--mono);font-size:13px;color:var(--dim);line-height:1.8}
+footer a{color:var(--volt2);text-decoration:none}
+footer a:hover{text-decoration:underline}
+
+@media (max-width:760px){
+  .stats-in{grid-template-columns:1fr 1fr}
+  .stat:nth-child(3){border-left:none}
+  .services-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+  .brand-name{font-size:18px}
+  .btn-call{display:none}
+  section{padding:52px 0}
+  .hero{padding:56px 0 48px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#">
+      <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/7QCcUGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAIAcAmcAFDBhQndPX0pnQWdrNDJ2VEMyb0thHAIoAGJGQk1EMGEwMDBhY2UwMTAwMDA2ZTA0MDAwMDZjMDcwMDAwYTAwODAwMDBjYTA5MDAwMDk4MGQwMDAwNjgxMzAwMDBmNzEzMDAwMGJhMTUwMDAwZWUxNjAwMDBjOTFkMDAwMP/bAIQABQYGCwgLCwsLCw0LCwsNDg4NDQ4ODw0ODg4NDxAQEBEREBAQEA8TEhMPEBETFBQTERMWFhYTFhUVFhkWGRYWEgEFBQUKBwoICQkICwgKCAsKCgkJCgoMCQoJCgkMDQsKCwsKCw0MCwsICwsMDAwNDQwMDQoLCg0MDQ0MExQTExOc/8IAEQgAyADIAwEiAAIRAQMRAf/EAIEAAQABBQEBAAAAAAAAAAAAAAAEAQIDBQcGCBAAAQMBBAYIBAQFAwUAAAAAAQACEQMEEiExBRAyQVFhExQgIkBxkZIwgaGxFUJS4TRywfDxYoLRIzNQYGMRAQABAwIFBAIDAQEAAAAAAAERACExQVEQYXGBkaGxwfAg0TBA4fFQ/9oADAMBAAIAAwAAAAHw6C2UacgichZFJKJYTkErOQROQROQROQROQROQROQRO9xznoynOQAScF+K6y66zMYBbeAAAAAAA6NznoxzmRZusseDrtphrSFlzYLMt+GfFrbgTrlYme+Xfi0rYQMWdLt2GTDEh7it+PRr7I00qKAdG5z0Y5/vdFupMLVbfS7WtIsrRbqlUWXFrbNw5rb8UfNbgsy7LQbzz9t+29d4T11KbmBg11Kefw5cdkrJjttpdkx58A6Nzno1t3k8GsZo7Li6XHk+I1fRNVbXyL3+nupTzHXfIWV8j6jY9DpXjWo9jPupz+RvYGSzDh6B5db517iPZk8pds9LkszYa3VWdG510W27nIHqvKqV931bnW0jZOicG7z8vHo+8fO/wBGHHep+E6ZZdz/AH3iei1p5703MOrW18x4Xrni7qe+1E/yVl2k5b7zwszDS7JblxY+i876JS7nIpUDIy578cbBLzKa6ZZ7DHl8a93Hsu8LsvZeArSyRFX0kVt2WTFrKSItt1MmK9W23JeU6Bz3oVHORS4ButL6KlbpMnVY65pCGZ74kerLdHpVp5OHfSIuHOSoIsrSmqlzsWfz7JhiznRuc9GpdzkADaaseql+KWV9Y8mN1pb7r7cV11tab+LkzTdbivgdfjSeXuoMd/LskiPLiw9TvdFhkujc56Nhk85AAAABmw3XXW23X4VJG50O9kRIebPhU6rz70nPYM/JMR9jq4ULLZF2FvRud9Etyc5FAAAAAAC+xWk+dorsuDuHIOv8NiyN3qcV0jCupS3Jf0HnnQ1Oci28AAAAAAADuXDepctxXhlsAdG5z0Y5y6MOcujDnLow5y6MOcujDnLow5y6MOcujDnLow5y6MOcujDnLow5z0YP/9oACAEBAAEFAusVF1iousVF1iousVF1iousVF1iousVF1iousVF1iousVF1iousVF1iousVF1iousVF1iousVF1iousVF1iousVO1dUeHbqBhHwwx1u8G1l5dDrlSETra2U6nHYFJdCiI+A1spogPldCm05TW3l0Kc26hSXQqjnUErodTcFN1XwnCURHbaY1X72p1VNECDNVyDpT7wVFPfd1OzpZMsAem6JlxsjBSegJTiryOtmZVPNxwTHSiyV3ZDQE50Klk/F06qboTbW8JlsqNVa0OcHpqOrdqY0BVH6mtLjaLK+gddfRtag3VZdG1LS21WV1ndqa+F0gV/XmoCJ7Wg7PedpEvtdor6Jq0m/gVW7o+ympX07aIbZdFVa4tGhqlJuh23bPpU37TS0HVcLZo6pZlZrJUtB/AXq12B9nVLQtZ6suialcWuxvszu3ZNJvszdES+02y0ts7GOvNdbX0bRQm12irUFJlt0v09OxsuUdHUxUr23rBOmK7W0bLQFCnYrabUdKsc1MF1tjtjbQtPux+BoBve06ZGyCZVkrdDVBbUbpaxU2M2RoW1gOtNndVWkrLSs7KFYVmUuja7StFrqlpddp6DZFHTjprALJYI9kOIRcSr7tbK76adUc833ahaqoBMplV7E2o5pdVc43yg8hEyhrPZYi0E3RGEwIGFB1iotIs1LoRZaLKjs9TG3l0QT6cKNQV1BqJ7TbI9zHaOqNXUm9M2x32fhpu0tHOLhZHVE2wPcOoP1NpkpjbvYLZXRnVPboVqz041mq9aOlZa6oBqWhPtVcIW2oELZUC6xFICeyRKLbmp+fbs1foX07a2kmaTukaRgVdIlytVoFbWEBCcLxgBSFIUhYHVUb8UBSpWSa8HU4S/8DoL8DoL8DoK22dtCsnnD4jTGoJypjFPZJFRzXCx0Cra4NqXXSqufxYWA1NMEGdT8tHaPo1aFHUagCc6dUeABhMqJ2Wif4ajk54Cz1FN8FK0T/DdmfB6J/hvEaP0hSo0fH//aAAgBAwABPwGVKvc1KlSpUqVKlT2AMSjmOfwq1W7gM1TqQO86ZyV5pnHZzTHtJwMldM3in1SHgThhKbUDsiqtQjBqZXcNrf2bTmFXbi1o/uVWp3WiPmqZEg5wMgEM8BPIqLz3TkJ+iso2k4BjiXTjl/VF7XYAGccz6b9wTdn1/ZBqbv5ahQxkmUBKLVdRbjgmt4qOCcycCF0AG76q6UW84Qw1yhgE/cmb0MzKGSGaIwW8J5xKmdx7BqwYRq8uP0TTM8lCiNT64bgm1ARMp2KvBNy1jVhwWCwVardyzTjOJ1NqGnkZB4oY49mVKJU+qxaTOaZZb4BvLqP+pVqdwxMqzEx5ZdvKeaGJVqGIO5Uq5F0bslXfdbMIl1Q8SmC60fCfQBMjBVmXmgZJlK5qLZ+E7d4H/9oACAECAAE/AYUK7yUclChQoUKFChRrO5bvhU6c55J7ODVdIjmnNK6M8E1guynNIzTGDenUwcuzRyKpnAkqm+Tj8k6fXmjliY8lMNH95qucli5oDTEZ/wBEGPBxcIwy+u7eUc0SjqNXCAIT3XRKa/KcCV0gxxyTH4S7BPqYSCg+AJOaD94K6xO9dIOKDp5rPWROaeJfCoCbyr5jgnkQI4lPwdj9U4d0RlJTD3so/wAIDAnyVId0KOwGSujT8I5rpBwQcHam0r2KLIwhBQjrdO75oE8Rl9V3uIUO5LvclTZOaAjUW3s8CEewVcCuDgg2NWfkqlpFPCF14cFSffEqsMfg0TgqlIGVQZedEkwgAzknGSfhNq7jiqDrrnnn/wApz72qfhUxi/z8D//aAAgBAQAGPwLbd7itt3uK23e4rbd7itt3uK23e4rbd7itt3uK23e4rbd7itt3uK23e4rbd7itt3uK23e4rbd7itt3uK23e4rbd7itt3uK23e4rbd7itt3uK23e4rbd7j/AOnZ+Jz1Tqz156oWeqfkPixz1Rq5a8O0yXbTS7LHDhxTxeyI3cceO5F9/fEXczyQ7Y1BHXvQ7A7AMjutujAYBHvZmccceKa0mYyHmo4fAjUAMSclDxHA7j8+xedF0cDrvNLQJjH/AArriCYnDsb1hh2M+26qfy4N8zn9F0TMbnOMfzIOMGSBdGJxU3mz+n90GkbBl3+3902lvPePkMvqr2DG7id/yRdea4DPcmc5P1TgMdlo9FLnNZyzKkwW8QoYPM7gv+430KklpB3gqTdb85+ynBg571Dt+RGR+BdaGkTOKvcnOPz/AMq+4TjgOaB4gH1VV7Dm8yNxgpt/G+7HyG5OccmifRXA0tk44zgqY/0BWirweWt/vyTW0MP1PMI083viB8801g3Z8zvVTu3Q2IxxxnPcgC6Q5xgcIw+5KA4BOuCAwx5qkP5j9vg1HcAB6/4VJn6nft/VeQ+ynimP3A4+RwKwhzXehTOjaG9+MN95eQ+yexxi+bw8+CF2q6n/AC702HTVvSbxlxQe3IpzWBodgXAc+Ks/EviN0TJVQ8Gu+yni4/TBAfpYPrOvh2sCQsyto+p1917m+RhS5xJ5mVtH1OqOkfH8x1d1xb5GFeDiDxnFSXEniSsz6lZn11emsdk8V6avmfopTej6OCD0pN29PzxyyhDgC+TfBkNZIPKTuXSERIqEG/lEBo5mVTG1gTN8Q6GyPqjhGOWf18DfkREwTiWgxPqs2ZkHvbN0SZ+SbSkxcvOP+28YVM3oLmPeZyDWGE7EdI15GeBAZeMKneiHOAcAe82Rex+SpAvaGlpLeTM+H9UD3e8QBjnJicuPz3omWQ2bxB2bonHwIos4RkMs8+Se4VWPu4m73pNYwRlyV6HdKB+nGIjEQnuLSZYGju9xovcIhZOk3vy4/wDUwO7emkyMMO7E4XZyxwwlNxHckAXRGOeCbiO5s90YI02z3zLzOcZAduRqPwL0XhBBHEFdylAvNdBdOyD/AMrYJ7zSO9+kRGA5+qAu4AMGJw7rrx9U+6C2/A2su8XHcM5TO7F0RiZJ+3Zjd258GBxhfn9f2X5/X9l+f1/ZXGzEA489R8HKF9zy3fDip6Z+P/1KuUXvgZm+TipJn6+GKvuZLu9vO7w+KK9/31z4b3/fxPv+/ibjnQ7vbjv/APAf/9oACAEBAQE/IfpvzX035r6b819N+a+m/NfTfmvpvzX035r6b819N+a+m/NfTfmvpvzX035r6b819N+a+m/NfTfmvpvzX035r6b819N+a+m/NfTfmvpvz+XMh3pZ03yf1+uJYnYCXzSzwBi5h+x/WsRqXPnjgd/g+P6b8hvSA/TjFydz9VFg+P8Aaku8ZsVDWcfgzlB2y0rRpbEj+CbFQhtRI2Q2jrUoyVCkxS4V9op8vNO5YpWlBdyKQQ1a8lJFWnUtCCGaSnlbvRi9SI4BNJH4O7a24KRo4AJBOk1GFSzmBpQsBeGaIyVcKk22oWXnVhaV4KV1av6GgXHZyQEAAZTNCioipcwuZEbgVoEti4QS3EspzitTlHhipkVBAW1g+3aEczZvQ1MezxE9anAvKhVF0OBk3KO5eibUllEGaUkKI89qsPerH0pgPCXfDmkykkZuhbPPNWNJSYEMiE4YtWXg2g5lj3adwaI761l1k80nXP64Gf3X/vEATKUUQvOeBpyQBlWsmbmdD6eE8HBWEuGbYYcvFyYK6jIDot6NuguqQqahtxW3Js10PRp27tcvGTKzvv1rlPP+TU9jH5GA+MXdrO9aQVAQMFX2sdqkY7qyWmgZtRsjnLxon0pBwQbpLD1gUADd6PyLu1CrhqZ5gXjmxQRCrkwMt7etSjf518FMTUQC6sGDu0IkHN3ot6tAEqYvxOyNyrgcZLdZ+M0RXJ2GPMntQo5gN0KWYdGgJCSSZGcYJ60knJQZqhhgNJ18UAjYThGvc1OATTFJH4XJSgGZeY/FTTz3xlJ8oADKpjNi03q3cWhyQmrQKSXFM/sq9uRthmHKCKNK/QbDBU2tC8SN40yxNco/KkvvSlu8obvgHmrVC3sBsXl3WCkAkBqWDZoWtQ4YXeR5pdJMRUvgDarkV4IslnLktbVMGgeCipsLWIEZDSucw8kOBarc+lLP4y/7mLSJtX0Cm3L9IVPdxfLNTz8Iew1OkB1BqUnSoQgR1YYpjl+kKmwJlw6uptFE2HM2Zdb+GsYVSBw52BinkkZ6Oo8xoEgQ0HOGHRoBljdJJvMxXN3eFU3u3gfBrk4PJfqpKY0T1/VSsnUfqhFvx9BBT2qAlIxKsV9m+eOsTovoGucBkXrX2b54QgWz/SkUqq5W7U7fszS8NSxXIQurM1FtsIU6M0rZc+mtWII2EfNJcqu6zTgXN/Cllnfhj3Hj/v47EbJ9c1cFrh0613nXnGKZbvgQU84uRzn9UV7FzqViI0KBSrAEyyAsktszSZE5mXjIlpYDXlUcb5SxljnMixGqzRjcGVl8bo314yuRmjZ9azTHtQ3AtJFOM4aUdN9K1HHp5qbofkjihnIgBDaUEpLinIciFl1OLAp35VoykcN53BjESVBowEmBcxM5ajnEB22krc2jWpwjMAUQiBTOvOnp8nZbzxBdXyijOxulbHGx8GEUkAiGRFLEHbrbhccFQo58EngRhpHShTDFKcs/mawRQHVTlEwieVQqWgCwS1XQ6Fqmw4n2gISzJepN5WITstkOdJUVBXvEU1YAbYKDaMpou5kJzuTBS0QgAMDEoQyZmhiXE5NywMYFsVbAIus0AYNWZV5UuAtBB+B5Y2rlDU4Qtb/wY5ROxDhJ0pY1vCcSJjMyHSC1FNEMHgSSAS5CILmaY2YYly5Iy4HaKAMEByMCRk3a7rVkLP8AJksCxYtO/EShvQCDFchCXnRsyucea5x5rnHmlsScDTcev8slMLFvu9XZ861lzK1G+1ReanrCPliuZS5lLmUhe6xLMunCDoe/8tw7RwyKy7FTHzwWIxj0p9ldo2NYZzrRIIBJtPepSY3zvJfB70MZ/dVeXg2zTT+UYqDr5+xQ8xpvUM0AkxwM9KgV0XQZMWGKNl7cGYZmps0FeX9BcGKWb7b7V6ZrH19yld1+K1WXanJatRrSsVl/SEa1j6+5xHel0KGKU/08fX3KP7BVUlk2TFwj/wAD/9oADAMBAQIBAwEAABAwwI4wwwwwwwyn76/f77777776rvc5vhb9X3b76orDladI51E6Ryo2t6netKFbed2r763FXr2Km3TeH75RuanN2jHlqv76y3e2SvZiYer761/9b9z/AP8AN6vvvvvlMWavP/aPvvvvvvrWKvsAvvvvvvvvvqPvqssssssssssssov/2gAIAQMBAT8Q4DChPDPf+EAnjeNfjT09qs7B6R99f4o8l/ob1fDkizG+hv0p7QLEd9a8sSZ7TSbEfDHnFGGHIdW/Spu9GcnvS2osG7F3NoPedqRIyWTEPbfNDNzWp4kTC6Xd5YPagCItpuv8q3LE37ui+tIuE2AEGreV96ZpraAfvW1IjJkPbFZnQoiEQUddiaSd6KklqIHV+hUjsR0ZfRFBEMNLDdHDN8WQfTfFTArJFwqRBETWIKuwNKZqCYrUjl+qzZd5HjXvXIzUNpcm3SoWnWjgIxas2nFPNU9RYq/3RWSdit5NTY5NXDb4rUsbm3TPzRgjGnEkRjzpptfO40O5i71fcVipLjxtyqdK1cG5SuxeOtQJZztHWrG+HqDLUBm2h8Vinm+XiDXt1q2z/lWU7uByEZd47c6VORzRzYPPpvQBFtkQmSJs4q0QhQeZP4DFTqdSsZfFSZMQttQwhLoXRdfvWr0pQWb5r6RUNpJ7tvinMcKP0/PJRov00rIiAIOf+UvII70vkshGlYYvitsBoafWoiwIExv8tDP8CDZJ5NCGtSSLMe1XqwznFGLKrl1jYqJjk4fuaylTp/Fh0/0f/9oACAECAQE/EIbVDbiUNqhtUNqhtUNqhtUNqhtUNuKtQy5fxTZ/0akYYjP2a0DkMz2oJcgq3NHJEt4+PWoWETTL/W3dqWnc5zSRUcV0CtdP8qaoMExLLJ/5XQGq++KwuWKYPWrQFK7pyOt+3CwAfH/tXaOOd+ICQ2Y61ZnNBUgiWqsupHFNwoFxIowtTegWhnpWW22aG63NTq4mYElfSdaHkY/EpyAhyxTu4FfZ3qy0n370p4wh3/3XtR0GPWtcD6O9qwXff+VoHO8c/wBVFNgOtMqLXaprWfFAuDm2pP4QgX7gevegAGCnlmjdnIa7VZJP4CSHXjaJyqMOSoCRs8bUh1cVzVYTE0QI1L/nkOVNiNaKRrNArXgiQNlTA3pP4BikB7jXhIPlYMFTVvP+L6Tn/R//2gAIAQEBAT8Q/uvXr169evXr169evXr169evXr169evQVgJXSlGS2bvSaJnOw+of1wBLknQhzwqdODQ2NqRSd9k2TUoYbiGyWex9P6wl1nWtA9ngC2LrirD5rtk7q/p3osavimDOxP1PAYuWSua+Rfrh4ijJHx5RPqKR6n2xy4pHYss9KVUuyHiE2LrSMQqdhz0o2F5JH7pu6fcfwJHYssvKuRL11pIvdk91XSzBg/dLZGJCJYpqDjK4KO79b0sZDgUPN7pEvetMPUj91deR5f8AKA5C7BdpcW8FqRI2Rh7VYvpBctROZMZy5VWtYKhAOWlM9GeZzOZ/lMiyevPucEwF6E0mQnUj8JTGdQnLwb0WIg5/qm9aUR0DEWojthermiY6VuOdbpk2tpU2OpqdasE1Y3p1sDwf7Qw+g24SHf3KZDqvrFPMvuewgSaopsezCoUR6g+oOXFBtvLyh6VASg1dgu+lILChIiBxPIutWKewPX4o4My0eh02eMY6vF65PJ9Km5EvgoVTq14CU2oTpqUiwFCFog8k6X1qIcXb7FPZcLamgXRdXrT2A+U0SJLC54djfJs1G7R1wznClvqEeCp6FpWAIigPUnO5QCEl5vl6qRa2h4Ce9IdqzPZHbgfCfE4hisLrOSpx5ZDAcEK3VSUAUfboHjVmNSw1OCnKvdoJsXWwbzWA7m5QdLLDxvDLrFEYNLSQqABMmbtOIWHjOjpU+ehZogTdGy9+P+yexmeZ3o1PIoAfoTGLaBod38pxR6qeE7tWV01AETadX7BUcrekSHrHtfS6qbwP6nny1bHHwpU6xTsR9QDpRu7qzU6nBX/ilY9Ci0ODwIDWlMRqwPCe1FnNy0LF0XTI70hi4yr319hK2q//APajCnN9kAgVwvXLUN0CDCbLxXNVSAWxgSSTSJOacQWyhNQ3OEgKUoiTeb/r0qQm34Y4OB1tvtRXVmnIPemAxiQVh3A6CgLRMwAQeZNAoIYQqD4oJQ08FunLePpOkIN9AY5GlYjVAasDoTBXWK9D6lC39ZjveSpkt2uEtzPQJJXXR3on/oG1Qgr+spK7r6IK8mBDkcznnWvtiRjFG7cs8FNe2z4qJz0IuADDk3xQvwRI/Z4KU7UJv9OtSFdfx/6kq+ykzC16B60+vf8AAUi2VerfKjCLhrsyDmMnSjFo1IJ+ETJ2aVrpMAe0GlL69/goswakbu2JboaGOjVboQTRome+vWwooJJNn6lYJV/8gK6kP0mrBmFmTdBoz5GB61aa/bvc6v8AVSV9KI4PLgDK8iufuvzCIOrNFj3AndT6NK1ZPHU5P4z10zfesilk7k7IlY7UtlZ4ifBMhT4FRyLBp0Up2pbKjwGlvIxxRBfMhR5rK96/7o50E0rk9d4zDJPNol6uh4kdqPUjIsPUYUByWF4AUpzSC8stWuwE3ksd0KdllS8D2PEhPH4jbQTFvcYTSjIXSOLyi41ElvS6DLQuoDYkP2FAzCbjR7DiJXbJEVvS71g6PXuWSjg6x8R+AnPTSFCGQg7OsFtLucVgxkfdaCRJ5qmoU86xz/ir2JyFpFCI87UMjBh5bPZrmGgZd/hitsh9ThHSWpttg5yyvd/LCHv2VTNAF+WKJ+GNGVOWR7sYPphq7eSy2tOaobggAXMaPi0JoCWKdGmqk00y545vsSmFWDEwNh44my0sFlyOCEtbE8ImEbjr0plSKyk4AESRycPFh1OlTjeGye2azp0KVmTqV/Oxp4u89qNBpcYtHQFif9tVqlEHu2kXAbq2lLwZewOEqPhFQ9IGJIwUkH4aKmn5lM6F2g3wMPaiBkhnQGpQPR8ogMAFDOL8bLN5iHeM1IHbydkh4JJhL/fX+BgmDBiS3WzVpomkuI81MB5eRJa6FTgJKxqUbSR6CkwEXBdVDVVK0+i1lYsnjzYB5oAECkkqCA1OKZtP1j5r/lK/5Sv+Uom+mLCXi/BWCLzyfyzY01/zmtindmG2/qetGG/kLPGejSPMPbFGFhqVr/NR5kR2zQZQXeDXo1/xdP8Am6f83SzyaKid42cAc7g62fywAupe57pwE9Q969D2P1FBM0nwxwhrgQzM9FQqZ+D8Fm9JakojaURkovIddeikRhs7DBdeEEnCR7/yz5zom46Voo8rE+XpWB+L757UlK5a5Q56OaAJK4DM0kdSvYhfSGg763ZE8Glg0DfnSO7aBsFSk4N37NNkiAzE27P9C5N0NChIvJ+qUoXPi4WSAkmGtAMNAMv+Uvpj+ikRDeGrHpHrr6+9DLQL9P8An9IBBA5JtwsmDgERhm2SjiCDN8rS8xs3KEiwbH9Szgf2JS0YZeoB/f8A/9k=" alt="Fresh 'N' Clean logo">
+      <span>
+        <span class="brand-name">Fresh <span>'N'</span> Clean</span><br>
+        <span class="brand-sub">Carpet &amp; Upholstery Cleaners · Est. 1987</span>
+      </span>
+    </a>
+    <a class="btn btn-blue btn-call" href="tel:+447595624230">Call 07595 624230</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Carpet &amp; Upholstery Cleaning — Sheffield</p>
+    <h1>Fresh carpets.<br><span class="hl">Clean home.</span><br><span class="hl2">Done properly.</span></h1>
+    <p class="lede">A small family-run carpet and upholstery cleaning business serving Sheffield for 32 years. No call centres, no franchises — just a local family that knows carpets.</p>
+    <div class="hero-cta">
+      <a class="btn btn-blue" href="tel:+447595624230">Call 07595 624230</a>
+      <a class="btn btn-ghost" href="#services">Tap what needs cleaning</a>
+    </div>
+    <p class="hero-note">★ <b>100% recommend</b> — 341 reviews on Facebook · 3.6K followers</p>
+  </div>
+</div>
+
+<div class="stats">
+  <div class="wrap stats-in">
+    <div class="stat"><b>32<em>+</em></b><span>Years serving Sheffield</span></div>
+    <div class="stat"><b>1987</b><span>Established</span></div>
+    <div class="stat"><b>100<em>%</em></b><span>Recommend · 341 reviews</span></div>
+    <div class="stat"><b>3.6<em>K</em></b><span>Facebook followers</span></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <p class="eyebrow">Tap what needs cleaning</p>
+    <h2>Two services. Done properly.</h2>
+    <p class="sub">We keep it simple: carpets and upholstery, cleaned by a family that has been doing it in Sheffield since 1987.</p>
+    <div class="services-grid">
+      <div class="panel service">
+        <div class="num">01</div>
+        <h3>Carpet Cleaning</h3>
+        <p>Professional carpet cleaning for homes across Sheffield — from everyday dirt to the marks a busy household leaves behind. Family-run care, 32 years in the making.</p>
+        <span class="tag">Sheffield homes</span>
+      </div>
+      <div class="panel service">
+        <div class="num">02</div>
+        <h3>Upholstery Cleaning</h3>
+        <p>Upholstery cleaning that brings sofas and chairs back to life — the same careful, family-run service we have given Sheffield homes since 1987.</p>
+        <span class="tag">Sofas &amp; chairs</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">About us</p>
+    <h2>A Sheffield family business since 1987</h2>
+    <div class="about-grid">
+      <div class="panel about-text">
+        <p><strong>Fresh 'N' Clean is a small family-run carpet and upholstery cleaning business serving Sheffield for 32 years, established in 1987.</strong></p>
+        <p>We are local, family-run and proud of it — the same family that started the business is still the one turning up at your door.</p>
+        <blockquote>“Cosy up to clean carpets <span>this Christmas!”</span></blockquote>
+      </div>
+      <div class="panel about-side">
+        <div class="big">32 <small>years</small></div>
+        <p>Serving Sheffield homes since 1987 — a family business, not a franchise.</p>
+        <hr>
+        <div class="review-line"><span>100% recommend</span><br>341 reviews<small>On Facebook · 3.6K followers</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="banner">
+      <div>
+        <h3>Cosy up to clean carpets <span>this Christmas!</span></h3>
+        <p>Get your carpets fresh before the festive season — call the family team today.</p>
+      </div>
+      <a class="btn btn-blue" href="tel:+447595624230">Call 07595 624230</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">Get in touch</p>
+    <h2>Book a clean</h2>
+    <p class="sub">Call, email or message us on Facebook — a member of the family will get back to you.</p>
+    <div class="contact-grid">
+      <div class="panel contact-card">
+        <div class="lbl">Phone</div>
+        <a class="big" href="tel:+447595624230">07595 624230</a>
+        <p>Call us to book your carpet or upholstery clean.</p>
+      </div>
+      <div class="panel contact-card">
+        <div class="lbl">Email</div>
+        <a class="big" href="mailto:jlhitchcock85@gmail.com">jlhitchcock85@gmail.com</a>
+        <p>Email us any time and we will get back to you.</p>
+      </div>
+      <div class="panel contact-card">
+        <div class="lbl">Address</div>
+        <div class="big">9 Hursley Close, Sothall, Sheffield</div>
+        <p>Serving homes across Sheffield.</p>
+      </div>
+      <div class="panel contact-card">
+        <div class="lbl">Facebook</div>
+        <a class="big" href="https://www.facebook.com/FreshNCleanSheffield/">Fresh 'N' Clean Sheffield</a>
+        <p>Follow us for offers and before-and-after posts — 3.6K followers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Fresh 'N' Clean — Carpet &amp; Upholstery Cleaning, Sheffield · Est. 1987<br>
+    This is a free preview demo made by <a href="https://weblodge.agency">WebLodge</a> · <a href="https://weblodge.agency">weblodge.agency</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

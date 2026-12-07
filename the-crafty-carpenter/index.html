@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Crafty Carpenter | Handcrafted Wood Products — Benton Ridge, Ohio</title>
+<meta name="description" content="The Crafty Carpenter makes outdoor games, coasters, beverage flights and other wood products in Benton Ridge, Ohio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abel&family=Source+Sans+Pro:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Source Sans Pro',Helvetica,Arial,sans-serif;color:#212121;background:#ffffff;line-height:1.6}
+  h1,h2,h3,.abel{font-family:'Abel',Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:2px;color:#212121}
+  a{color:#3A5627;text-decoration:none}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+
+  /* Header — green bar, white wordmark, like D A Ward's #3A5627 header */
+  header{background-color:#3A5627;color:#fff;position:sticky;top:0;z-index:10}
+  .header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 24px;max-width:1140px;margin:0 auto}
+  .wordmark{font-family:'Abel',Helvetica,Arial,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:4px;font-size:20px;color:#fff;line-height:1.1}
+  .wordmark small{display:block;font-size:11px;letter-spacing:3px;color:#D0D5D2;font-weight:400;margin-top:2px}
+  nav{display:flex;align-items:center;gap:28px}
+  nav a{font-family:'Abel',Helvetica,Arial,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:13px;color:#fff}
+  nav a:hover{color:#D0D5D2}
+  .nav-call{background:#fff;color:#3A5627;border-radius:15px;padding:10px 22px;font-family:'Abel',Helvetica,Arial,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:13px}
+  .nav-call:hover{background:#D0D5D2;color:#3A5627}
+  @media(max-width:760px){nav a{display:none}.nav-call{display:inline-block}}
+
+  /* Hero — white, big Abel headline with italic accent, green pill button */
+  .hero{padding:96px 0 72px;text-align:center}
+  .hero .kicker{font-family:'Abel',Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:4px;font-size:14px;color:#3A5627;margin-bottom:18px}
+  .hero h1{font-size:56px;line-height:1.08;letter-spacing:2px;text-transform:none}
+  .hero h1 em{font-family:'Source Sans Pro',serif;font-style:italic;text-transform:none;letter-spacing:0;color:#3A5627}
+  .hero p{max-width:640px;margin:22px auto 0;font-size:19px;color:#474444}
+  .hero .cta-row{margin-top:34px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;background-color:#3A5627;color:#fff;border-radius:20px;padding:16px 40px;font-family:'Abel',Helvetica,Arial,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:15px}
+  .btn:hover{background-color:#2c421e}
+  .btn.ghost{background:transparent;color:#3A5627;border:2px solid #3A5627}
+  .btn.ghost:hover{background:#3A5627;color:#fff}
+  @media(max-width:760px){.hero h1{font-size:38px}.hero{padding:64px 0 52px}}
+
+  /* Strip */
+  .strip{background:#D0D5D2;padding:18px 0;text-align:center}
+  .strip span{font-family:'Abel',Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:3px;font-size:14px;color:#212121;margin:0 14px;white-space:nowrap}
+  .strip span i{color:#3A5627;font-style:normal;margin-right:14px}
+
+  /* Sections */
+  section{padding:76px 0}
+  .section-head{text-align:center;max-width:680px;margin:0 auto 48px}
+  .section-head .eyebrow{font-family:'Abel',Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:4px;font-size:13px;color:#3A5627;margin-bottom:10px}
+  .section-head h2{font-size:36px;line-height:1.15;text-transform:none;letter-spacing:1px}
+  .section-head h2 em{font-family:'Source Sans Pro',serif;font-style:italic;text-transform:none;color:#3A5627;letter-spacing:0}
+  .section-head p{margin-top:14px;color:#474444;font-size:17px}
+
+  /* What we make — card grid like D A Ward's "Explore what we make" */
+  .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+  @media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:520px){.cards{grid-template-columns:1fr}}
+  .card{border:1px solid #D0D5D2;border-top:5px solid #3A5627;border-radius:6px;padding:28px 24px;background:#fff}
+  .card .num{font-family:'Abel',Helvetica,Arial,sans-serif;font-size:15px;letter-spacing:3px;color:#3A5627;text-transform:uppercase}
+  .card .tile{height:120px;border-radius:4px;margin:16px 0 20px;display:flex;align-items:center;justify-content:center;font-family:'Abel',Helvetica,Arial,sans-serif;font-size:52px;color:#fff;letter-spacing:2px}
+  .tile.t1{background:linear-gradient(135deg,#8a5a2b,#5d3a17)}
+  .tile.t2{background:linear-gradient(135deg,#a9803e,#6f4e1f)}
+  .tile.t3{background:linear-gradient(135deg,#3A5627,#22361a)}
+  .tile.t4{background:linear-gradient(135deg,#7a6a4f,#4a3f2c)}
+  .card h3{font-size:21px;letter-spacing:1px;margin-bottom:8px}
+  .card p{color:#474444;font-size:15px}
+
+  /* About — sage background */
+  .about{background:#D0D5D2}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  @media(max-width:760px){.about-grid{grid-template-columns:1fr}}
+  .about h2{font-size:34px;text-transform:none;letter-spacing:1px;line-height:1.2;margin-bottom:16px}
+  .about h2 em{font-family:'Source Sans Pro',serif;font-style:italic;text-transform:none;color:#3A5627;letter-spacing:0}
+  .about p{color:#2a2a2a;font-size:17px;margin-bottom:14px}
+  .about .owner{font-family:'Abel',Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:3px;font-size:14px;color:#3A5627;margin-top:20px}
+  .post-card{background:#fff;border-radius:6px;padding:28px;border-left:5px solid #3A5627;box-shadow:0 6px 24px rgba(0,0,0,.08)}
+  .post-card .label{font-family:'Abel',Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:3px;font-size:13px;color:#3A5627;margin-bottom:10px}
+  .post-card blockquote{font-size:20px;font-style:italic;color:#212121;line-height:1.5}
+  .post-card .date{margin-top:14px;color:#474444;font-size:14px}
+
+  /* Contact */
+  .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;text-align:center}
+  @media(max-width:760px){.contact-grid{grid-template-columns:1fr}}
+  .contact-box{border:1px solid #D0D5D2;border-radius:6px;padding:32px 20px}
+  .contact-box h3{font-size:17px;letter-spacing:2px;color:#3A5627;margin-bottom:10px}
+  .contact-box p{font-size:17px;color:#212121}
+  .contact-box a{font-size:17px;font-weight:600}
+
+  /* CTA — green, like "What would you like to make?" */
+  .cta{background:#3A5627;color:#fff;text-align:center}
+  .cta h2{color:#fff;font-size:40px;text-transform:none;letter-spacing:1px;line-height:1.15}
+  .cta h2 em{font-family:'Source Sans Pro',serif;font-style:italic;text-transform:none;color:#D0D5D2;letter-spacing:0}
+  .cta p{margin:16px auto 30px;max-width:560px;color:#e8ebe6;font-size:18px}
+  .cta .btn{background:#fff;color:#3A5627}
+  .cta .btn:hover{background:#D0D5D2}
+
+  /* Footer */
+  footer{background:#212121;color:#fff;padding:44px 0 30px;text-align:center}
+  footer .wordmark{font-size:18px}
+  footer p{color:#AFB2B5;font-size:14px;margin-top:12px}
+  footer a{color:#fff;font-weight:600}
+  footer .demo-note{margin-top:20px;padding-top:18px;border-top:1px solid #474444;color:#AFB2B5;font-size:13px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a href="#" class="wordmark">The Crafty Carpenter<small>Benton Ridge &middot; Ohio</small></a>
+    <nav>
+      <a href="#make">What We Make</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-call" href="tel:+14195693420">(419) 569-3420</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">Handcrafted wood products &middot; Benton Ridge, Ohio</p>
+    <h1>Wood products, <em>made by hand.</em></h1>
+    <p>Outdoor games, coasters, beverage flights and other wood products — made by The Crafty Carpenter in Benton Ridge, Ohio.</p>
+    <div class="cta-row">
+      <a class="btn" href="tel:+14195693420">Call (419) 569-3420</a>
+      <a class="btn ghost" href="#make">See What We Make</a>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <span><i>&#9679;</i>Outdoor Games</span><span><i>&#9679;</i>Coasters</span><span><i>&#9679;</i>Beverage Flights</span><span><i>&#9679;</i>Wood Products</span>
+</div>
+
+<section id="make">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Made by The Crafty Carpenter</p>
+      <h2>Explore what <em>we make.</em></h2>
+      <p>Handmade wooden pieces for your home, your garden and your gatherings.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <p class="num">01 &middot; Games</p>
+        <div class="tile t1">♟</div>
+        <h3>Outdoor Games</h3>
+        <p>Wooden outdoor games, made for time outside with family and friends.</p>
+      </div>
+      <div class="card">
+        <p class="num">02 &middot; Coasters</p>
+        <div class="tile t2">◉</div>
+        <h3>Coasters</h3>
+        <p>Wooden coasters to protect your tables — practical, and made to last.</p>
+      </div>
+      <div class="card">
+        <p class="num">03 &middot; Flights</p>
+        <div class="tile t3">▤</div>
+        <h3>Beverage Flights</h3>
+        <p>Wooden beverage flights for serving drinks, made for sharing.</p>
+      </div>
+      <div class="card">
+        <p class="num">04 &middot; Woodwork</p>
+        <div class="tile t4">✦</div>
+        <h3>Wood Products</h3>
+        <p>Other wood products, made by hand in the workshop in Benton Ridge.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <h2>Meet <em>The Crafty Carpenter.</em></h2>
+        <p>The Crafty Carpenter makes outdoor games, coasters, beverage flights and other wood products in Benton Ridge, Ohio.</p>
+        <p>The workshop is run by Orry Kennedy — making things from wood, one piece at a time.</p>
+        <p class="owner">Orry Kennedy &middot; The Crafty Carpenter</p>
+      </div>
+      <div class="post-card">
+        <p class="label">Latest from the workshop</p>
+        <blockquote>&ldquo;See, things get made for the wife also.&rdquo;</blockquote>
+        <p class="date">Posted on Facebook &middot; 7 December 2026</p>
+        <p style="margin-top:14px"><a href="https://www.facebook.com/people/The-Crafty-Carpenter/100036847281546/" target="_blank" rel="noopener">Follow on Facebook &rarr;</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Get in touch</p>
+      <h2>Talk to <em>The Crafty Carpenter.</em></h2>
+      <p>Call, email or message on Facebook — we&rsquo;d love to hear from you.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-box">
+        <h3>Call</h3>
+        <p><a href="tel:+14195693420">(419) 569-3420</a></p>
+      </div>
+      <div class="contact-box">
+        <h3>Email</h3>
+        <p><a href="mailto:thecraftycarpenter@yahoo.com">thecraftycarpenter@yahoo.com</a></p>
+      </div>
+      <div class="contact-box">
+        <h3>Find Us</h3>
+        <p>Main St<br>Benton Ridge, OH</p>
+        <p style="margin-top:8px"><a href="https://www.facebook.com/people/The-Crafty-Carpenter/100036847281546/" target="_blank" rel="noopener">Facebook &rarr;</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>What would you <em>like made?</em></h2>
+    <p>An outdoor game, a set of coasters, a beverage flight — or something else in wood. Get in touch and let&rsquo;s talk about it.</p>
+    <a class="btn" href="tel:+14195693420">Call (419) 569-3420</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="wordmark">The Crafty Carpenter</p>
+    <p>Benton Ridge, Ohio &middot; (419) 569-3420 &middot; thecraftycarpenter@yahoo.com</p>
+    <p class="demo-note">Free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> &middot; <a href="https://weblodge.agency" target="_blank" rel="noopener">weblodge.agency</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
