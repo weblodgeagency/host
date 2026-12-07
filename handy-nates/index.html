@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Handy Nate's | Handyman Services in Smyrna, TN</title>
+<meta name="description" content="Handy Nate's — handyman services in Smyrna, TN. Call or text (615) 796-1942 for home repairs big and small.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pine:#1b2a27; --pine-dark:#133325; --pine-mid:#1e4a36; --pine-tint:#e7efe9;
+  --orange:#d2700a; --orange-hover:#b85c08; --orange-text:#ad5607; --orange-tint:#fcecd9;
+  --cream:#fdf6ea; --paper:#f7f7f4; --ink:#15191b; --charcoal:#212727;
+  --ink-soft:#5b6560; --hairline:#e3e6e3; --line:#d5dad6; --brush:#fde3bd;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Archivo',Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.container{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-weight:700;line-height:1.12;letter-spacing:-.01em}
+.hand{font-family:'Caveat',cursive;font-weight:600;color:var(--orange-text)}
+
+/* utility bar */
+.utility{background:var(--pine);color:#fff;font-size:.875rem}
+.utility .container{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:40px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.utility a{text-decoration:none;font-weight:600}
+.utility a:hover{text-decoration:underline}
+
+/* header */
+header.site{background:#fff;border-bottom:1px solid var(--hairline);position:sticky;top:0;z-index:10}
+header.site .container{display:flex;justify-content:space-between;align-items:center;min-height:76px;gap:16px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.wordmark{text-decoration:none;line-height:1.05}
+.wordmark .name{font-size:1.55rem;font-weight:800;color:var(--pine);letter-spacing:-.02em;display:block}
+.wordmark .name span{color:var(--orange)}
+.wordmark .tag{font-size:.78rem;color:var(--ink-soft);letter-spacing:.04em}
+.nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.nav a.link{text-decoration:none;font-weight:600;font-size:.95rem;color:var(--charcoal)}
+.nav a.link:hover{color:var(--orange-text)}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;min-height:52px;padding:12px 26px;border-radius:8px;font-size:1.05rem;font-weight:600;line-height:1.2;text-decoration:none;cursor:pointer;border:1.5px solid transparent}
+.btn-primary{background:var(--pine);color:#fff}
+.btn-primary:hover{background:var(--pine-dark)}
+.btn-orange{background:var(--orange);color:#fff}
+.btn-orange:hover{background:var(--orange-hover)}
+.btn-outline{background:#fff;color:var(--ink);border-color:#b9c1bc}
+.btn-outline:hover{border-color:var(--pine)}
+
+/* hero */
+.hero{background:var(--cream);padding:64px 0 72px;border-bottom:1px solid var(--hairline)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:start}
+.eyebrow{font-size:.85rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-text);margin-bottom:14px}
+.hero h1{font-size:clamp(2.2rem,4.4vw,3.4rem);margin-bottom:18px}
+.hero h1 .hand{font-size:1.15em}
+.hero p.lede{font-size:1.15rem;color:var(--charcoal);max-width:60ch;margin-bottom:26px}
+.trust{list-style:none;display:flex;gap:10px 26px;flex-wrap:wrap;margin-bottom:30px}
+.trust li{font-weight:600;font-size:.98rem;display:flex;align-items:center;gap:8px}
+.trust li::before{content:"✓";color:var(--orange);font-weight:800}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-note{margin-top:18px;font-size:.92rem;color:var(--ink-soft)}
+.hero-note a{font-weight:600;color:var(--pine)}
+
+/* estimate card */
+.card{background:#fff;border:1px solid var(--hairline);border-radius:14px;box-shadow:0 1px 2px rgba(20,24,26,.05),0 6px 18px rgba(20,24,26,.07);padding:30px 28px}
+.card h2{font-size:1.5rem;margin-bottom:8px}
+.card p{color:var(--ink-soft);margin-bottom:20px}
+.card .field{margin-bottom:14px}
+.card label{display:block;font-weight:600;font-size:.9rem;margin-bottom:5px}
+.card input,.card textarea{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:8px;font:inherit;font-size:.98rem;background:#fff}
+.card input:focus,.card textarea:focus{outline:2px solid var(--orange);outline-offset:1px;border-color:var(--orange)}
+.card textarea{min-height:96px;resize:vertical}
+.card .btn{width:100%}
+.card-badges{list-style:none;display:flex;gap:8px 20px;flex-wrap:wrap;margin-top:18px;font-size:.9rem;font-weight:600;color:var(--charcoal)}
+.card-badges li::before{content:"✓ ";color:var(--orange);font-weight:800}
+
+/* sections */
+section.block{padding:72px 0}
+section.block h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-bottom:14px}
+section.block .intro{color:var(--ink-soft);max-width:68ch;margin-bottom:36px;font-size:1.08rem}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.feat{background:#fff;border:1px solid var(--hairline);border-radius:12px;padding:26px 24px;box-shadow:0 1px 2px rgba(20,24,26,.05),0 6px 18px rgba(20,24,26,.07)}
+.feat .icon{width:48px;height:48px;border-radius:10px;background:var(--orange-tint);color:var(--orange-text);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-weight:800;margin-bottom:16px}
+.feat h3{font-size:1.12rem;margin-bottom:8px}
+.feat p{color:var(--ink-soft);font-size:.98rem}
+
+/* dark band */
+.band{background:var(--pine);color:#fff}
+.band h2{color:#fff}
+.band p{color:#d5dedb}
+.band .intro{color:#d5dedb}
+.band .feat{background:#1e4a36;border-color:#2c4a3e}
+.band .feat h3{color:#fff}
+.band .feat p{color:#c8d4cc}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:step}
+.step{border-top:3px solid var(--orange);padding-top:18px}
+.step .num{font-size:2rem;font-weight:800;color:var(--orange);line-height:1;margin-bottom:10px}
+.step h3{font-size:1.1rem;margin-bottom:6px}
+.step p{color:var(--ink-soft);font-size:.97rem}
+
+/* area + about */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.area-list{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+.area-list li{background:#fff;border:1px solid var(--hairline);border-radius:999px;padding:8px 18px;font-weight:600;font-size:.95rem}
+.hours{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--hairline);border-radius:12px;overflow:hidden}
+.hours td{padding:12px 18px;border-bottom:1px solid var(--hairline);font-size:.98rem}
+.hours tr:last-child td{border-bottom:none}
+.hours td:last-child{text-align:right;font-weight:600}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--hairline);border-radius:12px;padding:22px 24px;margin-bottom:14px}
+.faq-item h3{font-size:1.08rem;margin-bottom:6px}
+.faq-item p{color:var(--ink-soft);font-size:.98rem}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.contact-card{background:#fff;border:1px solid var(--hairline);border-radius:12px;padding:26px 24px;box-shadow:0 1px 2px rgba(20,24,26,.05),0 6px 18px rgba(20,24,26,.07)}
+.contact-card h3{font-size:1.05rem;margin-bottom:8px}
+.contact-card p{color:var(--ink-soft);font-size:.98rem}
+.contact-card a{font-weight:600;color:var(--pine);text-decoration:none}
+.contact-card a:hover{color:var(--orange-text);text-decoration:underline}
+
+/* final cta */
+.final{background:var(--pine-dark);color:#fff;text-align:center;padding:72px 0}
+.final h2{font-size:clamp(1.8rem,3.2vw,2.5rem);margin-bottom:14px}
+.final p{color:#d5dedb;max-width:56ch;margin:0 auto 28px}
+.final .btn-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+/* footer */
+footer.site{background:var(--ink);color:#b9c1bc;padding:44px 0 30px;font-size:.92rem}
+footer.site .container{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}
+footer.site .f-name{color:#fff;font-weight:800;font-size:1.15rem;margin-bottom:6px}
+footer.site a{color:#fff;text-decoration:none;font-weight:600}
+footer.site a:hover{text-decoration:underline}
+.demo-note{margin-top:26px;padding-top:20px;border-top:1px solid #333;font-size:.85rem;color:#8a9490}
+.demo-note a{color:#fff}
+
+@media (max-width:900px){
+  .hero-grid,.split{grid-template-columns:1fr}
+  .grid4,.steps{grid-template-columns:repeat(2,1fr)}
+  .grid3,.contact-grid{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .grid4,.steps{grid-template-columns:1fr}
+  section.block{padding:52px 0}
+  .nav a.link{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="utility">
+  <div class="container">
+    <span>Handyman services &middot; Smyrna, TN</span>
+    <span>Call or text: <a href="tel:+16157961942">(615) 796-1942</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="container">
+    <a class="wordmark" href="#">
+      <span class="name">Handy <span>Nate&rsquo;s</span></span>
+      <span class="tag">Handyman Services &middot; Smyrna, Tennessee</span>
+    </a>
+    <nav class="nav">
+      <a class="link" href="#services">Services</a>
+      <a class="link" href="#how-it-works">How it works</a>
+      <a class="link" href="#contact">Contact</a>
+      <a class="btn btn-primary" href="tel:+16157961942">Call (615) 796-1942</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <p class="eyebrow">Smyrna&rsquo;s handyman, for home repairs big and small</p>
+      <h1>Sticking door, sagging fence, or a wall that needs attention? <span class="hand">One call does it.</span></h1>
+      <p class="lede">Handy Nate&rsquo;s is a local handyman service in Smyrna, Tennessee. Call or text and talk to the folks who actually do the work.</p>
+      <ul class="trust">
+        <li>100% recommend &middot; 56 reviews on Facebook</li>
+        <li>Local &middot; Smyrna, TN</li>
+        <li>Call or text</li>
+      </ul>
+      <div class="hero-cta">
+        <a class="btn btn-orange" href="tel:+16157961942">Call (615) 796-1942</a>
+        <a class="btn btn-outline" href="#estimate">Request a Free Estimate</a>
+      </div>
+      <p class="hero-note">Prefer to write? Email <a href="mailto:nathan@handynates.com">nathan@handynates.com</a> or message us on <a href="https://www.facebook.com/HandyNates615" target="_blank" rel="noopener">Facebook</a>.</p>
+    </div>
+    <div class="card" id="estimate">
+      <h2>Request a Free Estimate</h2>
+      <p>Tell us about the job and we&rsquo;ll get back to you.</p>
+      <form action="mailto:nathan@handynates.com" method="post" enctype="text/plain">
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" name="Name" type="text" placeholder="Your name" required>
+        </div>
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input id="phone" name="Phone" type="tel" placeholder="(615) 555-0000">
+        </div>
+        <div class="field">
+          <label for="job">What needs doing?</label>
+          <textarea id="job" name="Job" placeholder="Describe the job — a photo or two helps too." required></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">Send Estimate Request</button>
+      </form>
+      <ul class="card-badges">
+        <li>Free Estimates</li>
+        <li>Local &middot; Smyrna, TN</li>
+        <li>Reliable &amp; Professional</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="services">
+  <div class="container">
+    <h2>A better handyman experience</h2>
+    <p class="intro">A clear scope, an upfront price, and help with the work on your list.</p>
+    <div class="grid4">
+      <div class="feat">
+        <div class="icon">&#9998;</div>
+        <h3>Home repairs, big and small</h3>
+        <p>From small fixes around the house to bigger repair jobs — one call for all the things your home needs.</p>
+      </div>
+      <div class="feat">
+        <div class="icon">&#128296;</div>
+        <h3>General home maintenance</h3>
+        <p>Help keeping your home in good shape, inside and out, with work done by a local crew you can reach directly.</p>
+      </div>
+      <div class="feat">
+        <div class="icon">&#127968;</div>
+        <h3>Work around your home</h3>
+        <p>Repairs and improvements around the house and yard — talk to us about what&rsquo;s on your list.</p>
+      </div>
+      <div class="feat">
+        <div class="icon">&#128222;</div>
+        <h3>Straightforward to reach</h3>
+        <p>Call or text (615) 796-1942, email us, or send a message on Facebook. You talk to the people doing the work.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block band">
+  <div class="container">
+    <h2>Not a call center. A real local handyman.</h2>
+    <p class="intro">When you contact Handy Nate&rsquo;s, you reach the Handy Nate&rsquo;s crew in Smyrna — the people who show up, do the job, and pick up the phone if something isn&rsquo;t right.</p>
+    <div class="grid3">
+      <div class="feat">
+        <div class="icon">&#9733;</div>
+        <h3>Recommended by customers</h3>
+        <p>100% recommend on Facebook, with 56 reviews from local customers.</p>
+      </div>
+      <div class="feat">
+        <div class="icon">&#128205;</div>
+        <h3>Based in Smyrna</h3>
+        <p>5385 Seminary Rd, Smyrna, TN 37167 — a local handyman service in Smyrna.</p>
+      </div>
+      <div class="feat">
+        <div class="icon">&#128197;</div>
+        <h3>Weekday hours</h3>
+        <p>Open Monday to Friday, 7 AM to 7 PM. Closed Saturday and Sunday.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="how-it-works">
+  <div class="container">
+    <h2>How a job works</h2>
+    <p class="intro">Four simple steps from first call to finished job.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="num">01</div>
+        <h3>Tell us the job</h3>
+        <p>Use the estimate form, or call or text — a photo or two helps.</p>
+      </div>
+      <div class="step">
+        <div class="num">02</div>
+        <h3>We follow up</h3>
+        <p>We get in touch the way you prefer, to ask anything the photos don&rsquo;t show.</p>
+      </div>
+      <div class="step">
+        <div class="num">03</div>
+        <h3>You get a quote</h3>
+        <p>The quote covers the work described, and nothing starts until you agree to it.</p>
+      </div>
+      <div class="step">
+        <div class="num">04</div>
+        <h3>The work is scheduled</h3>
+        <p>Once you&rsquo;ve agreed to the quote, the work goes on the calendar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" style="background:#fff;border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline)">
+  <div class="container split">
+    <div>
+      <h2>Serving Smyrna, Tennessee</h2>
+      <p class="intro">Handy Nate&rsquo;s is based in Smyrna, TN. Call to check whether we can reach your home.</p>
+    </div>
+    <div>
+      <h2>Hours</h2>
+      <table class="hours">
+        <tr><td>Monday &ndash; Friday</td><td>7:00 AM &ndash; 7:00 PM</td></tr>
+        <tr><td>Saturday</td><td>Closed</td></tr>
+        <tr><td>Sunday</td><td>Closed</td></tr>
+      </table>
+      <p style="margin-top:18px;color:var(--ink-soft);font-size:.95rem">Questions about a job? Call or text <a href="tel:+16157961942" style="font-weight:600;color:var(--pine)">(615) 796-1942</a> during open hours.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="faq">
+  <div class="container">
+    <h2>Questions, answered</h2>
+    <p class="intro">The things people ask us most.</p>
+    <div class="faq-item">
+      <h3>When are you open?</h3>
+      <p>Monday to Friday, 7 AM to 7 PM. We are closed on Saturday and Sunday.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Where are you based?</h3>
+      <p>5385 Seminary Rd, Smyrna, TN 37167.</p>
+    </div>
+    <div class="faq-item">
+      <h3>How do I get in touch?</h3>
+      <p>Call or text (615) 796-1942, email nathan@handynates.com, or send us a message on Facebook.</p>
+    </div>
+    <div class="faq-item">
+      <h3>How do I get an estimate?</h3>
+      <p>Use the estimate form above or call us, and tell us about the job.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="contact" style="padding-top:0">
+  <div class="container">
+    <h2>Get in touch</h2>
+    <p class="intro">Call, email, or message us on Facebook — whichever is easiest.</p>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Call or text</h3>
+        <p><a href="tel:+16157961942">(615) 796-1942</a><br>Mon&ndash;Fri, 7 AM&ndash;7 PM</p>
+      </div>
+      <div class="contact-card">
+        <h3>Email</h3>
+        <p><a href="mailto:nathan@handynates.com">nathan@handynates.com</a><br>Send photos of the job if you can.</p>
+      </div>
+      <div class="contact-card">
+        <h3>Facebook</h3>
+        <p><a href="https://www.facebook.com/HandyNates615" target="_blank" rel="noopener">facebook.com/HandyNates615</a><br>Message us on Facebook — 100% recommend, 56 reviews.</p>
+      </div>
+    </div>
+    <p style="margin-top:26px;color:var(--ink-soft)">Visit us: 5385 Seminary Rd, Smyrna, TN 37167</p>
+  </div>
+</section>
+
+<section class="final">
+  <div class="container">
+    <h2>Have a project in mind?</h2>
+    <p>Tell us about the job. Open Monday to Friday, 7 AM to 7 PM.</p>
+    <div class="btn-row">
+      <a class="btn btn-orange" href="tel:+16157961942">Call (615) 796-1942</a>
+      <a class="btn btn-outline" href="mailto:nathan@handynates.com">Email Us</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="container">
+    <div>
+      <p class="f-name">Handy Nate&rsquo;s</p>
+      <p>Handyman services &middot; Smyrna, TN<br>5385 Seminary Rd, Smyrna, TN 37167<br>Mon&ndash;Fri 7 AM&ndash;7 PM &middot; Sat&ndash;Sun Closed</p>
+    </div>
+    <div>
+      <p><a href="tel:+16157961942">(615) 796-1942</a><br>
+      <a href="mailto:nathan@handynates.com">nathan@handynates.com</a><br>
+      <a href="https://www.facebook.com/HandyNates615" target="_blank" rel="noopener">Facebook</a></p>
+    </div>
+  </div>
+  <div class="container">
+    <p class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> for Handy Nate&rsquo;s. &copy; 2026 Handy Nate&rsquo;s LLC.</p>
+  </div>
+</footer>
+
+</body>
+</html>

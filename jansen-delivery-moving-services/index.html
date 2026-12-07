@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jansen Delivery &amp; Moving Services | Movers in Saskatoon, SK</title>
+<meta name="description" content="Jansen Delivery & Moving Services — residential and commercial moving, delivery services and heavy item moves in Saskatoon, SK, Canada. BBB Accredited. Call (306) 202-7747.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--navy:#12284b;--navy-dark:#0b1c36;--orange:#f58220;--orange-dark:#d96e0d;--light:#f4f6f9;--ink:#1c2733;--muted:#5a6b7d;--white:#fff}
+  body{font-family:'Inter',Arial,sans-serif;color:var(--ink);line-height:1.6;background:var(--white)}
+  a{text-decoration:none}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+  /* Top bar */
+  .topbar{background:var(--navy-dark);color:#cdd8e6;font-size:14px}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar a{color:#fff;font-weight:600}
+  .topbar .badge{background:var(--orange);color:#fff;font-weight:700;font-size:12px;letter-spacing:.06em;padding:3px 10px;border-radius:20px;text-transform:uppercase}
+  /* Header */
+  header{background:var(--white);border-bottom:3px solid var(--orange);position:sticky;top:0;z-index:10}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
+  .wordmark{font-family:'Poppins',sans-serif;font-weight:800;font-size:24px;line-height:1.1;color:var(--navy)}
+  .wordmark span{color:var(--orange)}
+  .wordmark small{display:block;font-family:'Inter',sans-serif;font-weight:600;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  .head-contact{text-align:right}
+  .head-contact .phone{font-family:'Poppins',sans-serif;font-weight:700;font-size:20px;color:var(--navy)}
+  .head-contact .phone:hover{color:var(--orange)}
+  .head-contact p{font-size:13px;color:var(--muted)}
+  nav{display:flex;gap:22px;flex-wrap:wrap}
+  nav a{font-weight:600;font-size:15px;color:var(--navy)}
+  nav a:hover{color:var(--orange)}
+  /* Hero */
+  .hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-dark) 100%);color:#fff;padding:72px 0 64px}
+  .hero h1{font-family:'Poppins',sans-serif;font-weight:800;font-size:clamp(32px,5vw,52px);line-height:1.12;max-width:640px}
+  .hero h1 em{font-style:normal;color:var(--orange)}
+  .hero p.lead{margin-top:18px;font-size:18px;color:#d7e0ec;max-width:620px}
+  .hero .quote{margin-top:22px;display:inline-block;background:rgba(255,255,255,.08);border-left:4px solid var(--orange);padding:12px 18px;font-size:16px;font-style:italic;color:#eef2f7}
+  .cta-row{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-block;font-family:'Poppins',sans-serif;font-weight:700;font-size:16px;padding:14px 28px;border-radius:6px}
+  .btn-orange{background:var(--orange);color:#fff}
+  .btn-orange:hover{background:var(--orange-dark)}
+  .btn-outline{border:2px solid #fff;color:#fff}
+  .btn-outline:hover{background:#fff;color:var(--navy)}
+  /* Trust strip */
+  .trust{background:var(--orange);color:#fff}
+  .trust .wrap{display:flex;justify-content:center;gap:48px;padding-top:18px;padding-bottom:18px;flex-wrap:wrap;text-align:center}
+  .trust .item{font-family:'Poppins',sans-serif;font-weight:700;font-size:16px}
+  .trust .item small{display:block;font-family:'Inter',sans-serif;font-weight:500;font-size:13px;opacity:.9}
+  /* Sections */
+  section{padding:64px 0}
+  .kicker{font-family:'Poppins',sans-serif;font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--orange)}
+  h2{font-family:'Poppins',sans-serif;font-weight:800;font-size:clamp(26px,3.5vw,36px);color:var(--navy);line-height:1.2;margin:8px 0 14px}
+  .section-sub{color:var(--muted);max-width:680px;font-size:17px}
+  /* Why choose */
+  .why{background:var(--light)}
+  .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 40px;margin-top:28px}
+  .why-item{display:flex;gap:12px;align-items:flex-start;font-weight:600;font-size:16px;color:var(--navy)}
+  .why-item .tick{flex:0 0 28px;width:28px;height:28px;border-radius:50%;background:var(--orange);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px}
+  /* Services */
+  .services-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:32px}
+  .card{border:1px solid #e2e8f0;border-top:5px solid var(--orange);border-radius:10px;padding:28px;background:#fff;box-shadow:0 4px 18px rgba(18,40,75,.06)}
+  .card .icon{width:52px;height:52px;border-radius:10px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:16px}
+  .card h3{font-family:'Poppins',sans-serif;font-weight:700;font-size:20px;color:var(--navy);margin-bottom:8px}
+  .card p{color:var(--muted);font-size:15px}
+  /* CTA band */
+  .cta-band{background:var(--navy);color:#fff;text-align:center}
+  .cta-band h2{color:#fff}
+  .cta-band p{color:#cdd8e6;max-width:560px;margin:0 auto}
+  .cta-band .cta-row{justify-content:center}
+  /* Contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:32px}
+  .contact-card{background:var(--light);border-radius:10px;padding:28px}
+  .contact-card h3{font-family:'Poppins',sans-serif;font-weight:700;font-size:18px;color:var(--navy);margin-bottom:6px}
+  .contact-card p{color:var(--muted);font-size:15px}
+  .contact-card a.big{font-family:'Poppins',sans-serif;font-weight:700;font-size:20px;color:var(--navy)}
+  .contact-card a.big:hover{color:var(--orange)}
+  .fb-btn{display:inline-block;margin-top:14px;background:#1877f2;color:#fff;font-weight:700;padding:12px 22px;border-radius:6px}
+  .fb-btn:hover{background:#0f5fc4}
+  /* Footer */
+  footer{background:var(--navy-dark);color:#9fb0c3;padding:36px 0;font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  footer strong{color:#fff;font-family:'Poppins',sans-serif}
+  footer a{color:#fff;font-weight:600}
+  footer a:hover{color:var(--orange)}
+  @media(max-width:720px){
+    .why-grid,.services-grid,.contact-grid{grid-template-columns:1fr}
+    .head-contact{text-align:left}
+    section{padding:48px 0}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="badge">BBB Accredited</span>
+    <span>Serving Saskatoon, SK, Canada &nbsp;·&nbsp; <a href="tel:+13062027747">(306) 202-7747</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a href="#" class="wordmark">JANSEN <span>DELIVERY &amp; MOVING</span> <small>Services · Saskatoon, SK</small></a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="head-contact">
+      <a class="phone" href="tel:+13062027747">(306) 202-7747</a>
+      <p>Call today for your move</p>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Moving &amp; Delivery in Saskatoon, <em>Done Right.</em></h1>
+    <p class="lead">Jansen Delivery &amp; Moving Services handles residential and commercial moves, deliveries and heavy item moves across Saskatoon, SK — with the care your belongings deserve.</p>
+    <p class="quote">&ldquo;Baby, it&rsquo;s cold outside! Let us do the heavy lifting!&rdquo;</p>
+    <div class="cta-row">
+      <a class="btn btn-orange" href="tel:+13062027747">Call (306) 202-7747</a>
+      <a class="btn btn-outline" href="mailto:Jansendeliveryandmoving@gmail.com">Email Us</a>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="wrap">
+    <div class="item">BBB Accredited<small>Trusted local business</small></div>
+    <div class="item">Residential &amp; Commercial<small>Moves of every size</small></div>
+    <div class="item">Saskatoon, SK<small>Local movers you can reach</small></div>
+  </div>
+</div>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <p class="kicker">Why Saskatoon Chooses Jansen</p>
+    <h2>Let Us Do the Heavy Lifting</h2>
+    <p class="section-sub">Moving is hard work — especially in a Saskatchewan winter. Our crew takes the lifting, loading and hauling off your hands so your move is smooth from start to finish.</p>
+    <div class="why-grid">
+      <div class="why-item"><span class="tick">&#10003;</span> BBB Accredited business</div>
+      <div class="why-item"><span class="tick">&#10003;</span> Residential and commercial moves</div>
+      <div class="why-item"><span class="tick">&#10003;</span> Delivery services across Saskatoon</div>
+      <div class="why-item"><span class="tick">&#10003;</span> Heavy item moves handled with care</div>
+      <div class="why-item"><span class="tick">&#10003;</span> Local team — easy to reach by phone or email</div>
+      <div class="why-item"><span class="tick">&#10003;</span> Friendly, reliable service</div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <p class="kicker">Our Services</p>
+    <h2>Moving &amp; Delivery Services</h2>
+    <p class="section-sub">From a single heavy item to a full home or office move, Jansen Delivery &amp; Moving Services has you covered in Saskatoon.</p>
+    <div class="services-grid">
+      <div class="card">
+        <div class="icon">&#127968;</div>
+        <h3>Residential Moving</h3>
+        <p>Home moves in Saskatoon, SK — we load, transport and unload your household belongings with care, so moving day is stress-free.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#127970;</div>
+        <h3>Commercial Moving</h3>
+        <p>Office and business moves — we help Saskatoon businesses relocate smoothly, with minimal disruption to your workday.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#128666;</div>
+        <h3>Delivery Services</h3>
+        <p>Reliable local delivery services across Saskatoon — when you need something picked up and delivered, we get it there.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#128170;</div>
+        <h3>Heavy Item Moves</h3>
+        <p>Bulky, awkward or heavy items are our specialty. Let us do the heavy lifting — safely and carefully.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <p class="kicker">Get Moving Today</p>
+    <h2>Ready to Move? Talk to a Pro.</h2>
+    <p>Call or email Jansen Delivery &amp; Moving Services for your residential move, commercial move, delivery or heavy item move in Saskatoon.</p>
+    <div class="cta-row">
+      <a class="btn btn-orange" href="tel:+13062027747">Call (306) 202-7747</a>
+      <a class="btn btn-outline" href="mailto:Jansendeliveryandmoving@gmail.com">Jansendeliveryandmoving@gmail.com</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <p class="kicker">Contact Us</p>
+    <h2>Get in Touch</h2>
+    <p class="section-sub">Reach out by phone, email or Facebook — we&rsquo;ll get back to you about your move.</p>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Call Us</h3>
+        <a class="big" href="tel:+13062027747">(306) 202-7747</a>
+        <p>Serving Saskatoon, SK, Canada</p>
+      </div>
+      <div class="contact-card">
+        <h3>Email Us</h3>
+        <a class="big" href="mailto:Jansendeliveryandmoving@gmail.com">Jansendeliveryandmoving@gmail.com</a>
+        <p>Send us the details of your move or delivery.</p>
+      </div>
+      <div class="contact-card">
+        <h3>Find Us on Facebook</h3>
+        <p>Follow Jansen Delivery &amp; Moving Services for updates — 397 followers and counting.</p>
+        <a class="fb-btn" href="https://www.facebook.com/p/Jansen-Delivery-Moving-Services-61562646908655" target="_blank" rel="noopener">Visit Our Facebook Page</a>
+      </div>
+      <div class="contact-card">
+        <h3>Service Area</h3>
+        <p><strong style="color:var(--navy)">Saskatoon, SK, Canada</strong></p>
+        <p>Residential and commercial moving, delivery services and heavy item moves.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <strong>Jansen Delivery &amp; Moving Services</strong><br>
+      Saskatoon, SK, Canada · (306) 202-7747 · <a href="mailto:Jansendeliveryandmoving@gmail.com">Jansendeliveryandmoving@gmail.com</a>
+    </div>
+    <div>
+      This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
