@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fence Installation &amp; Repair in Tulsa, OK | Fence Connections and Contracting, LLC</title>
+<meta name="description" content="Fence Connections and Contracting, LLC — fence installation and repair, decking, pergolas and gate service in Tulsa, Oklahoma.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#16324f;
+    --navy-dark:#0e2236;
+    --red:#c0392b;
+    --red-dark:#a93226;
+    --gold:#e8a33d;
+    --grey:#f4f4f4;
+    --text:#333333;
+    --muted:#666666;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Open Sans',Arial,sans-serif;color:var(--text);line-height:1.6;background:#fff}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+
+  /* Top bar — like Texas Fence's contact strip */
+  .topbar{background:var(--navy-dark);color:#fff;font-size:14px}
+  .topbar .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;padding-top:8px;padding-bottom:8px}
+  .topbar a{color:#fff;font-weight:600}
+  .topbar a:hover{color:var(--gold)}
+
+  /* Header */
+  header{background:#fff;border-bottom:4px solid var(--red);position:sticky;top:0;z-index:10}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
+  .wordmark{font-family:'Oswald',sans-serif;font-size:26px;font-weight:700;color:var(--navy);text-transform:uppercase;letter-spacing:.5px;line-height:1.15}
+  .wordmark span{color:var(--red)}
+  nav ul{list-style:none;display:flex;gap:26px;flex-wrap:wrap}
+  nav a{font-family:'Oswald',sans-serif;font-size:16px;font-weight:600;text-transform:uppercase;letter-spacing:.8px;color:var(--navy)}
+  nav a:hover{color:var(--red)}
+  .btn{display:inline-block;background:var(--red);color:#fff;font-family:'Oswald',sans-serif;font-weight:600;font-size:17px;letter-spacing:.8px;text-transform:uppercase;padding:12px 26px;border-radius:3px}
+  .btn:hover{background:var(--red-dark)}
+  .btn.navy{background:var(--navy)}
+  .btn.navy:hover{background:var(--navy-dark)}
+
+  /* Hero */
+  .hero{background:var(--navy);color:#fff;padding:78px 0 84px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:repeating-linear-gradient(90deg,var(--red) 0 26px,transparent 26px 52px);opacity:.9}
+  .hero h1{font-family:'Oswald',sans-serif;font-size:52px;font-weight:700;line-height:1.12;text-transform:uppercase;max-width:820px}
+  .hero h1 span{color:var(--gold)}
+  .hero p.lede{font-size:19px;margin:20px 0 30px;max-width:720px;color:#dbe4ec}
+  .hero .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+  .hero .phone-big{font-family:'Oswald',sans-serif;font-size:22px;font-weight:600;color:#fff;align-self:center}
+  .hero .phone-big a{color:var(--gold)}
+
+  /* Section headings */
+  section{padding:64px 0}
+  .sec-head{text-align:center;margin-bottom:40px}
+  .sec-head h2{font-family:'Oswald',sans-serif;font-size:38px;font-weight:700;text-transform:uppercase;color:var(--navy);line-height:1.15}
+  .sec-head h2 span{color:var(--red)}
+  .sec-head p{color:var(--muted);max-width:720px;margin:12px auto 0;font-size:17px}
+  .rule{width:70px;height:4px;background:var(--red);margin:16px auto 0}
+
+  /* Services — three/four cards like Texas Fence's service cards */
+  .services{background:var(--grey)}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+  .card{background:#fff;border-top:5px solid var(--red);padding:30px 26px;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+  .card h3{font-family:'Oswald',sans-serif;font-size:23px;font-weight:600;text-transform:uppercase;color:var(--navy);margin-bottom:12px}
+  .card p{color:var(--muted);font-size:15.5px}
+  .card .icon{font-family:'Oswald',sans-serif;font-size:40px;font-weight:700;color:var(--red);line-height:1;margin-bottom:14px}
+
+  /* About */
+  .about h2{font-family:'Oswald',sans-serif;font-size:36px;font-weight:700;text-transform:uppercase;color:var(--navy);line-height:1.2}
+  .about h2 span{color:var(--red)}
+  .about p{margin-top:16px;font-size:17px;color:#444;max-width:860px}
+  .about .facts{display:flex;flex-wrap:wrap;gap:14px 40px;margin-top:28px}
+  .about .fact{font-family:'Oswald',sans-serif;font-size:18px;font-weight:600;color:var(--navy);text-transform:uppercase;letter-spacing:.5px}
+  .about .fact b{color:var(--red)}
+
+  /* Contact band */
+  .contact{background:var(--navy);color:#fff}
+  .contact h2{font-family:'Oswald',sans-serif;font-size:36px;font-weight:700;text-transform:uppercase;line-height:1.15}
+  .contact h2 span{color:var(--gold)}
+  .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px;margin-top:34px}
+  .contact h3{font-family:'Oswald',sans-serif;font-size:20px;font-weight:600;text-transform:uppercase;letter-spacing:.8px;color:var(--gold);margin-bottom:10px}
+  .contact p{color:#dbe4ec;font-size:16px}
+  .contact a{color:#fff;font-weight:600}
+  .contact a:hover{color:var(--gold)}
+  .contact .cta-row{margin-top:36px}
+
+  footer{background:var(--navy-dark);color:#b9c6d2;text-align:center;padding:26px 20px;font-size:14px}
+  footer a{color:#fff;font-weight:600}
+  footer a:hover{color:var(--gold)}
+
+  @media(max-width:640px){
+    .hero h1{font-size:36px}
+    .sec-head h2,.about h2,.contact h2{font-size:29px}
+    .wordmark{font-size:21px}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>Phone: <a href="tel:+19189789584">(918) 978-9584</a></span>
+    <span>Email: <a href="mailto:Chancecrp1300@gmail.com">Chancecrp1300@gmail.com</a></span>
+    <span>703 N Peoria Ave, Tulsa, OK 74106</span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a class="wordmark" href="#">Fence Connections <span>and Contracting</span></a>
+    <nav>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="tel:+19189789584">Call (918) 978-9584</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Tulsa Fence Company for <span>Fence Installation &amp; Repair</span></h1>
+    <p class="lede">Fence Connections and Contracting, LLC is a local fence contractor providing fence installation and repair, decking, pergolas and gate service in Tulsa and the surrounding areas.</p>
+    <div class="cta-row">
+      <a class="btn" href="tel:+19189789584">Call (918) 978-9584</a>
+      <span class="phone-big">or email <a href="mailto:Chancecrp1300@gmail.com">Chancecrp1300@gmail.com</a></span>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Our <span>Services</span></h2>
+      <div class="rule"></div>
+      <p>Fence, deck and outdoor work for homes and businesses in Tulsa, Oklahoma.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">&#9638;</div>
+        <h3>Fence Installation &amp; Repair</h3>
+        <p>Fence installation and repair for your home or business — a secure, well-built fence that fits your property.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#9636;</div>
+        <h3>Decking</h3>
+        <p>Decking built for your outdoor space — a solid deck for relaxing and entertaining at home.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#9650;</div>
+        <h3>Pergolas</h3>
+        <p>Pergolas that add shade and style to your yard — an outdoor structure built to last.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#8596;</div>
+        <h3>Gate Service</h3>
+        <p>Gate service for your fence — gates that open, close and latch the way they should.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <h2>Fence Connections and Contracting, LLC — <span>Your Local Tulsa Fence Contractor</span></h2>
+    <p>Fence Connections and Contracting, LLC is a fence contractor in Tulsa, Oklahoma. We handle fence installation and repair, decking, pergolas and gate service. Call us to talk through your project and we will help you get it done.</p>
+    <div class="facts">
+      <div class="fact"><b>&#10003;</b> Fence Installation &amp; Repair</div>
+      <div class="fact"><b>&#10003;</b> Decking</div>
+      <div class="fact"><b>&#10003;</b> Pergolas</div>
+      <div class="fact"><b>&#10003;</b> Gate Service</div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Get in Touch — <span>Call or Email Us</span></h2>
+    <div class="contact-grid">
+      <div>
+        <h3>Phone</h3>
+        <p><a href="tel:+19189789584">(918) 978-9584</a></p>
+      </div>
+      <div>
+        <h3>Email</h3>
+        <p><a href="mailto:Chancecrp1300@gmail.com">Chancecrp1300@gmail.com</a></p>
+      </div>
+      <div>
+        <h3>Address</h3>
+        <p>703 N Peoria Ave<br>Tulsa, OK 74106</p>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <p>Closed &middot; Opens 7 AM Mon</p>
+      </div>
+    </div>
+    <div class="cta-row">
+      <a class="btn" href="tel:+19189789584">Call (918) 978-9584</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>This is a free preview demo website made by <a href="https://weblodge.agency">WebLodge</a> for Fence Connections and Contracting, LLC.</p>
+</footer>
+
+</body>
+</html>

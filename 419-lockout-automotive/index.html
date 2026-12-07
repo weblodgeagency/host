@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>419 Lockout Automotive | Automotive Locksmith in Toledo, OH</title>
+<meta name="description" content="419 Lockout Automotive — husband-and-wife automotive locksmith and emergency lockout service serving Toledo, OH and surrounding areas. Open 24 hours. Call (419) 481-5042.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Open Sans',Arial,sans-serif;color:#333;background:#fff;line-height:1.6}
+  a{color:#c0392b;text-decoration:none}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+  /* Top bar */
+  .topbar{background:#0f2a4a;color:#fff;font-size:14px}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;padding-top:8px;padding-bottom:8px}
+  .topbar a{color:#fff;font-weight:700}
+  .topbar .hours{font-weight:700;letter-spacing:.5px}
+  /* Header */
+  header{background:#fff;border-bottom:4px solid #c0392b}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;padding-top:18px;padding-bottom:18px}
+  .wordmark{font-family:'Oswald',sans-serif;font-size:32px;font-weight:700;color:#0f2a4a;text-transform:uppercase;letter-spacing:.5px;line-height:1.1}
+  .wordmark span{color:#c0392b}
+  nav ul{list-style:none;display:flex;gap:26px;flex-wrap:wrap}
+  nav a{font-family:'Oswald',sans-serif;font-size:16px;font-weight:600;color:#0f2a4a;text-transform:uppercase;letter-spacing:1px}
+  nav a:hover{color:#c0392b}
+  .call-btn{display:inline-block;background:#c0392b;color:#fff;font-family:'Oswald',sans-serif;font-size:18px;font-weight:600;text-transform:uppercase;letter-spacing:1px;padding:12px 26px;border-radius:4px}
+  .call-btn:hover{background:#a93226;color:#fff}
+  /* Hero */
+  .hero{background:#14365d;color:#fff;text-align:center;padding:64px 20px 56px}
+  .hero h1{font-family:'Oswald',sans-serif;font-size:44px;font-weight:700;text-transform:uppercase;line-height:1.15;max-width:820px;margin:0 auto 14px}
+  .hero p{font-size:18px;max-width:760px;margin:0 auto 28px;color:#dbe4ee}
+  .emergency{background:#c0392b;color:#fff;text-align:center;padding:22px 20px}
+  .emergency h2{font-family:'Oswald',sans-serif;font-size:30px;font-weight:700;text-transform:uppercase;letter-spacing:1px}
+  .emergency a{color:#fff;font-family:'Oswald',sans-serif;font-size:30px;font-weight:700;letter-spacing:1px}
+  .emergency a:hover{text-decoration:underline}
+  /* Sections */
+  section{padding:56px 0}
+  h2.section-title{font-family:'Oswald',sans-serif;font-size:34px;font-weight:700;color:#0f2a4a;text-transform:uppercase;text-align:center;margin-bottom:10px}
+  .section-sub{text-align:center;max-width:760px;margin:0 auto 36px;font-size:17px;color:#555}
+  /* About */
+  .about{background:#f4f6f8}
+  .about p{max-width:820px;margin:0 auto 16px;font-size:17px;text-align:center}
+  .about p strong{color:#0f2a4a}
+  /* Services */
+  .services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;max-width:1000px;margin:0 auto}
+  .service-card{background:#fff;border:1px solid #dfe4ea;border-top:5px solid #c0392b;border-radius:4px;padding:28px 24px;text-align:center}
+  .service-card .icon{font-family:'Oswald',sans-serif;font-size:40px;font-weight:700;color:#c0392b;line-height:1;margin-bottom:12px}
+  .service-card h3{font-family:'Oswald',sans-serif;font-size:22px;font-weight:600;color:#0f2a4a;text-transform:uppercase;margin-bottom:8px}
+  .service-card p{font-size:15px;color:#555}
+  .service-list{max-width:640px;margin:34px auto 0;background:#0f2a4a;border-radius:4px;padding:26px 30px;color:#fff}
+  .service-list h3{font-family:'Oswald',sans-serif;font-size:22px;font-weight:600;text-transform:uppercase;margin-bottom:12px;text-align:center;letter-spacing:1px}
+  .service-list ul{list-style:none;columns:2;column-gap:30px}
+  .service-list li{font-size:16px;padding:6px 0 6px 26px;position:relative}
+  .service-list li::before{content:"\2713";color:#e74c3c;font-weight:700;position:absolute;left:0}
+  /* Why choose */
+  .why{background:#f4f6f8}
+  .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;max-width:1000px;margin:0 auto}
+  .why-card{background:#fff;border:1px solid #dfe4ea;border-radius:4px;padding:28px 22px;text-align:center}
+  .why-card h3{font-family:'Oswald',sans-serif;font-size:20px;font-weight:600;color:#0f2a4a;text-transform:uppercase;margin-bottom:8px}
+  .why-card p{font-size:15px;color:#555}
+  /* Contact */
+  .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;max-width:1000px;margin:0 auto}
+  .contact-card{background:#14365d;color:#fff;border-radius:4px;padding:30px 26px;text-align:center}
+  .contact-card h3{font-family:'Oswald',sans-serif;font-size:20px;font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:10px}
+  .contact-card p{font-size:16px;color:#dbe4ee}
+  .contact-card a{color:#fff;font-weight:700}
+  .contact-card a:hover{text-decoration:underline}
+  .contact-cta{text-align:center;margin-top:36px}
+  /* Footer */
+  footer{background:#0f2a4a;color:#c8d3e0;text-align:center;padding:30px 20px;font-size:14px}
+  footer a{color:#fff;font-weight:700}
+  footer .fname{font-family:'Oswald',sans-serif;font-size:20px;font-weight:700;color:#fff;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px}
+  @media(max-width:640px){
+    .hero h1{font-size:30px}
+    .emergency h2,.emergency a{font-size:22px}
+    .wordmark{font-size:25px}
+    .service-list ul{columns:1}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>Call now: <a href="tel:+14194815042">(419) 481-5042</a></span>
+    <span class="hours">Open 24 Hours</span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <div class="wordmark">419 Lockout <span>Automotive</span></div>
+    <nav>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="call-btn" href="tel:+14194815042">Call (419) 481-5042</a>
+  </div>
+</header>
+
+<div class="hero">
+  <h1>A Trusted Toledo Locksmith Serving Toledo, OH &amp; Surrounding Areas</h1>
+  <p>Automotive locksmith and emergency lockout service from a husband-and-wife team — here when you need us, day or night.</p>
+  <a class="call-btn" href="tel:+14194815042">Call Now — (419) 481-5042</a>
+</div>
+
+<div class="emergency">
+  <h2>Emergency? Locked Out? Call Now!</h2>
+  <a href="tel:+14194815042">(419) 481-5042</a>
+</div>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <h2 class="section-title">About 419 Lockout Automotive</h2>
+    <p class="section-sub">Locked out of your car? Let us help!</p>
+    <p><strong>419 Lockout Automotive</strong> is a husband-and-wife team providing automotive locksmith and emergency lockout service in <strong>Toledo, OH and surrounding areas</strong>.</p>
+    <p>You should never have to feel stranded when you find yourself locked out of your car. Call us and we will be there to help get you back on the road.</p>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2 class="section-title">Automotive Locksmith in Toledo</h2>
+    <p class="section-sub">You can trust the pros at 419 Lockout Automotive for all your automotive locksmith needs.</p>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="icon">&#128274;</div>
+        <h3>Emergency Lockout Service</h3>
+        <p>Locked out of your car? We are available right away for automotive lockout emergencies.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">&#128273;</div>
+        <h3>Key Fobs</h3>
+        <p>Key fobs for your vehicle — made on the spot, wherever you are.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">&#9986;</div>
+        <h3>Key Cutting</h3>
+        <p>Automotive key cutting, done quickly and professionally.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">&#128663;</div>
+        <h3>Automotive Keys</h3>
+        <p>Automotive keys for most makes and models — we meet you wherever you are.</p>
+      </div>
+    </div>
+    <div class="service-list">
+      <h3>Our Services</h3>
+      <ul>
+        <li>Automotive Locksmith</li>
+        <li>Emergency Lockout Service</li>
+        <li>Key Fobs</li>
+        <li>Key Cutting</li>
+        <li>Automotive Keys</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <h2 class="section-title">Why Choose 419 Lockout Automotive?</h2>
+    <div class="why-grid">
+      <div class="why-card">
+        <h3>Husband-and-Wife Team</h3>
+        <p>A small, family-run automotive locksmith — you deal directly with the people doing the work.</p>
+      </div>
+      <div class="why-card">
+        <h3>Open 24 Hours</h3>
+        <p>Lockouts do not keep office hours. We are open 24 hours, so help is there when you need it.</p>
+      </div>
+      <div class="why-card">
+        <h3>Emergency Lockouts</h3>
+        <p>Locked out of your car? Call us right away and we will come to you.</p>
+      </div>
+      <div class="why-card">
+        <h3>Toledo &amp; Surrounding Areas</h3>
+        <p>Serving Toledo, OH and the surrounding areas — we meet you wherever you are.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2 class="section-title">Request Service</h2>
+    <p class="section-sub">Locked out of your car? Call us directly — if this is an emergency, please call us at (419) 481-5042.</p>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Call Us</h3>
+        <p><a href="tel:+14194815042">(419) 481-5042</a></p>
+        <p>Open 24 Hours</p>
+      </div>
+      <div class="contact-card">
+        <h3>Email Us</h3>
+        <p><a href="mailto:419lockouts@gmail.com">419lockouts@gmail.com</a></p>
+      </div>
+      <div class="contact-card">
+        <h3>Visit Us</h3>
+        <p>4731 North Summit Street<br>Toledo, OH 43611</p>
+      </div>
+    </div>
+    <div class="contact-cta">
+      <a class="call-btn" href="tel:+14194815042">Call (419) 481-5042</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="fname">419 Lockout Automotive</div>
+  <p>4731 North Summit Street, Toledo, OH 43611 &middot; <a href="tel:+14194815042">(419) 481-5042</a> &middot; <a href="mailto:419lockouts@gmail.com">419lockouts@gmail.com</a></p>
+  <p style="margin-top:10px">This is a free preview demo website made by <a href="https://weblodge.agency">WebLodge</a>.</p>
+</footer>
+
+</body>
+</html>
