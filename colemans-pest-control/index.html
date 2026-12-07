@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coleman's Pest Control | Pest Control in Memphis, TN</title>
+<meta name="description" content="Locally owned and operated pest control in Memphis, TN. Bedbug, brown recluse, mosquito and rodent control for homes and businesses. Call today for a free quote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&family=Roboto+Slab:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Roboto',Arial,sans-serif;color:#202020;background:#fff;line-height:1.6}
+h1,h2,h3{font-family:'Poppins',Arial,sans-serif;line-height:1.2;color:#101010}
+a{color:#B10501;text-decoration:none}
+.topbar{background:#101010;color:#fff;font-size:14px;padding:8px 20px;text-align:center}
+.topbar a{color:#fff;font-weight:700}
+.topbar span{margin:0 10px}
+header{background:#fff;padding:18px 5%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;border-bottom:3px solid #B10501;position:sticky;top:0;z-index:10}
+.logo{font-family:'Poppins',sans-serif;font-weight:800;font-size:26px;color:#101010;letter-spacing:.5px}
+.logo em{font-style:normal;color:#B10501}
+.logo small{display:block;font-family:'Roboto',sans-serif;font-weight:500;font-size:12px;letter-spacing:3px;color:#666;text-transform:uppercase}
+nav a{margin-left:22px;font-family:'Poppins',sans-serif;font-weight:600;font-size:15px;color:#202020}
+nav a:hover{color:#B10501}
+.btn{display:inline-block;background:#B10501;color:#fff;font-family:'Poppins',sans-serif;font-weight:700;font-size:16px;padding:14px 30px;border-radius:4px;border:none;cursor:pointer}
+.btn:hover{background:#8f0401;color:#fff}
+.btn.light{background:#fff;color:#B10501}
+.hero{background:#f7f3ef;padding:60px 5%;display:flex;align-items:center;gap:50px;flex-wrap:wrap}
+.hero-text{flex:1 1 420px}
+.hero-text .kicker{font-family:'Poppins',sans-serif;font-weight:700;color:#B10501;letter-spacing:2px;text-transform:uppercase;font-size:14px}
+.hero-text h1{font-size:46px;margin:12px 0 16px}
+.hero-text h1 span{color:#B10501}
+.hero-text p{font-size:18px;color:#444;margin-bottom:24px;max-width:560px}
+.hero-text .btn{margin-right:12px;margin-bottom:10px}
+.hero-img{flex:1 1 320px;text-align:center}
+.hero-img img{max-width:460px;width:100%;border-radius:8px;box-shadow:0 12px 32px rgba(0,0,0,.18);border:6px solid #fff}
+.trust{background:#B10501;color:#fff;text-align:center;padding:26px 5%}
+.trust h2{color:#fff;font-size:26px}
+.trust p{font-size:17px;opacity:.95}
+section{padding:64px 5%}
+.sec-head{text-align:center;max-width:720px;margin:0 auto 40px}
+.sec-head .kicker{font-family:'Poppins',sans-serif;font-weight:700;color:#B10501;letter-spacing:2px;text-transform:uppercase;font-size:14px}
+.sec-head h2{font-size:36px;margin:10px 0}
+.sec-head p{color:#555;font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;max-width:1100px;margin:0 auto}
+.card{border:1px solid #e5e5e5;border-top:5px solid #B10501;border-radius:8px;padding:30px 26px;background:#fff;box-shadow:0 4px 16px rgba(0,0,0,.06)}
+.card .icon{font-size:34px}
+.card h3{font-size:21px;margin:12px 0 8px}
+.card p{color:#555;font-size:15.5px}
+.card .tag{display:inline-block;margin-top:14px;font-family:'Poppins',sans-serif;font-weight:700;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:#B10501}
+.about{background:#f7f3ef}
+.about-wrap{max-width:1000px;margin:0 auto;display:flex;gap:48px;flex-wrap:wrap;align-items:center}
+.about-text{flex:1 1 420px}
+.about-text h2{font-size:34px;margin:10px 0 16px}
+.about-text p{color:#444;font-size:17px;margin-bottom:14px}
+.about-text strong{color:#101010}
+.owner{flex:1 1 280px;background:#fff;border-radius:8px;padding:30px;box-shadow:0 4px 16px rgba(0,0,0,.08);text-align:center}
+.owner .avatar{width:92px;height:92px;border-radius:50%;background:#B10501;color:#fff;font-family:'Poppins',sans-serif;font-weight:800;font-size:36px;display:flex;align-items:center;justify-content:center;margin:0 auto 16px}
+.owner h3{font-size:22px}
+.owner p{color:#666;font-size:15px}
+.guarantee{background:#101010;color:#fff;text-align:center}
+.guarantee h2{color:#fff;font-size:32px;margin-bottom:10px}
+.guarantee h2 span{color:#fff}
+.guarantee p{max-width:680px;margin:0 auto 26px;font-size:17px;color:#ddd}
+.contact-wrap{max-width:900px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.contact-card{background:#f7f3ef;border-radius:8px;padding:30px;text-align:center}
+.contact-card h3{font-size:20px;margin-bottom:8px}
+.contact-card p{color:#555}
+.contact-card a{font-weight:700;font-size:18px}
+footer{background:#101010;color:#bbb;text-align:center;padding:36px 5% 28px;font-size:14.5px}
+footer .flogo{font-family:'Poppins',sans-serif;font-weight:800;font-size:22px;color:#fff}
+footer .flogo em{font-style:normal;color:#B10501}
+footer p{margin:8px 0}
+footer a{color:#fff}
+.demo-note{margin-top:18px;border-top:1px solid #333;padding-top:16px;color:#999}
+@media(max-width:640px){.hero-text h1{font-size:34px}nav a{margin-left:12px;font-size:14px}.logo{font-size:22px}}
+</style>
+</head>
+<body>
+<div class="topbar"><span>Memphis, TN 38117</span> | <span>Residential &amp; Commercial</span> | <a href="tel:+19015526980">Call (901) 552-6980</a></div>
+<header>
+  <div class="logo">COLEMAN'S <em>PEST CONTROL</em><small>Memphis, Tennessee</small></div>
+  <nav><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a><a class="btn" href="tel:+19015526980" style="padding:10px 22px;font-size:15px">Free Quote</a></nav>
+</header>
+
+<div class="hero">
+  <div class="hero-text">
+    <div class="kicker">Locally Owned &amp; Operated &bull; Memphis, TN</div>
+    <h1>No Bugs. <span>No Worries.</span></h1>
+    <p>Keeping homes protected with dependable service and honest pricing. Coleman's Pest Control is your local, family-run team for homes and businesses across Memphis.</p>
+    <a class="btn" href="tel:+19015526980">Call for a Free Quote</a>
+    <a class="btn light" href="#services" style="border:2px solid #B10501">Our Services</a>
+  </div>
+  <div class="hero-img">
+    <img src="data:image/jpeg;base64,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" alt="Coleman's Pest Control — services flyer">
+  </div>
+</div>
+
+<div class="trust">
+  <h2>Dependable Service. Honest Pricing.</h2>
+  <p>No bugs. No problem! Call today for a free quote.</p>
+</div>
+
+<section id="services">
+  <div class="sec-head">
+    <div class="kicker">What We Do</div>
+    <h2>Pest Control Services</h2>
+    <p>Targeted treatments for the pests Memphis homes and businesses deal with most &mdash; for residential and commercial properties.</p>
+  </div>
+  <div class="cards">
+    <div class="card"><div class="icon">&#128717;</div><h3>Bedbug Control</h3><p>Thorough bedbug treatment to protect your home and give you peace of mind.</p><span class="tag">Residential &amp; Commercial</span></div>
+    <div class="card"><div class="icon">&#128375;</div><h3>Brown Recluse Control</h3><p>Control for brown recluse spiders, so your home stays safe for your family.</p><span class="tag">Residential &amp; Commercial</span></div>
+    <div class="card"><div class="icon">&#129590;</div><h3>Mosquito Control</h3><p>Mosquito treatments to help you enjoy your yard again, bite-free.</p><span class="tag">Residential &amp; Commercial</span></div>
+    <div class="card"><div class="icon">&#128007;</div><h3>Rodent Control</h3><p>Rodent control and removal to keep rats and mice out of your home or business.</p><span class="tag">Residential &amp; Commercial</span></div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="about-wrap">
+    <div class="about-text">
+      <div class="kicker" style="font-family:'Poppins',sans-serif;font-weight:700;color:#B10501;letter-spacing:2px;text-transform:uppercase;font-size:14px">About Coleman's</div>
+      <h2>A Local Company You Can Count On</h2>
+      <p>Coleman's Pest Control is a locally owned and operated pest control company serving Memphis, Tennessee.</p>
+      <p>We keep homes protected with <strong>dependable service and honest pricing</strong> &mdash; no bugs, no problem. Whether it's your home or your business, we treat every job with the same care.</p>
+      <p>Call today for a <strong>free quote</strong> and let us take care of the pests, so you don't have to worry about them.</p>
+      <a class="btn" href="tel:+19015526980">Call (901) 552-6980</a>
+    </div>
+    <div class="owner">
+      <div class="avatar">JC</div>
+      <h3>Justin Coleman</h3>
+      <p>Owner / Operator</p>
+      <p style="margin-top:12px">Coleman's Pest Control<br>Memphis, TN 38117</p>
+    </div>
+  </div>
+</section>
+
+<section class="guarantee">
+  <h2>Protect Your Home with Confidence</h2>
+  <p>Don't wait for pests to take over &mdash; call today and let our local experts keep your space safe and pest-free.</p>
+  <a class="btn" href="tel:+19015526980">Call for a Free Quote</a>
+</section>
+
+<section id="contact">
+  <div class="sec-head">
+    <div class="kicker">Get In Touch</div>
+    <h2>Contact Coleman's Pest Control</h2>
+    <p>Call or email us today for a free quote. We serve homes and businesses in Memphis, TN.</p>
+  </div>
+  <div class="contact-wrap">
+    <div class="contact-card"><h3>&#9742; Phone</h3><p><a href="tel:+19015526980">(901) 552-6980</a></p><p>Call today for a free quote</p></div>
+    <div class="contact-card"><h3>&#9993; Email</h3><p><a href="mailto:colemanspestcontrol85@gmail.com" style="font-size:16px">colemanspestcontrol85@gmail.com</a></p><p>We reply as soon as we can</p></div>
+    <div class="contact-card"><h3>&#10226; Facebook</h3><p><a href="https://facebook.com/people/Colemans-Pest-Control/61596459014857/">Coleman's Pest Control</a></p><p>Follow us for updates &amp; offers</p></div>
+  </div>
+  <p style="text-align:center;margin-top:28px;color:#666">Service area: Memphis, TN 38117 &amp; surrounding areas &bull; Residential and Commercial</p>
+</section>
+
+<footer>
+  <div class="flogo">COLEMAN'S <em>PEST CONTROL</em></div>
+  <p>Memphis, TN 38117 &bull; <a href="tel:+19015526980">(901) 552-6980</a> &bull; <a href="mailto:colemanspestcontrol85@gmail.com">colemanspestcontrol85@gmail.com</a></p>
+  <p><a href="https://facebook.com/people/Colemans-Pest-Control/61596459014857/">Find us on Facebook</a></p>
+  <p class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency">WebLodge</a> for Coleman's Pest Control.</p>
+</footer>
+</body>
+</html>
