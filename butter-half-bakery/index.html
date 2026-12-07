@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Butter Half Bakery — Filipino &amp; Asian Inspired Bakes | Charleston, SC</title>
+<meta name="description" content="Butter Half Bakery — Filipino & Asian inspired bakes. Proudly Filipina & woman owned. Charleston, SC.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#fbf6ee;
+    --cream-deep:#f3e9d7;
+    --brown:#3b2a20;
+    --brown-soft:#6b543f;
+    --brick:#a63a2b;
+    --brick-dark:#8c2f23;
+    --gold:#c99b3f;
+    --white:#ffffff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Lato',Arial,sans-serif;background:var(--cream);color:var(--brown);line-height:1.6}
+  a{color:var(--brick);text-decoration:none}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+
+  /* Top bar — like Frank's: phone/address strip above the header */
+  .topbar{background:var(--brown);color:#f3e9d7;font-size:13px;letter-spacing:.12em;text-transform:uppercase;text-align:center;padding:9px 16px}
+  .topbar span{color:var(--gold)}
+
+  /* Header — centered wordmark, Frank's-style simple nav */
+  header{background:var(--white);border-bottom:3px solid var(--brick);text-align:center;padding:34px 16px 0}
+  .wordmark{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:clamp(38px,6vw,58px);line-height:1.05;color:var(--brown);letter-spacing:.01em}
+  .wordmark em{font-style:italic;color:var(--brick)}
+  .tagline{font-size:14px;letter-spacing:.32em;text-transform:uppercase;color:var(--brown-soft);margin-top:8px}
+  nav{margin-top:26px;border-top:1px solid #e8dcc8}
+  nav ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:4px}
+  nav a{display:inline-block;padding:14px 20px;font-size:13px;font-weight:900;letter-spacing:.18em;text-transform:uppercase;color:var(--brown)}
+  nav a:hover{color:var(--brick)}
+  nav a.cta{background:var(--brick);color:#fff;border-radius:999px;padding:10px 22px;margin:6px 0 6px 8px}
+  nav a.cta:hover{background:var(--brick-dark);color:#fff}
+
+  /* Hero — big serif headline, Frank's "Start Your Day The Frank's Way" shape */
+  .hero{background:var(--cream-deep);text-align:center;padding:76px 24px 84px;border-bottom:1px solid #e8dcc8}
+  .hero .kicker{font-size:13px;font-weight:900;letter-spacing:.34em;text-transform:uppercase;color:var(--brick)}
+  .hero h1{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:clamp(40px,6.4vw,68px);line-height:1.08;margin:18px auto 20px;max-width:820px}
+  .hero h1 em{font-style:italic;color:var(--brick)}
+  .hero p{max-width:640px;margin:0 auto;font-size:18px;color:var(--brown-soft)}
+  .btn{display:inline-block;background:var(--brick);color:#fff;font-weight:900;letter-spacing:.14em;text-transform:uppercase;font-size:14px;padding:15px 34px;border-radius:999px;margin-top:30px}
+  .btn:hover{background:var(--brick-dark);color:#fff}
+  .btn.ghost{background:transparent;color:var(--brown);border:2px solid var(--brown);margin-left:12px}
+  .btn.ghost:hover{background:var(--brown);color:#fff}
+
+  /* Section shell */
+  section{padding:72px 0}
+  .eyebrow{font-size:13px;font-weight:900;letter-spacing:.3em;text-transform:uppercase;color:var(--brick);text-align:center}
+  h2{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:clamp(30px,4.4vw,44px);line-height:1.15;text-align:center;margin:12px 0 16px}
+  .lead{max-width:680px;margin:0 auto;text-align:center;font-size:18px;color:var(--brown-soft)}
+
+  /* About — Frank's-style warm intro block */
+  .about{background:var(--white)}
+  .about .rule{width:64px;height:3px;background:var(--gold);margin:26px auto 0}
+  .about p.body{max-width:680px;margin:22px auto 0;text-align:center;font-size:17px;color:var(--brown-soft)}
+  .badges{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:34px}
+  .badge{border:1px solid #e0d3ba;background:var(--cream);border-radius:999px;padding:10px 22px;font-size:13px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--brown)}
+  .badge span{color:var(--brick)}
+
+  /* What we bake — design-only cards, no photos */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:44px}
+  .card{background:var(--white);border:1px solid #eadfce;border-top:5px solid var(--brick);border-radius:10px;padding:34px 28px;text-align:center}
+  .card:nth-child(2){border-top-color:var(--gold)}
+  .card:nth-child(3){border-top-color:var(--brown)}
+  .card .num{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:700;font-size:44px;color:var(--gold);line-height:1}
+  .card h3{font-family:'Playfair Display',Georgia,serif;font-size:24px;margin:14px 0 10px}
+  .card p{font-size:15.5px;color:var(--brown-soft)}
+
+  /* Fresh from the oven — latest post, verified fact only */
+  .fresh{background:var(--brown);color:#f3e9d7;text-align:center}
+  .fresh .eyebrow{color:var(--gold)}
+  .fresh h2{color:#fff}
+  .fresh p{max-width:620px;margin:0 auto;font-size:17px;color:#e6d9c2}
+  .fresh .date{display:inline-block;margin-top:26px;border:1px solid #7a6248;border-radius:999px;padding:9px 22px;font-size:13px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+  .fresh .btn{margin-top:30px}
+
+  /* Visit / contact — Instagram only (no address, phone or email published) */
+  .visit{background:var(--white);text-align:center}
+  .visit .place{font-family:'Playfair Display',Georgia,serif;font-size:26px;font-weight:700;margin-top:6px}
+  .visit p{color:var(--brown-soft);max-width:560px;margin:14px auto 0;font-size:17px}
+  .ig{display:inline-flex;align-items:center;gap:10px;background:var(--brown);color:#fff;font-weight:900;letter-spacing:.1em;font-size:15px;padding:15px 30px;border-radius:999px;margin-top:30px}
+  .ig:hover{background:var(--brick);color:#fff}
+  .ig svg{width:20px;height:20px;fill:#fff}
+
+  footer{background:var(--brown);color:#cbb99e;text-align:center;padding:34px 20px;font-size:14px}
+  footer .fmark{font-family:'Playfair Display',Georgia,serif;font-size:22px;font-weight:900;color:#fff}
+  footer a{color:var(--gold)}
+  footer p{margin-top:8px}
+  @media (max-width:640px){
+    .btn.ghost{margin-left:0}
+    section{padding:56px 0}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">Filipino &amp; Asian Inspired Bakes <span>&middot;</span> Charleston, SC</div>
+
+<header>
+  <div class="wordmark">Butter <em>Half</em> Bakery</div>
+  <div class="tagline">Filipino &amp; Asian Inspired Bakes</div>
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#bakes">What We Bake</a></li>
+      <li><a href="#fresh">Fresh From the Oven</a></li>
+      <li><a href="#visit">Visit Us</a></li>
+      <li><a class="cta" href="https://www.instagram.com/butterhalfbakerychs" target="_blank" rel="noopener">Follow on Instagram</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="kicker">Charleston, South Carolina</div>
+    <h1>Start Your Day the <em>Butter Half</em> Way</h1>
+    <p>Filipino &amp; Asian inspired bakes, made with care. Proudly Filipina &amp; woman owned — from our kitchen to your table.</p>
+    <a class="btn" href="https://www.instagram.com/butterhalfbakerychs" target="_blank" rel="noopener">See Our Bakes</a>
+    <a class="btn ghost" href="#about">Our Story</a>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="eyebrow">About Butter Half Bakery</div>
+    <h2>Baked With Heart, Inspired by Home</h2>
+    <div class="rule"></div>
+    <p class="body">Butter Half Bakery is a Charleston bakery serving Filipino &amp; Asian inspired bakes. Proudly Filipina &amp; woman owned, every bake carries the flavors and warmth of home.</p>
+    <div class="badges">
+      <div class="badge"><span>&#10003;</span> Filipino Inspired</div>
+      <div class="badge"><span>&#10003;</span> Asian Inspired</div>
+      <div class="badge"><span>&#10003;</span> Proudly Filipina</div>
+      <div class="badge"><span>&#10003;</span> Woman Owned</div>
+    </div>
+  </div>
+</section>
+
+<section id="bakes">
+  <div class="wrap">
+    <div class="eyebrow">What We Bake</div>
+    <h2>Filipino &amp; Asian Inspired Bakes</h2>
+    <p class="lead">Bakes rooted in Filipino and Asian flavors — follow us on Instagram to see what is coming out of the oven.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="num">01</div>
+        <h3>Filipino-Inspired Bakes</h3>
+        <p>Bakes inspired by Filipino flavors and traditions, made fresh for Charleston.</p>
+      </div>
+      <div class="card">
+        <div class="num">02</div>
+        <h3>Asian-Inspired Bakes</h3>
+        <p>Bakes inspired by flavors from across Asia — familiar, comforting, and made with care.</p>
+      </div>
+      <div class="card">
+        <div class="num">03</div>
+        <h3>Baked With Heart</h3>
+        <p>A proudly Filipina &amp; woman owned bakery, sharing the bakes we love with our community.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="fresh" id="fresh">
+  <div class="wrap">
+    <div class="eyebrow">Fresh From the Oven</div>
+    <h2>See What We Are Baking</h2>
+    <p>Our newest bakes are shared first on Instagram — a fresh carousel of baked goods, straight from the kitchen.</p>
+    <div class="date">Latest post &middot; December 2, 2026</div>
+    <br>
+    <a class="btn" href="https://www.instagram.com/butterhalfbakerychs" target="_blank" rel="noopener">Follow @butterhalfbakerychs</a>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="eyebrow">Visit Us</div>
+    <h2>Find Us in Charleston</h2>
+    <div class="place">Butter Half Bakery &middot; Charleston, SC</div>
+    <p>The best way to reach us and see our latest bakes is on Instagram. Send us a message there — we would love to hear from you.</p>
+    <a class="ig" href="https://www.instagram.com/butterhalfbakerychs" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2-.1-1.3-.1-1.7-.1-4.9s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9zm0 3.7a6.1 6.1 0 1 0 0 12.2 6.1 6.1 0 0 0 0-12.2zm0 10.1a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-10.3a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg>
+      @butterhalfbakerychs on Instagram
+    </a>
+  </div>
+</section>
+
+<footer>
+  <div class="fmark">Butter Half Bakery</div>
+  <p>Filipino &amp; Asian inspired bakes &middot; Proudly Filipina &amp; woman owned &middot; Charleston, SC</p>
+  <p>This is a free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</p>
+</footer>
+
+</body>
+</html>
