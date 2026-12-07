@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lawn Care &amp; Tree Service in Coventry, RI | JD's Lawn Care and Tree Service</title>
+<meta name="description" content="JD's Lawn Care and Tree Service — fully licensed and insured lawn care and tree service in Coventry, Rhode Island, with over 20 years of experience. Lawn maintenance, tree removal, stump grinding, snow removal and more.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --slate-900:#24282C;
+  --slate-700:#3A3F44;
+  --slate:#5F6266;
+  --ink:#1E2124;
+  --chalk:#F2F3EF;
+  --white:#FFFFFF;
+  --amber:#D4821F;
+  --amber-deep:#B86C12;
+  --leaf:#4A7C59;
+  --line:#D8DBD4;
+  --on-dark:#F4F5F2;
+  --on-dark-muted:#B9BDB7;
+  --display:"Big Shoulders Display","Barlow Condensed","Arial Narrow",Impact,sans-serif;
+  --body:"Work Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --wrap:1200px;
+  --radius:12px;
+  --radius-sm:8px;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--white);line-height:1.6}
+img{max-width:100%}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.05;margin:0;text-transform:uppercase;letter-spacing:.01em}
+h2{font-size:clamp(2rem,4.5vw,3.25rem);color:var(--slate-900)}
+h3{font-size:1.5rem;color:var(--slate-900)}
+.lede{font-size:1.125rem;color:var(--slate-700);max-width:62ch}
+section{padding:72px 0}
+.sec-head{margin-bottom:40px}
+.sec-head p{margin:12px 0 0}
+
+/* Header */
+header{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.brand{font-family:var(--display);font-weight:800;font-size:1.5rem;line-height:1;text-transform:uppercase;color:var(--slate-900);text-decoration:none}
+.brand span{color:var(--leaf)}
+.top-contact{display:flex;align-items:center;gap:20px}
+.top-phone{font-weight:600;text-decoration:none;color:var(--slate-900);white-space:nowrap}
+.btn{display:inline-block;background:var(--amber);color:var(--white);font-weight:600;text-decoration:none;padding:12px 24px;border-radius:var(--radius-sm);border:0;cursor:pointer;font-family:var(--body);font-size:1rem}
+.btn:hover{background:var(--amber-deep)}
+.btn-dark{background:var(--slate-900)}
+.btn-dark:hover{background:var(--slate-700)}
+.btn-light{background:var(--white);color:var(--slate-900)}
+.btn-light:hover{background:var(--chalk)}
+
+/* Hero */
+.hero{background:var(--chalk);padding:84px 0 72px;position:relative;overflow:hidden}
+.hero .kicker{font-weight:600;color:var(--leaf);letter-spacing:.12em;text-transform:uppercase;font-size:.9rem;margin:0 0 14px}
+.hero h1{font-size:clamp(2.75rem,7vw,5.25rem);color:var(--slate-900);max-width:16ch}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero p.intro{font-size:1.2rem;color:var(--slate-700);max-width:58ch;margin:24px 0 32px}
+.help-label{font-weight:600;margin:0 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
+.chip{display:inline-block;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:9px 16px;text-decoration:none;font-weight:500;color:var(--slate-900)}
+.chip:hover{border-color:var(--amber);color:var(--amber-deep)}
+.call-line{font-size:1.05rem;color:var(--slate-700)}
+.call-line a{font-weight:700;color:var(--slate-900);text-decoration:none}
+.hero-tree{position:absolute;right:-30px;bottom:-10px;width:340px;opacity:.10;pointer-events:none}
+@media(max-width:900px){.hero-tree{display:none}}
+
+/* Services */
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+@media(max-width:1000px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.svc-grid{grid-template-columns:1fr}}
+.svc{background:var(--chalk);border-radius:var(--radius);padding:28px 24px}
+.svc .num{font-family:var(--display);font-weight:800;font-size:1.1rem;color:var(--amber)}
+.svc h3{margin:10px 0 8px;font-size:1.4rem}
+.svc p{margin:0;color:var(--slate-700);font-size:.98rem}
+.svc-note{margin-top:32px;color:var(--slate-700)}
+.svc-note a{font-weight:600;color:var(--slate-900)}
+
+/* Steps */
+.steps{background:var(--chalk)}
+.step-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:800px){.step-grid{grid-template-columns:1fr}}
+.step{background:var(--slate-700);color:var(--on-dark);border-radius:var(--radius);padding:32px 28px}
+.step .step-num{font-family:var(--display);font-weight:800;font-size:2.5rem;color:var(--amber);line-height:1}
+.step h3{color:var(--white);margin:14px 0 8px}
+.step p{margin:0;color:var(--on-dark-muted)}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:start}
+@media(max-width:800px){.about-grid{grid-template-columns:1fr}}
+.about-quote{font-size:1.25rem;color:var(--slate-700);border-left:4px solid var(--amber);padding-left:20px;margin:28px 0}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fact{background:var(--chalk);border-radius:var(--radius-sm);padding:20px}
+.fact .fact-label{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:1.15rem;color:var(--slate-900)}
+.fact p{margin:4px 0 0;color:var(--slate-700);font-size:.95rem}
+.tick{color:var(--leaf);font-weight:700}
+
+/* Dark callout */
+.band{background:var(--slate-900);color:var(--on-dark);padding:64px 0}
+.band h2{color:var(--white)}
+.band p{color:var(--on-dark-muted);font-size:1.1rem;max-width:60ch}
+.band .btn{margin-top:8px}
+
+/* Area + contact */
+.area-list{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:24px 0 0}
+.area-list li{background:var(--chalk);border-radius:999px;padding:8px 16px;font-weight:500}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+@media(max-width:800px){.contact-grid{grid-template-columns:1fr}}
+.contact-rows{margin:0}
+.contact-rows dt{font-weight:600;color:var(--slate-900);margin-top:18px}
+.contact-rows dd{margin:2px 0 0;color:var(--slate-700)}
+.contact-rows a{color:var(--slate-900);font-weight:600;text-decoration:none}
+form{background:var(--chalk);border-radius:var(--radius);padding:32px 28px}
+.field{margin-bottom:16px}
+.field label{display:block;font-weight:600;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:var(--radius-sm);font-family:var(--body);font-size:1rem;background:var(--white);color:var(--ink)}
+.field textarea{min-height:110px;resize:vertical}
+.form-note{font-size:.9rem;color:var(--slate);margin:14px 0 0}
+
+/* Footer */
+footer{background:var(--slate-900);color:var(--on-dark-muted);padding:48px 0 32px}
+footer .foot-brand{font-family:var(--display);font-weight:800;font-size:1.5rem;text-transform:uppercase;color:var(--white)}
+footer .foot-brand span{color:var(--leaf)}
+footer p{margin:10px 0}
+footer a{color:var(--on-dark)}
+.demo-note{border-top:1px solid var(--slate-700);margin-top:32px;padding-top:20px;font-size:.92rem}
+.demo-note a{color:var(--amber);font-weight:600}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap topbar">
+    <a class="brand" href="#">JD's <span>Lawn Care</span> &amp; Tree Service</a>
+    <div class="top-contact">
+      <a class="top-phone" href="tel:+14014410154">(401) 441-0154</a>
+      <a class="btn" href="#quote">Get a free quote</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">Coventry, Rhode Island</p>
+    <h1>Lawn Care &amp; <em>Tree Service</em> in Coventry, RI</h1>
+    <p class="intro">A lawn care and tree service company, fully licensed and insured with over 20 years of experience. We offer residential and commercial services — from lawn maintenance to tree removal, stump grinding and snow removal.</p>
+    <p class="help-label">I need help with</p>
+    <div class="chips">
+      <a class="chip" href="#services">Lawn maintenance</a>
+      <a class="chip" href="#services">Tree removal</a>
+      <a class="chip" href="#services">Tree trimming &amp; pruning</a>
+      <a class="chip" href="#services">Stump grinding</a>
+      <a class="chip" href="#services">Fall &amp; spring clean ups</a>
+      <a class="chip" href="#services">Brush removal</a>
+      <a class="chip" href="#services">Snow removal</a>
+      <a class="chip" href="#services">Gutter cleaning</a>
+    </div>
+    <p class="call-line">Or call <a href="tel:+14014410154">(401) 441-0154</a> — always open.</p>
+  </div>
+  <svg class="hero-tree" viewBox="0 0 200 260" fill="none" aria-hidden="true">
+    <path d="M100 10 L150 90 L125 90 L165 160 L115 160 L115 250 L85 250 L85 160 L35 160 L75 90 L50 90 Z" fill="#4A7C59"/>
+    <rect x="92" y="250" width="16" height="10" fill="#24282C"/>
+  </svg>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>What we do</h2>
+      <p class="lede">Lawn care and tree work, for homeowners and businesses in Coventry and across Rhode Island.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc"><div class="num">01</div><h3>Lawn maintenance</h3><p>Regular mowing and care to keep your lawn healthy and looking its best.</p></div>
+      <div class="svc"><div class="num">02</div><h3>Fall &amp; spring clean ups</h3><p>Clearing leaves, debris and winter mess so your yard is ready for the season.</p></div>
+      <div class="svc"><div class="num">03</div><h3>Brush removal</h3><p>Clearing overgrown brush and undergrowth from your property.</p></div>
+      <div class="svc"><div class="num">04</div><h3>Tree removal</h3><p>Safe removal of trees that are dead, damaged or in the way.</p></div>
+      <div class="svc"><div class="num">05</div><h3>Tree trimming &amp; pruning</h3><p>Shaping and thinning trees to keep them healthy and out of harm&rsquo;s way.</p></div>
+      <div class="svc"><div class="num">06</div><h3>Stump grinding</h3><p>Grinding stumps out below ground level so you can mow, plant or build over the spot.</p></div>
+      <div class="svc"><div class="num">07</div><h3>Snow removal</h3><p>Clearing snow from drives and walkways through the winter.</p></div>
+      <div class="svc"><div class="num">08</div><h3>Gutter cleaning</h3><p>Clearing leaves and debris from gutters so water drains properly.</p></div>
+    </div>
+    <p class="svc-note"><strong>Not sure what you need?</strong> Send a photo and your address. We&rsquo;ll tell you what&rsquo;s possible and give you an idea of cost before anyone visits. <a href="#quote">Send a photo</a></p>
+  </div>
+</section>
+
+<section class="steps">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>How a job works</h2>
+      <p class="lede">Yard and tree work can feel like a big deal. We keep it to three steps and no surprises.</p>
+    </div>
+    <div class="step-grid">
+      <div class="step"><div class="step-num">1</div><h3>Tell us about the job</h3><p>Call, email or use the form. A photo and an address are enough to get started.</p></div>
+      <div class="step"><div class="step-num">2</div><h3>We visit and quote</h3><p>We come out promptly, talk through the options with you and give you a quote. No obligation.</p></div>
+      <div class="step"><div class="step-num">3</div><h3>The work gets done, then we tidy up</h3><p>A licensed and insured team on an agreed date. We clear the debris and leave the site tidy.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap about-grid">
+    <div>
+      <h2>About JD&rsquo;s</h2>
+      <p class="about-quote">&ldquo;We are a Lawn Care and Tree Service company fully licensed and insured with over 20 years of experience. We offer residential and commercial services.&rdquo;</p>
+      <p>From a single overgrown tree to a whole yard clean-up, our team will come and look, give you a simple quote, do the work safely and leave the place tidy.</p>
+      <p>Tree work and lawn care can feel overwhelming, so we keep it simple: respond quickly, visit promptly, listen to what you actually need, do the work safely and on time, and leave the site clear and tidy.</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><div class="fact-label"><span class="tick">&#10003;</span> Licensed &amp; insured</div><p>Fully licensed and insured lawn care and tree service.</p></div>
+      <div class="fact"><div class="fact-label"><span class="tick">&#10003;</span> Experience</div><p>Over 20 years of experience.</p></div>
+      <div class="fact"><div class="fact-label"><span class="tick">&#10003;</span> Residential &amp; commercial</div><p>Services for homes and businesses.</p></div>
+      <div class="fact"><div class="fact-label"><span class="tick">&#10003;</span> Based in</div><p>Coventry, Rhode Island.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>A tree that needs to come down, or a yard that needs clearing?</h2>
+    <p>Call us first. We&rsquo;ll come out quickly, make it safe and sort the rest afterwards.</p>
+    <a class="btn btn-light" href="tel:+14014410154">Call (401) 441-0154</a>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Based in Coventry. Working across Rhode Island.</h2>
+      <p class="lede">We look after lawns and trees for homeowners and businesses from our base in Coventry, Rhode Island.</p>
+    </div>
+    <ul class="area-list">
+      <li>Coventry</li>
+      <li>Rhode Island</li>
+    </ul>
+  </div>
+</section>
+
+<section id="quote">
+  <div class="wrap contact-grid">
+    <div>
+      <h2>Get in touch</h2>
+      <p class="lede">Tell us what needs doing and we&rsquo;ll call you back to arrange a visit.</p>
+      <dl class="contact-rows">
+        <dt>Phone</dt>
+        <dd><a href="tel:+14014410154">(401) 441-0154</a></dd>
+        <dt>Email</dt>
+        <dd><a href="mailto:John@jdslawncare.net">John@jdslawncare.net</a></dd>
+        <dt>Address</dt>
+        <dd>15 Tillinghast Dr, Coventry, RI 02816</dd>
+        <dt>Hours</dt>
+        <dd>Always open</dd>
+        <dt>Facebook</dt>
+        <dd><a href="https://www.facebook.com/jdslawncareandtreeservice/">JD&rsquo;s Lawn Care and Tree Service on Facebook</a></dd>
+      </dl>
+    </div>
+    <form action="mailto:John@jdslawncare.net" method="post" enctype="text/plain">
+      <h3>Request a free quote</h3>
+      <div class="field"><label for="name">Your name</label><input id="name" name="Name" type="text" placeholder="Enter your name." required></div>
+      <div class="field"><label for="phone">Phone number</label><input id="phone" name="Phone" type="tel" placeholder="Enter a number we can call you on."></div>
+      <div class="field"><label for="email">Email</label><input id="email" name="Email" type="email" placeholder="Enter a valid email address."></div>
+      <div class="field"><label for="address">Address</label><input id="address" name="Address" type="text" placeholder="Enter the address of the job."></div>
+      <div class="field"><label for="service">What needs doing?</label>
+        <select id="service" name="Service">
+          <option>Choose one</option>
+          <option>Lawn maintenance</option>
+          <option>Fall or spring clean up</option>
+          <option>Brush removal</option>
+          <option>Tree removal</option>
+          <option>Tree trimming or pruning</option>
+          <option>Stump grinding</option>
+          <option>Snow removal</option>
+          <option>Gutter cleaning</option>
+          <option>Something else or not sure</option>
+        </select>
+      </div>
+      <div class="field"><label for="job">Tell us about the job</label><textarea id="job" name="Job details" placeholder="Tell us a little about the job."></textarea></div>
+      <button class="btn" type="submit">Send my enquiry</button>
+      <p class="form-note">Got photos? Text a couple to (401) 441-0154 once you&rsquo;ve sent this — they help us quote faster.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-brand">JD's <span>Lawn Care</span> &amp; Tree Service</div>
+    <p>(401) 441-0154 &nbsp;·&nbsp; John@jdslawncare.net</p>
+    <p>15 Tillinghast Dr, Coventry, RI 02816 &nbsp;·&nbsp; Always open</p>
+    <p class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency">WebLodge</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>
