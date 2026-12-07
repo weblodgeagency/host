@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pest Control in Kissimmee, FL | Commander Pest Control</title>
+<meta name="description" content="Commander Pest Control is a small family owned company serving the Orlando-Kissimmee area. Pest control, rodent control and wildlife removal in Kissimmee, FL.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;500;600;700;800&family=Roboto:wght@300;400;500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Roboto',Arial,sans-serif;color:#54595f;font-size:17px;line-height:1.65;background:#fff}
+h1,h2,h3,h4{font-family:'Roboto Slab',Georgia,serif;color:#1f2124;line-height:1.25}
+a{text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+/* Header — white sticky bar, logo left, nav right, red phone button (Lady Bugs layout) */
+header{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.08)}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:10px 20px;max-width:1200px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{width:74px;height:74px;border-radius:50%;object-fit:cover}
+.brand-name{font-family:'Roboto Slab',serif;font-size:22px;font-weight:700;color:#1f2124;line-height:1.15;text-transform:uppercase}
+.brand-name span{display:block;font-family:'Poppins',sans-serif;font-size:12px;font-weight:600;letter-spacing:3px;color:#B10501;text-transform:uppercase}
+nav{display:flex;align-items:center;gap:28px}
+nav a{font-family:'Poppins',sans-serif;font-size:15px;font-weight:500;color:#1f2124}
+nav a:hover{color:#B10501}
+.btn{display:inline-block;font-family:'Poppins',sans-serif;font-weight:600;font-size:15px;padding:13px 28px;border-radius:4px;transition:.2s}
+.btn-red{background:#B10501;color:#fff}
+.btn-red:hover{background:#8f0401;color:#fff}
+.btn-outline{border:2px solid #fff;color:#fff}
+.btn-outline:hover{background:#fff;color:#1f2124}
+.btn-dark{background:#1f2124;color:#fff}
+.btn-dark:hover{background:#B10501;color:#fff}
+/* Hero — dark overlay panel, white slab H1, red CTA (Lady Bugs hero) */
+.hero{background:linear-gradient(279.51deg,#000 3.36%,#202020 42.56%,#000 102.6%);color:#fff;padding:88px 0 96px;text-align:center}
+.hero .kicker{font-family:'Poppins',sans-serif;font-size:14px;font-weight:600;letter-spacing:4px;text-transform:uppercase;color:#ffb3ad;margin-bottom:18px}
+.hero h1{color:#fff;font-size:52px;font-weight:700;margin-bottom:18px}
+.hero h1 em{color:#ff5a4d;font-style:normal}
+.hero p.sub{font-size:21px;font-weight:300;color:#e8e8e8;max-width:760px;margin:0 auto 34px}
+.hero .cta-row{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.hero .hours-note{margin-top:26px;font-size:15px;color:#c9c9c9}
+/* Intro strip */
+.intro{padding:64px 0 8px;text-align:center}
+.intro h2{font-size:34px;margin-bottom:16px}
+.intro p{max-width:820px;margin:0 auto;font-size:18px}
+.red-rule{width:70px;height:4px;background:#B10501;margin:22px auto 0}
+/* Services — 3 cards (Lady Bugs: Commercial / Residential / Wildlife) */
+.services{padding:64px 0 72px;background:#fafafa}
+.services h2,.why h2,.contact h2{text-align:center;font-size:34px;margin-bottom:8px}
+.section-sub{text-align:center;max-width:720px;margin:0 auto 44px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{background:#fff;border:1px solid #ececec;border-radius:6px;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.06);display:flex;flex-direction:column}
+.card-visual{height:170px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#1f2124,#3a3d42)}
+.card-visual svg{width:84px;height:84px}
+.card-visual.red{background:linear-gradient(135deg,#B10501,#7d0300)}
+.card-visual.green{background:linear-gradient(135deg,#1e4d1a,#2f6b2a)}
+.card-body{padding:28px 26px 30px;flex:1;display:flex;flex-direction:column}
+.card-body h3{font-size:23px;margin-bottom:10px}
+.card-body p{flex:1;margin-bottom:20px}
+.card-body a{font-family:'Poppins',sans-serif;font-weight:600;font-size:15px;color:#B10501}
+/* Why choose us — 4 features (Lady Bugs: Protects Health / Food Safety / Environment / Reliable) */
+.why{padding:72px 0}
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:44px}
+.feature{text-align:center;padding:10px 12px}
+.feature .icon{width:76px;height:76px;margin:0 auto 18px;border-radius:50%;background:#B10501;display:flex;align-items:center;justify-content:center}
+.feature .icon svg{width:38px;height:38px}
+.feature h4{font-size:19px;margin-bottom:8px}
+.feature p{font-size:15px}
+/* Red CTA band (matches the example site's red banner slot) */
+.cta-band{background:#B10501;color:#fff;text-align:center;padding:58px 20px}
+.cta-band h2{color:#fff;font-size:34px;margin-bottom:12px}
+.cta-band p{font-size:18px;max-width:700px;margin:0 auto 28px;color:#ffe9e7}
+.cta-band .btn{background:#fff;color:#B10501}
+.cta-band .btn:hover{background:#1f2124;color:#fff}
+/* Contact */
+.contact{padding:72px 0;background:#f3f3f5}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:44px}
+.contact-box{background:#fff;border:1px solid #ececec;border-radius:6px;padding:32px 30px}
+.contact-box h3{font-size:22px;margin-bottom:18px}
+.contact-box p{margin-bottom:12px}
+.contact-box a{color:#B10501;font-weight:500}
+.contact-box .label{font-family:'Poppins',sans-serif;font-size:13px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#1f2124;display:block;margin-bottom:2px}
+.map-link{display:inline-block;margin-top:8px;font-family:'Poppins',sans-serif;font-weight:600;color:#B10501}
+/* Footer — dark, contact + hours + follow (Lady Bugs footer) */
+footer{background:linear-gradient(279.51deg,#000 3.36%,#202020 42.56%,#000 102.6%);color:#c9c9c9;padding:56px 0 0}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px;padding-bottom:44px}
+.foot-grid h5{font-family:'Poppins',sans-serif;color:#fff;font-size:15px;letter-spacing:2px;text-transform:uppercase;margin-bottom:18px}
+.foot-grid p,.foot-grid li{font-size:15px;line-height:1.8}
+.foot-grid ul{list-style:none}
+.foot-grid a{color:#c9c9c9}
+.foot-grid a:hover{color:#fff}
+.foot-brand{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.foot-brand img{width:56px;height:56px;border-radius:50%}
+.foot-brand span{font-family:'Roboto Slab',serif;color:#fff;font-size:18px;font-weight:700;text-transform:uppercase}
+.demo-note{border-top:1px solid #333;padding:20px;text-align:center;font-size:13px;color:#999}
+.demo-note a{color:#ccc;text-decoration:underline}
+@media(max-width:900px){
+  nav{display:none}
+  .hero h1{font-size:36px}
+  .cards,.features{grid-template-columns:1fr 1fr}
+  .contact-grid,.foot-grid{grid-template-columns:1fr}
+}
+@media(max-width:560px){.cards,.features{grid-template-columns:1fr}.hero{padding:60px 0}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a class="brand" href="#">
+      <img src="data:image/jpeg;base64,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" alt="Commander Pest Control logo">
+      <span class="brand-name">Commander<br>Pest Control<span>Kissimmee, FL</span></span>
+    </a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#why">Why Choose Us</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-red" href="tel:+14073603652" style="padding:11px 22px">(407) 360-3652</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">Pest Control &mdash; Orlando &ndash; Kissimmee Area</p>
+    <h1>Pest Control in <em>Kissimmee, FL</em></h1>
+    <p class="sub">A small family owned company serving the Orlando-Kissimmee area. Pest control, rodents and wildlife removal &mdash; done right, by people who live here.</p>
+    <div class="cta-row">
+      <a class="btn btn-red" href="tel:+14073603652">Call (407) 360-3652</a>
+      <a class="btn btn-outline" href="https://www.facebook.com/commanderpc" target="_blank" rel="noopener">Message Us on Facebook</a>
+    </div>
+    <p class="hours-note">Opens 7 AM &nbsp;&middot;&nbsp; 992 E Osceola Pkwy, Kissimmee, FL 34744</p>
+  </div>
+</section>
+
+<section class="intro">
+  <div class="wrap">
+    <h2>Family Owned Pest Control, Close to Home</h2>
+    <p>Commander Pest Control is a small family owned company serving the Orlando-Kissimmee area. We keep homes and businesses pest-free with preventive treatments and careful, professional service.</p>
+    <div class="red-rule"></div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <h2>Our Services</h2>
+    <p class="section-sub">Three ways we protect your home or business &mdash; every visit handled by our own family team.</p>
+    <div class="cards">
+      <article class="card">
+        <div class="card-visual red">
+          <svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M32 6 L54 14 V32 C54 46 44 56 32 58 C20 56 10 46 10 32 V14 Z"/><path d="M22 32 l7 7 13-14"/></svg>
+        </div>
+        <div class="card-body">
+          <h3>Pest Control</h3>
+          <p>Preventive fumigation and pest control treatments that keep insects out of your home or business &mdash; before they become a problem.</p>
+          <a href="tel:+14073603652">Call to book &rarr;</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-visual">
+          <svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="26" cy="38" r="14"/><circle cx="38" cy="26" r="9"/><path d="M44 18 l6-6"/><circle cx="41" cy="24" r="1.6" fill="#fff"/><path d="M14 50 q-6 4 -8 8"/><path d="M38 44 q4 6 2 10"/></svg>
+        </div>
+        <div class="card-body">
+          <h3>Rodent Control</h3>
+          <p>Rodent removal and prevention for homes and businesses in the Kissimmee area &mdash; find where they get in, remove them, and keep them out.</p>
+          <a href="tel:+14073603652">Call to book &rarr;</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-visual green">
+          <svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="30" r="16"/><path d="M20 22 l-6-6 M44 22 l6-6"/><circle cx="26" cy="28" r="2" fill="#fff"/><circle cx="38" cy="28" r="2" fill="#fff"/><path d="M26 38 q6 5 12 0"/><path d="M32 46 v10 M22 56 h20"/></svg>
+        </div>
+        <div class="card-body">
+          <h3>Wildlife Removal</h3>
+          <p>Humane wildlife removal for unwanted animals around your property &mdash; handled carefully and professionally by our family team.</p>
+          <a href="tel:+14073603652">Call to book &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <h2>Why Choose Us</h2>
+    <p class="section-sub">We are a small family owned company &mdash; when you call Commander Pest Control, you talk to the people who do the work.</p>
+    <div class="features">
+      <div class="feature">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg></div>
+        <h4>Family Owned</h4>
+        <p>A small family owned company &mdash; local owners, local care, on every job.</p>
+      </div>
+      <div class="feature">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+        <h4>Local to Kissimmee</h4>
+        <p>Serving the Orlando-Kissimmee area, including Championsgate and Davenport.</p>
+      </div>
+      <div class="feature">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h4>Preventive Treatments</h4>
+        <p>Preventive fumigation that stops pests before they settle in.</p>
+      </div>
+      <div class="feature">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></div>
+        <h4>Easy to Reach</h4>
+        <p>Call us, email us, or message us on Facebook &mdash; we answer.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2>Don&rsquo;t Wait for Pests to Take Over</h2>
+    <p>Schedule your inspection today and let our family team keep your space safe and pest-free.</p>
+    <a class="btn" href="tel:+14073603652">Call (407) 360-3652</a>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Contact Us</h2>
+    <p class="section-sub">Call, email, or message us on Facebook &mdash; we serve the Orlando-Kissimmee area.</p>
+    <div class="contact-grid">
+      <div class="contact-box">
+        <h3>Kissimmee</h3>
+        <p><span class="label">Phone</span><a href="tel:+14073603652">(407) 360-3652</a></p>
+        <p><span class="label">Email</span><a href="mailto:commanderpc@yahoo.com">commanderpc@yahoo.com</a></p>
+        <p><span class="label">Address</span>992 E Osceola Pkwy, Kissimmee, FL 34744</p>
+        <p><span class="label">Hours</span>Opens 7 AM</p>
+        <a class="map-link" href="https://www.google.com/maps/search/Commander+Pest+Control+Kissimmee+FL" target="_blank" rel="noopener">View on Google Maps &rarr;</a>
+      </div>
+      <div class="contact-box">
+        <h3>Find Us Online</h3>
+        <p><span class="label">Facebook</span><a href="https://www.facebook.com/commanderpc" target="_blank" rel="noopener">facebook.com/commanderpc</a></p>
+        <p><span class="label">Service Area</span>Orlando &ndash; Kissimmee area, including Championsgate and Davenport, FL</p>
+        <p><span class="label">Services</span>Pest control, rodent control, wildlife removal</p>
+        <p style="margin-top:18px"><a class="btn btn-red" href="https://www.facebook.com/commanderpc" target="_blank" rel="noopener">Message Us on Facebook</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/7QCEUGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAGgcAigAYkZCTUQwYTAwMGFkODAxMDAwMGQ5MDQwMDAwMTgwODAwMDAyZjBhMDAwMGU0MGIwMDAwZjgxMDAwMDAxMzFhMDAwMGExMWEwMDAwN2UxYzAwMDBiNjFkMDAwMDEyMjgwMDAwAP/bAIQABQYGCwgLCwsLCw0LCwsNDg4NDQ4ODw0ODg4NDxAQEBEREBAQEA8TEhMPEBETFBQTERMWFhYTFhUVFhkWGRYWEgEFBQUKBwoICQkICwgKCAsKCgkJCgoMCQoJCgkMDQsKCwsKCw0MCwsICwsMDAwNDQwMDQoLCg0MDQ0MExQTExOc/8IAEQgAyADIAwEiAAIRAQMRAf/EAKMAAAEFAQEBAAAAAAAAAAAAAAABAgMEBQcGCBAAAgIBAwMDBQEBAAAAAAAAAQIAAwQFERIQEyAhIjAUIzEyM0BBEQABAwEEBQkHAwQCAwAAAAABAAIRIQMSMUEQUWFxgQQgIjKRocHR8BMUMEJSYrFTouFAcoLxI5IzQ9ISAAECBAQHAQEBAAAAAAAAAAEAESExQfBRYXGBEJGhscHR4fEgMP/aAAwDAQACAQMBAAAB7KAAAAEYSQ815tC3rvkPFFdurlOSJIJVaGr6DxSPOze2+YrMzvps5b02w6UBygAHGuy8aDsoAAeXQucSz4qUbXC10GuthW9TPgIvqvM73ikhiXbypJoWyIjY9fLa4+hd75g7rek9UBK4412XjQdlCMMbgejlUWCo6s1BwFvp+WkNmthkU9Td8j6vxcs/sNTn/qKbvJR+58PJGxrkkjjljRyfQ2/83/Rd+aXjXZeNSL2Xl/Svm2FsKi5zFFASxDoNd7bzlrOgfree3/PW86fEv15dbXInQY/pPCeoxINfNRyWKrGPRUj6ly+aZ30/xrr3Ib8vqeOe18VQYqqldsitcgTwg70OfboRWZarZLmXgbUbXWbM9aaGHVwfReXgvsje2aq1r2qjWua47P5qnc0JvM5bjPYqoRo9WyIKIqK7ZxHEw3Xc8y68mi+HJ2X58dl1BzG10Y5HsaxyKNRyKaXrfAe/uv8AAyhSa51i2xmYt9BaMlyAI0mtIUI7QrrVCzCkkSTykVBupUcysy+Kmez0uWi5qXabnQ9E5/0C5J5rL9l4yqmk1liuwjkeDs65KNoXJQKJcRUgq6rEVkNusOkp6EQ11OaVUsZN9iOgzdfIe/T9XVtaL/T8d+mfm2JIp4PQ0XZMnvWwW+fy+knVPM1/ZeNdGHq8xHZkHrbyO8JN0Hz4ecN/1qLyif2kTm+Lr+68LJA1Unng655rrvItKXsvLuoxIfMui/LzEt7HnyOXZlwVa7Xy2Dodgx1SX0EGMIu7SzmqmjqeZA2rPnGi71HMHMTp/hfom9FNxrsvGrT+ygBhcC+mvLQt4UTV89j0EBzmOQVoAogCsBRBqgrFaosp3Kdbu+F2Q412XjSnZQAAAweJfRcUafMi9N5vSZENIkcNUFGqCIrVBUnUr63uunWnY2+Fl4Aoca7LxoOynGgOynGgOynGgOywchA9N4+0Rp5XM96Rpz2b3gieV9BaHr6X3HIiVeynGhV7KcaA7KcaA7LxoA//2gAIAQEAAQUC83cILtbqWWaze0bMuaE7ziINxEzL0letXLKdbqaJYrj5GYKMrW5ba1p+Gqxqji65EcOPhy81MYZWXZknxoVI9xmQZ+fHFzLMY4ecmSPPPzxjCx2sPhVW1pv0xK68NrKmsUiZNr2tjaW7oVK+KWNW2n6gMkeObljGR7Gsbwppa1htjiy5K5ybk+dYwDkNWQ0dRlhlKnwrsatsHMGSnVmCjLyjk2dNpt0xV+npawUJWsY7Rnr7KHeeog9RmqLq/HDyjjWI4cdNbyvJE5HIf33nm7ekZpdRRwT1iiU+2Yp3JG3loeX0dwgstNreOP8Avc3uH7lpcsvw+K11mB9oPzjn7mR/TxrsNTVuHXW7uNXkp2N0YxLJYYbiYrxjyi+gxh62HdvLQ7uVWs2crvOr7ihovrOE7E47ThtGaH7NfnotvG/Mbnd5CD0jL9RAYDN5/wB/Ex6+MtsLnzw24XE79d/ITuJbPoTCCCMG0z7VUssNh+D8Rfx4beYyrgCSfjf8EbdP1nbtluyk12CV+oU8wW4CxyE/aB9mP7VuWm+y1HkcdiRX3Hie4kuzhWVF5sD6rNt5lrwuhPFxxlgNbcgDQuyqh2ZDtb/PiyTt8Hu9IxEf1Xs7rj/hGAFPuc7c/bxFe6sfZMROV2tV8bolm05oJ3jOSTu7nu7Tu7w2id+C0Q3AnvEzvDZrJ353EjW7w2rBeonfAndXaaNVyv1unlV0VS0aplgpacDuamE7LwqViqWjVlYKmMCkziZ2WhqYTsv0aplgUt4aHTxqsQOtlRqaaf8A0f2qq/aotAtyVcLj2s1buXKHt0JcbmyMhksasDI7QZxaRdmWnmUblQFLYd5ualdquldZsausVrNbxelFnBrW5HvrxFqAtkALVcFWVZGytas+oRp9Tu65XFu6O5dZzb6v3LeEYZCpKrwFuKnpomL1dA4y8U4z/wCPExjkuiBB1zcMZKOjVt/hRGdsHDGMnjn4AyQ6NWeu/wAiIXbT9PGMPPMwUyRk4j4x+XGxHyTh4KYw+F0DjK0SWVtWfhqra04uiRECD5HrVxdodTSzRb1j4lyQ+k5iD1iYlzyvRr2lOh1LK61rHn//2gAIAQMBAT8B0yrynRKvc8nS6zOOATW7TOSc0jHSDPMJ0sbdqf8ASdylziLpuiYB25TsKthbWYbL5k4RiVZWwtAc46w8QrRl0/jdpBnQdLRJC5c6Gv3x4KwE0gGd8kbcRG+DtXLh1eiWiMoJ3cN0rk7rtq2MHSO5Wo6LTqJHjpB0O0hcoaH7nifXFQ9pplUar2vfin8ptLSKYR+fW5WFib191Nm3X2d6t6NY3e48cOYEeYx/yuw/CfZHLpDWFZsM4IC5V3/XzT3XiSeY3RexAa50YwJhF1XANLrvWjJe0HR+7D1rXtB0vtEle1uwZxwjNP5QQQ0uNVfE3cyvadWATfmANiNqIBqZMRnKc6LvRMuBMRWB6lAyAdaaigxwJLHtAJmHTIPDFGzcC649oDjPSkQdYR5MDcF6jAa5kmsjZKHJovw8dJsVnGZJwwR5IMn4RjMD6u04K05PeLj7QV6tCe/LhKdYBxlxB6MUmb04ii9gRcuvbLL2M/Nw1J3J5AF8E3rzi6QCTq2J3J712XNo0ik45RswlXYDRIMCOjhTsTU5WTbxAK92brK93bWpVrZtaAQTXBewbA6XSPYvd25E0xXu7RiTjRe7srU0Q5O3N1TMK1s7l3bjzGOuGdSbyggk4yjynYn2l66PpXvBjDivedn8o8omKYGUOURNMTK952J1vIiOKaNJHwQOaQiOcG/AhXVdV3nf/9oACAECAQE/AdL7YN2p3KCdi9ofqKvnWULZwzTeUax2IOnDnWtvNBhpIkUNVZWVfynRNDOhriMFZ2l7fzLe1mgw/Ol78hUmibYgY9InE5cNiaGumg1HcrVns86HA6thTHXh+dAMJj7w0Wz7o36XZrk4qD9v5/2mJhoelKthIcrPE7QD4abJ8Hfo5Q6TGrmWdI+2nBUXRyVphATMXHgOHMszICtDU7zzNqDhnQ+s1hinOmgzz8kBHM5OacU/E7yo2gThKGVQJwlEY/bj61KMNphDPZigKExgopOpR1qgXY71FSKCKptZqKGJnFeC5OKHerYQ4o7ti1SNlFeImmMblfNKYFXzqx9BNcRFO9NcRhSvdCnrUxjuUnVlFMoTSRNM803OisB0d65S3A8E80ML2jtQV91KDJMLpMxTUrzq0EDtV92YFcP5V9xwAwV99KCq9o7ICmKY6Z7kBMICE5siNaeyJBRYDA1L2Y29qu47VcEyvZjb2oMHdC9mNtF7Mbe1ezEzVWDPm7NNrZX96Ij4FlZXt3NfZh3mn2Jbt5oE4Jlh9XZ8B1mDkvdhtXuw1lCwaNqAjm//2gAIAQEBBj8C58uIA1mi6ANpuo3tK6IazgXHvp3Ktq/tu/iFUk8SfHRQkbifNUtX9t78yuldtP2nu8l0wbPfVvaFLSHDWK/FkmAMyosRP3nDgM1L3F52+GXwpY4tOzxyUWwj7xhxHkpaZBzHwpdicGjE+ta6WGTR1R57+dRt46zXuw0VFeznSw0zacD61hdGjhi04j1r+BrtD1W+J2IucbzjiebdaJK/5LW684AV7sStRV6azKk1Kvtc1x+kH1XYoIjmhzDDhmtVo3rN8Rs5141ODRrPrFFzjLnY80NbiV7Kxq/536v51BYONodfWPHUr1NyiGdh81egK8w3XaxjxGah0Nt255OHl+FBoRzQ5phzcFewcKObqPrDmEmgFSr+WDBqHmc+df8A/Za0bs9Yqcfy5xRe+rnYqetswlA3BfgSF+VeHEa0HNO1p9d6FsKEUf62c4PGGDhrb6wQcKg1GkWIz6T92Q484DWYQGTW04/wmtyFdETTvCo9071qGhzeKew4PC3c42J/uZ4jx0FxwAk8E55xeZ8hwGj15cxm9cAuGjCFIfOynmqZYjRwQ4p+885r24tM+uCDhg4SOKDP1DH+IqfgNPBTq0HWoX4P0ny0b/wP5ROoflO3nnln6Z/a6o8Vd+ho7XV/Ec315r156CzP5d40GKLJZIqSRoj5jU8cO74EfqNPa2vmrU/ef208OZ681689Hrz0Xm/+T5m/VtG3ZoOnYvaP6vyD6j/8hV+BZH7x308UTrJPaef689Ehf8oLXfqN8RmpsnttRqwd2KLpvaoqpcBZjW8x/K/Wd2MHiVLjX4M6iD2FD4XryWpR7RyqZ3/DKI1EjsOgBvW88gutPGVDMT6outOyUXYEAz2GCvuHeFtPcE0zWnipGeI2/wApoBzE7f4TtQkotJxw3p0fapwNeNE6Tq8VR2G1QR0vLIogOzOcJ8mdVZRdew2q9nMHRGuB2lWw+8/ur46A/I1811imu3dymU8/UCAi4fKr5zKZw8UCPnCaNyI1mfJNgQR+UXfVHbmgR1q03ak71rRGuO5X8hVG9MScEbs9EOx+7/SLtRqmxrrv0WQ+9vdXwV76297afiNEYjUqMVag5LqflSexdERVVE6l1RHraqARGCEtkjNTdE+tq6VQouCPW1CBELqiTjtXUC1DYuoPXFdUVxVGxr2oi5jon6Gk8XU80H52Zn/E0Phpp67lULAqIqqthdU+uCqIVKqohTBWFVGawK6pXVOioMKnML/1D+1tB4otODhB4pzDiwx5HiNA3K0vuBB6oTIeGb06+dl5TeD2q0cTUYKTir46xKY12Eq6OqITNoQeMiWuV3IuVz5aJpvC5FVavGWCLXYQrbZpawYuMD1sCDRg0QOGgWw/tfuyPholEoA5LChRa3NEa9F12CF0YKTirxRORV5XkDshGMHI3RVEHNC7oNsf7WeJ8NJaag0KLDhi062+Yz/pAwYfMdTfWCDRQCg5l3Bwq12o+sUWuEOGPrV/RBrRLjgFGLjVx1ny1c6R0bQdV3gdiLXC64Yj+gDWiXHAKTW0OJ8Bs+B0qOGDhiPWpQ8UycMD5HZ8aGCmbvlHrUqVccXHE/xs+FDhIORU2J/wPgfNQ9padvqD8KGNLjsU2x/wb4nyQDRAGQ+LDgHDUaroE2f7h2HzXRuv3G6e/wA1Wyf2T+JVabwR4LFUrwlUsn/9Y/MKt1m83j3ea6ZNp+1vYPNQ0Bo1CnwP/9oACAEBAgE/If7LBXMgDmVCyeIWWQKlp5cwYjpeDXJZOtu8JVm3r2RdFl2Rg59rkKS8LMdQiEhpPELrMBCRpkQBzH+p0MM5IwAzJQ4jWUk6iw1WZsCBA0OzYcLewruSe7Ka7CF26Z012U126zdkTPom3BUrTE+UNXDIIEEGcEcEZEf5P0fOn4GJQCdBw3ibNs3Btb3W/X6rx9oZwzoOihLgQkciggwfQekySBjEzuYZ0CJI3url+LlfNXcuEwgb1A/R05ysZqMAhvD/AAb4YWwkHWQyI2/CCgAoAmy6fEyu4q5/UEFHoKZkvAZoiIWREY4oznCScABiAEy1b2ExtEcSbvN3Rk63TLKmyIs7IdzIZnNHCUQLEEMQeiu4q8PSvH2jqjBJUOxhEGoM03ywlhMukjQn+T+I2egmVAnh0cuwAjACACAyvkmyN7Jrb4rl8Qin2ABUlqAISAMAORd5zLARObiThA+e70AwQaEAqGuBqZnonRYZAjcQiBCE4JsP0LRKDI7IuEEcBIYVOSZ5IyG4Yg/qa5eEbuKe7ZTRhxDl4OIMiKhB4WFZGZYZv/B0wGSGQAiSiAoTn25nJRXcCiLh6Qgp09Jlgek12FAgD4coMtmc9gjuZnqBzJickSI7BgMAKKOAMzQNaIAsxsJYvWLsNVAgsMU7AUWK1AkMzIqjDNEYwg59gQF5IwaGU3RXf6ruau5K7mrv9TkBszET5KohLMEEiDEHjMdG464OchmhduU12EA1/FbwV09LK+5i2CAQKKzIAsFl+pgOgTQBaAmyGYHcvwQToZAFwfSSFgDCoSYn5kEIg4InUJN5oXs3l2I5J4QZkQdtldzT3bcLv9V3+Kc5PoeMlmpw4GNY4mABypzYIPIegCPO91BLpwuiJtLh64GKbEOjoKBgIydAHicAdQSYRRmACQMYzGYTSmaKM2iEyTLsVyqdCid90btgruKKZS2uGbTG7huiruITIHCYyYytaAbq7ktr6q7ghyvVXcVdxTUXkQUWiQeQuOhTYuIULOb1cpwdSqAYk0RRgCKBqDUYtR4IVDEzZDFqcO5v2JymANz9On5iS5rpuiLsK5/Uybg/JiyLCbNk30DbjuhLmyEb+K7kruKecke3S7iVmBHohvLktpuimGA8o9E4kxkFdUTd+5E6EBiizABQGJT8ZCgwAooQobERYdot0879o3bq7gjduipq7/VlULoeiZrjBy0U36oUvwhtfJBH5o4s/VaKGSBEDRNqPk/2VTHAiWlwdwUjfhMgGCbMVe4ayCIiTxJOZNbK3vqul7K7gjc1d/ia7+JlRNh7G/ojv6MlPdutr5LVfRAY31V3Fbm90+aXcURBcIIkQ8OiO0AROtDVAonGTA9YnZDmuhNOAY6fRAEmzKDrTusEeOC0pQRlkERl0Vz+lE3L0ruaN38VtfrgyeH4AKrCxaOvRb31Rza+SHIa/eGgtumV3FPb/Vc398AFRFiP1MAxu+xmjLmPMfabIcvhRu3C2vqrtz4Ru4I3cUbtkVd/qu5IOUU53GaYE92Ci5hRM5qDJgQmZoPc4StQYNijBBKctU4KPPdkNJjCJAyQ04SOaJoEmg02jCMDsjtHINag1FMkaYW4T1NTTKOCBIgUZeJzohgHMwKcphMOSNCaNBmfslnNAHDEpM2MBuYIi5Y1BiOckCIIgvEIGuaCORcRIRIjPEbhOAFoHLtBAAXpJtnqiJIZIsASZtiRxRRoku1AnZFwZEOYFjAu3NALE07oMoAEBB3BINIwLsruSlsmoUBhmqYsbaDVDH7+KGTsByYNQXRAaBwBcPi5IhkmCuIxgWAGOz6FPwkTFg0Y405JzOqGBJKOrQa67I3K2sJ6UQchLEiDEO2uCcQm58ytQOWjlnc7hTCAicQLuFCUndHFnNB/YnZgXVkh6KGMSHG4D1ZjFESkGiOTAalByoRMzigCetcMAdmToQJIADI1UKFgPT2Ilurv8UG5mOhvpgjPEwz1HUl3AJm4A9UfKnAPm5CjFgmCEIbICiAfMs5J4QAgAjAxDUTQYMIlnizwi+Ka4DBwxiGYEQkiwxaMwLwZ/JOBgAYJmIdiJxiogEAVUlUKrdd80lAemC/zumTnDs5mj2O2Z6l0B0AlkyfNWR9o4gAMRAY3R0WSS8Y1QIQBDEMZ55qEAgdwoBDMXOCLYANYz90Ku/xZXfNj0Rrata4tk9v+IG3RxgJOCAHKM2RcQYGsERxeSwpyavxfkIYZxv8AFBAOSyiTE2fECYYaH2irDQqiIwHJXunnYzZSU2BmR9CIo9D4gCSwicLdDnC3fE+MJAiTQdeBF36Tbp05wbCJdugquYDIGKqFzm2ZgFdb3QO9i7FATHoiOa/EYu406pwUSGEiD4o9B9BcMCNWouyw0NEUP83pSNqlnZpxUFsA0Io0DGPVHxvADG8kTiWjc4oU3TdiaQAQSU1YYz1+kxOSKiABiICrd9E136UnHZTzPMOyEOwmgDDhIcm3XTMWRGCa2+ITwtBMoSxjl3QPFwhZQL0QUQ5rV3BAVMcicEImAYbkoGEwYKI1fdGYwd0ANEHKIMTiI6HjBOyMwR0Z4hQZbFXdhPt4R0fOQzQ48QEgMgMiDAhRSJndQ5qoG7KfO+ac43zUbP1Pb/VdxV19KV/iN25QhTp8Rt/1XI+kbt+Fz/U92yu5q7gnuag1TB3jqZc1EIlmACgEv4NCsKyMgwzZOLqwv1EYlMGqu4p1JPdlXP7wu4J7so3D4ruKbK+Su4ojK+SdR0vbi8mrZngCZNAm9ssySDy/9Q6A6g65cwYjM5aZO4NQaETTq7gua1Nz9q7mut6J7sq7mruIV3NXcldzTra+Se3+o+eVLgBUmSh8FywM+PcZmgH9scLGajEobxU+ofze42dNlfLgCnt/qu4K6/Ebr7T3bI8734PduruSu5qVcmPumpyR0TbvMYYA7x/yJBIYgcHZT22bDrkaOGYWW8xnoW5BKe7HB7t1dwRN2U12Ebt012FdxWQYxdtTIbkJ9htQt39maoPSGAGA2/1MjzMADkU8E3gPacgVJeZyIFknaoMeZodI2CKZfn9WGOguwFTDvVw821TfYCFYyew+hzJBA5oAOn+H/9oADAMBAgICAwIAABDzzid2NU1rfzyjz5nxDDgFCJvyjjwpWSkRbrQvqif4Wueb/JDhPqBacPTCLoH11kmjCFMLMoSl8kzCEGdJldwRPMVtEk65jvFzPm0V/wCDrC1i0qSwmCahp7o1qTIKqSqJ8o8f31RMTNucVeo88IyC4O8G1e8owwwgSSBBxwwwg//aAAgBAwIBPxDiRCdxPQxoF5f0/LiIAT1Gmyi4zcFJXCS338PcRhlvGjFSE6wc44ZR5ICNxNDdwJA+BDhCQKYMSxKXCXGGw4tDEgc1CsINgPophCIPEIAAHJqEghBzvCMIwGLYmJmScBPIXkJC7RECnvUHiaP8iZjgnyowa13AJ8ilIJoHzRMJiKI64xQbccjF3mwELDI+B5YZD2LNFg0/iMfyG1TEGp4jLEJkTGWaqpMJINSaVE9g1RZyNtoP6xmpO0L2m6goXGvNAs0pOdqdW6IGadqA2sU0QmIXTOuOCfUniEOepgixIsBw9Ykc4KMGVghzHFMAIBAbBGK5MhBC7jQbEIRIHHDOnQArAqbUMEUHwA4qMAuMOygxYTEIUBgKpEApop2IWiIomLTMlAMvBEiogXmQCE0c+GUAwAk8D8WVKqP72MSAWyZ42JoI0qdsUwgUsIFAB2NlNSvPeue4SYmKigqwBEZnN1JwBggGbTktP2d1BLGZmgBjmjUBqMzclACQAC1nTuKNL0WeTGNtugaCmpPkpIlAkwxQwicuyOMOJDphY6NC3ZDBEYgCH6OmDDMbW2Uox5I6EAqUNYGCP1c09J8YcslG4ybEqnFz/F/+XEx/WJ/gw8dn9f/aAAgBAgIBPxDjAndgPJsqRJ+ov1uEfbIIXJx/JLRMAFgXu+caa4JJ6I8yYIcAVdA5cH8OaTq9cc/HBQAfOlHwosdspgtUkGfCeCjVa8HlpwDLE3XiTDIrMijMtW7uSYRybUKEVseALSpv5lmg1idnR0ggyKlZScIgJ7KO5Tdf4d38mZJrPDGXggREQATXcWTz/vEySONCFwRpaZE3EO5ZeCA2JKCQRzlTuqAmCDCBE9EyhAzC2/hBOpKTBPsEXiWFbUFaWgrRfeBAfMe0oeRE3LHXWJhHdSYJMtd6KN3CqIAsiITTBG6CKa8kjMZMiMUc8ISEBNAMEAxSC+XDIAR7acMYHRQ/chwTNWdVI7ifQBeRBV3EwySRYD/hMH6/mezTImITfwWQ6roAb+5v4I4qBF7QgyBv5//aAAgBAQIBPxD+5fJTOpAE62qpDr6ZFDDj+SEfKWiSYuQ9USPbyjOSAZKakROnmfvcS2q8wmJnQhH+rPqCB1WAA1WwN+++JkwLzohWekt4tG3Ka0UAtk1dfpDD0Uhf3wWRfI90YI+vBDkTHF7MzF5awoXR5y/EhMHZIx5wD/kJxWhmGDwD7AwMF8ruskkT+aBEP4QwWv3QBr7Fhrk6BjFmMWfa71bez5igIQkN0ekEXpxbhm6n4bIhGaLdnhCHt7Rmq3NCLsHuiJz6i/OYJE+8AIR493MMnB/Y+Aqi7Q4lbnmFDW6ibsNtGAWoglYHpEYx6eCe3W/FJ7QeTQAYsFdSIlJwE0wEccXttIYSMGHyEn8EEpZhoMAxkWRX5QuA2w2wIQjvn7IPbI5FBWsI2XHuDYJCdtkSBEo8Stz/AKBixNsSCWQvIGBwsSHoDLLvaC2ApbhHUoDwby7E8kdSfJIPagcQSUzmoJ4dQ67QIs6JBNXBLcBsyTRKFCUswRNJWZNNCPUPcG6XPhpRG48on18Z3F2gsvxbNFT7shaha3wpnKhxANcBYBAsawOWeosxkM4wuoRB3GQAdPTg1DeIyO0qM0O0BbJP4Fn1CBDqKCwN7bK8k0I8mhoj+FLc74ZoTuqdbATNCzADLOHCyLfMNVV7c1hNUTgZgK0YHJmiym5JOpqHaKCRedJo6nGEREevQQkawr9QnxKHZM0Z/CBS8k0N+xmYkKXKxOw1B4w5ZYmnsFYNEgr1dBDLkVBQg03DyQu1mTC2251TMfg5jaTWJT1PoE5oyYjITRDIJNUHEXrPLHI8OqIqHbeQyYD6HQMEZNUXEAy5Otip7RhlDypMV4RCMBqwT4w3+obP8Sf6n50qhF0QmHXOeB8hwmf0rEJyCmjxJqFCCUzYpmF7oABnbRFsOn1R5+2cU+mkd2LqLOiPOPlUzwe4E0In25rcBkYvgK6sylmMi6eCTzGA+j0D+smR2CEAAEaqBqG6j4F36BmGZ+zEUSzv4qoPqDn3R135Ril0vsFyqEuDecWKZ/ocE6BT4tavJJ3uXnsQf8Eow0QzVsCMXn2LaKAYy/FJq6MCNU43NeqoYqnQxJjoDzRZZot4ag1UCTCaPNmZ5QxU6RIckMDSIDf+0DurhkAE4tIaCCfzkA6dXoN6utI6EE8yDnoht+vCssO6fNrYocmV2UXXK9kRdv3URg+04Iq2+uaKeVnMLqZP5Jm3wh4QNEP17KCq5higgmOTRCA0Y8o9TPdG807ghfemJFMDUJvogBuBARYwGqBnk6YnsByI6JfonY/qPixhIuwYBhBxWiBSAAASkA0CyJfaHJNzWNvaO3A8O1Vjd91BXqmSF7P1TWpeybFCRfWdilZ5nsMikbObygH4LoRxDN+6Op3/AArHQQOj2utpOhIJBu6YIBIQXlNoVkDRoEVBFGxTxqQHJwEx4dk/UzhF81oLGN8uhibmpUco6YPMWkTg4sQp7MQEavbLcjhMjf2RH5bIYPiVX1+rF1akmL4l4LPFSTlm/lBBdz/UxB54q5xqrsg6u5HDUG/0gshgYoWLjyGSyy0Fs6zlXQaHvVHfPj8mR1EEG/UBjlou7mHjD0eDEk5KAAGCgGCqSWm3nFPSeXp4KommkyE9uSE0e5KEW9Jdx8hOi97w7p5V3j2OCC4BHmWE/M29INDT4mZySLgjBj99lEhFrE3cssM9U4bTWHSiLP0WDpyWe0OV5IxF1F+vhipS7iwOg3RJF2JFNDppkAZKFF3bJlHPFT4hrc0GfkBf0tA7qyyvZu2v4Fd20WNeluaA7dy8otT8sMMEehAQicIGR6CRiIatjAWn6x5BqUAqQq2sQgKFk2Y2IkakMUATIJBNFFmOCdE4qndk/E8UCACMaeo/WqQf+sCBuboNLyLi5lCKUASCZuOg1VKRMbZCjcj8DjeyzgIm5hVbrCZnFfGTDeLjJTfOcOUXdGGpNjaQyTSR4zLDBngNSpZDpg4g0IyIpAzeDtIqVPyPJ4UMFK4ZwZCEMAqQgp2yB6IplhKrCwc6H5Cc7S1qIwndNUcg5J1nLljNYA96KWYYoENUDIKEwfFkyfA8XRRLYhpKA3R4YnlpHizZFDRqbHIUgYrBoj7XXk7mSxvlk1DZG7wjqckaELYMaAwviAWgzrghDeRwy4+RXkTGj2qye4zQCDhQm0iiX6OZQ1AUn9E4QWmk7keXZAQ2GeqfcKZ8Y2TE84Js8ghhpOb51kAZIjUCI5sRODyQ0gLfugWBI5ZTUNRmWxQIRrotzsAANBGhGJKBkCCRoZqpsZDLBGWB5JALYRIHKKguWrphL8gnZfTB3MgE0MDIwEiTxYmUhzJ77OQc55oSMYkUyYV4AhY+6hzVxHIj2QkpYmaSH9JBgUQajJcJwmJYozPKjEFq6kVLPsko0QrYK2wwP0aTpwVAtbROfC+5oOZiRGBvEDbwQsSsACCfJxlfdGpgoxAqAYhh2Pg6G9CkBCRscf0s6KDzJHmwAD2GSI+ffCnbkgLOdgYEgoK4bIDsKToaocvJDTxYNiX0jTsamZPFPwIZA0Uljhe3lZF521RLDu9pijHneKdmTIwwHIo3sSTDyDmJQD/r0gQ5LSAUtWWYKg9GRhJomIMxYGkuAICvpKQDJQCbSNj2UaFg7BKFgsOQdQPnp1Wh4DUZIebSQxzb8pJpEP6rKS0QThCdmxJXfzkMFG9cDVMUJeGdG6umnxg8Ne5YDrgN0CGIphhNezdyIZG7oU1tifNYVFGrR7AToCPDL6w3DX7CQPw5u/spCgmZBLI5om2IuVKM+YUExFCDTms6bWUEOfNlIhPS8lPW/EXUIqIzQQfAgZMYqTcRt9QbHoDKVSCg0mE+c2AoCyDo/VO2RuZA2MZhE+6noj6KozN3hvLioktIg7jIgr0dKEfpNIghUc/KU0aqbl7CJZNDmmkHFs7CADDp7ETgIGEcNELNAFBFNAGVmhHGN8/BCEnyh8tlbEChhuNu6frh+WKpK90NpPKlmmGBgHbsZGJB/wArEGwDQD+DMPICLPMjzGQQOEfryUAyRkY/qZr6lEs+oYe6kpM6d/abbb4Vom/JA7of8xRxxaB/LupX8dlYt3UNdp3yUjjwghNz9pjf4jqWfGcxebCbgJ1wKg6dKgOQEZnfyNEJgxCZiFfUBJRO1LBg2WSBgkeS8ZBCTXE1H7cIgu8r3QBpPNFr9VXGOp7MRY73ghLDLeKJzijsL9ozl4M+EUgg/WHhPh9WzRsbuiJiZpncwE1BAigzOHmqABmZv+ABhoS0Dx1gfMMoGoLlpHuHIRVuUVMYoqQw3skDL2HoiGts0dpGgPpCtHyj4dvQHdG1lNz2qgNw9JOhWPDQG+6ZFEjoQwnTKOAFX/yAnZZA2BJwVRVNYoDA1XSpDQFmZCYGfP6ELTSAi3fwCzOpdRaPhD6437Kb5bqidbtRWDakw1iuMJ8oTWbbOhR9ZA2QQ/1ntYM7BCdxOF2dwkCjrjBzQrHpkIWDwUTqfL7pYlDd58hKYMb58iUkVcDOwAPn/h//2Q==" alt="Commander Pest Control logo">
+          <span>Commander<br>Pest Control</span>
+        </div>
+        <p>A small family owned company serving the Orlando-Kissimmee area.</p>
+      </div>
+      <div>
+        <h5>Kissimmee</h5>
+        <p>(407) 360-3652<br><a href="mailto:commanderpc@yahoo.com">commanderpc@yahoo.com</a><br>992 E Osceola Pkwy<br>Kissimmee, FL 34744</p>
+      </div>
+      <div>
+        <h5>Hours</h5>
+        <p>Opens 7 AM<br><br><a href="https://www.facebook.com/commanderpc" target="_blank" rel="noopener">Follow us on Facebook</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="demo-note">Free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> &mdash; <a href="https://weblodge.agency" target="_blank" rel="noopener">weblodge.agency</a></div>
+</footer>
+
+</body>
+</html>

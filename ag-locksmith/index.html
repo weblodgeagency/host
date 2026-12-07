@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AG Locksmith — Louisville, KY | Residential, Automotive &amp; Commercial Locksmith</title>
+<meta name="description" content="AG Locksmith in Louisville, KY — emergency lockouts, key duplication, lock installation, repair and re-keying for residential and commercial customers. Mobile locksmith service. Call (502) 999-1116.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Nunito:wght@400;600;700;800&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --primary:#0F74B8;      /* B1 global primary / accent */
+    --secondary:#0A4B7C;    /* B1 global secondary */
+    --navy:#09394D;         /* B1 dark navy */
+    --text:#7A7A7A;         /* B1 global text grey */
+    --heading:#2E2E2E;      /* B1 big section titles */
+    --dark:#222222;
+    --light:#F1F1F0;        /* B1 light grey section bg */
+    --lighter:#F8F8F8;
+    --white:#FFFFFF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:"Raleway",sans-serif;font-size:16px;font-weight:400;color:#000;background:var(--white);line-height:1.7}
+  a{text-decoration:none}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+
+  /* ---------- Header (B1: white header, logo left, nav + phone right) ---------- */
+  header{position:sticky;top:0;z-index:50;background:var(--white);border-bottom:1px solid #E1E1E1}
+  .header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 20px;max-width:1140px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:10px}
+  .brand .key-badge{width:46px;height:46px;border-radius:50%;background:var(--primary);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .brand .key-badge svg{width:26px;height:26px;fill:#fff}
+  .brand .wordmark{font-family:"Nunito",sans-serif;font-weight:800;font-size:26px;line-height:1;letter-spacing:.5px;color:var(--secondary)}
+  .brand .wordmark span{color:var(--primary)}
+  .brand small{display:block;font-family:"Nunito",sans-serif;font-weight:600;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--text);margin-top:3px}
+  nav{display:flex;gap:26px;align-items:center}
+  nav a{font-family:"Nunito",sans-serif;font-weight:600;font-size:14px;text-transform:uppercase;color:var(--dark)}
+  nav a:hover{color:var(--primary)}
+  .phone-btn{font-family:"Nunito",sans-serif;font-weight:600;text-transform:uppercase;font-size:14px;color:#fff;background:var(--primary);padding:12px 20px;border-radius:3px;white-space:nowrap}
+  .phone-btn:hover{background:var(--secondary)}
+
+  /* ---------- Hero (B1: full-width photo bg + black overlay 0.22, white 55px Nunito heading, uppercase subhead, blue buttons) ---------- */
+  .hero{background:linear-gradient(135deg,#09394D 0%,#0A4B7C 55%,#0F74B8 100%);padding:110px 0 120px;text-align:center;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='2'%3E%3Ccircle cx='30' cy='30' r='14'/%3E%3Cpath d='M40 40 L70 70 M60 60 l14 -4 M66 66 l12 -2'/%3E%3C/g%3E%3C/svg%3E");background-size:120px 120px}
+  .hero .wrap{position:relative}
+  .hero h1{font-family:"Nunito",sans-serif;font-size:55px;font-weight:700;line-height:1.3;color:#fff;max-width:900px;margin:0 auto 18px}
+  .hero h2{font-family:"Nunito",sans-serif;font-weight:700;text-transform:uppercase;font-size:22px;letter-spacing:1px;color:#fff;margin-bottom:34px}
+  .hero h2 .accent{color:#FFBC7D}
+  .hero-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+  .btn{font-family:"Nunito",sans-serif;font-weight:600;text-transform:uppercase;font-size:15px;padding:21px 28px;border-radius:3px;display:inline-block}
+  .btn-blue{background:var(--primary);color:#fff}
+  .btn-blue:hover{background:var(--secondary)}
+  .btn-white{background:rgba(255,255,255,.88);color:var(--navy);border:2px solid var(--navy)}
+  .btn-white:hover{background:var(--navy);color:#fff}
+  .hero-note{margin-top:26px;font-family:"Nunito",sans-serif;font-weight:600;font-size:14px;letter-spacing:1px;text-transform:uppercase;color:rgba(255,255,255,.85)}
+
+  /* ---------- Section titles (B1: Nunito 28px uppercase #0A4B7C; big titles 55px/600 #2E2E2E) ---------- */
+  section{padding:70px 0}
+  .kicker{font-family:"Nunito",sans-serif;font-size:28px;font-weight:400;text-transform:uppercase;color:var(--secondary);text-align:center;line-height:1.4}
+  .big-title{font-family:"Nunito",sans-serif;font-size:42px;font-weight:600;color:var(--heading);text-align:center;line-height:1.25;margin:12px 0 8px}
+  .divider{width:90px;height:1px;background:var(--secondary);margin:22px auto}
+  .lead{max-width:820px;margin:0 auto;text-align:center;color:#000;font-size:16px}
+  .lead p{margin-bottom:14px}
+  .stars{color:var(--primary);font-size:20px;letter-spacing:2px}
+  .rating-line{font-family:"Nunito",sans-serif;font-weight:700;color:var(--secondary);text-align:center;margin-top:18px;font-size:17px}
+
+  /* ---------- Service sections (B1: image + bullet list + text, alternating) ---------- */
+  .services{background:var(--light)}
+  .svc{display:flex;gap:48px;align-items:flex-start;background:#fff;border:1px solid #E1E1E1;border-radius:6px;padding:40px;margin-bottom:32px}
+  .svc:last-child{margin-bottom:0}
+  .svc-icon{flex:0 0 150px;text-align:center}
+  .svc-icon .disc{width:130px;height:130px;border-radius:50%;background:var(--light);border:3px solid var(--primary);display:flex;align-items:center;justify-content:center;margin:0 auto}
+  .svc-icon .disc svg{width:64px;height:64px;fill:var(--primary)}
+  .svc h3{font-family:"Nunito",sans-serif;font-size:28px;font-weight:600;color:var(--heading);margin-bottom:14px}
+  .svc ul{list-style:none;margin:0 0 16px}
+  .svc ul li{font-family:"Nunito",sans-serif;font-weight:700;font-size:15px;text-transform:uppercase;color:var(--secondary);padding:5px 0;letter-spacing:.4px}
+  .svc ul li::before{content:"\2013  "}
+  .svc p{color:#000}
+  .svc .trust{font-family:"Nunito",sans-serif;font-weight:700;color:var(--secondary);margin-top:14px;font-size:15px}
+
+  /* ---------- Why choose (B1: 4 icon features) ---------- */
+  .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:44px}
+  .why{text-align:center}
+  .why .disc{width:96px;height:96px;border-radius:50%;background:var(--light);border:2px solid var(--primary);display:flex;align-items:center;justify-content:center;margin:0 auto 16px}
+  .why .disc svg{width:44px;height:44px;fill:var(--primary)}
+  .why h4{font-family:"Montserrat",sans-serif;font-size:17px;font-weight:700;text-transform:uppercase;color:var(--secondary);margin-bottom:8px}
+  .why p{color:var(--text);font-size:15px}
+
+  /* ---------- Reviews band (B1: reviews section) ---------- */
+  .reviews{background:var(--lighter);text-align:center}
+  .review-card{max-width:760px;margin:36px auto 0;background:#fff;border:1px solid #E1E1E1;border-radius:6px;padding:36px 40px}
+  .review-card .stars{font-size:26px}
+  .review-card p{font-size:18px;color:#000;margin:14px 0 6px}
+  .review-card cite{font-family:"Nunito",sans-serif;font-weight:700;font-style:normal;color:var(--secondary);font-size:15px}
+
+  /* ---------- Request service (B1: dark form section) ---------- */
+  .request{background:var(--navy);color:#fff;text-align:center}
+  .request h2{font-family:"Nunito",sans-serif;font-size:42px;font-weight:600;color:#fff;line-height:1.25}
+  .request p{max-width:720px;margin:14px auto 0;color:rgba(255,255,255,.9)}
+  .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:40px 0 34px;text-align:left}
+  .contact-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);border-radius:6px;padding:24px}
+  .contact-card h4{font-family:"Nunito",sans-serif;font-size:15px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:#FFBC7D;margin-bottom:8px}
+  .contact-card p,.contact-card a{color:#fff;font-size:16px}
+  .contact-card a:hover{text-decoration:underline}
+  .request .btn{font-size:16px}
+
+  /* ---------- Footer ---------- */
+  footer{background:#232E37;color:#fff;padding:44px 0 30px}
+  .foot-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
+  .foot-grid h4{font-family:"Nunito",sans-serif;font-size:15px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:#fff;margin-bottom:12px}
+  .foot-grid p,.foot-grid a{color:#CAD5DC;font-size:15px}
+  .foot-grid a:hover{color:#fff;text-decoration:underline}
+  .foot-grid ul{list-style:none}
+  .foot-grid ul li{padding:3px 0}
+  .demo-credit{border-top:1px solid rgba(255,255,255,.2);margin-top:32px;padding-top:20px;text-align:center;color:#CAD5DC;font-size:14px}
+  .demo-credit a{color:#fff;font-weight:600}
+
+  @media (max-width:860px){
+    nav{display:none}
+    .hero{padding:70px 0 80px}
+    .hero h1{font-size:36px}
+    .big-title,.request h2{font-size:30px}
+    .kicker{font-size:22px}
+    .svc{flex-direction:column;gap:20px;padding:28px 22px}
+    .svc-icon{flex:none}
+    .why-grid{grid-template-columns:repeat(2,1fr)}
+    .contact-grid{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a class="brand" href="#top" aria-label="AG Locksmith — home">
+      <span class="key-badge" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M14.5 3a5.5 5.5 0 0 0-5.4 6.6L3 15.7V21h5.3l1.2-1.2v-2.6h2.6l1.2-1.2v-2.6h2.6l1.5-1.5A5.5 5.5 0 1 0 14.5 3zm-1.5 4.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z"/></svg>
+      </span>
+      <span>
+        <span class="wordmark">AG <span>LOCKSMITH</span></span>
+        <small>Louisville, Kentucky</small>
+      </span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#automotive">Automotive</a>
+      <a href="#residential">Residential</a>
+      <a href="#commercial">Commercial</a>
+      <a href="#why">Why Choose Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="phone-btn" href="tel:+15029991116">(502) 999-1116</a>
+  </div>
+</header>
+
+<!-- Hero — mirrors B1: photo hero + white 55px heading, uppercase emergency line, Call Now / Request Service -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <h1>A Trusted Louisville Locksmith Serving the Louisville Area</h1>
+    <h2>Emergency? Locked Out? <span class="accent">Call Now!</span></h2>
+    <div class="hero-btns">
+      <a class="btn btn-blue" href="tel:+15029991116">Call Now (502) 999-1116</a>
+      <a class="btn btn-white" href="#contact">Request Service</a>
+    </div>
+    <p class="hero-note">Mobile Locksmith &nbsp;&middot;&nbsp; Residential &amp; Commercial &nbsp;&middot;&nbsp; Se Habla Espa&ntilde;ol</p>
+  </div>
+</section>
+
+<!-- Intro — mirrors B1 "LOCKED OUT OF YOUR CAR, BUSINESS OR HOUSE? LET US HELP!" -->
+<section id="intro">
+  <div class="wrap">
+    <h2 class="kicker">Locked out of your car, business or house? Let us help!</h2>
+    <div class="divider"></div>
+    <div class="lead">
+      <p>AG Locksmith is available right away for residential, automotive and commercial locksmith services and emergencies in Louisville, Kentucky.</p>
+      <p>We offer a wide range of locksmith services for residential and commercial customers, including emergency lockouts, lock repair and installation, key duplication and more.</p>
+      <p>You should never have to feel stranded. Our mobile locksmith comes to you &mdash; so you can get back on the road or into your home or office.</p>
+      <p>No job is too big or too small. Don&rsquo;t forget to ask about our special rates.</p>
+    </div>
+    <p class="rating-line"><span class="stars" aria-label="4.9 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><br>4.9 out of 5 &mdash; 29 Google reviews &nbsp;&middot;&nbsp; Latino-owned business</p>
+  </div>
+</section>
+
+<!-- Services — mirrors B1's Automotive / Residential / Commercial sections -->
+<section class="services" id="services">
+  <div class="wrap">
+    <h2 class="kicker">Our Locksmith Services</h2>
+    <h3 class="big-title">Residential, Automotive &amp; Commercial</h3>
+    <div class="divider"></div>
+
+    <div class="svc" id="automotive">
+      <div class="svc-icon" aria-hidden="true">
+        <span class="disc"><svg viewBox="0 0 24 24"><path d="M5 11l1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11v6h-2v1.5a1.5 1.5 0 0 1-3 0V17h-4v1.5a1.5 1.5 0 0 1-3 0V17H5v-6zm2.4-4L6.6 9h10.8l-.8-2H7.4zM8 13.5A1.5 1.5 0 1 0 8 10.5a1.5 1.5 0 0 0 0 3zm8 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg></span>
+      </div>
+      <div>
+        <h3>Automotive Locksmith</h3>
+        <ul>
+          <li>Car Lockout</li>
+          <li>Vehicle Key Making</li>
+          <li>Key Duplication</li>
+          <li>Mobile Service &mdash; We Come To You</li>
+        </ul>
+        <p>Locked out of your car? We will duplicate your car key quickly and meet you wherever you are. Most recently, we made a duplicate key for a 2020 Hyundai Palisade &mdash; right from our mobile van.</p>
+        <p class="trust">You can trust the pros at AG Locksmith for all your automotive locksmith needs.</p>
+      </div>
+    </div>
+
+    <div class="svc" id="residential">
+      <div class="svc-icon" aria-hidden="true">
+        <span class="disc"><svg viewBox="0 0 24 24"><path d="M12 3l9 8h-3v9h-4v-6H10v6H6v-9H3l9-8zm-1 16h2v-4h-2v4z"/></svg></span>
+      </div>
+      <div>
+        <h3>Residential Locksmith</h3>
+        <ul>
+          <li>House Lockout</li>
+          <li>Lock Re-Key</li>
+          <li>Lock Change</li>
+          <li>New Lock Installation</li>
+        </ul>
+        <p>The priority for your home should be security and safety. The best way to assure home security is to have a trained locksmith install, repair or upgrade your locks.</p>
+        <p>We can install or repair all lock types, and re-key your home so old keys no longer work.</p>
+        <p class="trust">You can trust the pros at AG Locksmith for all your residential locksmith needs.</p>
+      </div>
+    </div>
+
+    <div class="svc" id="commercial">
+      <div class="svc-icon" aria-hidden="true">
+        <span class="disc"><svg viewBox="0 0 24 24"><path d="M12 7V3H2v18h20V7H12zM6 19H4v-2h2v2zm0-4H4v-2h2v2zm0-4H4V9h2v2zm4 8H8v-2h2v2zm0-4H8v-2h2v2zm0-4H8V9h2v2zm4 8h-2v-2h2v2zm0-4h-2v-2h2v2zm0-4h-2V9h2v2z"/></svg></span>
+      </div>
+      <div>
+        <h3>Commercial Locksmith</h3>
+        <ul>
+          <li>Business / Office Lockout</li>
+          <li>Lock Installation</li>
+          <li>Lock Repair</li>
+          <li>Business Re-Key</li>
+        </ul>
+        <p>We provide locksmith services for commercial customers in Louisville. Whether you need a storefront door re-keyed or new locks installed for your business, we can help.</p>
+        <p class="trust">You can trust the pros at AG Locksmith for all your commercial locksmith needs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Why choose — mirrors B1's 4-feature row, filled with AG-verified facts -->
+<section id="why">
+  <div class="wrap">
+    <h2 class="kicker">Why Choose AG Locksmith?</h2>
+    <div class="divider"></div>
+    <div class="why-grid">
+      <div class="why">
+        <span class="disc" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg></span>
+        <h4>4.9-Star Rated</h4>
+        <p>4.9 out of 5 from 29 Google reviews &mdash; Louisville customers trust our work.</p>
+      </div>
+      <div class="why">
+        <span class="disc" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9a2 2 0 0 0-2-2h-1V6a5 5 0 0 0-5-5zm-3 8V6a3 3 0 1 1 6 0v3H9z"/></svg></span>
+        <h4>Emergency Lockouts</h4>
+        <p>Locked out of your car, home or business? We are available right away when it matters most.</p>
+      </div>
+      <div class="why">
+        <span class="disc" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm7 6h-3a15 15 0 0 0-1.3-3.3A8 8 0 0 1 19 8zM12 4a13 13 0 0 1 1.9 4h-3.8A13 13 0 0 1 12 4zM4.3 14H7a15 15 0 0 0 1 3.4 8 8 0 0 1-3.7-3.4zM4.3 10h2.7a15 15 0 0 1 1-3.4A8 8 0 0 0 4.3 10zM12 20a13 13 0 0 1-1.9-4h3.8A13 13 0 0 1 12 20zm2.9-6H9.1a13 13 0 0 1 0-4h5.8a13 13 0 0 1 0 4zm.9 2.3a15 15 0 0 0 1-3.4h2.7a8 8 0 0 1-3.7 3.4zM16 10a15 15 0 0 0-1-3.4A8 8 0 0 1 18.7 10H16z"/></svg></span>
+        <h4>Bilingual Service</h4>
+        <p>We serve Louisville in English and Spanish &mdash; se habla espa&ntilde;ol.</p>
+      </div>
+      <div class="why">
+        <span class="disc" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M1 8h13v8H1V8zm14 2h4l3 3v3h-2v1.5a1.5 1.5 0 0 1-3 0V16h-2v-6zm-9.5 7A1.5 1.5 0 1 0 5.5 14a1.5 1.5 0 0 0 0 3zm12 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM7 10.5h5v3H7v-3z"/></svg></span>
+        <h4>Mobile Locksmith</h4>
+        <p>Our van comes to you &mdash; home, office or roadside, anywhere in Louisville.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Reviews band — mirrors B1's reviews section; only the verified aggregate rating is used -->
+<section class="reviews">
+  <div class="wrap">
+    <h2 class="kicker">Reviews</h2>
+    <div class="divider"></div>
+    <div class="review-card">
+      <span class="stars" aria-label="4.9 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+      <p>AG Locksmith LLC is rated <strong>4.9 out of 5</strong> on Google, based on 29 reviews from Louisville customers.</p>
+      <cite>&mdash; Google Maps reviews for AG Locksmith LLC, Louisville, KY</cite>
+    </div>
+  </div>
+</section>
+
+<!-- Request service — mirrors B1's dark request-service section -->
+<section class="request" id="contact">
+  <div class="wrap">
+    <h2>Request Service</h2>
+    <div class="divider" style="background:#fff"></div>
+    <p>Please call us directly &mdash; if this is an emergency, call now and we will come to you. We serve residential and commercial customers across Louisville, Kentucky.</p>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h4>Call Us</h4>
+        <p><a href="tel:+15029991116">(502) 999-1116</a></p>
+        <p><a href="https://wa.me/15029991116">WhatsApp: (502) 999-1116</a></p>
+      </div>
+      <div class="contact-card">
+        <h4>Visit Us</h4>
+        <p>3412 Donald Dr<br>Louisville, KY 40216</p>
+        <p>Opens 8:30 AM</p>
+      </div>
+      <div class="contact-card">
+        <h4>Find Us Online</h4>
+        <p><a href="https://www.facebook.com/people/AG-Locksmith/61578765382513/" target="_blank" rel="noopener">AG Locksmith on Facebook</a></p>
+        <p><a href="https://www.google.com/maps/search/AG+Locksmith+Louisville+KY" target="_blank" rel="noopener">AG Locksmith on Google Maps</a></p>
+      </div>
+    </div>
+    <a class="btn btn-blue" href="tel:+15029991116">Call Now (502) 999-1116</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>AG Locksmith</h4>
+        <p>Residential, automotive &amp; commercial<br>locksmith services in Louisville, KY.<br>Emergency lockouts &middot; Key duplication<br>Lock installation, repair &amp; re-keying</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#automotive">Automotive Locksmith</a></li>
+          <li><a href="#residential">Residential Locksmith</a></li>
+          <li><a href="#commercial">Commercial Locksmith</a></li>
+          <li><a href="#services">Key Duplication</a></li>
+          <li><a href="#services">Emergency Lockouts</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>3412 Donald Dr<br>Louisville, KY 40216<br><a href="tel:+15029991116">(502) 999-1116</a><br>Opens 8:30 AM<br><a href="https://www.facebook.com/people/AG-Locksmith/61578765382513/" target="_blank" rel="noopener">Facebook</a></p>
+      </div>
+    </div>
+    <p class="demo-credit">This is a free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> &mdash; see what your business could look like online.</p>
+  </div>
+</footer>
+
+</body>
+</html>
