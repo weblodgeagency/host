@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Auto Repair Team | Auto Repair, Parts &amp; Body Shop in Indianapolis, IN</title>
+<meta name="description" content="Premium Auto Repair Team — full-service automotive care in Indianapolis, IN. Auto repair, auto parts, body shop, oil change and auto service. Call (317) 724-3132.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;700&family=Montserrat:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Montserrat',Verdana,sans-serif;color:#434343;line-height:1.6;background:#fff;font-size:16px}
+  a{text-decoration:none}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+  /* ---- top bar ---- */
+  .topbar{background:#004E41;color:#fff;font-size:.82em}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 18px;padding-top:8px;padding-bottom:8px}
+  .topbar a{color:#F3B22B;font-weight:600}
+  /* ---- header ---- */
+  header{background:#fff;border-bottom:1px solid #E3CEA7}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;padding-top:16px;padding-bottom:16px}
+  .brand{display:flex;align-items:center;gap:14px}
+  .logo-badge{width:64px;height:64px;border-radius:50%;background:#006B5B;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;flex:none;border:3px solid #F5A800;box-shadow:0 0 0 2px #006B5B}
+  .logo-badge b{font-family:'Crimson Text',serif;font-size:1.05em;letter-spacing:.08em;line-height:1}
+  .logo-badge span{font-size:.5em;letter-spacing:.22em;text-transform:uppercase;color:#F3B22B;font-weight:700}
+  .brand-name{font-family:'Crimson Text',serif;font-weight:700;font-size:1.7em;line-height:1.05;color:#006B5B;text-transform:capitalize}
+  .brand-name small{display:block;font-family:'Montserrat',sans-serif;font-size:.48em;letter-spacing:.28em;text-transform:uppercase;color:#434343;font-weight:600}
+  .head-contact{text-align:right}
+  .head-contact .phone{font-size:1.35em;font-weight:700;color:#006B5B;display:block}
+  .head-contact .phone:hover{color:#FA6625}
+  /* ---- buttons (CBA .btn v1/v2/v3) ---- */
+  .btn{display:inline-block;padding:14px 28px;font-weight:700;font-size:.95em;border-radius:4px;letter-spacing:.02em;transition:opacity .2s}
+  .btn:hover{opacity:.88}
+  .btn-v1{background:#FA6625;color:#fff}
+  .btn-v2{background:#006B5B;color:#fff}
+  .btn-v3{background:#fff;color:#006B5B;border:2px solid #006B5B}
+  .btn-sm{padding:10px 20px;font-size:.85em}
+  /* ---- nav ---- */
+  nav{background:#006B5B}
+  nav .wrap{display:flex;flex-wrap:wrap;gap:0;padding-top:0;padding-bottom:0}
+  nav a{color:#fff;font-weight:600;font-size:.9em;letter-spacing:.06em;text-transform:uppercase;padding:14px 22px}
+  nav a:hover{background:#004E41;color:#F3B22B}
+  /* ---- hero ---- */
+  .hero{background:#F9F4EC;border-bottom:4px solid #F5A800}
+  .hero .wrap{display:flex;gap:48px;align-items:center;padding-top:56px;padding-bottom:56px;flex-wrap:wrap}
+  .hero-copy{flex:1 1 480px}
+  .hero-kicker{color:#FA6625;font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:.85em}
+  h1{font-family:'Crimson Text',serif;font-size:2.667em;color:#006B5B;text-transform:capitalize;font-weight:700;line-height:.953em;margin:12px 0 18px}
+  .hero-copy p{font-size:1.05em;margin-bottom:22px}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-card{flex:1 1 320px;background:#006B5B;border-radius:8px;padding:34px 30px;color:#fff;box-shadow:0 10px 30px rgba(0,78,65,.25)}
+  .hero-card .part-circle{width:110px;height:110px;border-radius:50%;background:#fff;color:#006B5B;display:flex;flex-direction:column;align-items:center;justify-content:center;margin:0 auto 18px;border:4px solid #F5A800}
+  .hero-card .part-circle b{font-family:'Crimson Text',serif;font-size:1.7em;line-height:1;letter-spacing:.06em}
+  .hero-card .part-circle span{font-size:.6em;letter-spacing:.24em;text-transform:uppercase;font-weight:700;color:#FA6625}
+  .hero-card h2{color:#fff;text-align:center;font-size:1.05em}
+  .hero-card ul{list-style:none;margin-top:16px}
+  .hero-card li{padding:9px 0;border-top:1px solid rgba(255,255,255,.25);font-weight:600;letter-spacing:.04em;text-align:center}
+  .hero-card li:first-child{border-top:none}
+  .hero-card li span{color:#F3B22B}
+  /* ---- sections ---- */
+  section{padding:56px 0}
+  h2{color:#434343;letter-spacing:.05em;text-transform:uppercase;font-weight:400;font-size:1.5em;text-align:center}
+  h2:after{content:"";display:block;width:64px;height:3px;background:#F5A800;margin:14px auto 0}
+  .section-intro{text-align:center;max-width:720px;margin:18px auto 0}
+  /* ---- services ---- */
+  .services{background:#fff}
+  .service-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px;margin-top:40px}
+  .service-card{background:#F9F4EC;border:1px solid #E3CEA7;border-top:4px solid #006B5B;border-radius:6px;padding:28px 22px;text-align:center}
+  .service-card .icon{width:58px;height:58px;border-radius:50%;background:#006B5B;color:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 16px}
+  .service-card .icon svg{width:28px;height:28px;fill:#fff}
+  .service-card h3{font-family:'Crimson Text',serif;color:#006B5B;font-size:1.3em;text-transform:capitalize;margin-bottom:8px}
+  .service-card p{font-size:.92em}
+  /* ---- why choose us ---- */
+  .why{background:#F9F4EC}
+  .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px;margin-top:40px}
+  .why-item{background:#fff;border-radius:6px;padding:28px 24px;box-shadow:0 4px 14px rgba(67,67,67,.08)}
+  .why-item .num{font-family:'Crimson Text',serif;font-size:2.2em;font-weight:700;color:#F5A800;line-height:1}
+  .why-item h3{color:#006B5B;font-family:'Crimson Text',serif;font-size:1.25em;text-transform:capitalize;margin:10px 0 8px}
+  .why-item p{font-size:.93em}
+  /* ---- parts spotlight ---- */
+  .parts{background:#004E41;color:#fff}
+  .parts h2{color:#fff}
+  .parts .wrap{display:flex;gap:40px;align-items:center;flex-wrap:wrap}
+  .parts-copy{flex:1 1 480px}
+  .parts-copy p{margin-top:16px;color:#E3CEA7}
+  .parts-copy p strong{color:#fff}
+  .parts-badge{flex:1 1 280px;background:#006B5B;border:2px dashed #F5A800;border-radius:8px;padding:30px;text-align:center}
+  .parts-badge .big{font-family:'Crimson Text',serif;font-size:1.9em;font-weight:700;line-height:1.15;color:#fff}
+  .parts-badge .date{color:#F3B22B;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.85em;margin-top:12px}
+  /* ---- contact ---- */
+  .contact{background:#fff}
+  .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-top:40px}
+  .contact-card{background:#F9F4EC;border:1px solid #E3CEA7;border-radius:6px;padding:26px 22px;text-align:center}
+  .contact-card h3{font-family:'Crimson Text',serif;color:#006B5B;font-size:1.25em;text-transform:capitalize;margin-bottom:8px}
+  .contact-card a{color:#006B5B;font-weight:700}
+  .contact-card a:hover{color:#FA6625}
+  .contact-cta{text-align:center;margin-top:36px}
+  /* ---- footer ---- */
+  footer{background:#004E41;color:#fff;padding:36px 0 26px}
+  footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  footer h4{font-family:'Crimson Text',serif;font-size:1.2em;color:#F3B22B;margin-bottom:8px}
+  footer p,footer a{font-size:.92em;color:#E3CEA7}
+  footer a:hover{color:#fff}
+  .demo-note{border-top:1px solid rgba(255,255,255,.2);margin-top:26px;padding-top:18px;text-align:center;font-size:.85em;color:#E3CEA7}
+  .demo-note a{color:#F3B22B;font-weight:700}
+  @media(max-width:640px){h1{font-size:2em}.head-contact{text-align:left}}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>935 E Beecher St, Indianapolis, IN 46203</span>
+    <span>Call us: <a href="tel:+13177243132">(317) 724-3132</a> &nbsp;|&nbsp; <a href="mailto:Premium.shop4173@gmail.com">Premium.shop4173@gmail.com</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo-badge" aria-label="PART logo"><b>PART</b><span>Premium</span></div>
+      <div class="brand-name">Premium Auto Repair Team<small>Indianapolis, IN</small></div>
+    </div>
+    <div class="head-contact">
+      <a class="phone" href="tel:+13177243132">(317) 724-3132</a>
+      <a class="btn btn-v1 btn-sm" href="tel:+13177243132" style="margin-top:8px">Book Service Now</a>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#services">Services</a>
+    <a href="#why">Why Choose Us</a>
+    <a href="#parts">Parts</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="hero-kicker">Full-Service Automotive Care &bull; Indianapolis, IN</span>
+      <h1>Dependable Auto Repair Services</h1>
+      <p>If you are tired of traditional automotive care centers, look no further than Premium Auto Repair Team. We are your full-service auto repair, auto parts, body shop and oil change team right here in Indianapolis &mdash; and our customers recommend us 100% (10 reviews).</p>
+      <p>From routine oil changes to body work and hard-to-find parts, we are here to keep your car running smoothly and safely every day.</p>
+      <div class="hero-cta">
+        <a class="btn btn-v1" href="tel:+13177243132">Call (317) 724-3132</a>
+        <a class="btn btn-v3" href="mailto:Premium.shop4173@gmail.com">Email Us</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="part-circle"><b>PART</b><span>Premium</span></div>
+      <h2>Body Shop &bull; Parts &bull; Oil Change &bull; Auto Service</h2>
+      <ul>
+        <li><span>&#10003;</span> Auto Repair</li>
+        <li><span>&#10003;</span> Auto Parts</li>
+        <li><span>&#10003;</span> Body Shop</li>
+        <li><span>&#10003;</span> Oil Change</li>
+        <li><span>&#10003;</span> Auto Service</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <h2>Our Services</h2>
+    <p class="section-intro">Full-service automotive care under one roof &mdash; repair, parts, body work and routine maintenance for your car.</p>
+    <div class="service-grid">
+      <div class="service-card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/></svg></div>
+        <h3>Auto Repair</h3>
+        <p>Dependable repairs to keep your car running smoothly and safely, every day.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M19.14 12.94c.04-.3.06-.61.06-.94s-.02-.64-.07-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/></svg></div>
+        <h3>Auto Parts</h3>
+        <p>Quality auto parts for your vehicle &mdash; including parts for Jeep Grand Cherokee models.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></svg></div>
+        <h3>Body Shop</h3>
+        <p>Body shop work to get your car looking its best again after damage or wear.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66c-.78.63-1.4 1.47-1.71 2.46l-2.05-2.05c-.39-.39-1.02-.39-1.41 0l-.71.71c-.39.39-.39 1.02 0 1.41l2.05 2.05c-.99.31-1.83.93-2.46 1.71L12 20.31 5.69 14c-.39-.39-1.02-.39-1.41 0l-.71.71c-.39.39-.39 1.02 0 1.41L12 20.31z" opacity=".0"/><path d="M12 22c4.97 0 9-3.58 9-8 0-2.63-1.35-4.94-3.4-6.29L12 2l-5.6 5.71C4.35 9.06 3 11.37 3 14c0 4.42 4.03 8 9 8z"/></svg></div>
+        <h3>Oil Change</h3>
+        <p>Quick, reliable oil changes to keep your engine protected and running smoothly.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v2h18V5L12 1zM5 9v11h2v-2h2v2h2v-2h2v2h2v-2h2v2h2V9H5zm4 3h2v2H9v-2zm4 0h2v2h-2v-2z"/></svg></div>
+        <h3>Auto Service</h3>
+        <p>Full-service automotive care &mdash; routine service and maintenance, done right.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <h2>Why Choose Us?</h2>
+    <p class="section-intro">Here are some reasons why our customers keep coming back to Premium Auto Repair Team.</p>
+    <div class="why-grid">
+      <div class="why-item">
+        <div class="num">01</div>
+        <h3>Full-Service Care</h3>
+        <p>Repair, parts, body shop, oil change and auto service &mdash; everything your car needs in one place in Indianapolis.</p>
+      </div>
+      <div class="why-item">
+        <div class="num">02</div>
+        <h3>Parts On Hand</h3>
+        <p>We stock and source auto parts, including parts for 2011&ndash;2020 Jeep Grand Cherokee models &mdash; ask us what you need.</p>
+      </div>
+      <div class="why-item">
+        <div class="num">03</div>
+        <h3>100% Recommend</h3>
+        <p>Our customers recommend us 100% &mdash; 10 reviews on Facebook. That is the trust we work to earn on every job.</p>
+      </div>
+      <div class="why-item">
+        <div class="num">04</div>
+        <h3>Local Indianapolis Shop</h3>
+        <p>Find us at 935 E Beecher St, Indianapolis, IN 46203. Call (317) 724-3132 or message us on Facebook to book.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="parts" id="parts">
+  <div class="wrap">
+    <div class="parts-copy">
+      <h2 style="text-align:left">Parts Spotlight</h2>
+      <p><strong>Now in stock: parts for 2011&ndash;2020 Jeep Grand Cherokee.</strong></p>
+      <p>Our latest update on Facebook (4 December 2026) features parts for the 2011&ndash;2020 Jeep Grand Cherokee. If you drive a Grand Cherokee and need a part, get in touch &mdash; call us or message us on Facebook and we will help you find what you need.</p>
+      <p><a class="btn btn-v1" href="tel:+13177243132" style="margin-top:10px">Call About Parts</a></p>
+    </div>
+    <div class="parts-badge">
+      <div class="big">2011&ndash;2020<br>Jeep Grand Cherokee<br>For Parts</div>
+      <div class="date">Posted 4 December 2026</div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Visit Us or Get In Touch</h2>
+    <p class="section-intro">Call, email or message us on Facebook to book your service or ask about parts.</p>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Call Us</h3>
+        <p><a href="tel:+13177243132">(317) 724-3132</a></p>
+        <p>Call to book a service or ask about parts.</p>
+      </div>
+      <div class="contact-card">
+        <h3>Email Us</h3>
+        <p><a href="mailto:Premium.shop4173@gmail.com">Premium.shop4173@gmail.com</a></p>
+        <p>Send us your questions any time.</p>
+      </div>
+      <div class="contact-card">
+        <h3>Visit the Shop</h3>
+        <p>935 E Beecher St<br>Indianapolis, IN 46203</p>
+      </div>
+      <div class="contact-card">
+        <h3>Facebook</h3>
+        <p><a href="https://www.facebook.com/people/Premium-Auto-Repair-Team/61579816545746/">Premium Auto Repair Team</a></p>
+        <p>Follow us for parts updates and news.</p>
+      </div>
+    </div>
+    <div class="contact-cta">
+      <a class="btn btn-v1" href="tel:+13177243132">Call (317) 724-3132</a>
+      &nbsp;
+      <a class="btn btn-v2" href="mailto:Premium.shop4173@gmail.com">Email Us</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <h4>Premium Auto Repair Team</h4>
+      <p>Full-service automotive care in Indianapolis, IN.<br>Auto repair &bull; Auto parts &bull; Body shop &bull; Oil change &bull; Auto service</p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>935 E Beecher St, Indianapolis, IN 46203<br>Phone: <a href="tel:+13177243132">(317) 724-3132</a><br>Email: <a href="mailto:Premium.shop4173@gmail.com">Premium.shop4173@gmail.com</a></p>
+    </div>
+  </div>
+  <div class="wrap demo-note">
+    This is a free preview demo website made by <a href="https://weblodge.agency">WebLodge</a> for Premium Auto Repair Team.
+  </div>
+</footer>
+
+</body>
+</html>

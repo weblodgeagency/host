@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crown Truck &amp; Trailer Repairs Inc. — Truck &amp; Trailer Repair in Indianapolis, IN</title>
+<meta name="description" content="Crown Truck & Trailer Repairs Inc. — truck & trailer repairs, brakes, tires, engine and PM services in Indianapolis, IN. I-465 EXIT 4. Always open. Call (574) 900-0016.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Montserrat',Arial,sans-serif;color:#22312e;background:#fff;line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+  /* Header */
+  header{background:#004E41;color:#fff}
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 20px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:14px}
+  .crown-mark{width:52px;height:52px;flex:0 0 52px;border:2px solid #F5A800;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Crimson Text',serif;font-weight:700;font-size:26px;color:#F5A800}
+  .brand-name{font-family:'Crimson Text',serif;font-weight:700;font-size:24px;line-height:1.1;letter-spacing:.5px}
+  .brand-sub{font-size:11px;letter-spacing:3px;color:#F5A800;font-weight:700}
+  .head-contact{text-align:right}
+  .head-phone{font-size:20px;font-weight:800;letter-spacing:.5px}
+  .btn{display:inline-block;background:#FA6625;color:#fff;font-weight:700;padding:12px 26px;border-radius:4px;font-size:15px;letter-spacing:.3px}
+  .btn:hover{background:#e0551a}
+  .btn-outline{display:inline-block;border:2px solid #006B5B;color:#006B5B;font-weight:700;padding:10px 24px;border-radius:4px;font-size:15px}
+  .btn-outline:hover{background:#006B5B;color:#fff}
+  .btn-gold{display:inline-block;background:#F5A800;color:#004E41;font-weight:800;padding:10px 22px;border-radius:4px;font-size:14px}
+  /* Hero */
+  .hero{background:#F9F4EC;padding:64px 0 56px;text-align:center;border-bottom:4px solid #F5A800}
+  .eyebrow{color:#006B5B;font-weight:800;letter-spacing:3px;font-size:13px;text-transform:uppercase}
+  h1{font-family:'Crimson Text',serif;font-size:52px;line-height:1.08;color:#004E41;margin:14px 0 18px}
+  .hero p.lede{max-width:720px;margin:0 auto 8px;font-size:18px;color:#3d4a47}
+  .hero p.sub{max-width:720px;margin:0 auto 26px;font-size:16px;color:#5a6864}
+  .hero-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .open-badge{display:inline-block;margin-top:26px;background:#006B5B;color:#fff;font-weight:700;font-size:13px;letter-spacing:2px;padding:8px 18px;border-radius:30px;text-transform:uppercase}
+  /* Service strip */
+  .strip{background:#006B5B;color:#fff;padding:26px 0}
+  .strip ul{list-style:none;display:flex;justify-content:center;gap:10px 34px;flex-wrap:wrap;font-weight:700;font-size:15px}
+  .strip li::before{content:"✓ ";color:#F5A800;font-weight:800}
+  /* Services */
+  section{padding:56px 0}
+  h2{font-family:'Crimson Text',serif;font-size:38px;color:#004E41;text-align:center;margin-bottom:8px}
+  .sec-sub{text-align:center;color:#5a6864;max-width:640px;margin:0 auto 36px;font-size:16px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+  .card{background:#F9F4EC;border-top:4px solid #F5A800;border-radius:6px;padding:26px 22px;text-align:center}
+  .card .icon{width:56px;height:56px;margin:0 auto 14px;background:#006B5B;border-radius:50%;display:flex;align-items:center;justify-content:center}
+  .card .icon svg{width:28px;height:28px;stroke:#F5A800;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .card h3{font-family:'Crimson Text',serif;font-size:22px;color:#004E41;margin-bottom:8px}
+  .card p{font-size:14.5px;color:#4a5753}
+  /* Promise */
+  .promise{background:#004E41;color:#fff;text-align:center}
+  .promise h2{color:#fff}
+  .promise .gold-rule{width:64px;height:4px;background:#F5A800;margin:0 auto 24px;border-radius:2px}
+  .promise blockquote{font-family:'Crimson Text',serif;font-size:26px;line-height:1.4;max-width:760px;margin:0 auto 18px}
+  .promise cite{font-style:normal;color:#F5A800;font-weight:700;font-size:14px;letter-spacing:1px}
+  /* Visit */
+  .visit{background:#F9F4EC}
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:860px;margin:0 auto}
+  .visit-box{background:#fff;border:1px solid #e5ddd0;border-radius:6px;padding:28px}
+  .visit-box h3{font-family:'Crimson Text',serif;font-size:24px;color:#004E41;margin-bottom:12px}
+  .visit-box p{font-size:16px;color:#3d4a47;margin-bottom:8px}
+  .visit-box .big{font-size:20px;font-weight:800;color:#004E41}
+  .visit-box .btn,.visit-box .btn-outline{margin-top:14px}
+  @media(max-width:640px){.visit-grid{grid-template-columns:1fr}h1{font-size:38px}.head-contact{text-align:left}}
+  /* Footer */
+  footer{background:#00382f;color:#cfe0da;padding:36px 0 28px;font-size:14px}
+  footer .cols{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  footer h4{font-family:'Crimson Text',serif;color:#fff;font-size:20px;margin-bottom:10px}
+  footer p{margin-bottom:6px}
+  footer a{color:#F5A800;font-weight:600}
+  .demo-note{margin-top:26px;padding-top:18px;border-top:1px solid #1d5a4e;color:#9db8ae;font-size:13px;text-align:center}
+  .demo-note a{color:#F5A800}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap topbar">
+    <div class="brand">
+      <div class="crown-mark">C</div>
+      <div>
+        <div class="brand-name">CROWN TRUCK &amp; TRAILER<br>REPAIRS INC.</div>
+        <div class="brand-sub">EST. 2024 &middot; INDIANAPOLIS, IN</div>
+      </div>
+    </div>
+    <div class="head-contact">
+      <div class="head-phone"><a href="tel:+15749000016">(574) 900-0016</a></div>
+      <a class="btn-gold" href="tel:+15749000016">Call Now</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Indianapolis, IN &middot; I-465 Exit 4</div>
+    <h1>Dependable Truck &amp; Trailer Repair Services</h1>
+    <p class="lede">Truck &amp; trailer repairs, brakes, tires, engine and PM services — keeping your trucks and trailers running safely and smoothly.</p>
+    <p class="sub">Quality work, reliable service, and attention to every detail.</p>
+    <div class="hero-cta">
+      <a class="btn" href="tel:+15749000016">Call (574) 900-0016</a>
+      <a class="btn-outline" href="https://www.google.com/maps/search/Crown+Truck+Trailer+Repair+Indianapolis+IN" target="_blank" rel="noopener">Visit Us — 2073 W Raymond St</a>
+    </div>
+    <div><span class="open-badge">Always Open</span></div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <ul>
+      <li>Truck &amp; Trailer Repairs</li>
+      <li>Brakes</li>
+      <li>Tires</li>
+      <li>Engine</li>
+      <li>PM Services</li>
+    </ul>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>Our Services</h2>
+    <p class="sec-sub">From routine maintenance to the repairs that keep your rig on the road — Crown Truck &amp; Trailer Repairs has you covered.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg></div>
+        <h3>Truck &amp; Trailer Repairs</h3>
+        <p>Repairs for trucks and trailers of all kinds — done right, so you can get back on the road with confidence.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></div>
+        <h3>Brakes</h3>
+        <p>Brake service for trucks and trailers — because safe stopping is everything on the road.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v5M12 16v5M3 12h5M16 12h5"/></svg></div>
+        <h3>Tires</h3>
+        <p>Tire service to keep your trucks and trailers rolling smoothly, mile after mile.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M7 8V6a3 3 0 0 1 3-3h7a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-2l-2 3h-2l-1-3H7a3 3 0 0 1-3-3V8z"/><path d="M7 8h10"/></svg></div>
+        <h3>Engine</h3>
+        <p>Engine service and repair to keep your truck running strong and reliable.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.5h6V4M9 10h6M9 14h4"/></svg></div>
+        <h3>PM Services</h3>
+        <p>Preventive maintenance that catches small issues early — before they become big problems.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="promise">
+  <div class="wrap">
+    <h2>Reliable Service, Every Mile!</h2>
+    <div class="gold-rule"></div>
+    <blockquote>&ldquo;At Crown Truck &amp; Trailer Repairs, we keep your trucks and trailers running safely and smoothly. Quality work, reliable service, and attention to every detail!&rdquo;</blockquote>
+    <cite>— CROWN TRUCK &amp; TRAILER REPAIRS INC., FACEBOOK, 3 DEC 2026</cite>
+  </div>
+</section>
+
+<section class="visit">
+  <div class="wrap">
+    <h2>Visit Us</h2>
+    <p class="sec-sub">Right off I-465, Exit 4 — and always open.</p>
+    <div class="visit-grid">
+      <div class="visit-box">
+        <h3>Our Shop</h3>
+        <p class="big">2073 W Raymond St<br>Indianapolis, IN 46221</p>
+        <p>I-465 Exit 4</p>
+        <a class="btn-outline" href="https://www.google.com/maps/search/Crown+Truck+Trailer+Repair+Indianapolis+IN" target="_blank" rel="noopener">Get Directions</a>
+      </div>
+      <div class="visit-box">
+        <h3>Call Us</h3>
+        <p class="big"><a href="tel:+15749000016">(574) 900-0016</a></p>
+        <p><strong>Hours:</strong> Always open</p>
+        <p>Find us on <a href="https://www.facebook.com/p/Crown-truck-and-trailer-repair-61592806073688/" target="_blank" rel="noopener">Facebook</a></p>
+        <a class="btn" href="tel:+15749000016">Call Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Crown Truck &amp; Trailer Repairs Inc.</h4>
+        <p>2073 W Raymond St, Indianapolis, IN 46221</p>
+        <p><a href="tel:+15749000016">(574) 900-0016</a></p>
+        <p>Always open</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <p>Truck &amp; Trailer Repairs</p>
+        <p>Brakes &middot; Tires &middot; Engine</p>
+        <p>PM Services</p>
+      </div>
+      <div>
+        <h4>Find Us</h4>
+        <p><a href="https://www.facebook.com/p/Crown-truck-and-trailer-repair-61592806073688/" target="_blank" rel="noopener">Facebook</a></p>
+        <p><a href="https://www.google.com/maps/search/Crown+Truck+Trailer+Repair+Indianapolis+IN" target="_blank" rel="noopener">Google Maps</a></p>
+      </div>
+    </div>
+    <p class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> for Crown Truck &amp; Trailer Repairs Inc.</p>
+  </div>
+</footer>
+
+</body>
+</html>
