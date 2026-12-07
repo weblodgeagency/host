@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tree Surgeon in Greensboro &amp; North Carolina | Blue Oaks Tree Care</title>
+<meta name="description" content="Blue Oaks Tree Care — all your tree and landscaping needs in one place. Tree removal, tree trimming, lot cleaning and stump grinding in Greensboro, NC. Insured by 2M General Coverage. Open 24 hours.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#1e4d2b;
+    --green-dark:#14361f;
+    --green-soft:#eaf2e9;
+    --cream:#f8f5ee;
+    --white:#ffffff;
+    --ink:#20241f;
+    --muted:#5b6156;
+    --line:#ddd8c8;
+    --accent:#b45309;
+    --accent-hover:#92400e;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
+  h1,h2,h3{font-family:'Fraunces',Georgia,serif;color:var(--green-dark);line-height:1.15}
+  a{color:var(--green)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  /* Top bar */
+  .topbar{background:var(--green-dark);color:#cfe0cd;font-size:14px}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar a{color:#fff;text-decoration:none;font-weight:600}
+
+  /* Header */
+  header{background:var(--white);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:18px;padding-bottom:18px;flex-wrap:wrap}
+  .wordmark{text-decoration:none;display:flex;align-items:center;gap:12px}
+  .wordmark svg{flex:none}
+  .wordmark .name{font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:28px;line-height:1.05;color:var(--green-dark)}
+  .wordmark .tag{display:block;font-family:'Inter',sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  .head-contact{text-align:right}
+  .head-contact .call{font-size:15px;color:var(--muted)}
+  .head-contact .call a{font-size:20px;font-weight:700;color:var(--green-dark);text-decoration:none}
+  .btn{display:inline-block;background:var(--accent);color:#fff !important;text-decoration:none;font-weight:700;padding:12px 26px;border-radius:999px;font-size:16px;border:none;cursor:pointer}
+  .btn:hover{background:var(--accent-hover)}
+  .btn.green{background:var(--green)}
+  .btn.green:hover{background:var(--green-dark)}
+
+  /* Hero */
+  .hero{background:var(--green);color:#fff;padding:72px 0 64px}
+  .hero .eyebrow{font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:#a9c6a4;font-weight:700;margin-bottom:14px}
+  .hero h1{color:#fff;font-size:clamp(38px,6vw,58px);max-width:760px}
+  .hero p.lede{font-size:20px;color:#e6efe3;max-width:680px;margin:20px 0 28px}
+  .hero .help{margin-top:34px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:22px 24px}
+  .hero .help h2{color:#fff;font-size:20px;margin-bottom:14px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{display:inline-block;background:#fff;color:var(--green-dark);text-decoration:none;font-weight:600;padding:10px 18px;border-radius:999px;font-size:15px}
+  .chip:hover{background:var(--green-soft)}
+  .hero .call-line{margin-top:22px;font-size:17px;color:#e6efe3}
+  .hero .call-line a{color:#fff;font-weight:700;text-decoration:none}
+
+  /* Sections */
+  section{padding:64px 0}
+  section h2{font-size:clamp(30px,4vw,40px);margin-bottom:12px}
+  .section-intro{font-size:19px;color:var(--muted);max-width:720px;margin-bottom:36px}
+
+  /* Services grid — like Bell's "What we do" */
+  .services{background:var(--white)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+  .card{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:28px 24px}
+  .card .icon{width:52px;height:52px;border-radius:12px;background:var(--green-soft);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+  .card h3{font-size:22px;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:16px}
+  .card.wide{grid-column:1 / -1;background:var(--green-soft);border-color:#c9dcc6}
+  .card.wide p{color:var(--ink)}
+  .card.wide a{font-weight:700}
+
+  /* How a job works */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;counter-reset:step}
+  .step{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:28px 24px}
+  .step .num{font-family:'Fraunces',Georgia,serif;font-size:44px;font-weight:700;color:var(--accent);line-height:1}
+  .step h3{font-size:22px;margin:12px 0 8px}
+  .step p{color:var(--muted);font-size:16px}
+
+  /* About / insured */
+  .about{background:var(--green-dark);color:#e6efe3}
+  .about h2{color:#fff}
+  .about .cols{display:grid;grid-template-columns:1.4fr 1fr;gap:40px}
+  @media (max-width:760px){.about .cols{grid-template-columns:1fr}}
+  .about p{font-size:18px;margin-bottom:16px}
+  .badges{display:flex;flex-direction:column;gap:14px}
+  .badge{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:16px 20px}
+  .badge strong{display:block;color:#fff;font-size:17px}
+  .badge span{font-size:15px;color:#cfe0cd}
+
+  /* Areas */
+  .areas{background:var(--white)}
+  .area-list{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+  .area-list li{background:var(--green-soft);border:1px solid #c9dcc6;color:var(--green-dark);font-weight:600;padding:10px 18px;border-radius:999px;font-size:15px}
+
+  /* Emergency strip */
+  .emergency{background:var(--accent);color:#fff;text-align:center;padding:44px 24px}
+  .emergency h2{color:#fff}
+  .emergency p{font-size:18px;max-width:640px;margin:10px auto 22px;color:#fff3e6}
+  .emergency .btn{background:#fff;color:var(--accent-hover) !important}
+  .emergency .btn:hover{background:var(--cream)}
+
+  /* Contact */
+  .contact .grid2{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  @media (max-width:760px){.contact .grid2{grid-template-columns:1fr}}
+  .contact dl{display:grid;grid-template-columns:110px 1fr;row-gap:14px;font-size:17px}
+  .contact dt{font-weight:700;color:var(--green-dark)}
+  .contact dd a{font-weight:600}
+  .quote-form{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:28px}
+  .quote-form h3{margin-bottom:6px}
+  .quote-form p{color:var(--muted);font-size:15px;margin-bottom:20px}
+  .quote-form label{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
+  .quote-form input,.quote-form select,.quote-form textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:16px;background:var(--cream)}
+  .quote-form textarea{min-height:110px;resize:vertical}
+  .quote-form .btn{margin-top:20px;width:100%;text-align:center}
+  .quote-form .note{font-size:14px;color:var(--muted);margin-top:14px;text-align:center}
+
+  /* Footer */
+  footer{background:var(--green-dark);color:#cfe0cd;padding:40px 0 28px;font-size:15px}
+  footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  footer a{color:#fff;font-weight:600}
+  footer .demo-note{margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,.18);font-size:14px;color:#a9c6a4}
+  footer .demo-note a{color:#fff}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>Greensboro, North Carolina</span>
+    <span>Open 24 hours &middot; <a href="tel:+17075101084">+1 707-510-1084</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a class="wordmark" href="#">
+      <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="15" r="12" fill="#1e4d2b"/><circle cx="12" cy="24" r="9" fill="#2e6b3e"/><circle cx="32" cy="24" r="9" fill="#2e6b3e"/><rect x="20.5" y="24" width="3" height="14" rx="1.5" fill="#6b4423"/></svg>
+      <span><span class="name">Blue Oaks<br>Tree Care</span><span class="tag">Tree Surgeon &middot; Greensboro, NC</span></span>
+    </a>
+    <div class="head-contact">
+      <div class="call">Call us any time<br><a href="tel:+17075101084">+1 707-510-1084</a></div>
+      <a class="btn green" href="#quote" style="margin-top:10px">Request a free quote</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Greensboro, North Carolina</p>
+    <h1>Tree Surgeon in Greensboro &amp; North Carolina</h1>
+    <p class="lede">All your tree and landscaping needs in one place. From a single overgrown oak to a whole lot cleared — our team will come and look, give you a simple quote, do the work safely and leave the place tidy.</p>
+    <div class="help">
+      <h2>I need help with</h2>
+      <div class="chips">
+        <a class="chip" href="#services">Tree removal</a>
+        <a class="chip" href="#services">Tree trimming</a>
+        <a class="chip" href="#services">Lot cleaning</a>
+        <a class="chip" href="#services">Stump grinding</a>
+        <a class="chip" href="#services">Tree &amp; landscaping</a>
+      </div>
+    </div>
+    <p class="call-line">Or call <a href="tel:+17075101084">+1 707-510-1084</a> — always open, 24 hours a day.</p>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <h2>What we do</h2>
+    <p class="section-intro">All aspects of tree care, for homeowners, landowners and businesses across Greensboro and North Carolina.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1e4d2b" stroke-width="2" stroke-linecap="round"><path d="M12 22V8"/><path d="M12 8C12 4 9 2 5 2c0 4 3 6 7 6z"/><path d="M12 8c0-4 3-6 7-6 0 4-3 6-7 6z"/></svg></div>
+        <h3>Tree removal</h3>
+        <p>Removing trees that have outgrown their space, are damaged, or are in the way — taken down safely and cleared away.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1e4d2b" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><path d="M8.5 8.5 12 12l3.5-3.5"/><path d="M12 12v9"/></svg></div>
+        <h3>Tree trimming</h3>
+        <p>Trimming and shaping trees to keep them healthy, safe and looking their best — and to keep light coming through.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1e4d2b" stroke-width="2" stroke-linecap="round"><path d="M3 21h18"/><path d="M5 21V10l7-6 7 6v11"/><path d="M9 21v-6h6v6"/></svg></div>
+        <h3>Lot cleaning</h3>
+        <p>Clearing lots of trees, brush and debris so the land is clean, tidy and ready for whatever comes next.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1e4d2b" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/></svg></div>
+        <h3>Stump grinding</h3>
+        <p>Grinding stumps out below ground level so you can plant, turf, pave or build over the spot.</p>
+      </div>
+      <div class="card wide">
+        <h3>Not sure what you need?</h3>
+        <p>Send a photo and your address. We&rsquo;ll tell you what&rsquo;s possible and give you an idea of cost before anyone visits. Call <a href="tel:+17075101084">+1 707-510-1084</a> or email <a href="mailto:blueoakstreeservice@yahoo.com">blueoakstreeservice@yahoo.com</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>How a job works</h2>
+    <p class="section-intro">Tree work can feel like a big deal. We keep it to three steps and no surprises.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <h3>Tell us about the job</h3>
+        <p>Call, email or use the form. A photo and an address are enough to get started.</p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3>We visit and quote</h3>
+        <p>We come out promptly, talk through the options with you and give you a written quote. No obligation.</p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3>The work gets done, then we tidy up</h3>
+        <p>An insured team on an agreed date. We clear the debris and leave the site clean.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h2>All your tree and landscaping needs in one place</h2>
+        <p>Blue Oaks Tree Care looks after trees and landscaping for homeowners, landowners and businesses in Greensboro and across North Carolina.</p>
+        <p>Tree work can feel overwhelming, so we keep it simple: respond quickly, visit promptly, listen to what you actually want, do the work safely and on time, and leave the site clear and tidy.</p>
+      </div>
+      <div class="badges">
+        <div class="badge"><strong>Insured</strong><span>Insured by 2M General Coverage</span></div>
+        <div class="badge"><strong>Always open</strong><span>Open 24 hours — call any time</span></div>
+        <div class="badge"><strong>Based in</strong><span>Greensboro, North Carolina</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="areas">
+  <div class="wrap">
+    <h2>Based in Greensboro. Working across North Carolina.</h2>
+    <p class="section-intro">Most of our work is in and around Greensboro — including Kernersville — and we travel across North Carolina for the right job. Not on the list? Ask. If it&rsquo;s a job worth doing, distance is rarely the problem.</p>
+    <ul class="area-list">
+      <li>Greensboro</li>
+      <li>Kernersville</li>
+      <li>North Carolina</li>
+    </ul>
+  </div>
+</section>
+
+<div class="emergency">
+  <h2>Dangerous or storm-damaged tree? Call us first.</h2>
+  <p>We&rsquo;ll come out quickly and make it safe. Call rather than email and we&rsquo;ll prioritise it — we&rsquo;re open 24 hours.</p>
+  <a class="btn" href="tel:+17075101084">Call +1 707-510-1084</a>
+</div>
+
+<section class="contact" id="quote">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p class="section-intro">Tell us what needs doing and we&rsquo;ll call you back to arrange a visit. Quotes are free and there&rsquo;s no obligation.</p>
+    <div class="grid2">
+      <div>
+        <dl>
+          <dt>Phone</dt>
+          <dd><a href="tel:+17075101084">+1 707-510-1084</a></dd>
+          <dt>Email</dt>
+          <dd><a href="mailto:blueoakstreeservice@yahoo.com">blueoakstreeservice@yahoo.com</a></dd>
+          <dt>Address</dt>
+          <dd>3805 Parkwood Dr, Greensboro, NC 27403</dd>
+          <dt>Hours</dt>
+          <dd>Always open &middot; Open 24 hours</dd>
+          <dt>Facebook</dt>
+          <dd><a href="https://www.facebook.com/Blueoakstreecare">Blue Oaks Tree Care on Facebook</a></dd>
+        </dl>
+        <p style="margin-top:24px;color:var(--muted)"><strong style="color:var(--green-dark)">Dangerous or storm-damaged tree?</strong> Call rather than email and we&rsquo;ll prioritise it.</p>
+      </div>
+      <form class="quote-form" onsubmit="return false;">
+        <h3>Request a free quote</h3>
+        <p>We aim to reply quickly. Your details are only used to get back to you about this enquiry.</p>
+        <label for="q-name">Your name</label>
+        <input id="q-name" type="text" placeholder="Enter your name">
+        <label for="q-phone">Phone number</label>
+        <input id="q-phone" type="tel" placeholder="Enter a number we can call you on">
+        <label for="q-email">Email</label>
+        <input id="q-email" type="email" placeholder="Enter a valid email address">
+        <label for="q-address">Address</label>
+        <input id="q-address" type="text" placeholder="Enter the address of the job">
+        <label for="q-job">What needs doing?</label>
+        <select id="q-job">
+          <option>Choose one</option>
+          <option>Tree removal</option>
+          <option>Tree trimming</option>
+          <option>Lot cleaning</option>
+          <option>Stump grinding</option>
+          <option>Something else or not sure</option>
+        </select>
+        <label for="q-details">Tell us about the job</label>
+        <textarea id="q-details" placeholder="Tell us a little about the job."></textarea>
+        <button class="btn" type="submit">Send my enquiry</button>
+        <p class="note">Got photos? Text or WhatsApp a couple to +1 707-510-1084 once you&rsquo;ve sent this — they help us quote faster.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <strong style="color:#fff">Blue Oaks Tree Care</strong><br>
+      3805 Parkwood Dr, Greensboro, NC 27403<br>
+      <a href="tel:+17075101084">+1 707-510-1084</a> &middot; <a href="mailto:blueoakstreeservice@yahoo.com">blueoakstreeservice@yahoo.com</a><br>
+      Always open &middot; Open 24 hours
+    </div>
+    <div>
+      <a href="https://www.facebook.com/Blueoakstreecare">Facebook</a>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency">WebLodge</a> — a sample of what your own business website could look like.</p>
+  </div>
+</footer>
+
+</body>
+</html>

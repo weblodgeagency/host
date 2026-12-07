@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Able Safe &amp; Lock — Locksmith in Baton Rouge, LA</title>
+<meta name="description" content="Able Safe & Lock — locksmith services, safes and key cutting in Baton Rouge, Louisiana. Serving the area since 1990.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Nunito',Arial,sans-serif;color:#333;line-height:1.6;background:#fff}
+  h1,h2,h3{font-family:'Montserrat',Arial,sans-serif;color:#09394D}
+  a{color:#0F74B8;text-decoration:none}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+  /* Top bar */
+  .topbar{background:#09394D;color:#fff;font-size:14px}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar a{color:#fff;font-weight:700}
+  .topbar .tag{font-weight:700;letter-spacing:.5px}
+  /* Header */
+  header{background:#fff;border-bottom:4px solid #0F74B8}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:16px}
+  .brand img{height:86px;width:auto;background:#fff;border:2px solid #e5edf2;border-radius:8px;padding:4px}
+  .brand .name{font-family:'Montserrat',sans-serif;font-weight:800;font-size:26px;line-height:1.1;color:#09394D}
+  .brand .name span{display:block;font-size:14px;font-weight:600;color:#0F74B8;letter-spacing:2px;text-transform:uppercase}
+  .head-cta{text-align:right}
+  .head-cta .label{font-family:'Montserrat',sans-serif;font-size:13px;font-weight:700;letter-spacing:1.5px;color:#0F74B8;text-transform:uppercase}
+  .head-cta .phone{font-family:'Montserrat',sans-serif;font-size:28px;font-weight:800;color:#09394D;line-height:1.1}
+  .head-cta .phone:hover{color:#0F74B8}
+  nav{background:#0A4B7C}
+  nav .wrap{display:flex;gap:4px;flex-wrap:wrap;padding-top:0;padding-bottom:0}
+  nav a{font-family:'Montserrat',sans-serif;font-weight:700;font-size:14px;letter-spacing:.5px;color:#fff;padding:13px 18px;text-transform:uppercase}
+  nav a:hover{background:#0F74B8}
+  /* Hero */
+  .hero{background:linear-gradient(135deg,#09394D 0%,#0A4B7C 55%,#0F74B8 100%);color:#fff;padding:64px 0 56px}
+  .hero h1{color:#fff;font-size:44px;font-weight:900;line-height:1.15;margin-bottom:6px}
+  .hero h1 span{color:#7cc4ea}
+  .hero .sub{font-size:19px;font-weight:600;color:#d8ecf8;max-width:720px;margin-bottom:26px}
+  .hero p{max-width:720px;color:#eaf4fb}
+  .btn{display:inline-block;font-family:'Montserrat',sans-serif;font-weight:800;font-size:16px;letter-spacing:.5px;text-transform:uppercase;color:#fff;background:#0F74B8;border-radius:6px;padding:15px 30px;margin-top:8px}
+  .btn:hover{background:#0A4B7C}
+  .btn.light{background:#fff;color:#09394D}
+  .btn.light:hover{background:#d8ecf8}
+  .hero .btn{margin-right:12px}
+  /* Emergency strip */
+  .emergency{background:#0F74B8;color:#fff;text-align:center;padding:18px 20px}
+  .emergency h2{color:#fff;font-size:22px;font-weight:800;letter-spacing:.5px}
+  .emergency a{color:#fff;font-family:'Montserrat',sans-serif;font-weight:900;font-size:24px}
+  /* Sections */
+  section{padding:56px 0}
+  section.alt{background:#f2f7fa}
+  .sec-head{text-align:center;max-width:760px;margin:0 auto 36px}
+  .sec-head h2{font-size:32px;font-weight:800;margin-bottom:10px}
+  .sec-head h2:after{content:"";display:block;width:70px;height:4px;background:#0F74B8;margin:14px auto 0;border-radius:2px}
+  .sec-head p{font-size:17px;color:#555}
+  /* Services */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .card{background:#fff;border:1px solid #dbe7ee;border-top:5px solid #0F74B8;border-radius:8px;padding:28px 24px;box-shadow:0 4px 14px rgba(9,57,77,.08)}
+  .card .icon{font-family:'Montserrat',sans-serif;font-size:40px;font-weight:900;color:#0F74B8;line-height:1;margin-bottom:14px}
+  .card h3{font-size:21px;font-weight:800;margin-bottom:10px}
+  .card p{color:#555;font-size:15.5px}
+  .card ul{list-style:none;margin-top:12px}
+  .card ul li{padding:6px 0 6px 24px;position:relative;font-weight:700;color:#09394D;font-size:15px}
+  .card ul li:before{content:"\2713";position:absolute;left:0;color:#0F74B8;font-weight:900}
+  /* About */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  .about-grid h2{font-size:30px;font-weight:800;margin-bottom:14px}
+  .about-grid p{margin-bottom:14px;color:#444}
+  .fact{background:#fff;border:1px solid #dbe7ee;border-left:5px solid #0F74B8;border-radius:6px;padding:20px 22px;margin-bottom:16px}
+  .fact .big{font-family:'Montserrat',sans-serif;font-size:34px;font-weight:900;color:#0F74B8;line-height:1}
+  .fact .lbl{font-family:'Montserrat',sans-serif;font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#09394D;margin-top:4px}
+  .fact p{margin:6px 0 0;color:#555;font-size:15px}
+  /* Why choose */
+  .why{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+  .why div{background:#fff;border:1px solid #dbe7ee;border-radius:8px;padding:26px 16px}
+  .why .n{font-family:'Montserrat',sans-serif;font-size:30px;font-weight:900;color:#0F74B8}
+  .why h3{font-size:16px;font-weight:800;margin:8px 0 6px;text-transform:uppercase;letter-spacing:.5px}
+  .why p{font-size:14.5px;color:#555}
+  /* Contact */
+  .contact-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:40px}
+  .contact-grid h2{font-size:30px;font-weight:800;margin-bottom:16px}
+  .cbox{background:#09394D;color:#fff;border-radius:8px;padding:30px}
+  .cbox h3{color:#fff;font-size:20px;font-weight:800;margin-bottom:14px}
+  .cbox p{margin-bottom:8px;color:#d8ecf8}
+  .cbox a{color:#fff;font-weight:700}
+  .cbox .big-phone{font-family:'Montserrat',sans-serif;font-size:26px;font-weight:900;color:#fff}
+  .hours{width:100%;border-collapse:collapse;margin-top:6px}
+  .hours td{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.18);font-size:15px}
+  .hours td:last-child{text-align:right;font-weight:700}
+  .map-note{margin-top:16px;font-size:15px;color:#555}
+  .map-note a{font-weight:700}
+  /* Footer */
+  footer{background:#09394D;color:#bcd6e4;padding:34px 0 22px;font-size:14.5px}
+  footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  footer h3{color:#fff;font-size:18px;font-weight:800;margin-bottom:8px}
+  footer a{color:#7cc4ea;font-weight:700}
+  .demo-note{border-top:1px solid rgba(255,255,255,.2);margin-top:22px;padding-top:16px;text-align:center;color:#9dbecf}
+  .demo-note a{color:#fff}
+  @media (max-width:820px){
+    .hero h1{font-size:32px}
+    .cards,.about-grid,.contact-grid{grid-template-columns:1fr}
+    .why{grid-template-columns:repeat(2,1fr)}
+    .head-cta{text-align:left}
+    .brand img{height:70px}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="tag">Serving Baton Rouge Since 1990</span>
+    <span>Call us: <a href="tel:+12252925397">(225) 292-5397</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <img src="data:image/jpeg;base64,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" alt="Able Safe &amp; Lock logo" width="86" height="86">
+      <div class="name">ABLE SAFE &amp; LOCK<span>Locksmith &middot; Baton Rouge, LA</span></div>
+    </div>
+    <div class="head-cta">
+      <div class="label">Locked out? Call now</div>
+      <a class="phone" href="tel:+12252925397">(225) 292-5397</a>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#services">Services</a>
+    <a href="#about">About Us</a>
+    <a href="#why">Why Choose Us</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>A Trusted Baton Rouge Locksmith<br><span>Serving the Area Since 1990</span></h1>
+    <p class="sub">Locked out of your home, car or business? Let us help!</p>
+    <p>Able Safe &amp; Lock is ready to help with anything that uses a key &mdash; locksmith services, safes and key cutting. No job is too big or too small, and your satisfaction is our priority.</p>
+    <a class="btn" href="tel:+12252925397">Call (225) 292-5397</a>
+    <a class="btn light" href="#services">Our Services</a>
+  </div>
+</div>
+
+<div class="emergency">
+  <h2>LOCKED OUT OF YOUR CAR, BUSINESS OR HOUSE? LET US HELP!</h2>
+  <a href="tel:+12252925397">Call (225) 292-5397</a>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Our Locksmith Services</h2>
+      <p>Able Safe &amp; Lock provides service for anything that uses a key. Call us and we will be there to help you with a smile on our face.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">&#128272;</div>
+        <h3>Locksmith Services</h3>
+        <p>Professional locksmith service for anything that uses a key &mdash; from a local shop that has been doing it since 1990.</p>
+        <ul>
+          <li>Service for anything that uses a key</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="icon">&#128274;</div>
+        <h3>Safes</h3>
+        <p>We work with safes of all kinds &mdash; and if you have a used safe you no longer need, we buy used safes too.</p>
+        <ul>
+          <li>We buy used safes</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="icon">&#128273;</div>
+        <h3>Key Cutting</h3>
+        <p>Key cutting at our Airline Highway shop &mdash; call us at (225) 292-5397 for anything that uses a key.</p>
+        <ul>
+          <li>Key cutting</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <h2>About Able Safe &amp; Lock</h2>
+        <p>Able Safe and Lock started in 1990 by Randall R Jones, as a one man business, to provide service for anything that uses a key.</p>
+        <p>More than three decades later, we are still here on Airline Highway in Baton Rouge &mdash; the safe alternative for locksmith services, safes and key cutting.</p>
+        <p>You should never have to feel stranded or alone when you find yourself locked out. Our team is ready to help get you back into your home, car or office.</p>
+      </div>
+      <div>
+        <div class="fact">
+          <div class="big">1990</div>
+          <div class="lbl">In business since</div>
+          <p>Started by Randall R Jones as a one man business.</p>
+        </div>
+        <div class="fact">
+          <div class="big">5.0 &#9733;</div>
+          <div class="lbl">Rated on Facebook</div>
+          <p>Followed by more than 1,100 people on Facebook.</p>
+        </div>
+        <div class="fact">
+          <div class="big">292-KEYS</div>
+          <div class="lbl">Easy to remember</div>
+          <p>Call (225) 292-5397 &mdash; that&rsquo;s 292-KEYS.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Why Choose Able Safe &amp; Lock?</h2>
+      <p>A local Baton Rouge locksmith you can trust &mdash; in business since 1990.</p>
+    </div>
+    <div class="why">
+      <div>
+        <div class="n">35+</div>
+        <h3>Years of Experience</h3>
+        <p>Serving Baton Rouge since 1990.</p>
+      </div>
+      <div>
+        <div class="n">&#10003;</div>
+        <h3>Customer Service</h3>
+        <p>Friendly, local help with a smile.</p>
+      </div>
+      <div>
+        <div class="n">&#10003;</div>
+        <h3>Professionalism</h3>
+        <p>Trained, experienced locksmith work.</p>
+      </div>
+      <div>
+        <div class="n">&#10003;</div>
+        <h3>Personal Touch</h3>
+        <p>A local shop, not a call centre.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div>
+        <h2>Visit or Call Us</h2>
+        <p>Come and see us at our shop on Airline Highway, or give us a call &mdash; we are happy to help with anything that uses a key.</p>
+        <p class="map-note"><strong>Address:</strong> 10459 Airline Hwy, Baton Rouge, LA 70809<br>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Able+Safe+%26+Lock+10459+Airline+Hwy+Baton+Rouge+LA+70809" target="_blank" rel="noopener">Get directions on Google Maps &rarr;</a></p>
+        <p class="map-note"><strong>Facebook:</strong> <a href="https://www.facebook.com/AbleSafeLock/" target="_blank" rel="noopener">facebook.com/AbleSafeLock</a></p>
+        <p class="map-note">No email address is published &mdash; the fastest way to reach us is by phone or on Facebook.</p>
+      </div>
+      <div class="cbox">
+        <h3>Contact &amp; Hours</h3>
+        <p>Call us at</p>
+        <a class="big-phone" href="tel:+12252925397">(225) 292-5397</a>
+        <table class="hours">
+          <tr><td>Monday &ndash; Thursday</td><td>9:00 AM &ndash; 5:30 PM</td></tr>
+          <tr><td>Friday</td><td>9:00 AM &ndash; 4:30 PM</td></tr>
+          <tr><td>Saturday &ndash; Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <h3>Able Safe &amp; Lock</h3>
+      <p>10459 Airline Hwy, Baton Rouge, LA 70809<br>Phone: <a href="tel:+12252925397">(225) 292-5397</a><br>
+      <a href="https://www.facebook.com/AbleSafeLock/" target="_blank" rel="noopener">Facebook</a></p>
+    </div>
+    <div>
+      <h3>Services</h3>
+      <p>Locksmith Services<br>Safes &mdash; We Buy Used Safes<br>Key Cutting</p>
+    </div>
+    <div>
+      <h3>Hours</h3>
+      <p>Mon&ndash;Thu: 9:00 AM &ndash; 5:30 PM<br>Fri: 9:00 AM &ndash; 4:30 PM<br>Sat&ndash;Sun: Closed</p>
+    </div>
+  </div>
+  <div class="wrap demo-note">
+    <p>This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>

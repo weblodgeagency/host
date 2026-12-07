@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wichita Auto Repair — Auto Repair in Wichita, KS</title>
+<meta name="description" content="Wichita Auto Repair — affordable, honest and up front auto repair in Wichita, Kansas. Call (316) 558-2963.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#006B5B;
+    --teal-dark:#004D41;
+    --orange:#FA6625;
+    --gold:#F5A800;
+    --ink:#3f444e;
+    --ink-soft:#4e5561;
+    --muted:#889AA7;
+    --line:#d4d9e1;
+    --bg-light:#eaedf1;
+    --white:#FFFFFF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Montserrat',Verdana,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;font-size:16px}
+  h1,h2,h3{font-family:'Crimson Text',serif;color:var(--teal-dark);font-weight:700;line-height:1.15}
+  a{color:var(--teal);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+
+  /* ---- Top bar ---- */
+  .topbar{background:var(--teal-dark);color:#fff;font-size:13px;font-weight:600;letter-spacing:.02em}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar a{color:#fff}
+  .topbar .hours{color:#F5A800}
+
+  /* ---- Header ---- */
+  header.site{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+  header.site .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
+  .wordmark{font-family:'Crimson Text',serif;font-size:30px;font-weight:700;color:var(--teal);line-height:1;letter-spacing:.01em}
+  .wordmark span{display:block;font-family:'Montserrat',sans-serif;font-size:11px;font-weight:700;letter-spacing:.32em;color:var(--orange);text-transform:uppercase;margin-top:4px}
+  .header-right{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+  .header-phone{font-family:'Montserrat',sans-serif;font-weight:700;font-size:19px;color:var(--teal-dark)}
+  .header-phone small{display:block;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .btn{display:inline-block;background:var(--orange);color:#fff;font-family:'Montserrat',sans-serif;font-weight:700;font-size:15px;letter-spacing:.02em;padding:14px 28px;border-radius:4px;border:none;cursor:pointer;text-transform:uppercase}
+  .btn:hover{background:#e8541a;text-decoration:none;color:#fff}
+  .btn.teal{background:var(--teal)}
+  .btn.teal:hover{background:var(--teal-dark)}
+  .btn.ghost{background:transparent;color:var(--teal);border:2px solid var(--teal)}
+  .btn.ghost:hover{background:var(--teal);color:#fff}
+
+  /* ---- Hero ---- */
+  .hero{background:var(--teal);color:#fff;padding:84px 0 76px;text-align:center}
+  .hero .eyebrow{font-size:13px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+  .hero h1{color:#fff;font-size:56px;font-weight:700;max-width:820px;margin:0 auto 20px}
+  .hero p.lede{font-size:19px;max-width:720px;margin:0 auto 34px;color:#e6f2ef}
+  .hero .cta-row{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+  .hero .btn.ghost{color:#fff;border-color:#fff}
+  .hero .btn.ghost:hover{background:#fff;color:var(--teal)}
+
+  /* ---- Trust strip ---- */
+  .trust{background:var(--white);border-bottom:1px solid var(--line);padding:26px 0}
+  .trust .wrap{display:flex;justify-content:center;gap:56px;flex-wrap:wrap;text-align:center}
+  .trust .item .big{font-family:'Crimson Text',serif;font-size:30px;font-weight:700;color:var(--teal-dark);line-height:1.1}
+  .trust .item .big .star{color:var(--gold)}
+  .trust .item .lbl{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+
+  /* ---- Sections ---- */
+  section.block{padding:72px 0}
+  section.block.alt{background:var(--bg-light)}
+  .sec-head{text-align:center;max-width:720px;margin:0 auto 48px}
+  .sec-head .kicker{font-size:13px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--orange);margin-bottom:12px}
+  .sec-head h2{font-size:42px;margin-bottom:14px}
+  .sec-head p{color:var(--ink-soft);font-size:17px}
+  .sec-head .rule{width:64px;height:4px;background:var(--gold);margin:20px auto 0;border-radius:2px}
+
+  /* ---- Services ---- */
+  .services-grid{display:flex;justify-content:center}
+  .service-card{background:var(--white);border:1px solid var(--line);border-top:5px solid var(--teal);border-radius:6px;padding:40px 36px;max-width:560px;text-align:center;box-shadow:0 4px 18px rgba(0,0,0,.06)}
+  .service-card .icon{width:72px;height:72px;border-radius:50%;background:var(--teal);color:#fff;font-family:'Crimson Text',serif;font-size:34px;font-weight:700;display:flex;align-items:center;justify-content:center;margin:0 auto 22px}
+  .service-card h3{font-size:30px;margin-bottom:12px}
+  .service-card p{color:var(--ink-soft);margin-bottom:24px}
+
+  /* ---- Why choose us ---- */
+  .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .why-card{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:34px 28px;text-align:center}
+  .why-card .num{font-family:'Crimson Text',serif;font-size:20px;font-weight:700;color:var(--orange);letter-spacing:.06em;margin-bottom:10px}
+  .why-card h3{font-size:25px;margin-bottom:10px}
+  .why-card p{color:var(--ink-soft);font-size:15px}
+
+  /* ---- About ---- */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .about-grid h2{font-size:42px;margin-bottom:18px}
+  .about-grid p{color:var(--ink-soft);margin-bottom:16px;font-size:17px}
+  blockquote{border-left:5px solid var(--gold);background:var(--white);padding:24px 28px;border-radius:0 6px 6px 0;font-family:'Crimson Text',serif;font-size:22px;font-weight:600;color:var(--teal-dark);line-height:1.45;margin-top:8px}
+  .rating-box{background:var(--teal);color:#fff;border-radius:6px;padding:40px 36px;text-align:center}
+  .rating-box .stars{color:var(--gold);font-size:30px;letter-spacing:4px;margin-bottom:10px}
+  .rating-box .score{font-family:'Crimson Text',serif;font-size:64px;font-weight:700;line-height:1}
+  .rating-box .of{font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#cfe6e0;margin:10px 0 18px}
+  .rating-box p{font-size:15px;color:#e6f2ef}
+  .rating-box .fb-link{color:#fff;font-weight:700;text-decoration:underline}
+
+  /* ---- Contact ---- */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .contact-card{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:36px 32px}
+  .contact-card h3{font-size:26px;margin-bottom:18px}
+  .contact-row{margin-bottom:16px;font-size:16px}
+  .contact-row .lbl{display:block;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+  .contact-row a{color:var(--teal-dark);font-weight:600}
+  .contact-card .btn{margin-top:8px}
+  .hours-table{width:100%;border-collapse:collapse;font-size:15px}
+  .hours-table td{padding:10px 0;border-bottom:1px solid var(--line)}
+  .hours-table td:last-child{text-align:right;font-weight:600;color:var(--teal-dark)}
+  .hours-note{margin-top:16px;font-size:14px;color:var(--ink-soft)}
+
+  /* ---- Footer ---- */
+  footer.site{background:var(--teal-dark);color:#cfe6e0;padding:48px 0 28px;font-size:14px}
+  footer.site .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;margin-bottom:32px}
+  footer.site h4{font-family:'Montserrat',sans-serif;color:#fff;font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin-bottom:14px}
+  footer.site .fname{font-family:'Crimson Text',serif;font-size:26px;font-weight:700;color:#fff;margin-bottom:8px}
+  footer.site a{color:#fff}
+  footer.site .fine{border-top:1px solid rgba(255,255,255,.18);padding-top:22px;text-align:center;font-size:13px;color:#9dbdb4}
+  footer.site .fine a{color:#fff;font-weight:600}
+
+  @media (max-width:820px){
+    .hero h1{font-size:40px}
+    .sec-head h2,.about-grid h2{font-size:32px}
+    .why-grid,.about-grid,.contact-grid,footer.site .cols{grid-template-columns:1fr}
+    section.block{padding:52px 0}
+    .header-phone{display:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>Auto Repair &mdash; Wichita, Kansas</span>
+    <span><a href="tel:+13165582963">(316) 558-2963</a> &nbsp;&middot;&nbsp; <span class="hours">Opens 9 AM</span></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a href="#" class="wordmark">Wichita Auto Repair<span>Wichita &middot; Kansas</span></a>
+    <div class="header-right">
+      <a class="header-phone" href="tel:+13165582963"><small>Call Us Today</small>(316) 558-2963</a>
+      <a class="btn" href="tel:+13165582963">Call Now</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Auto Repair in Wichita, KS</p>
+    <h1>Dependable Auto Repair Services</h1>
+    <p class="lede">Affordable, honest and up front auto repair &mdash; from a shop that puts its customers first. If you need any auto repair, give us a call.</p>
+    <div class="cta-row">
+      <a class="btn" href="tel:+13165582963">Call (316) 558-2963</a>
+      <a class="btn ghost" href="mailto:wichitaautorepair@gmail.com">Email Us</a>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="wrap">
+    <div class="item">
+      <div class="big"><span class="star">&#9733;</span> 5.0</div>
+      <div class="lbl">Rated on Facebook</div>
+    </div>
+    <div class="item">
+      <div class="big">100%</div>
+      <div class="lbl">Recommend Us</div>
+    </div>
+    <div class="item">
+      <div class="big">Up Front</div>
+      <div class="lbl">Honest Pricing</div>
+    </div>
+  </div>
+</div>
+
+<section class="block">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">What We Do</p>
+      <h2>Our Services</h2>
+      <p>One thing, done right &mdash; auto repair you can rely on.</p>
+      <div class="rule"></div>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="icon">W</div>
+        <h3>Auto Repair</h3>
+        <p>General auto repair for your car or truck. If something is wrong with your vehicle, give us a call &mdash; we will take a look and tell you honestly what it needs.</p>
+        <a class="btn teal" href="tel:+13165582963">Call to Book</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">Why Choose Us?</p>
+      <h2>Honest Assessment &amp; Reliable Repairs</h2>
+      <p>If you are looking for an auto repair shop you can come back to again and again, look no further than Wichita Auto Repair.</p>
+      <div class="rule"></div>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="num">01</div>
+        <h3>Affordable</h3>
+        <p>We strive to keep our auto repair affordable for every customer who walks through the door.</p>
+      </div>
+      <div class="why-card">
+        <div class="num">02</div>
+        <h3>Honest</h3>
+        <p>We are honest with our customers about what their vehicle needs &mdash; and what it does not.</p>
+      </div>
+      <div class="why-card">
+        <div class="num">03</div>
+        <h3>Up Front</h3>
+        <p>We are up front with all of our customers, so you always know where you stand before work begins.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <h2>About Wichita Auto Repair</h2>
+        <p>We are a local auto repair shop in Wichita, Kansas, serving drivers across the city from our shop on South Ida Street.</p>
+        <blockquote>&ldquo;We strive to be affordable, honest and up front with all of our customers. Please if you need any auto repair give us a call.&rdquo;</blockquote>
+      </div>
+      <div class="rating-box">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <div class="score">5.0</div>
+        <div class="of">Out of 5 &middot; Facebook</div>
+        <p>100% of reviewers recommend Wichita Auto Repair on Facebook.</p>
+        <p style="margin-top:18px"><a class="fb-link" href="https://www.facebook.com/wichitaautorepair">Visit us on Facebook</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">Get In Touch</p>
+      <h2>Contact Us</h2>
+      <p>Call, email or stop by &mdash; we would be happy to help with your auto repair.</p>
+      <div class="rule"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Visit or Call</h3>
+        <div class="contact-row">
+          <span class="lbl">Address</span>
+          1648 S Ida St, Wichita, KS 67211
+        </div>
+        <div class="contact-row">
+          <span class="lbl">Phone</span>
+          <a href="tel:+13165582963">(316) 558-2963</a>
+        </div>
+        <div class="contact-row">
+          <span class="lbl">Email</span>
+          <a href="mailto:wichitaautorepair@gmail.com">wichitaautorepair@gmail.com</a>
+        </div>
+        <div class="contact-row">
+          <span class="lbl">Facebook</span>
+          <a href="https://www.facebook.com/wichitaautorepair">facebook.com/wichitaautorepair</a>
+        </div>
+        <a class="btn" href="tel:+13165582963">Call (316) 558-2963</a>
+      </div>
+      <div class="contact-card">
+        <h3>Hours</h3>
+        <table class="hours-table">
+          <tr><td>Monday &ndash; Friday</td><td>Opens 9 AM</td></tr>
+        </table>
+        <p class="hours-note">We are currently closed and open at 9 AM. Call ahead to confirm today&rsquo;s hours or to book your repair.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="fname">Wichita Auto Repair</div>
+        <p>Affordable, honest and up front auto repair in Wichita, Kansas.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>1648 S Ida St<br>Wichita, KS 67211<br><a href="tel:+13165582963">(316) 558-2963</a><br><a href="mailto:wichitaautorepair@gmail.com">wichitaautorepair@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <p><a href="https://www.facebook.com/wichitaautorepair">Facebook</a></p>
+      </div>
+    </div>
+    <p class="fine">This is a free preview demo website made by <a href="https://weblodge.agency">WebLodge</a> &mdash; visit <a href="https://weblodge.agency">weblodge.agency</a> to get a website like this for your business.</p>
+  </div>
+</footer>
+
+</body>
+</html>
