@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kelvin Smile Centre | NHS Dentist in Maryhill, Glasgow</title>
+<meta name="description" content="Kelvin Smile Centre is an NHS dental practice in Maryhill, Glasgow, welcoming new patients. Call 0141 945 2016 to book an appointment.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0f3550;
+    --navy-dark:#0a2537;
+    --teal:#0e8a7b;
+    --teal-light:#e6f4f1;
+    --teal-mid:#cdeae5;
+    --ink:#2b3a42;
+    --muted:#5b6b73;
+    --canvas:#ffffff;
+    --surface:#f4f9f8;
+    --border:#dfe9e7;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Open Sans',Arial,sans-serif;color:var(--ink);background:var(--canvas);line-height:1.65}
+  h1,h2,h3{font-family:'Poppins',Arial,sans-serif;color:var(--navy);line-height:1.25}
+  a{color:var(--teal);text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  /* Top bar */
+  .topbar{background:var(--navy-dark);color:#cfe0e8;font-size:14px}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar a{color:#fff;font-weight:700}
+  .topbar .badge{background:var(--teal);color:#fff;border-radius:999px;padding:2px 12px;font-weight:700;font-size:13px}
+  /* Header */
+  header.site{background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10}
+  header.site .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
+  .wordmark{font-family:'Poppins',Arial,sans-serif;font-size:26px;font-weight:700;color:var(--navy);line-height:1.1}
+  .wordmark span{display:block;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--teal);font-weight:600}
+  .head-contact{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+  .head-phone{font-family:'Poppins',Arial,sans-serif;font-size:20px;font-weight:700;color:var(--navy)}
+  .btn{display:inline-block;background:var(--teal);color:#fff;font-family:'Poppins',Arial,sans-serif;font-weight:600;font-size:16px;padding:13px 28px;border-radius:6px;border:2px solid var(--teal)}
+  .btn:hover{background:#0b7568;border-color:#0b7568}
+  .btn.ghost{background:#fff;color:var(--teal)}
+  .btn.ghost:hover{background:var(--teal-light)}
+  /* Hero */
+  .hero{background:linear-gradient(135deg,var(--teal-light) 0%,#f7fbfb 55%,#ffffff 100%);padding:72px 0 64px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-90px;top:-90px;width:340px;height:340px;border-radius:50%;background:var(--teal-mid);opacity:.45}
+  .hero::before{content:"";position:absolute;right:120px;bottom:-140px;width:260px;height:260px;border-radius:50%;background:var(--teal-light);opacity:.8}
+  .hero .wrap{position:relative;z-index:1}
+  .eyebrow{font-family:'Poppins',Arial,sans-serif;color:var(--teal);font-weight:600;letter-spacing:2px;text-transform:uppercase;font-size:14px;margin-bottom:12px}
+  .hero h1{font-size:46px;font-weight:700;max-width:640px}
+  .hero h1 em{font-style:normal;color:var(--teal)}
+  .hero p.lead{font-size:18px;color:var(--muted);max-width:600px;margin:18px 0 28px}
+  .hero .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+  .hero .smile-arc{margin-top:44px;max-width:520px}
+  /* Sections */
+  section{padding:64px 0}
+  section.alt{background:var(--surface)}
+  .section-head{max-width:680px;margin-bottom:36px}
+  .section-head h2{font-size:34px;margin-bottom:10px}
+  .section-head p{color:var(--muted);font-size:17px}
+  /* Cards */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+  .card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:30px 28px}
+  .card .icon{width:58px;height:58px;border-radius:50%;background:var(--teal-light);display:flex;align-items:center;justify-content:center;font-size:28px;margin-bottom:18px}
+  .card h3{font-size:21px;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:15.5px}
+  .card .link{display:inline-block;margin-top:14px;font-weight:700;font-family:'Poppins',Arial,sans-serif;font-size:15px}
+  /* New patients band */
+  .new-patients{background:var(--navy);color:#e8f1f4;border-radius:16px;padding:48px 44px;display:grid;grid-template-columns:1.4fr 1fr;gap:36px;align-items:center}
+  .new-patients h2{color:#fff;font-size:30px;margin-bottom:12px}
+  .new-patients p{color:#c4d6dd}
+  .new-patients ul{list-style:none;margin-top:18px}
+  .new-patients li{padding:7px 0 7px 30px;position:relative;color:#e8f1f4}
+  .new-patients li::before{content:"\2713";position:absolute;left:0;color:#5fd3c3;font-weight:700}
+  .new-patients .side{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:28px;text-align:center}
+  .new-patients .side .big{font-family:'Poppins',Arial,sans-serif;font-size:22px;font-weight:700;color:#fff;line-height:1.3}
+  .new-patients .side .btn{margin-top:18px}
+  /* Reasons */
+  .reasons{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+  .reason{border-left:4px solid var(--teal);padding:6px 0 6px 20px}
+  .reason h3{font-size:19px;margin-bottom:6px}
+  .reason p{color:var(--muted);font-size:15.5px}
+  /* Hours + contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+  table.hours{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--border);border-radius:12px;overflow:hidden}
+  table.hours th,table.hours td{padding:13px 18px;text-align:left;font-size:15.5px;border-bottom:1px solid var(--border)}
+  table.hours tr:last-child th,table.hours tr:last-child td{border-bottom:none}
+  table.hours th{font-family:'Poppins',Arial,sans-serif;color:var(--navy)}
+  table.hours tr.closed td{color:var(--muted)}
+  .contact-list{list-style:none}
+  .contact-list li{padding:12px 0;border-bottom:1px solid var(--border);font-size:16px}
+  .contact-list li:last-child{border-bottom:none}
+  .contact-list strong{font-family:'Poppins',Arial,sans-serif;color:var(--navy);display:block;font-size:14px;text-transform:uppercase;letter-spacing:1px}
+  .contact-list a{color:var(--ink);font-weight:600}
+  .contact-list a:hover{color:var(--teal)}
+  /* Footer */
+  footer{background:var(--navy-dark);color:#b9cdd6;padding:44px 0 30px;font-size:14.5px}
+  footer .wrap{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}
+  footer h3{color:#fff;font-size:18px;margin-bottom:8px}
+  footer a{color:#fff;font-weight:600}
+  footer .demo-note{margin-top:28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);color:#8fa8b3;text-align:center}
+  @media (max-width:760px){
+    .hero h1{font-size:34px}
+    .new-patients{grid-template-columns:1fr;padding:32px 24px}
+    .contact-grid{grid-template-columns:1fr}
+    section{padding:48px 0}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="badge">Accepting new patients</span>
+    <span>NHS dental practice &middot; Maryhill, Glasgow &nbsp;|&nbsp; Call us: <a href="tel:+441419452016">0141 945 2016</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <div class="wordmark">Kelvin Smile Centre<span>NHS Dental Practice</span></div>
+    <div class="head-contact">
+      <a class="head-phone" href="tel:+441419452016">0141 945 2016</a>
+      <a class="btn" href="tel:+441419452016">Book an appointment</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Dentist in Maryhill, Glasgow</p>
+    <h1>Smile bright with <em>Kelvin Smile Centre</em></h1>
+    <p class="lead">Kelvin Smile Centre is an NHS dental practice in Maryhill, Glasgow, welcoming new patients. Our friendly team is here to look after your smile &mdash; call us today to book your appointment.</p>
+    <div class="cta-row">
+      <a class="btn" href="tel:+441419452016">Call 0141 945 2016</a>
+      <a class="btn ghost" href="#hours">Opening hours</a>
+    </div>
+    <svg class="smile-arc" viewBox="0 0 520 90" role="img" aria-label="A smiling arc" xmlns="http://www.w3.org/2000/svg">
+      <path d="M20 20 Q 260 110 500 20" fill="none" stroke="#0e8a7b" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="120" cy="18" r="9" fill="#0e8a7b"/>
+      <circle cx="400" cy="18" r="9" fill="#0e8a7b"/>
+    </svg>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">About the practice</p>
+      <h2>Healthy teeth for life</h2>
+      <p>Kelvin Smile Centre provides NHS dental care for patients in Maryhill and across Glasgow. We welcome new patients and are happy to help you look after your teeth and gums, whatever your needs.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="icon" aria-hidden="true">&#10003;</div>
+        <h3>General NHS Dentistry</h3>
+        <p>Routine NHS dental care for patients of all ages, from regular check-ups to looking after your everyday dental health.</p>
+        <a class="link" href="tel:+441419452016">Book an appointment &rarr;</a>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">&#9786;</div>
+        <h3>Welcoming New Patients</h3>
+        <p>New to the area or looking for a dentist in Maryhill? We are welcoming new NHS patients &mdash; call us and our team will help you arrange your first appointment.</p>
+        <a class="link" href="tel:+441419452016">Register with us &rarr;</a>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">&#9742;</div>
+        <h3>Here to Help</h3>
+        <p>Questions about your dental care or your first visit? Call the practice on 0141 945 2016 or email us &mdash; we are happy to help.</p>
+        <a class="link" href="#contact">Get in touch &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="new-patients">
+      <div>
+        <h2>Accepting new patients</h2>
+        <p>Joining Kelvin Smile Centre is simple. Call us or send us an email and our team will arrange your first appointment and answer any questions you have before your visit.</p>
+        <ul>
+          <li>NHS dental practice in Maryhill, Glasgow</li>
+          <li>Welcoming new patients</li>
+          <li>Friendly team, here to help</li>
+        </ul>
+      </div>
+      <div class="side">
+        <p class="big">Ready to book?<br>Call us today</p>
+        <a class="btn" href="tel:+441419452016">0141 945 2016</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Why choose us</p>
+      <h2>Reasons to choose Kelvin Smile Centre</h2>
+    </div>
+    <div class="reasons">
+      <div class="reason">
+        <h3>NHS care, close to home</h3>
+        <p>An NHS dental practice on Maryhill Road, easy to reach for patients across Maryhill and Glasgow.</p>
+      </div>
+      <div class="reason">
+        <h3>Welcoming new patients</h3>
+        <p>We are currently welcoming new patients &mdash; getting started is as simple as a phone call.</p>
+      </div>
+      <div class="reason">
+        <h3>A team that listens</h3>
+        <p>We take the time to listen to your needs and concerns and explain every step of your care clearly.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="hours">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Visit us</p>
+      <h2>Opening hours &amp; contact</h2>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <table class="hours">
+          <tr><th>Monday</th><td>9:00 AM &ndash; 5:30 PM</td></tr>
+          <tr><th>Tuesday</th><td>9:00 AM &ndash; 5:30 PM</td></tr>
+          <tr><th>Wednesday</th><td>9:00 AM &ndash; 5:30 PM</td></tr>
+          <tr><th>Thursday</th><td>9:00 AM &ndash; 5:00 PM</td></tr>
+          <tr><th>Friday</th><td>9:00 AM &ndash; 5:00 PM</td></tr>
+          <tr class="closed"><th>Saturday</th><td>Closed</td></tr>
+          <tr class="closed"><th>Sunday</th><td>Closed</td></tr>
+        </table>
+      </div>
+      <div id="contact">
+        <ul class="contact-list">
+          <li><strong>Address</strong>Kelvin Smile Centre<br>1933 Maryhill Rd, Glasgow G20 0BX, UK</li>
+          <li><strong>Phone</strong><a href="tel:+441419452016">+44 141 945 2016</a></li>
+          <li><strong>Email</strong><a href="mailto:kelvinsmile.sms@nhs.scot">kelvinsmile.sms@nhs.scot</a></li>
+          <li><strong>Facebook</strong><a href="https://www.facebook.com/kelvinsmilecentre" target="_blank" rel="noopener">facebook.com/kelvinsmilecentre</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <h3>Kelvin Smile Centre</h3>
+      <p>1933 Maryhill Rd, Glasgow G20 0BX, UK<br>Phone: <a href="tel:+441419452016">0141 945 2016</a><br>Email: <a href="mailto:kelvinsmile.sms@nhs.scot">kelvinsmile.sms@nhs.scot</a></p>
+    </div>
+    <div>
+      <h3>Opening hours</h3>
+      <p>Mon&ndash;Wed: 9:00 AM &ndash; 5:30 PM<br>Thu&ndash;Fri: 9:00 AM &ndash; 5:00 PM<br>Sat&ndash;Sun: Closed</p>
+    </div>
+    <div>
+      <h3>Follow us</h3>
+      <p><a href="https://www.facebook.com/kelvinsmilecentre" target="_blank" rel="noopener">Facebook &mdash; Kelvin Smile Centre</a></p>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency">WebLodge</a> for Kelvin Smile Centre.</p>
+  </div>
+</footer>
+
+</body>
+</html>
