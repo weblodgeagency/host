@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tree Surgeon in West Chester &amp; Greater Cincinnati | Bailey Tree Expert</title>
+<meta name="description" content="Bailey Tree Expert — certified arborists in West Chester, Ohio. Tree feeding, pruning, removals and hazard checks across Greater Cincinnati. Free local consultation. Always open.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --slate-900:#24282C; --slate-700:#3A3F44; --slate:#5F6266; --ink:#1E2124;
+  --chalk:#F2F3EF; --white:#FFFFFF; --amber:#D4821F; --amber-deep:#B86C12;
+  --leaf:#4A7C59; --line:#D8DBD4; --on-dark:#F4F5F2; --on-dark-muted:#B9BDB7;
+  --display:"Big Shoulders Display","Barlow Condensed","Arial Narrow",Impact,sans-serif;
+  --body:"Work Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --wrap:1200px; --radius:12px;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--chalk);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1;margin:0;letter-spacing:.005em;color:var(--slate-900)}
+h1{font-size:clamp(3.4rem,8vw,6.75rem);font-weight:800;line-height:.94}
+h2{font-size:clamp(2.5rem,4.6vw,3.9rem)}
+h3{font-size:1.7rem}
+p{margin:0}
+a{color:inherit}
+ul{margin:0;padding:0;list-style:none}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;font-weight:600;font-size:1rem;line-height:1;padding:.95em 1.45em;border-radius:999px;border:2px solid transparent;text-decoration:none;cursor:pointer;white-space:nowrap;transition:background-color .15s ease,color .15s ease,border-color .15s ease,transform .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-lg{font-size:1.0625rem;padding:1.05em 1.5em}
+.btn-amber{background:var(--amber);color:var(--slate-900);border-color:var(--amber)}
+.btn-amber:hover{background:var(--amber-deep);border-color:var(--amber-deep);color:var(--white);box-shadow:0 8px 20px rgba(212,130,31,.35)}
+.btn-ghost{background:transparent;color:var(--on-dark);border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);border-color:var(--white)}
+.btn-slate{background:var(--slate-900);color:var(--on-dark);border-color:var(--slate-900)}
+.btn-slate:hover{background:var(--slate-700);border-color:var(--slate-700)}
+
+/* ---------- header ---------- */
+.site-head{position:sticky;top:0;z-index:50;color:var(--on-dark);background:var(--slate-900);box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.head-row{display:flex;align-items:center;gap:1.25rem;min-height:76px}
+.brand{display:inline-flex;align-items:center;gap:.7rem;text-decoration:none;color:inherit;margin-right:auto}
+.brand svg{width:46px;height:46px;flex:none}
+.brand-name{font-family:var(--display);font-weight:700;font-size:1.65rem;letter-spacing:.01em;line-height:1;white-space:nowrap}
+.brand-name small{display:block;font-family:var(--body);font-weight:500;font-size:.72rem;letter-spacing:.28em;color:var(--on-dark-muted);margin-top:.25rem}
+.nav{display:flex;gap:1.4rem}
+.nav a{text-decoration:none;font-weight:500;font-size:.98rem;opacity:.92;padding:.4em 0;border-bottom:2px solid transparent;white-space:nowrap}
+.nav a:hover{border-bottom-color:var(--amber);opacity:1}
+.head-actions{display:flex;align-items:center;gap:1rem}
+.head-phone{display:inline-flex;align-items:center;gap:.5em;text-decoration:none;font-family:var(--display);font-weight:700;font-size:1.35rem;letter-spacing:.02em;white-space:nowrap;background:var(--amber);color:var(--slate-900);border-radius:999px;padding:.45em 1.1em .45em .9em}
+.head-phone:hover{background:var(--amber-deep);color:var(--white)}
+@media(max-width:1180px){.head-phone{display:none}}
+@media(max-width:860px){.nav{display:none}.brand-name{font-size:1.4rem}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:var(--slate-900);color:var(--on-dark);overflow:hidden}
+.hero-art{position:absolute;inset:0;z-index:0}
+.hero-art svg{width:100%;height:100%}
+.hero-shade{position:absolute;inset:0;z-index:1;background:linear-gradient(to top,rgba(30,33,36,.88) 0%,rgba(30,33,36,.28) 45%,rgba(30,33,36,.04) 75%),linear-gradient(to right,rgba(30,33,36,.82) 0%,rgba(30,33,36,.55) 38%,rgba(30,33,36,.1) 62%,rgba(30,33,36,0) 100%)}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,660px) 1fr;align-items:end;min-height:clamp(560px,82vh,800px);padding-block:4rem 3.5rem}
+.hero-kicker{font-weight:600;font-size:1rem;color:var(--on-dark);opacity:.9;margin-bottom:1.2rem}
+.hero-kicker::before{content:"";display:inline-block;width:2.2rem;height:3px;background:var(--amber);vertical-align:middle;margin-right:.8rem;border-radius:2px}
+.hero h1{color:var(--white);max-width:12ch}
+.lede{font-size:clamp(1.1rem,1.5vw,1.3rem);line-height:1.55;max-width:36rem;margin-top:1.5rem;color:var(--on-dark);opacity:.95}
+.picker{margin-top:1.8rem;background:var(--white);color:var(--ink);border-radius:999px;padding:.5rem .5rem .5rem 1.4rem;display:flex;align-items:center;gap:.8rem;max-width:640px;box-shadow:0 18px 50px rgba(0,0,0,.3)}
+.picker label{font-weight:600;white-space:nowrap;color:var(--slate-900)}
+.picker-row{display:flex;align-items:center;gap:.5rem;flex:1;min-width:0}
+.picker select{flex:1;min-width:0;font:inherit;font-weight:600;font-size:1rem;color:var(--slate-900);background:transparent;border:0;padding:.6em .3em;cursor:pointer}
+.picker select:focus{outline:none}
+.picker .btn{flex:none}
+.hero-alt{margin-top:1.1rem;font-size:.95rem;color:var(--on-dark);opacity:.9}
+.hero-alt a{color:var(--white);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.5)}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);min-height:0;padding-block:0 2.5rem}
+  .hero-art{position:relative;height:clamp(340px,58vh,480px)}
+  .hero h1{font-size:clamp(2.8rem,12vw,4rem)}
+  .lede{margin-top:1rem}
+  .picker{border-radius:20px;flex-direction:column;align-items:stretch;padding:1rem;gap:.5rem;box-shadow:none}
+  .picker-row{flex-direction:column;align-items:stretch;gap:.6rem}
+  .picker select{width:100%;border:1.5px solid #C5C9C2;border-radius:10px;padding:.7em .9em}
+  .picker .btn{width:100%}
+}
+
+/* ---------- trust strip ---------- */
+.trust{background:var(--chalk);border-bottom:1px solid var(--line)}
+.trust-row{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 2rem;padding-block:1.1rem}
+.ticks{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 2rem}
+.ticks li{display:inline-flex;align-items:center;gap:.55rem;font-weight:600;font-size:.95rem;color:var(--slate-900)}
+.ticks svg{width:20px;height:20px;flex:none;color:var(--leaf)}
+
+/* ---------- bands & section heads ---------- */
+.band{padding-block:clamp(4rem,8vw,7rem)}
+.band-white{background:var(--white)}
+.band-chalk{background:var(--chalk)}
+.band-slate{background:var(--slate-900);color:var(--on-dark)}
+.band-slate h2,.band-slate h3{color:var(--white)}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:1.5rem 4rem;align-items:end;margin-bottom:clamp(2rem,4vw,3.5rem)}
+.sec-head p{font-size:1.15rem;line-height:1.55;color:var(--slate);max-width:44rem}
+.band-slate .sec-head p{color:var(--on-dark-muted)}
+@media(max-width:760px){.sec-head{grid-template-columns:1fr;gap:.9rem}}
+
+/* ---------- services ---------- */
+.services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2rem 1.5rem}
+.svc{display:grid;gap:.9rem;min-width:0;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.svc:hover{transform:translateY(-4px)}
+.svc-img{aspect-ratio:4/5;max-width:100%;overflow:hidden;border-radius:var(--radius);background:var(--chalk)}
+.svc-img svg{width:100%;height:100%}
+.svc h3{font-size:1.75rem}
+.svc p{font-size:.97rem;line-height:1.55;color:var(--slate);margin-top:.35rem}
+@media(max-width:1000px){.services{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){
+  .services{grid-template-columns:1fr;gap:1.4rem}
+  .svc{grid-template-columns:38% minmax(0,1fr);gap:1rem;align-items:start}
+  .svc h3{font-size:1.5rem}
+  .svc p{font-size:.92rem}
+}
+.nudge{margin-top:clamp(2.5rem,5vw,4rem);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.2rem 2rem;padding:1.6rem 2rem;background:var(--chalk);border-radius:16px}
+.nudge p{font-size:1.08rem;max-width:46rem;line-height:1.5}
+
+/* ---------- how it works ---------- */
+.panel{background:var(--chalk);border-radius:24px;padding:clamp(1.6rem,4vw,3.5rem)}
+.panel .sec-head{margin-bottom:clamp(1.6rem,3vw,2.5rem)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
+.step{background:var(--white);border-radius:16px;padding:1.8rem;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease}
+.step:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(36,40,44,.10)}
+.step .num{font-family:var(--display);font-weight:800;font-size:2.6rem;line-height:1;color:var(--amber)}
+.step h3{margin-top:.8rem;font-size:1.6rem}
+.step p{margin-top:.5rem;font-size:.97rem;color:var(--slate)}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+
+/* ---------- hazard band ---------- */
+.hazard-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.5rem 2.5rem}
+.hazard-cta .lede{margin-top:1rem}
+.hazard-note{margin-top:1.4rem;padding:1.1rem 1.4rem;border-left:4px solid var(--amber);background:rgba(255,255,255,.06);border-radius:0 12px 12px 0;font-size:1.02rem;color:var(--on-dark)}
+.hazard-note strong{color:var(--white)}
+
+/* ---------- contact ---------- */
+.contact-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:2rem 4rem;align-items:start}
+.contact-list{display:grid;gap:1.1rem;margin-top:1.8rem}
+.contact-list li{display:flex;gap:1rem;align-items:flex-start}
+.contact-list .ic{flex:none;width:44px;height:44px;border-radius:50%;background:var(--chalk);display:grid;place-items:center;color:var(--leaf)}
+.contact-list .ic svg{width:22px;height:22px}
+.contact-list strong{display:block;color:var(--slate-900);font-weight:600}
+.contact-list a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+.contact-list a:hover{border-color:var(--amber);color:var(--amber-deep)}
+.quote-card{background:var(--white);border-radius:16px;padding:2rem;border-top:6px solid var(--leaf);box-shadow:0 18px 40px rgba(0,0,0,.12)}
+.quote-card h3{font-size:2.2rem}
+.quote-card p{margin-top:.8rem;color:var(--slate)}
+.quote-card .field{margin-top:1.2rem}
+.quote-card label{display:block;font-weight:600;font-size:.9rem;color:var(--slate-900);margin-bottom:.35rem}
+.quote-card select,.quote-card textarea{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:var(--white);border:1.5px solid #C5C9C2;border-radius:10px;padding:.7em .95em;min-height:50px}
+.quote-card textarea{min-height:110px;resize:vertical}
+.quote-card select:focus,.quote-card textarea:focus{outline:none;border-color:var(--slate-900);box-shadow:0 0 0 3px rgba(212,130,31,.35)}
+.quote-card .btn{margin-top:1.2rem;width:100%}
+.quote-note{margin-top:1rem;font-size:.9rem;color:var(--slate)}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
+
+/* ---------- footer ---------- */
+.site-foot{background:var(--slate-900);color:var(--on-dark-muted);padding-block:3rem 2rem}
+.foot-grid{display:flex;flex-wrap:wrap;gap:2rem 4rem;justify-content:space-between;align-items:start}
+.foot-brand{font-family:var(--display);font-weight:700;font-size:1.8rem;color:var(--white);line-height:1}
+.foot-brand small{display:block;font-family:var(--body);font-weight:500;font-size:.8rem;letter-spacing:.24em;color:var(--on-dark-muted);margin-top:.4rem}
+.foot-links{display:flex;flex-direction:column;gap:.5rem}
+.foot-links a{color:var(--on-dark);text-decoration:none;font-weight:500}
+.foot-links a:hover{color:var(--amber)}
+.foot-base{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.12);font-size:.88rem;display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between}
+.foot-base a{color:var(--on-dark);font-weight:600}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="#top" aria-label="Bailey Tree Expert — home">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#D4821F"/><path d="M24 8c-6 5-9 10-9 15a9 9 0 0 0 18 0c0-5-3-10-9-15z" fill="#24282C"/><path d="M24 14v22" stroke="#F4F5F2" stroke-width="2" stroke-linecap="round"/><path d="M24 22l-5-4M24 26l5-4M24 30l-4-3" stroke="#F4F5F2" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span class="brand-name">BAILEY TREE EXPERT<small>TREE SURGEON &middot; WEST CHESTER, OH</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">What we do</a>
+      <a href="#how">How a job works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="head-actions">
+      <a class="head-phone" href="tel:+15134030226">&#9742; (513) 403-0226</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 1440 800" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#2E3438"/><stop offset=".6" stop-color="#24282C"/><stop offset="1" stop-color="#1E2124"/>
+          </linearGradient>
+          <linearGradient id="canopy" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#4A7C59"/><stop offset="1" stop-color="#33543E"/>
+          </linearGradient>
+        </defs>
+        <rect width="1440" height="800" fill="url(#sky)"/>
+        <circle cx="1180" cy="120" r="46" fill="#D4821F" opacity=".85"/>
+        <circle cx="1180" cy="120" r="80" fill="#D4821F" opacity=".12"/>
+        <!-- distant tree line -->
+        <g fill="#2A2F33">
+          <circle cx="120" cy="560" r="150"/><circle cx="330" cy="590" r="120"/><circle cx="540" cy="570" r="140"/><circle cx="760" cy="600" r="110"/><circle cx="960" cy="580" r="130"/><circle cx="1180" cy="600" r="120"/><circle cx="1380" cy="580" r="140"/>
+          <rect x="0" y="600" width="1440" height="200"/>
+        </g>
+        <!-- hero tree -->
+        <g>
+          <path d="M1085 800 L1108 520 L1132 800 Z" fill="#1B1E21"/>
+          <path d="M1110 560 L1030 470 M1110 520 L1200 430 M1110 470 L1060 380" stroke="#1B1E21" stroke-width="16" stroke-linecap="round" fill="none"/>
+          <circle cx="1110" cy="330" r="150" fill="url(#canopy)"/>
+          <circle cx="990" cy="400" r="105" fill="#4A7C59"/>
+          <circle cx="1230" cy="400" r="110" fill="#40684C"/>
+          <circle cx="1110" cy="240" r="95" fill="#557F63"/>
+          <circle cx="1010" cy="300" r="60" fill="#5E8A6B" opacity=".8"/>
+          <circle cx="1210" cy="290" r="64" fill="#5E8A6B" opacity=".8"/>
+        </g>
+        <!-- ground -->
+        <path d="M0 700 Q 360 660 720 690 T 1440 680 V 800 H 0 Z" fill="#1E2124"/>
+        <path d="M0 740 Q 400 710 800 735 T 1440 730 V 800 H 0 Z" fill="#17191B"/>
+      </svg>
+    </div>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="hero-kicker">West Chester, Ohio &mdash; serving Greater Cincinnati</p>
+        <h1>Tree surgeon in West Chester &amp; Greater Cincinnati</h1>
+        <p class="lede">From a single overgrown tree to a removal that needs doing safely. Our certified arborists will come and look, give you a simple quote, do the work safely and leave the place tidy.</p>
+        <form class="picker" action="#contact" method="get">
+          <label for="need">I need help with</label>
+          <div class="picker-row">
+            <select id="need" name="need">
+              <option>Tree pruning</option>
+              <option>Tree removal</option>
+              <option>Tree feeding</option>
+              <option>A tree that might be a hazard</option>
+              <option>Something else or not sure</option>
+            </select>
+          </div>
+          <button class="btn btn-amber btn-lg" type="submit">Get a free quote</button>
+        </form>
+        <p class="hero-alt">Or call <a href="tel:+15134030226">(513) 403-0226</a> &mdash; always open. Free local consultation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <section class="trust">
+    <div class="wrap trust-row">
+      <ul class="ticks">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Certified arborists</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Free local consultation</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Always open</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Serving Greater Cincinnati</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- WHAT WE DO -->
+  <section class="band band-white" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>What we do</h2>
+        <p>All aspects of tree care, for homeowners and businesses across West Chester and Greater Cincinnati.</p>
+      </div>
+      <div class="services">
+
+        <article class="svc">
+          <div class="svc-img" aria-hidden="true">
+            <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
+              <rect width="400" height="500" fill="#F2F3EF"/>
+              <circle cx="200" cy="150" r="110" fill="#4A7C59"/><circle cx="120" cy="210" r="70" fill="#557F63"/><circle cx="285" cy="205" r="75" fill="#40684C"/>
+              <path d="M200 260 L200 420 M200 300 L140 240 M200 320 L265 250" stroke="#24282C" stroke-width="14" stroke-linecap="round" fill="none"/>
+              <path d="M120 420 Q200 395 280 420 V500 H120 Z" fill="#D8DBD4"/>
+              <circle cx="330" cy="70" r="26" fill="#D4821F"/>
+            </svg>
+          </div>
+          <div>
+            <h3>Tree feeding</h3>
+            <p>Feeding to keep your trees healthy and strong, so they stand up to wind, ice and the Ohio seasons.</p>
+          </div>
+        </article>
+
+        <article class="svc">
+          <div class="svc-img" aria-hidden="true">
+            <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
+              <rect width="400" height="500" fill="#F2F3EF"/>
+              <circle cx="200" cy="140" r="105" fill="#4A7C59"/><circle cx="115" cy="200" r="68" fill="#557F63"/><circle cx="290" cy="195" r="72" fill="#40684C"/>
+              <path d="M200 250 L200 420 M200 300 L130 235 M200 315 L272 245" stroke="#24282C" stroke-width="14" stroke-linecap="round" fill="none"/>
+              <path d="M96 262 l26 10 M304 258 l-24 12" stroke="#D4821F" stroke-width="10" stroke-linecap="round"/>
+              <path d="M120 420 Q200 395 280 420 V500 H120 Z" fill="#D8DBD4"/>
+              <circle cx="330" cy="70" r="26" fill="#D4821F"/>
+            </svg>
+          </div>
+          <div>
+            <h3>Tree pruning</h3>
+            <p>Bringing a tree&rsquo;s height or spread back while keeping its shape and health &mdash; the usual answer for trees that have outgrown their space or are blocking light.</p>
+          </div>
+        </article>
+
+        <article class="svc">
+          <div class="svc-img" aria-hidden="true">
+            <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
+              <rect width="400" height="500" fill="#F2F3EF"/>
+              <circle cx="200" cy="150" r="100" fill="#5F6266"/><circle cx="120" cy="210" r="66" fill="#6E7276"/><circle cx="285" cy="205" r="70" fill="#55595D"/>
+              <path d="M200 260 L200 420" stroke="#24282C" stroke-width="16" stroke-linecap="round"/>
+              <path d="M170 330 h60 M168 360 h64" stroke="#D4821F" stroke-width="12" stroke-linecap="round"/>
+              <path d="M120 420 Q200 395 280 420 V500 H120 Z" fill="#D8DBD4"/>
+              <circle cx="330" cy="70" r="26" fill="#D4821F"/>
+            </svg>
+          </div>
+          <div>
+            <h3>Tree removals</h3>
+            <p>Safe, controlled removal of trees that have to come down &mdash; done by certified arborists, with the site left tidy.</p>
+          </div>
+        </article>
+
+        <article class="svc">
+          <div class="svc-img" aria-hidden="true">
+            <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
+              <rect width="400" height="500" fill="#F2F3EF"/>
+              <circle cx="200" cy="150" r="105" fill="#4A7C59"/><circle cx="118" cy="208" r="68" fill="#557F63"/><circle cx="288" cy="200" r="70" fill="#40684C"/>
+              <path d="M200 255 L200 420 M200 305 L135 240 M200 320 L268 248" stroke="#24282C" stroke-width="14" stroke-linecap="round" fill="none"/>
+              <path d="M60 90 L110 140 M110 90 L60 140" stroke="#D4821F" stroke-width="12" stroke-linecap="round"/>
+              <circle cx="330" cy="70" r="26" fill="#D4821F"/>
+              <path d="M120 420 Q200 395 280 420 V500 H120 Z" fill="#D8DBD4"/>
+            </svg>
+          </div>
+          <div>
+            <h3>Hazard checks</h3>
+            <p>Not sure if a tree is safe? We check for the subtle signs that a tree might be a hazard &mdash; before the next storm finds them.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="nudge">
+        <p><strong>Not sure what you need?</strong> Tell us about the tree and where it is. We&rsquo;ll tell you what&rsquo;s possible and give you an idea of cost before anyone visits.</p>
+        <a class="btn btn-slate" href="#contact">Ask about your tree</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW A JOB WORKS -->
+  <section class="band band-chalk" id="how">
+    <div class="wrap">
+      <div class="panel">
+        <div class="sec-head">
+          <h2>How a job works</h2>
+          <p>Tree work can feel like a big deal. We keep it to three steps and no surprises.</p>
+        </div>
+        <div class="steps">
+          <article class="step">
+            <div class="num">1</div>
+            <h3>Tell us about the job</h3>
+            <p>Call, email or message us on Facebook. Tell us what the tree needs and where it is &mdash; that&rsquo;s enough to get started.</p>
+          </article>
+          <article class="step">
+            <div class="num">2</div>
+            <h3>Free local consultation</h3>
+            <p>We come out, look at the tree, talk through the options with you and give you a quote. No obligation.</p>
+          </article>
+          <article class="step">
+            <div class="num">3</div>
+            <h3>The work gets done</h3>
+            <p>Certified arborists on an agreed date. We do the work safely and leave the site clear and tidy.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HAZARD BAND -->
+  <section class="band band-slate">
+    <div class="wrap hazard-cta">
+      <div style="max-width:640px">
+        <h2>Dangerous or storm-damaged tree? Call us first.</h2>
+        <p class="lede">High winds and ice are on the way. Watch for the three subtle signs that your tree might be a hazard &mdash; and if you spot one, don&rsquo;t wait for the storm to test it.</p>
+        <div class="hazard-note"><strong>Latest from Bailey Tree Expert, 7 December 2026:</strong> &ldquo;High winds and ice are on the way. Watch for these three subtle signs that your tree might be a hazard.&rdquo;</div>
+      </div>
+      <div>
+        <a class="btn btn-amber btn-lg" href="tel:+15134030226">Call (513) 403-0226</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="band band-white" id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Get in touch</h2>
+        <p>Tell us what needs doing and we&rsquo;ll call you back to arrange a visit. Quotes are free and there&rsquo;s no obligation.</p>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <ul class="contact-list">
+            <li>
+              <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.78.66 2.62a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.46-1.23a2 2 0 0 1 2.11-.45c.84.32 1.72.54 2.62.66A2 2 0 0 1 22 16.92z"/></svg></span>
+              <div><strong>Phone</strong><a href="tel:+15134030226">(513) 403-0226</a> &mdash; always open</div>
+            </li>
+            <li>
+              <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+              <div><strong>Email</strong><a href="mailto:kevin@baileytreeexpert.com">kevin@baileytreeexpert.com</a></div>
+            </li>
+            <li>
+              <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+              <div><strong>Based in</strong>9067 Cascara Dr, West Chester, OH &mdash; serving Greater Cincinnati</div>
+            </li>
+            <li>
+              <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></span>
+              <div><strong>Facebook</strong><a href="https://www.facebook.com/p/Bailey-Tree-Expert-61577433584838/" target="_blank" rel="noopener">Bailey Tree Expert on Facebook</a></div>
+            </li>
+          </ul>
+        </div>
+        <div class="quote-card">
+          <h3>Request a free quote</h3>
+          <p>Send a few details and we&rsquo;ll get back to you. A photo of the tree helps us quote faster.</p>
+          <form action="mailto:kevin@baileytreeexpert.com" method="post" enctype="text/plain">
+            <div class="field">
+              <label for="q-need">What needs doing?</label>
+              <select id="q-need" name="What needs doing">
+                <option>Tree pruning</option>
+                <option>Tree removal</option>
+                <option>Tree feeding</option>
+                <option>A tree that might be a hazard</option>
+                <option>Something else or not sure</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="q-msg">Tell us about the job</label>
+              <textarea id="q-msg" name="About the job" placeholder="Tell us a little about the job."></textarea>
+            </div>
+            <button class="btn btn-amber btn-lg" type="submit">Send my enquiry</button>
+          </form>
+          <p class="quote-note">We aim to reply quickly. Your details are only used to get back to you about this enquiry.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">BAILEY TREE EXPERT<small>TREE SURGEON &middot; WEST CHESTER, OH</small></div>
+        <p style="margin-top:1rem;max-width:34rem">Certified arborists in West Chester, Ohio &mdash; tree feeding, pruning, removals and hazard checks across Greater Cincinnati. Free local consultation. Always open.</p>
+      </div>
+      <div class="foot-links">
+        <a href="#services">What we do</a>
+        <a href="#how">How a job works</a>
+        <a href="#contact">Contact</a>
+        <a href="https://www.facebook.com/p/Bailey-Tree-Expert-61577433584838/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <div class="foot-links">
+        <a href="tel:+15134030226">(513) 403-0226</a>
+        <a href="mailto:kevin@baileytreeexpert.com">kevin@baileytreeexpert.com</a>
+        <span>9067 Cascara Dr, West Chester, OH</span>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>&copy; 2026 Bailey Tree Expert, LLC</span>
+      <span>This is a free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

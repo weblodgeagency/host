@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tree Cutting &amp; Mulching in West Chester, Ohio | Liberty Tree &amp; Mulch</title>
+<meta name="description" content="Tree cutting, mulching and 24-hour emergency tree service in West Chester and Cincinnati, Ohio. We don't get paid a dollar until the job is completed.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ------------------------------------------------------------------
+   Liberty Tree & Mulch — demo site
+   Style copied from the social-proof example for this category,
+   Bell Tree Services (belltreeservices.co.uk): same colours, same
+   fonts, same header / hero / bands / cards / contact layout.
+   ------------------------------------------------------------------ */
+:root {
+  --slate-900: #24282C;
+  --slate-700: #3A3F44;
+  --slate:     #5F6266;
+  --ink:       #1E2124;
+  --chalk:     #F2F3EF;
+  --white:     #FFFFFF;
+  --amber:     #D4821F;
+  --amber-deep:#B86C12;
+  --leaf:      #4A7C59;
+  --line:      #D8DBD4;
+  --on-dark:   #F4F5F2;
+  --on-dark-muted: #B9BDB7;
+  --display: "Big Shoulders Display", "Barlow Condensed", "Arial Narrow", Impact, sans-serif;
+  --body: "Work Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --wrap: 1200px;
+  --radius: 12px;
+  --radius-sm: 8px;
+  color-scheme: light;
+  scroll-behavior: smooth;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--chalk);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+img, svg { max-width: 100%; display: block; }
+h1, h2, h3, h4 { font-family: var(--display); font-weight: 700; line-height: 1; margin: 0; letter-spacing: .005em; text-wrap: balance; color: var(--slate-900); }
+h1 { font-size: clamp(3.4rem, 8vw, 6.75rem); font-weight: 800; line-height: .94; }
+h2 { font-size: clamp(2.5rem, 4.6vw, 3.9rem); }
+h3 { font-size: 1.7rem; }
+p { margin: 0; }
+a { color: inherit; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+button { font: inherit; }
+:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+.wrap { max-width: var(--wrap); margin-inline: auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.measure { max-width: 62ch; }
+
+/* ---------- buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5em;
+  font-weight: 600; font-size: 1rem; line-height: 1;
+  padding: .95em 1.45em; border-radius: 999px; border: 2px solid transparent;
+  text-decoration: none; cursor: pointer; white-space: nowrap;
+  transition: background-color .15s ease, color .15s ease, border-color .15s ease, transform .2s ease, box-shadow .2s ease;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn-lg { font-size: 1.0625rem; padding: 1.05em 1.5em; }
+.btn-amber { background: var(--amber); color: var(--slate-900); border-color: var(--amber); }
+.btn-amber:hover { background: var(--amber-deep); border-color: var(--amber-deep); color: var(--white); box-shadow: 0 8px 20px rgba(212,130,31,.35); }
+.btn-ghost { background: transparent; color: var(--on-dark); border-color: rgba(255,255,255,.55); }
+.btn-ghost:hover { background: rgba(255,255,255,.12); border-color: var(--white); }
+.btn-slate { background: var(--slate-900); color: var(--on-dark); border-color: var(--slate-900); }
+.btn-slate:hover { background: var(--slate-700); border-color: var(--slate-700); }
+.btn-outline { background: transparent; color: var(--slate-900); border-color: var(--slate-900); }
+.btn-outline:hover { background: var(--slate-900); color: var(--on-dark); }
+
+/* ---------- header ---------- */
+.site-head {
+  position: sticky; top: 0; z-index: 50;
+  color: var(--on-dark);
+  background: linear-gradient(to bottom, rgba(36,40,44,.82), rgba(36,40,44,0));
+  transition: background-color .2s ease;
+}
+.site-head.scrolled { background: var(--slate-900); box-shadow: 0 1px 0 rgba(255,255,255,.08); }
+.head-row { display: flex; align-items: center; gap: 1.25rem; min-height: 76px; }
+.brand { display: inline-flex; align-items: center; gap: .7rem; text-decoration: none; color: inherit; margin-right: auto; }
+.brand svg { width: 46px; height: 46px; flex: none; }
+.brand-name { font-family: var(--display); font-weight: 700; font-size: 1.65rem; letter-spacing: .01em; line-height: 1; white-space: nowrap; }
+.nav { display: flex; gap: 1.4rem; }
+.nav a { text-decoration: none; font-weight: 500; font-size: .98rem; opacity: .92; padding: .4em 0; border-bottom: 2px solid transparent; white-space: nowrap; }
+.nav a:hover { border-bottom-color: var(--amber); opacity: 1; }
+.head-actions { display: flex; align-items: center; gap: 1rem; }
+.head-phone { display: inline-flex; align-items: center; gap: .5em; text-decoration: none; font-family: var(--display); font-weight: 700; font-size: 1.35rem; letter-spacing: .02em; white-space: nowrap; background: var(--amber); color: var(--slate-900); border-radius: 999px; padding: .45em 1.1em .45em .9em; }
+.head-phone:hover { background: var(--amber-deep); color: var(--white); }
+.head-call { display: none; width: 44px; height: 44px; border-radius: 50%; background: var(--amber); color: var(--slate-900); align-items: center; justify-content: center; }
+.menu-btn { display: none; background: transparent; color: inherit; border: 2px solid rgba(255,255,255,.5); border-radius: 999px; padding: .55em .95em; font-weight: 600; cursor: pointer; }
+@media (max-width: 1180px) { .head-phone { display: none; } }
+@media (max-width: 900px) { .site-head { background: var(--slate-900); } }
+@media (max-width: 860px) {
+  .nav { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; gap: 0; background: var(--slate-900); padding: .5rem 16px 1rem; border-top: 1px solid rgba(255,255,255,.1); }
+  .nav.open { display: flex; }
+  .nav a { padding: .8em 0; border-bottom: 1px solid rgba(255,255,255,.1); font-size: 1.05rem; }
+  .menu-btn { display: inline-block; }
+  .head-cta { display: none; }
+  .head-call { display: inline-flex; }
+  .head-actions { gap: .6rem; }
+  .brand-name { font-size: 1.4rem; }
+}
+
+/* ---------- hero ---------- */
+.hero { position: relative; margin-top: -76px; padding-top: 76px; background: var(--slate-900); color: var(--on-dark); isolation: isolate; overflow: hidden; }
+.hero-media { position: absolute; inset: 0; z-index: -1; overflow: hidden; }
+.hero-shade { position: absolute; inset: 0;
+  background:
+    linear-gradient(to top, rgba(30,33,36,.88) 0%, rgba(30,33,36,.28) 45%, rgba(30,33,36,.04) 75%),
+    linear-gradient(to right, rgba(30,33,36,.82) 0%, rgba(30,33,36,.55) 38%, rgba(30,33,36,.1) 62%, rgba(30,33,36,0) 100%); }
+.hero-shade::after { content: ""; position: absolute; inset: 0; mix-blend-mode: multiply;
+  background: linear-gradient(118deg, rgba(40,54,72,.5) 0%, rgba(40,54,72,.16) 42%, rgba(212,130,31,.18) 100%); }
+.hero-trees { position: absolute; left: 0; right: 0; bottom: -2px; width: 100%; height: auto; opacity: .5; }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 660px) 1fr; align-items: end; min-height: clamp(560px, 82vh, 800px); padding-block: 4rem 3.5rem; position: relative; }
+.hero-kicker { font-weight: 600; font-size: 1rem; color: var(--on-dark); opacity: .9; margin-bottom: 1.2rem; }
+.hero-kicker::before { content: ""; display: inline-block; width: 2.2rem; height: 3px; background: var(--amber); vertical-align: middle; margin-right: .8rem; border-radius: 2px; }
+.hero h1 { color: var(--white); max-width: 12ch; }
+.lede { font-size: clamp(1.1rem, 1.5vw, 1.3rem); line-height: 1.55; max-width: 36rem; margin-top: 1.5rem; color: var(--on-dark); opacity: .95; }
+.lede strong { color: var(--white); }
+.picker { margin-top: 1.8rem; background: var(--white); color: var(--ink); border-radius: 999px; padding: .5rem .5rem .5rem 1.4rem; display: flex; align-items: center; gap: .8rem; max-width: 640px; box-shadow: 0 18px 50px rgba(0,0,0,.3); }
+.picker label { font-weight: 600; white-space: nowrap; color: var(--slate-900); }
+.picker-row { display: flex; align-items: center; gap: .5rem; flex: 1; min-width: 0; }
+.picker select { flex: 1; min-width: 0; font: inherit; font-weight: 600; font-size: 1rem; color: var(--slate-900); background: transparent; border: 0; padding: .6em .3em; cursor: pointer; }
+.picker select:focus { outline: none; }
+.hero-alt { margin-top: 1.1rem; font-size: .95rem; color: var(--on-dark); opacity: .9; }
+.hero-alt a { color: var(--white); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.5); }
+@media (max-width: 900px) {
+  .hero { margin-top: 0; padding-top: 0; }
+  .hero-grid { grid-template-columns: minmax(0, 1fr); min-height: 0; padding-block: 2.5rem; }
+  .hero h1 { font-size: clamp(2.8rem, 12vw, 4rem); }
+  .lede { margin-top: 1rem; }
+  .picker { border-radius: 20px; flex-direction: column; align-items: stretch; padding: 1rem 1rem .9rem; gap: .5rem; box-shadow: none; }
+  .picker-row { flex-direction: column; align-items: stretch; gap: .6rem; }
+  .picker select { width: 100%; border: 1.5px solid #C5C9C2; border-radius: 10px; padding: .7em .9em; }
+  .picker .btn { width: 100%; }
+}
+
+/* ---------- trust strip ---------- */
+.trust { background: var(--chalk); border-bottom: 1px solid var(--line); }
+.trust-row { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 3rem; padding-block: 1.1rem; }
+.ticks { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 2rem; }
+.ticks li { display: inline-flex; align-items: center; gap: .55rem; font-weight: 600; font-size: .95rem; color: var(--slate-900); }
+.ticks svg.tick { width: 20px; height: 20px; flex: none; color: var(--leaf); }
+
+/* ---------- bands & section heads ---------- */
+.band { padding-block: clamp(4rem, 8vw, 7rem); }
+.band-white { background: var(--white); }
+.band-chalk { background: var(--chalk); }
+.band-slate { background: var(--slate-900); color: var(--on-dark); }
+.band-slate h2, .band-slate h3 { color: var(--white); }
+.sec-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 1.5rem 4rem; align-items: end; margin-bottom: clamp(2rem, 4vw, 3.5rem); }
+.sec-head p { font-size: 1.15rem; line-height: 1.55; color: var(--slate); max-width: 44rem; }
+.band-slate .sec-head p { color: var(--on-dark-muted); }
+@media (max-width: 760px) { .sec-head { grid-template-columns: 1fr; gap: .9rem; } }
+
+/* ---------- services ---------- */
+.services { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem 1.5rem; }
+.svc { display: grid; gap: .9rem; min-width: 0; }
+.svc-img { aspect-ratio: 4 / 5; max-width: 100%; overflow: hidden; border-radius: var(--radius); background: var(--chalk); display: grid; place-items: center; }
+.svc-img svg { width: 62%; height: auto; }
+.svc h3 { font-size: 1.75rem; }
+.svc p { font-size: .97rem; line-height: 1.55; color: var(--slate); margin-top: .35rem; }
+@media (max-width: 1000px) { .services { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) {
+  .services { grid-template-columns: 1fr; gap: 1.4rem; }
+  .svc { grid-template-columns: 38% minmax(0, 1fr); gap: 1rem; align-items: start; }
+  .svc h3 { font-size: 1.5rem; }
+  .svc p { font-size: .92rem; }
+}
+.nudge { margin-top: clamp(2.5rem, 5vw, 4rem); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.2rem 2rem; padding: 1.6rem 2rem; background: var(--chalk); border-radius: 16px; }
+.nudge p { font-size: 1.08rem; max-width: 46rem; line-height: 1.5; }
+
+/* ---------- how it works ---------- */
+.panel { background: var(--chalk); border-radius: 24px; padding: clamp(1.6rem, 4vw, 3.5rem); }
+.panel .sec-head { margin-bottom: clamp(1.6rem, 3vw, 2.5rem); }
+.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+.step { background: var(--white); border-radius: 16px; padding: 1.6rem 1.6rem 1.5rem; }
+.step-n { font-family: var(--display); font-weight: 800; font-size: 3.6rem; line-height: .9; color: var(--amber); display: block; }
+.step h3 { margin-top: .9rem; font-size: 1.8rem; }
+.step p { margin-top: .6rem; color: var(--slate); line-height: 1.6; }
+@media (max-width: 760px) { .steps { grid-template-columns: 1fr; gap: 1rem; } .step-n { font-size: 3rem; } }
+
+/* ---------- about ---------- */
+.about-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem 5rem; align-items: start; }
+.about-copy p { margin-top: 1.1rem; font-size: 1.08rem; line-height: 1.65; }
+.about-copy p:first-of-type { margin-top: 1.4rem; }
+.about-quote { margin-top: 2rem; padding: 1.4rem 1.6rem; background: var(--chalk); border-radius: 16px; border-left: 6px solid var(--amber); }
+.about-quote blockquote { margin: 0; font-family: var(--display); font-weight: 700; font-size: 1.7rem; line-height: 1.15; color: var(--slate-900); }
+.about-quote cite { display: block; margin-top: .7rem; font-style: normal; font-size: .92rem; color: var(--slate); }
+.facts { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem 2rem; margin-top: 2rem; padding-top: 1.6rem; border-top: 1px solid var(--line); }
+.facts dt { font-weight: 600; font-size: .9rem; color: var(--slate); }
+.facts dd { margin: .15rem 0 0; font-family: var(--display); font-weight: 700; font-size: 1.6rem; line-height: 1.05; color: var(--slate-900); }
+.about-card { background: var(--chalk); border-radius: 16px; padding: 1.8rem; }
+.about-card h3 { font-size: 1.6rem; margin-bottom: .6rem; }
+.about-card p { color: var(--slate); font-size: .98rem; line-height: 1.55; }
+.about-card blockquote { margin: 1rem 0 0; font-size: 1rem; line-height: 1.55; color: var(--ink); border-left: 3px solid var(--leaf); padding-left: 1rem; }
+.about-card footer { margin-top: .8rem; font-size: .88rem; color: var(--slate); }
+@media (max-width: 860px) { .about-grid { grid-template-columns: 1fr; } }
+@media (max-width: 420px) { .facts { grid-template-columns: 1fr; } }
+
+/* ---------- cta band ---------- */
+.cta-band { position: relative; isolation: isolate; color: var(--on-dark); background: var(--slate-900); overflow: hidden; }
+.cta-band::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to right, rgba(30,33,36,.88) 0%, rgba(30,33,36,.7) 50%, rgba(30,33,36,.3) 100%); }
+.cta-inner { padding-block: clamp(3.5rem, 7vw, 5.5rem); max-width: var(--wrap); }
+.cta-band h2 { color: var(--white); max-width: 16ch; }
+.cta-band p { margin-top: 1rem; font-size: 1.1rem; line-height: 1.55; max-width: 34rem; color: var(--on-dark); opacity: .92; }
+.cta-actions { display: flex; flex-wrap: wrap; gap: .9rem; margin-top: 1.8rem; }
+
+/* ---------- areas ---------- */
+.areas-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 3rem 5rem; align-items: center; }
+.areas-copy > p { margin-top: 1.4rem; font-size: 1.08rem; line-height: 1.65; }
+.towns { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.6rem; }
+.towns li { padding: .4em .8em; border: 1.5px solid var(--line); border-radius: 999px; font-size: .92rem; font-weight: 500; background: var(--chalk); }
+.towns li.home { background: var(--slate-900); color: var(--on-dark); border-color: var(--slate-900); }
+.areas-note { margin-top: 1.4rem; color: var(--slate); font-size: .95rem; line-height: 1.5; }
+@media (max-width: 860px) { .areas-grid { grid-template-columns: 1fr; } }
+
+/* ---------- contact ---------- */
+.contact-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 3rem 5rem; align-items: start; }
+.contact-copy > p { margin-top: 1.4rem; font-size: 1.1rem; line-height: 1.6; color: var(--on-dark-muted); max-width: 36rem; }
+.contact-details { display: grid; gap: 1.2rem; margin: 2rem 0 0; padding-top: 1.6rem; border-top: 1px solid rgba(255,255,255,.18); }
+.contact-details dt { font-weight: 600; font-size: .9rem; color: var(--on-dark-muted); }
+.contact-details dd { margin: .15rem 0 0; font-size: 1.15rem; display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+.contact-details dd a { color: var(--white); text-decoration: none; font-family: var(--display); font-weight: 700; font-size: 1.9rem; letter-spacing: .01em; }
+.contact-details dd a.plain { font-family: var(--body); font-weight: 500; font-size: 1.1rem; text-decoration: underline; text-underline-offset: 3px; }
+.contact-details dd a:hover { color: var(--amber); }
+.socials { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.8rem; }
+.socials a { text-decoration: none; font-weight: 600; font-size: .92rem; padding: .5em .9em; border: 1.5px solid rgba(255,255,255,.3); border-radius: 999px; color: var(--on-dark); }
+.socials a:hover { border-color: var(--amber); color: var(--amber); }
+.urgent { margin-top: 2rem; padding: 1.1rem 1.3rem; border-radius: var(--radius); background: rgba(255,255,255,.08); font-size: .98rem; line-height: 1.5; color: var(--on-dark); }
+.contact-form { background: var(--white); color: var(--ink); border-radius: 16px; padding: 2rem; display: grid; gap: 1rem; }
+.contact-form h3 { font-size: 2rem; color: var(--slate-900); }
+.field { display: grid; gap: .35rem; }
+.field label { font-weight: 600; font-size: .9rem; color: var(--slate-900); }
+.field input, .field select, .field textarea {
+  width: 100%; font: inherit; font-size: 1rem; color: var(--ink); background: var(--white);
+  border: 1.5px solid #C5C9C2; border-radius: 10px; padding: .7em .95em; min-height: 50px;
+}
+.field textarea { min-height: 130px; resize: vertical; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--slate-900); box-shadow: 0 0 0 3px rgba(212,130,31,.35); }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+@media (max-width: 520px) { .two { grid-template-columns: 1fr; } }
+.form-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: .4rem; }
+.form-foot p { font-size: .88rem; color: var(--slate); line-height: 1.45; max-width: 26rem; }
+.photo-tip { border: 1.5px dashed #B9BDB7; border-radius: 10px; padding: .8rem .9rem; font-size: .92rem; color: var(--slate); line-height: 1.45; }
+.photo-tip strong { color: var(--slate-900); }
+@media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr; } .contact-form { padding: 1.3rem; } }
+
+/* ---------- footer ---------- */
+.site-foot { background: #1B1E21; color: var(--on-dark-muted); padding-block: 3.5rem 2rem; }
+.foot-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr) minmax(0, 1fr); gap: 2.5rem 3rem; align-items: start; }
+.foot-tag { margin-top: 1rem; max-width: 30ch; line-height: 1.5; }
+.foot-nav { display: grid; gap: .55rem; }
+.foot-nav a { text-decoration: none; color: var(--on-dark); font-weight: 500; }
+.foot-nav a:hover { color: var(--amber); }
+.foot-contact { display: grid; gap: .6rem; }
+.foot-contact a { color: var(--on-dark); text-decoration: none; font-weight: 500; }
+.foot-contact a:hover { color: var(--amber); }
+.foot-contact strong { color: var(--on-dark); font-weight: 600; }
+.foot-base { margin-top: 2.8rem; padding-top: 1.4rem; border-top: 1px solid rgba(255,255,255,.1); display: flex; flex-wrap: wrap; justify-content: space-between; gap: .6rem 2rem; font-size: .88rem; }
+.foot-base a { color: var(--on-dark); }
+.foot-h { font-family: var(--display); font-size: 1.45rem; font-weight: 700; color: var(--white); margin-bottom: .6rem; }
+@media (max-width: 760px) { .foot-grid { grid-template-columns: 1fr; gap: 2rem; } }
+
+/* ---------- mobile call bar ---------- */
+.mobile-bar { display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 55; background: var(--slate-900); border-top: 1px solid rgba(255,255,255,.12);
+  padding: .6rem 16px calc(.6rem + env(safe-area-inset-bottom, 0px)); grid-template-columns: 1fr 1.4fr; gap: .6rem; }
+.mobile-bar .btn { width: 100%; }
+@media (max-width: 860px) { .mobile-bar { display: grid; } body { padding-bottom: 72px; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+
+<header class="site-head" id="top">
+  <div class="wrap head-row">
+    <a class="brand" href="#top" aria-label="Liberty Tree &amp; Mulch — home">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3 L34 20 H28 L38 34 H10 L20 20 H14 Z" fill="#D4821F"/><rect x="22" y="34" width="4" height="9" fill="#F4F5F2"/></svg>
+      <span class="brand-name">Liberty Tree &amp; Mulch</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#about">About</a>
+      <a href="#areas">Areas</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="head-actions">
+      <a class="head-phone" href="tel:+19374501558">&#9742; (937) 450-1558</a>
+      <a class="head-call" href="tel:+19374501558" aria-label="Call Liberty Tree &amp; Mulch">&#9742;</a>
+      <a class="btn btn-amber head-cta" href="#contact">Free quote</a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-media" aria-hidden="true">
+      <div class="hero-shade"></div>
+      <svg class="hero-trees" viewBox="0 0 1200 160" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 160 L0 120 L40 84 L80 120 L110 96 L150 128 L190 78 L230 122 L270 92 L310 130 L350 84 L390 124 L430 96 L470 132 L510 80 L550 126 L590 98 L630 130 L670 82 L710 124 L750 94 L790 128 L830 86 L870 122 L910 96 L950 130 L990 84 L1030 124 L1070 96 L1110 128 L1150 88 L1200 120 L1200 160 Z" fill="#3A3F44"/>
+        <path d="M0 160 L0 142 L60 116 L120 142 L180 112 L240 144 L300 118 L360 146 L420 114 L480 144 L540 120 L600 146 L660 116 L720 144 L780 118 L840 146 L900 120 L960 144 L1020 118 L1080 146 L1140 120 L1200 142 L1200 160 Z" fill="#24282C"/>
+      </svg>
+    </div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="hero-kicker">West Chester, Ohio</p>
+        <h1>Tree cutting &amp; mulching, done right.</h1>
+        <p class="lede">From a single overgrown tree to a full clean-up. Our crew cuts it, mulches it, and leaves your yard looking better than before. <strong>We don&rsquo;t get paid a dollar until the job is completed.</strong></p>
+        <form class="picker" id="pickerForm">
+          <label for="need">I need help with</label>
+          <div class="picker-row">
+            <select id="need" name="need">
+              <option>Tree cutting</option>
+              <option>Mulching</option>
+              <option>24-hour emergency tree service</option>
+              <option>Something else or not sure</option>
+            </select>
+            <button class="btn btn-amber" type="submit">Get a free quote</button>
+          </div>
+        </form>
+        <p class="hero-alt">Or call <a href="tel:+19374501558">(937) 450-1558</a> &mdash; always open, 24-hour emergency service.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust strip -->
+  <section class="trust" aria-label="Why choose us">
+    <div class="wrap trust-row">
+      <ul class="ticks">
+        <li><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Always open</li>
+        <li><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>24-hour emergency service</li>
+        <li><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Established 2024</li>
+        <li><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>You pay nothing until the job is completed</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="band band-white" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>What we do</h2>
+        <p>Tree cutting, mulching and emergency call-outs for homeowners across West Chester and the Cincinnati area.</p>
+      </div>
+      <div class="services">
+        <article class="svc">
+          <div class="svc-img" role="img" aria-label="Tree cutting illustration">
+            <svg viewBox="0 0 200 250" aria-hidden="true">
+              <rect width="200" height="250" fill="#F2F3EF"/>
+              <path d="M100 30 L140 100 H122 L152 160 H48 L78 100 H60 Z" fill="#4A7C59"/>
+              <rect x="94" y="160" width="12" height="42" fill="#5F6266"/>
+              <path d="M48 160 L100 118 L152 160" fill="none" stroke="#D4821F" stroke-width="4" stroke-dasharray="8 6"/>
+              <path d="M100 118 L128 148 L100 148 Z" fill="#D4821F"/>
+              <ellipse cx="100" cy="216" rx="72" ry="10" fill="#D8DBD4"/>
+            </svg>
+          </div>
+          <div>
+            <h3>Tree cutting</h3>
+            <p>Removing trees that have outgrown their space, are damaged, or are in the way &mdash; cut down safely and cleared away.</p>
+          </div>
+        </article>
+        <article class="svc">
+          <div class="svc-img" role="img" aria-label="Mulching illustration">
+            <svg viewBox="0 0 200 250" aria-hidden="true">
+              <rect width="200" height="250" fill="#F2F3EF"/>
+              <path d="M30 190 Q100 120 170 190 L170 210 L30 210 Z" fill="#B86C12"/>
+              <path d="M45 185 Q100 135 155 185 L155 195 L45 195 Z" fill="#D4821F"/>
+              <path d="M100 60 L100 130 M100 85 L78 108 M100 85 L122 108 M100 108 L82 128 M100 108 L118 128" stroke="#4A7C59" stroke-width="7" stroke-linecap="round" fill="none"/>
+              <circle cx="100" cy="52" r="14" fill="#4A7C59"/>
+              <ellipse cx="100" cy="216" rx="72" ry="10" fill="#D8DBD4"/>
+            </svg>
+          </div>
+          <div>
+            <h3>Mulching</h3>
+            <p>Fresh mulch for beds and borders, and the branches and brush from your job chipped and mulched on the spot.</p>
+          </div>
+        </article>
+        <article class="svc">
+          <div class="svc-img" role="img" aria-label="24-hour emergency service illustration">
+            <svg viewBox="0 0 200 250" aria-hidden="true">
+              <rect width="200" height="250" fill="#F2F3EF"/>
+              <circle cx="100" cy="118" r="62" fill="#FFFFFF" stroke="#24282C" stroke-width="6"/>
+              <path d="M100 118 L100 72 M100 118 L132 132" stroke="#24282C" stroke-width="7" stroke-linecap="round" fill="none"/>
+              <circle cx="100" cy="118" r="6" fill="#D4821F"/>
+              <path d="M100 34 L100 44 M100 192 L100 202 M26 118 L36 118 M164 118 L174 118" stroke="#24282C" stroke-width="5" stroke-linecap="round"/>
+              <path d="M100 196 L112 224 H88 Z" fill="#4A7C59"/>
+              <ellipse cx="100" cy="232" rx="60" ry="8" fill="#D8DBD4"/>
+            </svg>
+          </div>
+          <div>
+            <h3>24-hour emergency</h3>
+            <p>Storm damage, a fallen tree or a tree that looks ready to come down &mdash; call any time, day or night, and we&rsquo;ll come out.</p>
+          </div>
+        </article>
+        <article class="svc">
+          <div class="svc-img" role="img" aria-label="Free quotes illustration">
+            <svg viewBox="0 0 200 250" aria-hidden="true">
+              <rect width="200" height="250" fill="#F2F3EF"/>
+              <rect x="58" y="42" width="84" height="150" rx="8" fill="#FFFFFF" stroke="#24282C" stroke-width="5"/>
+              <rect x="58" y="42" width="84" height="26" rx="8" fill="#24282C"/>
+              <circle cx="100" cy="55" r="7" fill="#D4821F"/>
+              <path d="M74 92 H126 M74 112 H126 M74 132 H110" stroke="#5F6266" stroke-width="6" stroke-linecap="round"/>
+              <circle cx="126" cy="162" r="18" fill="#4A7C59"/>
+              <path d="M118 162 L124 168 L135 155" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <ellipse cx="100" cy="216" rx="72" ry="10" fill="#D8DBD4"/>
+            </svg>
+          </div>
+          <div>
+            <h3>Free quotes</h3>
+            <p>Tell us what needs doing and we&rsquo;ll give you a straight quote before any work starts. No obligation, no surprises.</p>
+          </div>
+        </article>
+      </div>
+      <div class="nudge">
+        <p><strong>Not sure what you need?</strong> Call or message us with a photo of the tree and your address. We&rsquo;ll tell you what&rsquo;s possible and give you an idea of cost before anyone visits.</p>
+        <a class="btn btn-slate" href="#contact">Ask us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- How a job works -->
+  <section class="band band-chalk" id="how">
+    <div class="wrap">
+      <div class="panel">
+        <div class="sec-head">
+          <h2>How a job works</h2>
+          <p>Tree work can feel like a big deal. We keep it to three steps and no surprises.</p>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-n">1</span>
+            <h3>Tell us about the job</h3>
+            <p>Call, email or message us on Facebook. A photo and an address are enough to get started.</p>
+          </li>
+          <li class="step">
+            <span class="step-n">2</span>
+            <h3>We visit and quote</h3>
+            <p>We come out, talk through the options with you and give you a free quote. No obligation &mdash; and you pay nothing until the job is completed.</p>
+          </li>
+          <li class="step">
+            <span class="step-n">3</span>
+            <h3>The work gets done, then we tidy up</h3>
+            <p>We cut, mulch and clear on an agreed day. Our crew stays on the clean-up, and your yard looks better than it did before we arrived.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="band band-white" id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-copy">
+          <h2>About Liberty Tree &amp; Mulch</h2>
+          <p>Liberty Tree &amp; Mulch is a tree cutting and mulching business based in West Chester, Ohio, established in 2024. We work across West Chester and the Cincinnati area, cutting trees, mulching, and answering emergency call-outs around the clock.</p>
+          <p>Our promise is simple, and it&rsquo;s how we do every job:</p>
+          <div class="about-quote">
+            <blockquote>&ldquo;We don&rsquo;t get paid a dollar until the job is completed.&rdquo;</blockquote>
+            <cite>&mdash; Liberty Tree &amp; Mulch</cite>
+          </div>
+          <dl class="facts">
+            <div><dt>Based in</dt><dd>West Chester, Ohio</dd></div>
+            <div><dt>Established</dt><dd>2024</dd></div>
+            <div><dt>Hours</dt><dd>Always open</dd></div>
+            <div><dt>Emergency</dt><dd>24 hours</dd></div>
+          </dl>
+        </div>
+        <div class="about-card">
+          <h3>Latest from Facebook</h3>
+          <p>Follow the work &mdash; clean-ups, cuttings and mulching jobs as they happen.</p>
+          <blockquote>&ldquo;My guys stay on it with the clean up. Customer always says my yard looks better then it did before.&rdquo;</blockquote>
+          <footer>Liberty Tree &amp; Mulch on Facebook &mdash; 30 November 2026</footer>
+          <p style="margin-top:1.2rem;"><a class="btn btn-outline" href="https://www.facebook.com/p/Liberty-Tree-Mulch-100093637491718/" target="_blank" rel="noopener">Follow us on Facebook</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA band -->
+  <section class="cta-band">
+    <div class="wrap cta-inner">
+      <h2>A tree down or at risk? Call us first.</h2>
+      <p>We&rsquo;ll come out quickly, make it safe and sort the rest afterwards. A crew who does this every day &mdash; and you pay nothing until the job is completed.</p>
+      <div class="cta-actions">
+        <a class="btn btn-amber btn-lg" href="tel:+19374501558">Call (937) 450-1558</a>
+        <a class="btn btn-ghost btn-lg" href="https://www.facebook.com/p/Liberty-Tree-Mulch-100093637491718/" target="_blank" rel="noopener">Message us on Facebook</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Areas -->
+  <section class="band band-chalk" id="areas">
+    <div class="wrap">
+      <div class="areas-grid">
+        <div class="areas-copy">
+          <h2>Based in West Chester. Working across the Cincinnati area.</h2>
+          <p>Most of our work is in West Chester and Cincinnati, Ohio. If you&rsquo;re nearby and have a tree that needs cutting or a yard that needs mulching, get in touch.</p>
+          <ul class="towns">
+            <li class="home">West Chester</li>
+            <li>Cincinnati</li>
+          </ul>
+          <p class="areas-note">Not on the list? Ask. If it&rsquo;s a job worth doing, distance is rarely the problem.</p>
+        </div>
+        <div class="about-card">
+          <h3>Always open</h3>
+          <p>Tree emergencies don&rsquo;t keep office hours, and neither do we. Call any time &mdash; if a tree has come down or looks ready to, we&rsquo;ll prioritise it.</p>
+          <p style="margin-top:1rem;"><a class="btn btn-amber" href="tel:+19374501558">Call now</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="band band-slate" id="contact">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div class="contact-copy">
+          <h2>Get in touch</h2>
+          <p>Tell us what needs doing and we&rsquo;ll call you back to arrange a visit. Quotes are free and there&rsquo;s no obligation.</p>
+          <dl class="contact-details">
+            <div>
+              <dt>Phone</dt>
+              <dd><a href="tel:+19374501558">(937) 450-1558</a></dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd><a class="plain" href="mailto:billreffett@gmail.com">billreffett@gmail.com</a></dd>
+            </div>
+            <div>
+              <dt>Address</dt>
+              <dd><a class="plain" href="https://www.google.com/maps/search/?api=1&amp;query=6101+Tylersville+Rd+West+Chester+OH" target="_blank" rel="noopener">6101 Tylersville Rd, West Chester, OH</a></dd>
+            </div>
+            <div>
+              <dt>Hours</dt>
+              <dd>Always open &mdash; 24-hour emergency service</dd>
+            </div>
+          </dl>
+          <div class="socials">
+            <a href="https://www.facebook.com/p/Liberty-Tree-Mulch-100093637491718/" target="_blank" rel="noopener">Facebook</a>
+          </div>
+          <p class="urgent"><strong>Tree emergency?</strong> Call rather than email and we&rsquo;ll prioritise it &mdash; we&rsquo;re on call 24 hours.</p>
+        </div>
+        <form class="contact-form" id="quoteForm">
+          <h3>Request a free quote</h3>
+          <div class="two">
+            <div class="field">
+              <label for="q-name">Your name</label>
+              <input id="q-name" name="name" type="text" placeholder="Enter your name." required>
+            </div>
+            <div class="field">
+              <label for="q-phone">Phone number</label>
+              <input id="q-phone" name="phone" type="tel" placeholder="Enter a number we can call you on." required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="q-email">Email</label>
+            <input id="q-email" name="email" type="email" placeholder="Enter a valid email address.">
+          </div>
+          <div class="field">
+            <label for="q-address">Address</label>
+            <input id="q-address" name="address" type="text" placeholder="Enter the address of the job.">
+          </div>
+          <div class="field">
+            <label for="q-need">What needs doing?</label>
+            <select id="q-need" name="need">
+              <option>Tree cutting</option>
+              <option>Mulching</option>
+              <option>24-hour emergency tree service</option>
+              <option>Something else or not sure</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="q-msg">Tell us about the job</label>
+            <textarea id="q-msg" name="message" placeholder="Tell us a little about the job."></textarea>
+          </div>
+          <p class="photo-tip"><strong>Got photos?</strong> Send a couple to <a href="tel:+19374501558">(937) 450-1558</a> once you&rsquo;ve sent this &mdash; they help us quote faster.</p>
+          <div class="form-foot">
+            <button class="btn btn-amber btn-lg" type="submit">Send my enquiry</button>
+            <p>We aim to reply quickly. Your details are only used to get back to you about this enquiry.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-h">Liberty Tree &amp; Mulch</p>
+        <p class="foot-tag">Tree cutting, mulching and 24-hour emergency service in West Chester and Cincinnati, Ohio. We don&rsquo;t get paid a dollar until the job is completed.</p>
+      </div>
+      <div>
+        <p class="foot-h">Explore</p>
+        <nav class="foot-nav" aria-label="Footer">
+          <a href="#services">Services</a>
+          <a href="#how">How it works</a>
+          <a href="#about">About</a>
+          <a href="#areas">Areas</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div>
+        <p class="foot-h">Contact</p>
+        <div class="foot-contact">
+          <a href="tel:+19374501558">(937) 450-1558</a>
+          <a href="mailto:billreffett@gmail.com">billreffett@gmail.com</a>
+          <span><strong>Address:</strong> 6101 Tylersville Rd, West Chester, OH</span>
+          <span><strong>Hours:</strong> Always open</span>
+          <a href="https://www.facebook.com/p/Liberty-Tree-Mulch-100093637491718/" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>&copy; 2026 Liberty Tree &amp; Mulch &mdash; West Chester, Ohio</span>
+      <span>Free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn btn-ghost" href="tel:+19374501558">Call now</a>
+  <a class="btn btn-amber" href="#contact">Get a free quote</a>
+</div>
+
+<script>
+(function () {
+  var head = document.querySelector('.site-head');
+  function onScroll() { head.classList.toggle('scrolled', window.scrollY > 10); }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('nav');
+  menuBtn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? 'Close' : 'Menu';
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') { nav.classList.remove('open'); menuBtn.textContent = 'Menu'; }
+  });
+
+  // Hero picker: carry the chosen service into the quote form.
+  var picker = document.getElementById('pickerForm');
+  picker.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var need = document.getElementById('need').value;
+    var qNeed = document.getElementById('q-need');
+    for (var i = 0; i < qNeed.options.length; i++) {
+      if (qNeed.options[i].text === need) { qNeed.selectedIndex = i; break; }
+    }
+    document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+    document.getElementById('q-name').focus({ preventScroll: true });
+  });
+
+  // Quote form: open the visitor's email app addressed to the business.
+  var form = document.getElementById('quoteForm');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = document.getElementById('q-name').value.trim();
+    var phone = document.getElementById('q-phone').value.trim();
+    var email = document.getElementById('q-email').value.trim();
+    var address = document.getElementById('q-address').value.trim();
+    var need = document.getElementById('q-need').value;
+    var msg = document.getElementById('q-msg').value.trim();
+    var body = 'Name: ' + name + '\nPhone: ' + phone + '\nEmail: ' + email +
+      '\nAddress: ' + address + '\nWhat needs doing: ' + need + '\n\n' + msg;
+    window.location.href = 'mailto:billreffett@gmail.com?subject=' +
+      encodeURIComponent('Free quote request — ' + need) + '&body=' + encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>

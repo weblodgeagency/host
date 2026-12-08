@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>J's Automotive LLC — Auto Repair in Sanger, CA</title>
+<meta name="description" content="J's Automotive LLC — dependable auto repair in Sanger, California. Tune-ups, brakes, oil changes, A/C service, smog checks, diagnostics and general repairs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,900&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FAF6EC;
+    --cream-2:#F3EDDA;
+    --green:#0E4D3A;
+    --green-mid:#177245;
+    --green-soft:#E7F0E9;
+    --green-line:#2E7D5B;
+    --gold:#D9A441;
+    --ink:#22312B;
+    --ink-soft:#4A5A52;
+    --white:#FFFFFF;
+    --line:#E3DCC8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Public Sans',Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:'Fraunces',Georgia,serif;color:var(--green);line-height:1.12}
+  a{color:var(--green-mid);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+
+  /* ---------- top bar ---------- */
+  .topbar{background:var(--green);color:#DCEFE4;font-size:14px}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar a{color:#fff;font-weight:600}
+  .topbar .loc{opacity:.9}
+
+  /* ---------- header / nav ---------- */
+  header.site{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
+  .header-in{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:14px;padding-bottom:14px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand:hover{text-decoration:none}
+  .brand-mark{width:52px;height:52px;flex:0 0 52px;border-radius:12px;background:var(--green);display:flex;align-items:center;justify-content:center}
+  .brand-name{font-family:'Fraunces',Georgia,serif;font-weight:900;font-size:26px;color:var(--green);line-height:1.05;letter-spacing:.2px}
+  .brand-name small{display:block;font-family:'Public Sans',Arial,sans-serif;font-weight:700;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--green-mid)}
+  nav.main{display:flex;align-items:center;gap:28px}
+  nav.main a{color:var(--ink);font-weight:600;font-size:15px}
+  nav.main a:hover{color:var(--green-mid);text-decoration:none}
+  .btn{display:inline-block;background:var(--green-mid);color:#fff;font-weight:700;font-size:15px;padding:13px 26px;border-radius:999px;border:2px solid var(--green-mid);cursor:pointer;transition:background .15s ease,transform .15s ease}
+  .btn:hover{background:var(--green);border-color:var(--green);text-decoration:none;transform:translateY(-1px)}
+  .btn.ghost{background:transparent;color:var(--green);border-color:var(--green)}
+  .btn.ghost:hover{background:var(--green);color:#fff}
+  .btn.light{background:#fff;color:var(--green);border-color:#fff}
+  .btn.light:hover{background:var(--cream);border-color:var(--cream)}
+  .btn.small{padding:10px 20px;font-size:14px}
+  .nav-cta{display:flex;align-items:center;gap:16px}
+  .nav-phone{font-weight:800;color:var(--green);font-size:16px;white-space:nowrap}
+  .nav-phone:hover{text-decoration:none;color:var(--green-mid)}
+
+  /* ---------- hero ---------- */
+  .hero{background:var(--cream);padding:64px 0 72px;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+  .eyebrow{font-size:13px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;color:var(--green-mid);margin-bottom:16px}
+  .hero h1{font-size:56px;font-weight:900;margin-bottom:20px}
+  .hero h1 em{font-style:italic;color:var(--green-mid)}
+  .hero p.lede{font-size:19px;color:var(--ink-soft);max-width:520px;margin-bottom:28px}
+  .hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:26px}
+  .hero-note{font-size:14px;color:var(--ink-soft)}
+  .hero-note strong{color:var(--green)}
+  .hero-art{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:28px 28px 12px;box-shadow:0 18px 40px rgba(14,77,58,.10)}
+  .hero-art figcaption{font-size:13px;color:var(--ink-soft);text-align:center;padding:10px 0 14px;border-top:1px dashed var(--line);margin-top:8px}
+
+  /* ---------- trust strip ---------- */
+  .strip{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+  .strip-item{display:flex;align-items:center;gap:14px;padding:22px 18px;border-left:1px solid var(--line)}
+  .strip-item:first-child{border-left:none}
+  .strip-item svg{flex:0 0 40px}
+  .strip-item b{display:block;font-family:'Fraunces',Georgia,serif;color:var(--green);font-size:17px;line-height:1.25}
+  .strip-item span{font-size:13.5px;color:var(--ink-soft)}
+
+  /* ---------- sections ---------- */
+  section.block{padding:72px 0}
+  .sec-head{max-width:720px;margin-bottom:40px}
+  .sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+  .sec-head h2{font-size:40px;font-weight:900;margin-bottom:14px}
+  .sec-head p{font-size:17px;color:var(--ink-soft)}
+  .sec-head .kicker{font-size:13px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;color:var(--green-mid);margin-bottom:10px}
+
+  /* services */
+  .services{background:var(--white)}
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .svc{border:1px solid var(--line);border-radius:16px;padding:28px 26px;background:var(--cream);transition:transform .15s ease,box-shadow .15s ease}
+  .svc:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(14,77,58,.10)}
+  .svc-icon{width:56px;height:56px;border-radius:14px;background:var(--green-soft);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+  .svc h3{font-size:22px;margin-bottom:8px}
+  .svc p{font-size:15px;color:var(--ink-soft)}
+  .svc.wide{grid-column:span 1}
+
+  /* why choose us */
+  .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .why{padding:30px 28px;border-radius:16px;background:var(--white);border:1px solid var(--line)}
+  .why .num{font-family:'Fraunces',Georgia,serif;font-size:15px;font-weight:900;color:var(--gold);letter-spacing:1px;margin-bottom:10px}
+  .why h3{font-size:21px;margin-bottom:8px}
+  .why p{font-size:15px;color:var(--ink-soft)}
+
+  /* honest assessment band */
+  .band{background:var(--green);color:#EAF4EC;padding:64px 0}
+  .band-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+  .band h2{color:#fff;font-size:36px;font-weight:900;margin-bottom:14px}
+  .band p{font-size:17px;color:#CDE5D5;margin-bottom:22px}
+  .band-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:26px}
+  .band-card h3{color:#fff;font-size:20px;margin-bottom:12px}
+  .band-card ul{list-style:none}
+  .band-card li{padding:7px 0 7px 28px;position:relative;font-size:15.5px;color:#EAF4EC}
+  .band-card li::before{content:"✓";position:absolute;left:0;top:7px;color:var(--gold);font-weight:800}
+
+  /* contact */
+  .contact{background:var(--white)}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  .contact-card{border:1px solid var(--line);border-radius:16px;padding:30px;background:var(--cream)}
+  .contact-card h3{font-size:23px;margin-bottom:18px}
+  .c-row{display:flex;gap:14px;padding:12px 0;border-top:1px solid var(--line);font-size:16px}
+  .c-row:first-of-type{border-top:none}
+  .c-row svg{flex:0 0 22px;margin-top:3px}
+  .c-row b{display:block;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:var(--green-mid);margin-bottom:2px}
+  .c-row a{color:var(--ink);font-weight:600}
+  .c-row a:hover{color:var(--green-mid)}
+  .visit{border:1px solid var(--line);border-radius:16px;padding:30px;background:var(--green-soft)}
+  .visit h3{font-size:23px;margin-bottom:12px}
+  .visit p{font-size:16px;color:var(--ink-soft);margin-bottom:20px}
+  .visit .btn{margin-right:10px;margin-bottom:10px}
+  .fb-link{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--green)}
+  .fb-link svg{flex:0 0 20px}
+
+  /* footer */
+  footer{background:var(--green);color:#BFDCC9;padding:44px 0 30px}
+  .foot-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.2)}
+  .foot-brand{font-family:'Fraunces',Georgia,serif;font-size:24px;font-weight:900;color:#fff}
+  .foot-brand small{display:block;font-family:'Public Sans',Arial,sans-serif;font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#9CC8AC;margin-top:4px}
+  footer p{font-size:14.5px;max-width:420px}
+  footer a{color:#fff;font-weight:600}
+  .foot-contact{font-size:15px;line-height:1.9}
+  .demo-note{padding-top:22px;font-size:13.5px;color:#9CC8AC;text-align:center}
+  .demo-note a{color:#fff}
+
+  @media (max-width:900px){
+    .hero-grid,.band-grid,.contact-grid{grid-template-columns:1fr}
+    .hero h1{font-size:42px}
+    .svc-grid,.why-grid{grid-template-columns:repeat(2,1fr)}
+    .strip .wrap{grid-template-columns:repeat(2,1fr)}
+    .strip-item:nth-child(3){border-left:none}
+    nav.main{display:none}
+    .sec-head h2{font-size:32px}
+    section.block{padding:52px 0}
+  }
+  @media (max-width:560px){
+    .svc-grid,.why-grid{grid-template-columns:1fr}
+    .hero h1{font-size:34px}
+    .nav-phone{display:none}
+    .strip .wrap{grid-template-columns:1fr}
+    .strip-item{border-left:none;border-top:1px solid var(--line)}
+    .strip-item:first-child{border-top:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- top bar -->
+<div class="topbar">
+  <div class="wrap">
+    <span class="loc">Auto repair in Sanger, California</span>
+    <span>Call us: <a href="tel:+15593998484">(559) 399-8484</a> &nbsp;·&nbsp; <a href="mailto:jsautomotive559@gmail.com">jsautomotive559@gmail.com</a></span>
+  </div>
+</div>
+
+<!-- header -->
+<header class="site">
+  <div class="wrap header-in">
+    <a class="brand" href="#">
+      <span class="brand-mark" aria-hidden="true">
+        <!-- car + wrench mark -->
+        <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M5 22.5c0-1.1.9-2 2-2h20c1.1 0 2 .9 2 2v1.5H5v-1.5Z" fill="#D9A441"/>
+          <path d="M8 20.5 10.5 13a3 3 0 0 1 2.8-1.9h7.4a3 3 0 0 1 2.8 1.9L26 20.5H8Z" fill="#fff"/>
+          <path d="M13 14.5h8l1.2 3.5H11.8l1.2-3.5Z" fill="#0E4D3A"/>
+          <circle cx="11" cy="24" r="3.2" fill="#fff" stroke="#0E4D3A" stroke-width="1.4"/>
+          <circle cx="23" cy="24" r="3.2" fill="#fff" stroke="#0E4D3A" stroke-width="1.4"/>
+          <circle cx="11" cy="24" r="1.1" fill="#0E4D3A"/>
+          <circle cx="23" cy="24" r="1.1" fill="#0E4D3A"/>
+        </svg>
+      </span>
+      <span class="brand-name">J&rsquo;s Automotive<small>LLC &middot; Sanger, CA</small></span>
+    </a>
+    <nav class="main" aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#why">Why Choose Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="nav-phone" href="tel:+15593998484">(559) 399-8484</a>
+      <a class="btn small" href="tel:+15593998484">Book Service</a>
+    </div>
+  </div>
+</header>
+
+<!-- hero -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Sanger, California &middot; Auto Repair</p>
+      <h1>Dependable auto repair, <em>right here in Sanger.</em></h1>
+      <p class="lede">Tired of guessing what&rsquo;s wrong with your car? Bring it to J&rsquo;s Automotive LLC. We&rsquo;ll take a look, tell you straight what it needs, and get you safely back on the road.</p>
+      <div class="hero-ctas">
+        <a class="btn" href="tel:+15593998484">Call (559) 399-8484</a>
+        <a class="btn ghost" href="#services">See Our Services</a>
+      </div>
+      <p class="hero-note"><strong>Visit us at 1148 7th St, Sanger, CA</strong> &mdash; or message us on <a href="https://www.facebook.com/p/Js-Automotive-LLC-100092916344306/" target="_blank" rel="noopener">Facebook</a>.</p>
+    </div>
+    <figure class="hero-art">
+      <!-- line-drawn neighbourhood & shop illustration, in the style of the example site -->
+      <svg viewBox="0 0 520 300" width="100%" role="img" aria-label="Line drawing of a neighbourhood with houses, trees and an auto repair shop" xmlns="http://www.w3.org/2000/svg">
+        <g fill="none" stroke="#0E4D3A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <!-- sun -->
+          <circle cx="452" cy="44" r="24" stroke="#D9A441" stroke-width="2.5"/>
+          <g stroke="#D9A441" stroke-width="2.5">
+            <path d="M452 8v10M452 70v10M416 44h10M478 44h10M427 19l7 7M470 62l7 7M477 19l-7 7M430 62l-7 7"/>
+          </g>
+          <!-- clouds -->
+          <path d="M60 52h44a16 16 0 0 0 2-31.7A20 20 0 0 0 68 26 14 14 0 0 0 60 52Z" stroke="#2E7D5B"/>
+          <path d="M300 34h34a12 12 0 0 0 1.5-23.8A15 15 0 0 0 307 15 10.5 10.5 0 0 0 300 34Z" stroke="#2E7D5B"/>
+          <!-- house 1 -->
+          <path d="M52 210v-72l44-32 44 32v72"/>
+          <path d="M44 142h104"/>
+          <path d="M84 210v-38h24v38"/>
+          <path d="M64 168h16v14H64zM104 168h16v14h-16z"/>
+          <!-- tree -->
+          <path d="M196 210v-52"/>
+          <circle cx="196" cy="132" r="26"/>
+          <circle cx="176" cy="148" r="16"/>
+          <circle cx="216" cy="148" r="16"/>
+          <!-- shop -->
+          <path d="M262 210V96h150v114"/>
+          <path d="M252 96h170"/>
+          <path d="M262 118h150"/>
+          <path d="M276 132h42v26h-42zM332 132h42v26h-42z"/>
+          <path d="M388 132h10v26h-10z"/>
+          <path d="M276 176h64v34h-64z"/>
+          <path d="M352 176h60v34h-60z"/>
+          <path d="M396 74v-8a6 6 0 0 1 12 0v8" stroke="#D9A441"/>
+          <!-- car -->
+          <path d="M300 236h120"/>
+          <path d="M312 236l6-14a8 8 0 0 1 7.4-5h44a8 8 0 0 1 7.4 5l6 14"/>
+          <circle cx="330" cy="238" r="9"/>
+          <circle cx="398" cy="238" r="9"/>
+          <!-- ground -->
+          <path d="M28 258h464"/>
+          <path d="M28 210h24M470 210h22" stroke="#2E7D5B"/>
+          <!-- second tree -->
+          <path d="M470 210v-34"/>
+          <circle cx="470" cy="158" r="18"/>
+        </g>
+        <text x="337" y="90" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="15" font-weight="700" fill="#0E4D3A" stroke="none">J&rsquo;S AUTOMOTIVE</text>
+      </svg>
+      <figcaption>Your neighbourhood auto repair shop &mdash; 1148 7th St, Sanger, CA</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- trust strip -->
+<div class="strip">
+  <div class="wrap">
+    <div class="strip-item">
+      <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="18" stroke="#177245" stroke-width="2"/><path d="M12 20.5l5.5 5.5L28 14" stroke="#177245" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div><b>Honest Assessment</b><span>We tell you what your car needs &mdash; nothing more.</span></div>
+    </div>
+    <div class="strip-item">
+      <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="18" stroke="#177245" stroke-width="2"/><path d="M20 11v9l6 4" stroke="#177245" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <div><b>Routine &amp; Repair</b><span>From oil changes to diagnostics.</span></div>
+    </div>
+    <div class="strip-item">
+      <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="18" stroke="#177245" stroke-width="2"/><path d="M13 20h14M20 13v14" stroke="#177245" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <div><b>General Repairs</b><span>One shop for the work your car needs.</span></div>
+    </div>
+    <div class="strip-item">
+      <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="18" stroke="#177245" stroke-width="2"/><path d="M14 27V13h12a4 4 0 0 1 0 8h-6" stroke="#177245" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div><b>Easy to Reach</b><span>Call, email or message us on Facebook.</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- services -->
+<section class="block services" id="services">
+  <div class="wrap">
+    <div class="sec-head center">
+      <p class="kicker">What We Do</p>
+      <h2>Dependable Automotive Repair Services</h2>
+      <p>From routine maintenance to the repair that gets you moving again &mdash; here is what we do at our Sanger shop.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc">
+        <div class="svc-icon"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true"><path d="M4 20h22M7 20v-4l2.5-6h11L23 16v4" stroke="#0E4D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="21.5" r="2.6" stroke="#0E4D3A" stroke-width="2"/><circle cx="20" cy="21.5" r="2.6" stroke="#0E4D3A" stroke-width="2"/></svg></div>
+        <h3>Tune-Ups</h3>
+        <p>Keep your engine running smoothly with regular tune-up service at our Sanger shop.</p>
+      </div>
+      <div class="svc">
+        <div class="svc-icon"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true"><circle cx="15" cy="15" r="11" stroke="#0E4D3A" stroke-width="2"/><circle cx="15" cy="15" r="4" stroke="#0E4D3A" stroke-width="2"/><path d="M15 4v4M15 22v4M4 15h4M22 15h4" stroke="#0E4D3A" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <h3>Brake Service</h3>
+        <p>Brake checks and brake work, so you can stop with confidence every time.</p>
+      </div>
+      <div class="svc">
+        <div class="svc-icon"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true"><path d="M15 3c4 5.5 7 8.8 7 13a7 7 0 1 1-14 0c0-4.2 3-7.5 7-13Z" stroke="#0E4D3A" stroke-width="2" stroke-linejoin="round"/><path d="M11 16a4 4 0 0 0 3 3.8" stroke="#0E4D3A" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <h3>Oil Change</h3>
+        <p>Regular oil changes to protect your engine and keep it running well for longer.</p>
+      </div>
+      <div class="svc">
+        <div class="svc-icon"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true"><path d="M6 14h18M8 14c0-5 3-8 7-8s7 3 7 8M10 22c1.5-2 3-2 5 0s3.5 2 5 0" stroke="#0E4D3A" stroke-width="2" stroke-linecap="round"/><path d="M12 25.5h6" stroke="#0E4D3A" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <h3>A/C Service</h3>
+        <p>Air conditioning service to keep you cool and comfortable on the road.</p>
+      </div>
+      <div class="svc">
+        <div class="svc-icon"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true"><rect x="4" y="6" width="22" height="18" rx="2" stroke="#0E4D3A" stroke-width="2"/><path d="M9 12h6M9 16.5h9" stroke="#0E4D3A" stroke-width="2" stroke-linecap="round"/><path d="M20 20.5l2.5-2.5" stroke="#177245" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <h3>Smog Check</h3>
+        <p>Smog checks done at our Sanger location &mdash; call ahead and we&rsquo;ll look after it.</p>
+      </div>
+      <div class="svc">
+        <div class="svc-icon"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true"><circle cx="13" cy="13" r="8" stroke="#0E4D3A" stroke-width="2"/><path d="M19 19l7 7M13 9.5v7M9.5 13h7" stroke="#0E4D3A" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <h3>Diagnostics</h3>
+        <p>Warning light on? Strange noise? We&rsquo;ll find out what&rsquo;s going on with your car.</p>
+      </div>
+      <div class="svc wide">
+        <div class="svc-icon"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true"><path d="M19.5 4.5a4 4 0 0 0-5.4 5L7 16.6V23h6.4l7.1-7.1a4 4 0 0 0 5-5.4l-3.2 3.2-2.6-.6-.6-2.6 3.2-3.2a4 4 0 0 0-2.8-2.8Z" stroke="#0E4D3A" stroke-width="2" stroke-linejoin="round"/></svg></div>
+        <h3>General Repairs</h3>
+        <p>General auto repairs of all kinds &mdash; tell us what&rsquo;s wrong and we&rsquo;ll take a look.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- why choose us -->
+<section class="block" id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">Why Choose Us?</p>
+      <h2>Your Neighbours in Honest, Reliable Auto Repair</h2>
+      <p>If you are looking for an auto repair shop in Sanger you can come back to again and again, look no further than J&rsquo;s Automotive LLC.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why">
+        <p class="num">01</p>
+        <h3>Local &amp; Independent</h3>
+        <p>We live and work right here in Sanger. Your trust matters to us far more than a quick transaction.</p>
+      </div>
+      <div class="why">
+        <p class="num">02</p>
+        <h3>Straightforward Service</h3>
+        <p>Tell us what your car is doing &mdash; or not doing &mdash; and we&rsquo;ll take a look and talk you through what it needs, in plain language.</p>
+      </div>
+      <div class="why">
+        <p class="num">03</p>
+        <h3>All the Essentials, One Shop</h3>
+        <p>Tune-ups, brakes, oil changes, A/C, smog checks, diagnostics and general repairs &mdash; all under one roof at 1148 7th St.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- honest assessment band -->
+<section class="band">
+  <div class="wrap band-grid">
+    <div>
+      <h2>Honest Assessment &amp; Reliable Repairs</h2>
+      <p>Whether it&rsquo;s routine maintenance or a repair you&rsquo;ve been putting off, bring your car to J&rsquo;s Automotive LLC in Sanger. Call us at (559) 399-8484 or message us on Facebook to get started.</p>
+      <a class="btn light" href="tel:+15593998484">Call (559) 399-8484</a>
+    </div>
+    <div class="band-card">
+      <h3>What we can help with</h3>
+      <ul>
+        <li>Tune-ups</li>
+        <li>Brake service</li>
+        <li>Oil change</li>
+        <li>A/C service</li>
+        <li>Smog check</li>
+        <li>Diagnostics</li>
+        <li>General repairs</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- contact -->
+<section class="block contact" id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">Visit Us</p>
+      <h2>Get in Touch</h2>
+      <p>Call, email or message us on Facebook &mdash; whichever is easiest for you.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>J&rsquo;s Automotive LLC</h3>
+        <div class="c-row">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="M11 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11Z" stroke="#177245" stroke-width="1.8"/><circle cx="11" cy="10" r="2.6" stroke="#177245" stroke-width="1.8"/></svg>
+          <div><b>Address</b>1148 7th St<br>Sanger, CA, USA</div>
+        </div>
+        <div class="c-row">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="M4 4h14a1.5 1.5 0 0 1 1.5 1.5v13A1.5 1.5 0 0 1 18 20H4a1.5 1.5 0 0 1-1.5-1.5v-13A1.5 1.5 0 0 1 4 4Z" stroke="#177245" stroke-width="1.8"/><path d="M3 6.5 11 12l8-5.5" stroke="#177245" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <div><b>Phone</b><a href="tel:+15593998484">(559) 399-8484</a></div>
+        </div>
+        <div class="c-row">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true"><rect x="2.5" y="4" width="17" height="14" rx="2" stroke="#177245" stroke-width="1.8"/><path d="M4 6.5 11 12l7-5.5" stroke="#177245" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <div><b>Email</b><a href="mailto:jsautomotive559@gmail.com">jsautomotive559@gmail.com</a></div>
+        </div>
+        <div class="c-row">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="M13.5 3H11a3.5 3.5 0 0 0-3.5 3.5V9H5v3.5h2.5V19h3.5v-6.5h2.6l.4-3.5h-3V6.8c0-.6.4-1 1-1h2.5V3Z" stroke="#177245" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <div><b>Facebook</b><a href="https://www.facebook.com/p/Js-Automotive-LLC-100092916344306/" target="_blank" rel="noopener">J&rsquo;s Automotive LLC on Facebook</a></div>
+        </div>
+      </div>
+      <div class="visit">
+        <h3>Book Your Visit</h3>
+        <p>Give us a call or send us a message and tell us what your car needs. We&rsquo;ll take it from there.</p>
+        <a class="btn" href="tel:+15593998484">Call Now</a>
+        <a class="btn ghost" href="mailto:jsautomotive559@gmail.com">Email Us</a>
+        <br>
+        <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=1148+7th+St%2C+Sanger%2C+CA" target="_blank" rel="noopener">Get Directions</a>
+        <p style="margin-top:22px;margin-bottom:0"><a class="fb-link" href="https://www.facebook.com/p/Js-Automotive-LLC-100092916344306/" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="M13.5 3H11a3.5 3.5 0 0 0-3.5 3.5V9H5v3.5h2.5V19h3.5v-6.5h2.6l.4-3.5h-3V6.8c0-.6.4-1 1-1h2.5V3Z" stroke="#177245" stroke-width="1.8" stroke-linejoin="round"/></svg> Follow us on Facebook</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- footer -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-brand">J&rsquo;s Automotive LLC<small>Sanger, California</small></p>
+        <p style="margin-top:14px">Dependable auto repair in Sanger, CA &mdash; tune-ups, brakes, oil changes, A/C service, smog checks, diagnostics and general repairs.</p>
+      </div>
+      <div class="foot-contact">
+        <strong style="color:#fff">Contact</strong><br>
+        1148 7th St, Sanger, CA, USA<br>
+        <a href="tel:+15593998484">(559) 399-8484</a><br>
+        <a href="mailto:jsautomotive559@gmail.com">jsautomotive559@gmail.com</a><br>
+        <a href="https://www.facebook.com/p/Js-Automotive-LLC-100092916344306/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+    <p class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> for J&rsquo;s Automotive LLC.</p>
+  </div>
+</footer>
+
+</body>
+</html>
