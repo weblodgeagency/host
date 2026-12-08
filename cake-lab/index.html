@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cake Lab — Bakery at Fredericton Boyce Farmers' Market</title>
+<meta name="description" content="Cake Lab — Swiss cake rolls, fresh fruit mochi and birthday cakes at the Fredericton Boyce Farmers' Market, 665 George St, Fredericton, NB.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cardo:wght@400;700&family=Hind:wght@400;600;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --blue:#2b4fb9; --blue-dark:#132451; --blue-deep:#152c6f; --blue-focus:#274496;
+    --gold:#b9952b; --gold-focus:#ad8919; --gold-light:#d8ba6b;
+    --ink:#1c1c1c; --grey:#4a4a4a; --light:#ebebeb; --white:#ffffff; --soft:#f7f5ef;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Hind',system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.6}
+  a{color:var(--blue);text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  /* Header — white bar, name left, nav right (Frank's layout) */
+  header{background:var(--white);border-bottom:1px solid var(--light);position:sticky;top:0;z-index:10}
+  .head{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;max-width:1080px;margin:0 auto}
+  .brand{font-family:'Cardo',serif;font-size:1.9rem;font-weight:700;color:var(--blue-dark);letter-spacing:.5px}
+  .brand span{color:var(--gold)}
+  nav a{margin-left:28px;font-weight:600;color:var(--blue-dark);font-size:.98rem}
+  nav a:hover{color:var(--blue)}
+  nav a.btn{color:#fff}
+  .btn{display:inline-block;background:var(--gold);color:#fff;font-weight:700;padding:13px 30px;border-radius:999px;font-size:1rem;transition:background .2s}
+  .btn:hover{background:var(--gold-focus)}
+  .btn.blue{background:var(--blue)}
+  .btn.blue:hover{background:var(--blue-focus)}
+
+  /* Hero — royal blue panel, Cardo headline, gold accent (Frank's hero) */
+  .hero{background:linear-gradient(135deg,var(--blue) 0%,var(--blue-deep) 60%,var(--blue-dark) 100%);color:#fff;text-align:center;padding:84px 24px 96px;position:relative;overflow:hidden}
+  .hero::before,.hero::after{content:"";position:absolute;border:2px solid rgba(216,186,107,.35);border-radius:50%}
+  .hero::before{width:340px;height:340px;top:-120px;left:-90px}
+  .hero::after{width:420px;height:420px;bottom:-220px;right:-110px}
+  .hero .script{font-family:'Dancing Script',cursive;font-size:2rem;color:var(--gold-light)}
+  .hero h1{font-family:'Cardo',serif;font-size:3.4rem;line-height:1.15;font-weight:700;margin:10px 0 18px}
+  .hero p{font-size:1.2rem;color:#dfe6fb;max-width:640px;margin:0 auto 30px}
+  .hero .btn{margin:0 6px}
+
+  /* Intro */
+  .intro{text-align:center;padding:64px 24px 24px;max-width:760px;margin:0 auto}
+  .intro h2,.section h2{font-family:'Cardo',serif;font-size:2.4rem;font-weight:700;color:var(--blue-dark);line-height:1.2}
+  .intro p{color:var(--grey);font-size:1.1rem;margin-top:14px}
+  .rule{width:64px;height:4px;background:var(--gold);border-radius:2px;margin:22px auto 0}
+
+  /* Cards — rounded, drop shadow, image-top style (Frank's card row) */
+  .section{padding:56px 0 24px}
+  .section .sub{text-align:center;color:var(--grey);max-width:640px;margin:12px auto 0}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;margin-top:40px}
+  .card{background:#fff;border:1px solid var(--light);border-radius:24px;overflow:hidden;box-shadow:0 10px 30px rgba(19,36,81,.12)}
+  .card .art{height:150px;display:flex;align-items:center;justify-content:center;font-family:'Dancing Script',cursive;font-size:2.6rem;color:#fff}
+  .card:nth-child(1) .art{background:linear-gradient(135deg,#b9952b,#d8ba6b)}
+  .card:nth-child(2) .art{background:linear-gradient(135deg,#2b4fb9,#759aee)}
+  .card:nth-child(3) .art{background:linear-gradient(135deg,#152c6f,#2b4fb9)}
+  .card:nth-child(4) .art{background:linear-gradient(135deg,#7a6321,#b9952b)}
+  .card .body{padding:26px 26px 30px;text-align:center}
+  .card h3{font-family:'Cardo',serif;font-size:1.5rem;color:var(--blue-dark);margin-bottom:8px}
+  .card p{color:var(--grey);font-size:1rem}
+  .card .tag{display:inline-block;margin-top:16px;background:var(--soft);color:var(--blue-dark);font-weight:600;font-size:.88rem;padding:6px 14px;border-radius:999px}
+
+  /* Christmas feature band */
+  .feature{background:var(--blue-dark);color:#fff;border-radius:24px;padding:48px 40px;margin:64px 0 8px;text-align:center}
+  .feature .script{font-family:'Dancing Script',cursive;font-size:1.9rem;color:var(--gold-light)}
+  .feature h2{font-family:'Cardo',serif;font-size:2.2rem;margin:8px 0 12px}
+  .feature p{color:#cdd8f7;max-width:620px;margin:0 auto}
+  .feature ul{list-style:none;margin-top:22px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+  .feature li{background:rgba(255,255,255,.1);border:1px solid rgba(216,186,107,.5);color:#fff;padding:9px 18px;border-radius:999px;font-weight:600}
+
+  /* Visit / contact — two columns */
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:56px 0 72px}
+  .panel{background:var(--soft);border-radius:24px;padding:36px}
+  .panel h2{font-family:'Cardo',serif;font-size:1.8rem;color:var(--blue-dark);margin-bottom:14px}
+  .panel p{color:var(--grey);margin-bottom:10px}
+  .panel strong{color:var(--ink)}
+  .panel .btn{margin-top:14px}
+  @media(max-width:720px){.visit{grid-template-columns:1fr}.hero h1{font-size:2.4rem}nav a:not(.btn){display:none}}
+
+  footer{background:var(--blue-dark);color:#cdd8f7;text-align:center;padding:40px 24px}
+  footer .brand{color:#fff}
+  footer p{margin-top:10px;font-size:.95rem}
+  footer a{color:var(--gold-light)}
+  .demo-note{font-size:.85rem;color:#8db3ff;margin-top:18px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="head">
+    <a class="brand" href="#">Cake <span>Lab</span></a>
+    <nav>
+      <a href="#treats">Our Treats</a>
+      <a href="#visit">Find Us</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="mailto:cakelabnature@gmail.com">Order Enquiry</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="script">Baked fresh for market day</div>
+  <h1>Start Your Saturday<br>The Cake Lab Way</h1>
+  <p>Swiss cake rolls, fresh fruit mochi and birthday cakes — made with care and brought fresh to the Fredericton Boyce Farmers' Market every Saturday.</p>
+  <a class="btn" href="#treats">See Our Treats</a>
+  <a class="btn blue" href="#visit">Find Us at the Market</a>
+</section>
+
+<section class="intro">
+  <h2>A Little Bakery With a Big Heart</h2>
+  <div class="rule"></div>
+  <p>Cake Lab is a small Fredericton bakery stall serving soft, light Swiss cake rolls, chewy fresh fruit mochi and celebration cakes — all made fresh for market day at the Boyce Farmers' Market.</p>
+</section>
+
+<section class="section wrap" id="treats">
+  <h2 style="text-align:center">Our Treats</h2>
+  <p class="sub">Everything is made fresh for Saturday market — come early, because the favourites go fast.</p>
+  <div class="cards">
+    <div class="card">
+      <div class="art">Swiss Rolls</div>
+      <div class="body">
+        <h3>Swiss Cake Rolls</h3>
+        <p>Soft, light sponge rolled with creamy fillings — our signature bake.</p>
+        <span class="tag">Thai Milk Tea &middot; Tiramisu &middot; Pandan Mango Coconut</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="art">Mochi</div>
+      <div class="body">
+        <h3>Fresh Fruit Mochi</h3>
+        <p>Soft, chewy mochi wrapped around fresh fruit — a market favourite.</p>
+        <span class="tag">Made fresh for market day</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="art">Birthdays</div>
+      <div class="body">
+        <h3>Birthday Cakes</h3>
+        <p>Celebration cakes made to order for your special day.</p>
+        <span class="tag">Order by email</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="art">Market Day</div>
+      <div class="body">
+        <h3>At the Market</h3>
+        <p>Find us at our stall at the Fredericton Boyce Farmers' Market on Saturdays.</p>
+        <span class="tag">665 George St, Fredericton</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="feature">
+    <div class="script">New for the season</div>
+    <h2>Christmas Treats Are Here</h2>
+    <p>Fresh from our latest market day — seasonal specials alongside the favourites.</p>
+    <ul>
+      <li>Christmas Snow Mochi</li>
+      <li>Thai Milk Tea Pudding Swiss Roll</li>
+      <li>Tiramisu Swiss Roll</li>
+      <li>Fresh Fruit Mochi</li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap visit" id="visit">
+  <div class="panel">
+    <h2>Find Us</h2>
+    <p><strong>Fredericton Boyce Farmers' Market</strong><br>665 George St<br>Fredericton, NB E3B 1K4</p>
+    <p>Come and see us at the market on <strong>Saturdays</strong>.</p>
+    <a class="btn blue" href="https://www.google.com/maps/search/?api=1&amp;query=Cake+Lab+665+George+St+Fredericton+NB" target="_blank" rel="noopener">Get Directions</a>
+  </div>
+  <div class="panel" id="contact">
+    <h2>Get in Touch</h2>
+    <p>Questions or a birthday cake order? Email us — we'd love to hear from you.</p>
+    <p><strong>Email:</strong> <a href="mailto:cakelabnature@gmail.com">cakelabnature@gmail.com</a></p>
+    <p><strong>Facebook:</strong> <a href="https://www.facebook.com/p/Cake-Lab-61556718532710/" target="_blank" rel="noopener">Cake Lab on Facebook</a></p>
+    <p>Follow us on Facebook for what's fresh each market day.</p>
+    <a class="btn" href="mailto:cakelabnature@gmail.com">Email Cake Lab</a>
+  </div>
+</section>
+
+<footer>
+  <div class="brand">Cake <span>Lab</span></div>
+  <p>Swiss cake rolls &middot; Fresh fruit mochi &middot; Birthday cakes<br>Fredericton Boyce Farmers' Market, 665 George St, Fredericton, NB</p>
+  <p class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency">WebLodge</a>.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Slice of Fundy — Bakery in Saint John, NB</title>
+<meta name="description" content="A Slice of Fundy — a bakery in Saint John, New Brunswick. Homemade cheesecakes, cinnamon rolls, sticky buns and soups.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cardo:wght@400;700&family=Hind:wght@400;600;700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --blue:#2b4fb9;
+    --navy:#132451;
+    --navy-deep:#152c6e;
+    --gold:#d8ba6b;
+    --gold-dark:#b9952b;
+    --red:#ba1a1a;
+    --cream:#f9f7f6;
+    --white:#ffffff;
+    --ink:#1c2e5c;
+    --muted:#4a4a4a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Hind",Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.6}
+  a{color:var(--blue);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+
+  /* Header — logo text left, nav centre, order button right */
+  header{background:var(--white);border-bottom:3px solid var(--gold);position:sticky;top:0;z-index:10}
+  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px 24px;max-width:1100px;margin:0 auto}
+  .brand{font-family:"Cardo",Georgia,serif;font-weight:700;font-size:30px;color:var(--navy);line-height:1.1;white-space:nowrap}
+  .brand span{color:var(--gold-dark)}
+  nav{display:flex;gap:28px}
+  nav a{font-weight:600;color:var(--navy);font-size:16px}
+  nav a:hover{color:var(--blue)}
+  .btn{display:inline-block;background:var(--blue);color:#fff;font-weight:700;padding:12px 26px;border-radius:4px;font-size:16px;border:none;cursor:pointer}
+  .btn:hover{background:var(--navy-deep);text-decoration:none}
+  .btn.gold{background:var(--gold-dark)}
+  .btn.gold:hover{background:#957200}
+
+  /* Hero */
+  .hero{background:var(--cream);text-align:center;padding:84px 24px 72px;border-bottom:1px solid #ebebeb}
+  .hero .script{font-family:"Dancing Script",cursive;font-size:34px;color:var(--gold-dark);margin-bottom:8px}
+  .hero h1{font-family:"Cardo",Georgia,serif;font-size:56px;font-weight:700;color:var(--navy);line-height:1.1;margin-bottom:18px}
+  .hero p{font-size:19px;color:var(--muted);max-width:640px;margin:0 auto 28px}
+  .hero .rule{width:90px;height:4px;background:var(--gold);margin:0 auto 28px}
+
+  /* Category cards */
+  .cards{padding:64px 0 32px}
+  .cards h2,.section-title{font-family:"Cardo",Georgia,serif;font-size:38px;font-weight:700;color:var(--navy);text-align:center;margin-bottom:6px}
+  .section-sub{text-align:center;color:var(--muted);font-size:18px;margin-bottom:36px}
+  .card-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .card{border:1px solid #ebebeb;border-radius:8px;overflow:hidden;background:var(--white);box-shadow:0 2px 10px rgba(19,36,81,.07)}
+  .card .thumb{height:150px;display:flex;align-items:center;justify-content:center;font-family:"Cardo",Georgia,serif;font-size:26px;font-weight:700;color:#fff;text-align:center;padding:16px}
+  .card .thumb.t1{background:linear-gradient(135deg,#2b4fb9,#132451)}
+  .card .thumb.t2{background:linear-gradient(135deg,#b9952b,#7a6321)}
+  .card .thumb.t3{background:linear-gradient(135deg,#ba1a1a,#7a1a1a)}
+  .card .thumb.t4{background:linear-gradient(135deg,#152c6e,#2b4fb9)}
+  .card .body{padding:20px}
+  .card h3{font-family:"Cardo",Georgia,serif;font-size:22px;color:var(--navy);margin-bottom:4px}
+  .card .tag{font-family:"Dancing Script",cursive;font-size:21px;color:var(--gold-dark);margin-bottom:8px}
+  .card p{font-size:15px;color:var(--muted)}
+
+  /* Story */
+  .story{background:var(--navy);color:#fff;text-align:center;padding:72px 24px}
+  .story .script{font-family:"Dancing Script",cursive;font-size:32px;color:var(--gold);margin-bottom:10px}
+  .story h2{font-family:"Cardo",Georgia,serif;font-size:40px;font-weight:700;margin-bottom:16px}
+  .story p{font-size:18px;max-width:680px;margin:0 auto;color:#dfeaff}
+
+  /* Fresh this week */
+  .fresh{padding:64px 0;background:var(--cream)}
+  .fresh-list{max-width:720px;margin:0 auto}
+  .fresh-item{display:flex;justify-content:space-between;gap:20px;background:var(--white);border:1px solid #ebebeb;border-radius:8px;padding:20px 24px;margin-bottom:14px}
+  .fresh-item h3{font-family:"Cardo",Georgia,serif;font-size:22px;color:var(--navy)}
+  .fresh-item p{font-size:15px;color:var(--muted)}
+  .fresh-item .badge{flex-shrink:0;font-weight:700;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:var(--red);border:1px solid var(--red);border-radius:20px;padding:6px 12px;height:fit-content;white-space:nowrap}
+  .note{max-width:720px;margin:24px auto 0;text-align:center;color:var(--muted);font-size:15px}
+
+  /* Visit */
+  .visit{padding:64px 0}
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;max-width:900px;margin:0 auto}
+  .visit-box{border:1px solid #ebebeb;border-radius:8px;padding:28px}
+  .visit-box h3{font-family:"Cardo",Georgia,serif;font-size:24px;color:var(--navy);margin-bottom:12px}
+  .visit-box p{font-size:17px;margin-bottom:8px}
+  .visit-box .label{font-weight:700;color:var(--navy);text-transform:uppercase;font-size:13px;letter-spacing:1px}
+  .cta-band{background:var(--blue);color:#fff;text-align:center;padding:56px 24px}
+  .cta-band h2{font-family:"Cardo",Georgia,serif;font-size:36px;margin-bottom:12px}
+  .cta-band p{font-size:18px;margin-bottom:24px;color:#dfeaff}
+  .cta-band .btn{background:#fff;color:var(--navy)}
+  .cta-band .btn:hover{background:var(--gold);color:var(--navy)}
+
+  footer{background:var(--navy);color:#cfdfff;text-align:center;padding:32px 24px;font-size:15px}
+  footer a{color:var(--gold)}
+  footer .fbrand{font-family:"Cardo",Georgia,serif;font-size:22px;color:#fff;margin-bottom:8px}
+
+  @media (max-width:860px){
+    .card-grid{grid-template-columns:1fr 1fr}
+    .visit-grid{grid-template-columns:1fr}
+    .hero h1{font-size:40px}
+    nav{display:none}
+    .brand{font-size:24px}
+  }
+  @media (max-width:520px){
+    .card-grid{grid-template-columns:1fr}
+    .hero h1{font-size:32px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a class="brand" href="#">A Slice <span>of</span> Fundy</a>
+    <nav>
+      <a href="#bakery">Bakery</a>
+      <a href="#fresh">Fresh This Week</a>
+      <a href="#visit">Visit Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="#contact">Order Here</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="script">Homemade, baked with love in Saint John</div>
+  <h1>Start Your Day<br>The Fundy Way</h1>
+  <div class="rule"></div>
+  <p>A Slice of Fundy is a neighbourhood bakery in Saint John, New Brunswick — homemade cheesecakes, cinnamon rolls, sticky buns and hearty soups, baked fresh for our community.</p>
+  <a class="btn gold" href="#bakery">See What We Bake</a>
+</section>
+
+<section class="cards" id="bakery">
+  <div class="wrap">
+    <h2 class="section-title">Our Bakery</h2>
+    <p class="section-sub">Sweet delights, baked fresh</p>
+    <div class="card-grid">
+      <div class="card">
+        <div class="thumb t1">Cheesecakes</div>
+        <div class="body">
+          <h3>Homemade Cheesecakes</h3>
+          <div class="tag">Rich &amp; creamy</div>
+          <p>Homemade cheesecakes, baked from scratch — the perfect treat for any occasion.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="thumb t2">Cinnamon Rolls</div>
+        <div class="body">
+          <h3>Cinnamon Rolls</h3>
+          <div class="tag">Warm from the oven</div>
+          <p>Soft, gooey cinnamon rolls, baked fresh and best enjoyed warm.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="thumb t3">Sticky Buns</div>
+        <div class="body">
+          <h3>Sticky Buns</h3>
+          <div class="tag">Sweet &amp; sticky</div>
+          <p>Classic sticky buns, baked fresh — a sweet favourite with your morning coffee.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="thumb t4">Soups</div>
+        <div class="body">
+          <h3>Homemade Soups</h3>
+          <div class="tag">Hearty &amp; warming</div>
+          <p>Homemade soups, made fresh — comfort in a bowl, perfect for a Fundy day.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="story">
+  <div class="script">Come alone. Come with friends.</div>
+  <h2>A Slice of Fundy is not just a bakery, it&rsquo;s a place to be!</h2>
+  <p>Drop by for something sweet or something warming — from a homemade cheesecake to a bowl of soup. Everything is baked and made fresh, right here in Saint John.</p>
+</section>
+
+<section class="fresh" id="fresh">
+  <div class="wrap">
+    <h2 class="section-title">Fresh This Week</h2>
+    <p class="section-sub">From our latest bakes — 5 December 2026</p>
+    <div class="fresh-list">
+      <div class="fresh-item">
+        <div>
+          <h3>Lemon Meringue Croissants</h3>
+          <p>Flaky croissants with bright lemon meringue — fresh from our latest bake.</p>
+        </div>
+        <span class="badge">New</span>
+      </div>
+      <div class="fresh-item">
+        <div>
+          <h3>Gluten Free Chocolate Cupcakes</h3>
+          <p>Rich chocolate cupcakes, gluten free — baked fresh for everyone to enjoy.</p>
+        </div>
+        <span class="badge">Gluten Free</span>
+      </div>
+      <div class="fresh-item">
+        <div>
+          <h3>Creamy Chicken Tortellini Soup</h3>
+          <p>A creamy, hearty chicken tortellini soup — comfort in a bowl.</p>
+        </div>
+        <span class="badge">Soup of the Week</span>
+      </div>
+    </div>
+    <p class="note">Our menu changes with what&rsquo;s fresh — message us on Facebook or call ahead to see what&rsquo;s baking today.</p>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <h2 class="section-title">Visit Us</h2>
+    <p class="section-sub">A Slice of Fundy — Saint John, New Brunswick</p>
+    <div class="visit-grid">
+      <div class="visit-box">
+        <h3>Find Us</h3>
+        <p><span class="label">Address</span><br>15B Fulton Lane<br>Saint John, NB E2H 2W4, Canada</p>
+        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=A+Slice+of+Fundy+15B+Fulton+Lane+Saint+John+NB" target="_blank" rel="noopener">Get directions on Google Maps &rarr;</a></p>
+      </div>
+      <div class="visit-box" id="contact">
+        <h3>Get In Touch</h3>
+        <p><span class="label">Phone</span><br><a href="tel:+15062149581">+1 506-214-9581</a></p>
+        <p><span class="label">Email</span><br><a href="mailto:asliceoffundy@gmail.com">asliceoffundy@gmail.com</a></p>
+        <p><span class="label">Facebook</span><br><a href="https://www.facebook.com/p/A-Slice-of-Fundy-61566449730755/" target="_blank" rel="noopener">A Slice of Fundy on Facebook</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <h2>Craving something homemade?</h2>
+  <p>Message us on Facebook or give us a call — we&rsquo;d love to bake for you.</p>
+  <a class="btn" href="https://www.facebook.com/p/A-Slice-of-Fundy-61566449730755/" target="_blank" rel="noopener">Message Us on Facebook</a>
+</section>
+
+<footer>
+  <div class="fbrand">A Slice of Fundy</div>
+  <p>15B Fulton Lane, Saint John, NB E2H 2W4 &middot; +1 506-214-9581 &middot; <a href="mailto:asliceoffundy@gmail.com">asliceoffundy@gmail.com</a></p>
+  <p style="margin-top:12px">This is a free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</p>
+</footer>
+
+</body>
+</html>
