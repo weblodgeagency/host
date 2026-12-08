@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Cheyenne Cup | Family-Owned Cafe in Downtown Cheyenne, WY</title>
+<meta name="description" content="The Cheyenne Cup is a family-owned downtown cafe in Cheyenne, Wyoming — coffee, espresso, chai, smoothies, Italian sodas, breakfast burritos, kolaches and fresh-baked food.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FBF7F0;
+    --cream-2:#F3EBDF;
+    --espresso:#2E2118;
+    --espresso-soft:#5C4636;
+    --caramel:#B4763B;
+    --caramel-dark:#96602C;
+    --line:#E3D7C6;
+    --white:#FFFFFF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+    background:var(--cream);
+    color:var(--espresso);
+    line-height:1.65;
+    font-size:17px;
+  }
+  a{color:var(--caramel-dark);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  /* ---------- Header (Brio-style: centred wordmark, simple nav) ---------- */
+  header{
+    background:var(--white);
+    border-bottom:1px solid var(--line);
+    padding:26px 0 18px;
+    text-align:center;
+  }
+  .wordmark{
+    font-family:'Fraunces',Georgia,serif;
+    font-size:44px;
+    font-weight:700;
+    letter-spacing:.01em;
+    color:var(--espresso);
+    line-height:1.1;
+  }
+  .wordmark span{color:var(--caramel)}
+  .tagline{
+    margin-top:6px;
+    font-size:13px;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    color:var(--espresso-soft);
+  }
+  nav{margin-top:18px}
+  nav a{
+    display:inline-block;
+    margin:0 16px;
+    font-size:14px;
+    font-weight:600;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:var(--espresso);
+  }
+  nav a:hover{color:var(--caramel-dark);text-decoration:none}
+  .header-phone{
+    margin-top:14px;
+    font-size:15px;
+    color:var(--espresso-soft);
+  }
+  .header-phone a{font-weight:700;color:var(--espresso)}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    background:var(--espresso);
+    color:#FBF7F0;
+    text-align:center;
+    padding:88px 24px 84px;
+  }
+  .hero .eyebrow{
+    font-size:13px;
+    letter-spacing:.28em;
+    text-transform:uppercase;
+    color:#D9A86C;
+    font-weight:600;
+  }
+  .hero h1{
+    font-family:'Fraunces',Georgia,serif;
+    font-size:56px;
+    font-weight:600;
+    line-height:1.12;
+    max-width:760px;
+    margin:18px auto 0;
+  }
+  .hero .rule{
+    width:56px;height:3px;background:var(--caramel);
+    margin:28px auto 0;border:0;
+  }
+  .hero p{
+    max-width:640px;
+    margin:22px auto 0;
+    font-size:19px;
+    color:#EDE3D3;
+  }
+  .hero .cta-row{margin-top:34px}
+  .btn{
+    display:inline-block;
+    background:var(--caramel);
+    color:#fff;
+    font-weight:700;
+    font-size:15px;
+    letter-spacing:.06em;
+    padding:15px 32px;
+    border-radius:999px;
+    text-transform:uppercase;
+  }
+  .btn:hover{background:var(--caramel-dark);text-decoration:none}
+  .btn.ghost{
+    background:transparent;
+    color:#FBF7F0;
+    border:2px solid #FBF7F0;
+    margin-left:12px;
+  }
+  .btn.ghost:hover{background:rgba(251,247,240,.12)}
+
+  /* ---------- Sections (Brio-style: centred headings, thin divider) ---------- */
+  section{padding:72px 0}
+  .section-head{text-align:center;max-width:720px;margin:0 auto 48px}
+  .section-head .kicker{
+    font-size:13px;
+    letter-spacing:.26em;
+    text-transform:uppercase;
+    color:var(--caramel-dark);
+    font-weight:700;
+  }
+  .section-head h2{
+    font-family:'Fraunces',Georgia,serif;
+    font-size:40px;
+    font-weight:600;
+    line-height:1.15;
+    margin-top:12px;
+  }
+  .section-head .rule{
+    width:56px;height:3px;background:var(--caramel);
+    margin:22px auto 0;border:0;
+  }
+  .section-head p{margin-top:18px;color:var(--espresso-soft);font-size:18px}
+
+  /* ---------- Menu / collections grid ---------- */
+  .menu-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:24px;
+  }
+  .menu-card{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:34px 32px;
+  }
+  .menu-card h3{
+    font-family:'Fraunces',Georgia,serif;
+    font-size:26px;
+    font-weight:600;
+  }
+  .menu-card .card-rule{
+    width:36px;height:3px;background:var(--caramel);
+    margin:14px 0 16px;border:0;
+  }
+  .menu-card p{color:var(--espresso-soft)}
+  .menu-card ul{list-style:none;margin-top:14px}
+  .menu-card li{
+    padding:9px 0;
+    border-top:1px solid var(--line);
+    font-weight:500;
+  }
+  .menu-card li:first-child{border-top:0}
+
+  /* ---------- Popular now ---------- */
+  .popular{background:var(--cream-2)}
+  .popular-list{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+  }
+  .popular-item{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:30px 26px;
+    text-align:center;
+  }
+  .popular-item .badge{
+    display:inline-block;
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:.2em;
+    text-transform:uppercase;
+    color:var(--caramel-dark);
+  }
+  .popular-item h3{
+    font-family:'Fraunces',Georgia,serif;
+    font-size:24px;
+    font-weight:600;
+    margin-top:10px;
+  }
+  .popular-item p{margin-top:10px;color:var(--espresso-soft);font-size:16px}
+
+  /* ---------- About ---------- */
+  .about-text{
+    max-width:720px;
+    margin:0 auto;
+    text-align:center;
+    font-size:19px;
+    color:var(--espresso-soft);
+  }
+  .about-text strong{color:var(--espresso)}
+
+  /* ---------- Visit ---------- */
+  .visit{background:var(--espresso);color:#FBF7F0}
+  .visit .section-head h2{color:#FBF7F0}
+  .visit .section-head p{color:#EDE3D3}
+  .visit-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+    text-align:center;
+  }
+  .visit-box h3{
+    font-family:'Fraunces',Georgia,serif;
+    font-size:22px;
+    font-weight:600;
+    margin-bottom:10px;
+  }
+  .visit-box p{color:#EDE3D3}
+  .visit-box a{color:#E8B877;font-weight:600}
+  .visit-box .rule{
+    width:36px;height:3px;background:var(--caramel);
+    margin:0 auto 16px;border:0;
+  }
+
+  /* ---------- Footer ---------- */
+  footer{
+    background:#241811;
+    color:#CBB9A6;
+    text-align:center;
+    padding:44px 24px;
+    font-size:15px;
+  }
+  footer .wordmark{font-size:28px;color:#FBF7F0}
+  footer p{margin-top:12px}
+  footer a{color:#E8B877}
+
+  @media (max-width:760px){
+    .wordmark{font-size:34px}
+    .hero h1{font-size:38px}
+    .section-head h2{font-size:32px}
+    .menu-grid,.popular-list,.visit-grid{grid-template-columns:1fr}
+    .btn.ghost{margin-left:0;margin-top:12px}
+    section{padding:56px 0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="wordmark">The Cheyenne <span>Cup</span></div>
+    <div class="tagline">Family-Owned &middot; Downtown Cheyenne, Wyoming</div>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#visit">Visit Us</a>
+    </nav>
+    <p class="header-phone">Call us: <a href="tel:+13076377375">(307) 637-7375</a></p>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Downtown Cheyenne &middot; Wyoming</p>
+    <h1>We're glad you're here, make yourself at home!</h1>
+    <hr class="rule">
+    <p>A family-owned downtown cafe serving coffee, espresso and fresh-baked food — right in the heart of Cheyenne.</p>
+    <div class="cta-row">
+      <a class="btn" href="#menu">See the Menu</a>
+      <a class="btn ghost" href="#visit">Visit Us</a>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Choose Your Coffee Adventure</p>
+      <h2>Our Menu</h2>
+      <hr class="rule">
+      <p>Good coffee, honest food, and a warm welcome — every day in downtown Cheyenne.</p>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <h3>Coffee &amp; Espresso</h3>
+        <hr class="card-rule">
+        <p>Your morning cup, made the way you like it.</p>
+        <ul>
+          <li>Coffee</li>
+          <li>Espresso</li>
+        </ul>
+      </div>
+      <div class="menu-card">
+        <h3>Chai, Smoothies &amp; Sodas</h3>
+        <hr class="card-rule">
+        <p>Something for every taste — hot, cold, or fizzy.</p>
+        <ul>
+          <li>Chai</li>
+          <li>Smoothies</li>
+          <li>Italian sodas</li>
+        </ul>
+      </div>
+      <div class="menu-card">
+        <h3>Breakfast</h3>
+        <hr class="card-rule">
+        <p>Hearty, fresh-baked food to start your day right.</p>
+        <ul>
+          <li>Breakfast burritos</li>
+          <li>Kolaches</li>
+          <li>Fresh-baked food</li>
+        </ul>
+      </div>
+      <div class="menu-card">
+        <h3>Fresh-Baked Food</h3>
+        <hr class="card-rule">
+        <p>Baked fresh for you — the perfect partner to your coffee.</p>
+        <ul>
+          <li>Fresh-baked food, daily</li>
+          <li>Kolaches</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="popular">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Popular Now!</p>
+      <h2>Cheyenne Favorites</h2>
+      <hr class="rule">
+    </div>
+    <div class="popular-list">
+      <div class="popular-item">
+        <span class="badge">Popular Now</span>
+        <h3>Breakfast Burritos</h3>
+        <p>A hearty start to your morning, made fresh in our downtown cafe.</p>
+      </div>
+      <div class="popular-item">
+        <span class="badge">Popular Now</span>
+        <h3>Kolaches</h3>
+        <p>Fresh-baked and ready with your coffee — a Cheyenne Cup favorite.</p>
+      </div>
+      <div class="popular-item">
+        <span class="badge">Popular Now</span>
+        <h3>Italian Sodas</h3>
+        <p>Bright, fizzy and refreshing — a lighter way to enjoy the cafe.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">About Us</p>
+      <h2>A Family-Owned Downtown Cafe</h2>
+      <hr class="rule">
+    </div>
+    <p class="about-text">The Cheyenne Cup is a <strong>family-owned cafe in downtown Cheyenne, Wyoming</strong>. We serve coffee, espresso, chai, smoothies and Italian sodas, alongside breakfast burritos, kolaches and fresh-baked food. Pop in and see us — we can't wait to welcome you!</p>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Pop In &amp; See Us</p>
+      <h2>Visit The Cheyenne Cup</h2>
+      <hr class="rule">
+      <p>We're right in the heart of downtown Cheyenne — come and say hello.</p>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-box">
+        <h3>Find Us</h3>
+        <hr class="rule">
+        <p>1611 Carey Ave<br>Cheyenne, WY 82001</p>
+      </div>
+      <div class="visit-box">
+        <h3>Call or Email</h3>
+        <hr class="rule">
+        <p><a href="tel:+13076377375">(307) 637-7375</a><br><a href="mailto:Thecheyennecup@gmail.com">Thecheyennecup@gmail.com</a></p>
+      </div>
+      <div class="visit-box">
+        <h3>Follow Us</h3>
+        <hr class="rule">
+        <p>See what's fresh on our Facebook page:<br><a href="https://www.facebook.com/thecheyennecup" target="_blank" rel="noopener">facebook.com/thecheyennecup</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="wordmark">The Cheyenne Cup</div>
+    <p>1611 Carey Ave, Cheyenne, WY 82001 &middot; (307) 637-7375</p>
+    <p>This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>

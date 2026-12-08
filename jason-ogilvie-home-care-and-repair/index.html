@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jason Ogilvie Home Care and Repair | Handyman in Kasson, MN</title>
+<meta name="description" content="Jason Ogilvie Home Care and Repair — home care and repair, bathroom remodels and carpet cleaning in Kasson, Minnesota. Call (507) 421-8494.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1f3a5f;
+    --navy-dark:#16293f;
+    --amber:#e8a33d;
+    --amber-dark:#c9831f;
+    --cream:#f7f5f0;
+    --ink:#1e2a38;
+    --muted:#5b6b7c;
+    --line:#e3ded4;
+    --white:#ffffff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);background:var(--white);line-height:1.6}
+  h1,h2,h3{font-family:'Archivo',sans-serif;color:var(--navy);line-height:1.15}
+  a{color:var(--navy)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  /* Header */
+  header{border-bottom:1px solid var(--line);background:var(--white);position:sticky;top:0;z-index:10}
+  .header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 24px;max-width:1080px;margin:0 auto}
+  .brand{font-family:'Archivo',sans-serif;font-weight:800;font-size:20px;color:var(--navy);text-decoration:none;line-height:1.2}
+  .brand span{display:block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--amber-dark)}
+  .header-phone{text-align:right}
+  .header-phone a{font-family:'Archivo',sans-serif;font-weight:700;font-size:18px;color:var(--navy);text-decoration:none;white-space:nowrap}
+  .header-phone small{display:block;color:var(--muted);font-size:12px}
+  nav{display:flex;gap:22px}
+  nav a{font-size:14px;font-weight:600;color:var(--muted);text-decoration:none}
+  nav a:hover{color:var(--navy)}
+  @media(max-width:760px){nav{display:none}.header-phone a{font-size:15px}}
+  /* Hero */
+  .hero{background:var(--navy);color:#fff;padding:72px 0 64px}
+  .hero h1{color:#fff;font-size:clamp(34px,5vw,56px);font-weight:800;max-width:720px}
+  .hero p.lede{color:#d7dee8;font-size:18px;max-width:640px;margin:20px 0 28px}
+  .hero-points{list-style:none;display:flex;flex-wrap:wrap;gap:10px 28px;margin:0 0 32px}
+  .hero-points li{color:#fff;font-weight:600;font-size:15px;padding-left:26px;position:relative}
+  .hero-points li::before{content:"✓";position:absolute;left:0;color:var(--amber);font-weight:800}
+  .btn{display:inline-block;font-family:'Archivo',sans-serif;font-weight:700;font-size:16px;text-decoration:none;padding:14px 28px;border-radius:8px;transition:.15s}
+  .btn-amber{background:var(--amber);color:var(--navy-dark)}
+  .btn-amber:hover{background:#f2b45c}
+  .btn-ghost{border:2px solid #fff;color:#fff;margin-left:12px}
+  .btn-ghost:hover{background:rgba(255,255,255,.12)}
+  /* Estimate band */
+  .estimate{background:var(--cream);padding:56px 0;border-bottom:1px solid var(--line)}
+  .estimate .card{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:36px;max-width:720px}
+  .estimate h2{font-size:28px;margin-bottom:8px}
+  .estimate p{color:var(--muted);margin-bottom:20px}
+  .estimate ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 24px;margin-bottom:24px}
+  .estimate ul li{font-weight:600;font-size:14px;color:var(--navy);padding-left:22px;position:relative}
+  .estimate ul li::before{content:"✓";position:absolute;left:0;color:var(--amber-dark);font-weight:800}
+  /* Sections */
+  section{padding:64px 0}
+  .section-head{max-width:640px;margin-bottom:36px}
+  .section-head h2{font-size:32px;margin-bottom:10px}
+  .section-head p{color:var(--muted);font-size:17px}
+  .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  @media(max-width:860px){.grid4{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:1fr}}
+  .card{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:26px}
+  .card h3{font-size:19px;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:15px}
+  .card .num{font-family:'Archivo',sans-serif;font-weight:800;font-size:14px;color:var(--amber-dark);letter-spacing:.08em}
+  .icon{width:52px;height:52px;border-radius:12px;background:var(--cream);display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:16px}
+  /* Areas */
+  .areas{background:var(--cream);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .areas .card p strong{color:var(--navy)}
+  /* Personal */
+  .personal h2{font-size:32px;margin-bottom:14px}
+  .personal p{color:var(--muted);font-size:17px;max-width:720px;margin-bottom:14px}
+  /* Steps */
+  .steps{background:var(--navy);color:#fff}
+  .steps h2{color:#fff;font-size:32px;margin-bottom:36px}
+  .steps .card{background:transparent;border:1px solid rgba(255,255,255,.25)}
+  .steps .card h3{color:#fff}
+  .steps .card p{color:#d7dee8}
+  .steps .num{color:var(--amber)}
+  /* FAQ */
+  .faq-item{border-bottom:1px solid var(--line);padding:22px 0}
+  .faq-item h3{font-size:19px;margin-bottom:6px}
+  .faq-item p{color:var(--muted);max-width:720px}
+  /* Contact */
+  .contact{background:var(--cream);border-top:1px solid var(--line)}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  @media(max-width:760px){.contact-grid{grid-template-columns:1fr}}
+  .contact .card p{margin-bottom:6px}
+  .contact .card a{font-weight:600}
+  .big-phone{font-family:'Archivo',sans-serif;font-size:26px;font-weight:800;color:var(--navy);text-decoration:none}
+  /* Footer */
+  footer{background:var(--navy-dark);color:#c9d4e0;padding:40px 0;font-size:14px}
+  footer a{color:#fff}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a class="brand" href="#">Jason Ogilvie<span>Home Care &amp; Repair</span></a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#how">How a job works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-phone">
+      <a href="tel:+15074218494">(507) 421-8494</a>
+      <small>Call or text</small>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Kasson's handyman, for home care and repair big and small.</h1>
+    <p class="lede">A bathroom that needs a full remodel, a carpet that needs cleaning, or the everyday care your home needs to stay in good shape — it's the same phone number, the same standard, and a local handyman who does the work himself.</p>
+    <ul class="hero-points">
+      <li>Quality Workmanship</li>
+      <li>Local &middot; Kasson, MN</li>
+      <li>Call or Text</li>
+    </ul>
+    <a class="btn btn-amber" href="tel:+15074218494">Call (507) 421-8494</a>
+    <a class="btn btn-ghost" href="https://www.facebook.com/Jasonogilviehomecarerepair" target="_blank" rel="noopener">See our work on Facebook</a>
+  </div>
+</section>
+
+<section class="estimate">
+  <div class="wrap">
+    <div class="card">
+      <h2>Request a Free Estimate</h2>
+      <p>Call or send a message on Facebook and tell us what your home needs. We'll talk through the job and arrange a time to take a look.</p>
+      <ul>
+        <li>Free Estimates</li>
+        <li>Local &middot; Kasson, MN</li>
+        <li>Reliable &amp; Professional</li>
+      </ul>
+      <a class="btn btn-amber" href="tel:+15074218494">Call (507) 421-8494</a>
+      <a class="btn" style="border:2px solid var(--navy);color:var(--navy);margin-left:12px" href="https://www.facebook.com/Jasonogilviehomecarerepair" target="_blank" rel="noopener">Message on Facebook</a>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>A better handyman experience</h2>
+      <p>One call for the things your home needs — from a full remodel to the everyday care that keeps a home in good shape.</p>
+    </div>
+    <div class="grid3">
+      <div class="card">
+        <div class="icon">🛠️</div>
+        <h3>Home Care &amp; Repair</h3>
+        <p>General home care and repair work around the house, done by a local handyman who knows the home he's working on.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🚿</div>
+        <h3>Bathroom Remodels</h3>
+        <p>Full floor-to-ceiling bathroom remodels — from demo right through to the finished room.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🧹</div>
+        <h3>Carpet Cleaning</h3>
+        <p>Carpet cleaning as part of keeping your home fresh, clean and well looked after.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Areas we serve</h2>
+      <p>We work in Kasson and the surrounding area in southeastern Minnesota.</p>
+    </div>
+    <div class="grid3">
+      <div class="card">
+        <h3>Kasson, MN</h3>
+        <p><strong>Home base.</strong> 504 2nd Ave NE, Kasson, MN 55944.</p>
+      </div>
+      <div class="card">
+        <h3>Home care &amp; repair</h3>
+        <p><strong>One call</strong> for the repair and care jobs on your list.</p>
+      </div>
+      <div class="card">
+        <h3>Bathroom remodels</h3>
+        <p><strong>Full remodels,</strong> from demo to finished room.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="personal">
+  <div class="wrap">
+    <h2>Not a call center. A local handyman.</h2>
+    <p>When you contact us, your name doesn't get passed around. It goes to Jason Ogilvie — the person who shows up, does the job, and picks up the phone.</p>
+    <p>Jason Ogilvie Home Care and Repair is a local Kasson business. See recent work, including a full bathroom demo and remodel, on our Facebook page.</p>
+    <a class="btn btn-amber" href="https://www.facebook.com/Jasonogilviehomecarerepair" target="_blank" rel="noopener">See recent work on Facebook</a>
+  </div>
+</section>
+
+<section class="steps" id="how">
+  <div class="wrap">
+    <h2>How a job works</h2>
+    <div class="grid4">
+      <div class="card"><p class="num">01</p><h3>Tell us the job</h3><p>Call, text or message us on Facebook and describe what needs doing.</p></div>
+      <div class="card"><p class="num">02</p><h3>We follow up</h3><p>We get in touch to ask anything a description doesn't show.</p></div>
+      <div class="card"><p class="num">03</p><h3>You get a quote</h3><p>The quote covers the work described, and nothing starts until you agree to it.</p></div>
+      <div class="card"><p class="num">04</p><h3>The work is scheduled</h3><p>Once you've agreed to the quote, the work goes on the calendar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Questions, answered</h2>
+    </div>
+    <div class="faq-item">
+      <h3>How do I get an estimate?</h3>
+      <p>Call or text (507) 421-8494, or send a message through our Facebook page. Tell us what needs doing and we'll talk through the job.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Where are you based?</h3>
+      <p>504 2nd Ave NE, Kasson, MN 55944. We serve Kasson and the surrounding area.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Do you show your recent work?</h3>
+      <p>Yes — recent jobs, including a full floor-to-ceiling bathroom demo and remodel, are posted on our Facebook page.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Have a project in mind?</h2>
+      <p>Tell us about the job — call, text or message us on Facebook.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="card">
+        <h3>Call or text</h3>
+        <a class="big-phone" href="tel:+15074218494">(507) 421-8494</a>
+        <p>Jason Ogilvie Home Care and Repair</p>
+      </div>
+      <div class="card">
+        <h3>Find us</h3>
+        <p>504 2nd Ave NE<br>Kasson, MN 55944</p>
+        <p><a href="https://www.facebook.com/Jasonogilviehomecarerepair" target="_blank" rel="noopener">facebook.com/Jasonogilviehomecarerepair</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Jason Ogilvie Home Care and Repair &middot; Kasson, MN &middot; (507) 421-8494</span>
+    <span>Free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
