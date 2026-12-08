@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Affordable Tree Service — Tree Surgeon in Sacramento, CA</title>
+<meta name="description" content="Affordable Tree Service has served the Sacramento area for over 10 years. Tree trimming, tree removal, stump grinding, tree care and emergency tree services. Free estimates. Licensed and insured.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#1e4d2b;
+    --green-dark:#14351d;
+    --green-soft:#eef3ea;
+    --cream:#f7f5ee;
+    --ink:#20261f;
+    --muted:#5a6355;
+    --accent:#c98a2b;
+    --line:#dfe3d6;
+    --white:#ffffff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+  a{color:var(--green)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  /* Header — like Bell: simple top bar, name left, phone + CTA right */
+  header{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px;max-width:1080px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand-mark{width:46px;height:46px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;flex:none}
+  .brand-mark svg{width:28px;height:28px}
+  .brand-name{font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:21px;line-height:1.1;color:var(--green-dark)}
+  .brand-name small{display:block;font-family:'Inter',sans-serif;font-weight:600;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+  .top-contact{text-align:right;font-size:14px}
+  .top-contact a{font-weight:700;color:var(--green-dark);text-decoration:none;font-size:17px}
+  .top-contact span{display:block;color:var(--muted);font-size:12.5px}
+  .btn{display:inline-block;background:var(--green);color:#fff;font-weight:600;text-decoration:none;padding:12px 24px;border-radius:999px;font-size:15px}
+  .btn:hover{background:var(--green-dark)}
+  .btn-light{background:#fff;color:var(--green-dark)}
+  nav{background:var(--green-dark)}
+  nav .wrap{display:flex;gap:28px;padding:0 24px;overflow-x:auto}
+  nav a{color:#dfe9dc;text-decoration:none;font-size:14px;font-weight:500;padding:11px 0;white-space:nowrap}
+  nav a:hover{color:#fff}
+  /* Hero — Bell style: short headline, plain promise, call line */
+  .hero{background:linear-gradient(180deg,#234d2e 0%,#1a3a21 100%);color:#fff;position:relative;overflow:hidden}
+  .hero .wrap{padding:72px 24px 64px;position:relative;z-index:2}
+  .hero-trees{position:absolute;right:-40px;bottom:-10px;opacity:.16;z-index:1}
+  .eyebrow{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#bcd6b4}
+  .hero h1{font-family:'Fraunces',Georgia,serif;font-size:clamp(36px,5.4vw,58px);line-height:1.08;font-weight:700;margin:14px 0 16px;max-width:640px}
+  .hero p.lede{font-size:18px;color:#e6efe2;max-width:620px;margin-bottom:26px}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  .hero-cta .phone{color:#fff;font-weight:700;text-decoration:none;font-size:18px}
+  .hero-badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+  .hero-badges span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600}
+  /* Sections — Bell: plain headings, generous white space */
+  section{padding:64px 0}
+  section.alt{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  h2{font-family:'Fraunces',Georgia,serif;font-size:clamp(28px,3.6vw,38px);line-height:1.15;color:var(--green-dark);margin-bottom:12px}
+  .section-intro{color:var(--muted);font-size:17px;max-width:680px;margin-bottom:36px}
+  /* Services grid — Bell's "What we do" cards */
+  .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+  .card{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:26px 24px}
+  .card .icon{width:52px;height:52px;border-radius:12px;background:var(--green-soft);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+  .card .icon svg{width:28px;height:28px;stroke:var(--green);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .card h3{font-family:'Fraunces',Georgia,serif;font-size:21px;color:var(--green-dark);margin-bottom:8px}
+  .card p{font-size:15px;color:var(--muted)}
+  /* How a job works — Bell's three steps */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;counter-reset:step}
+  .step{background:var(--green-soft);border-radius:14px;padding:28px 24px}
+  .step .num{width:40px;height:40px;border-radius:50%;background:var(--green);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:17px;margin-bottom:16px}
+  .step h3{font-family:'Fraunces',Georgia,serif;font-size:20px;color:var(--green-dark);margin-bottom:8px}
+  .step p{font-size:15px;color:var(--muted)}
+  /* About */
+  .about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:start}
+  .about-grid p{margin-bottom:16px;font-size:16.5px}
+  .about-grid p strong{color:var(--green-dark)}
+  .facts{background:var(--green);color:#fff;border-radius:14px;padding:28px}
+  .facts h3{font-family:'Fraunces',Georgia,serif;font-size:22px;margin-bottom:18px}
+  .facts ul{list-style:none}
+  .facts li{padding:10px 0;border-top:1px solid rgba(255,255,255,.2);font-size:15.5px}
+  .facts li:first-child{border-top:none}
+  .facts li b{color:#d9e8cf}
+  /* Emergency banner — Bell's "Dangerous or storm-damaged tree? Call us first." */
+  .emergency{background:var(--green-dark);color:#fff;border-radius:16px;padding:40px 36px;text-align:center}
+  .emergency h2{color:#fff}
+  .emergency p{color:#d5e2cf;max-width:560px;margin:0 auto 24px}
+  .emergency .btn{background:var(--accent);color:#fff}
+  .emergency .btn:hover{background:#b57a22}
+  /* Contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  .contact-card{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:30px}
+  .contact-card h3{font-family:'Fraunces',Georgia,serif;font-size:22px;color:var(--green-dark);margin-bottom:14px}
+  .contact-row{padding:12px 0;border-top:1px solid var(--line);font-size:16px}
+  .contact-row:first-of-type{border-top:none}
+  .contact-row span{display:block;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+  .contact-row a{color:var(--green-dark);font-weight:700;text-decoration:none}
+  .quote-form label{display:block;font-size:14px;font-weight:600;margin:14px 0 5px}
+  .quote-form label:first-child{margin-top:0}
+  .quote-form input,.quote-form select,.quote-form textarea{width:100%;padding:11px 13px;border:1px solid #c9cfc0;border-radius:8px;font:inherit;font-size:15px;background:#fff}
+  .quote-form textarea{min-height:96px;resize:vertical}
+  .quote-form .btn{margin-top:18px;border:none;cursor:pointer;width:100%}
+  .form-note{font-size:13px;color:var(--muted);margin-top:12px;text-align:center}
+  footer{background:var(--green-dark);color:#b9cbb2;padding:36px 0;font-size:14px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
+  footer a{color:#fff}
+  footer .demo-note{font-size:13px;color:#93a98d;max-width:560px}
+  @media (max-width:760px){
+    .about-grid,.contact-grid{grid-template-columns:1fr}
+    .top-contact{display:none}
+    section{padding:48px 0}
+    .hero .wrap{padding:56px 24px 48px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="topbar">
+    <a class="brand" href="#">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-8"/><path d="M12 14c0-4 2.5-6.5 6-7-.5 4-2.5 6.5-6 7z"/><path d="M12 14c0-4-2.5-6.5-6-7 .5 4 2.5 6.5 6 7z"/><path d="M12 10V4"/><path d="M12 8c0-2.5 1.5-4 4-4.5-.3 2.5-1.5 4-4 4.5z"/><path d="M12 8c0-2.5-1.5-4-4-4.5.3 2.5 1.5 4 4 4.5z"/></svg>
+      </span>
+      <span class="brand-name">Affordable Tree Service<small>Sacramento, California</small></span>
+    </a>
+    <div class="top-contact">
+      <span>Call for a free estimate</span>
+      <a href="tel:+19167016839">(916) 701-6839</a>
+    </div>
+  </div>
+  <nav>
+    <div class="wrap">
+      <a href="#services">What we do</a>
+      <a href="#how-it-works">How a job works</a>
+      <a href="#about">About us</a>
+      <a href="#contact">Get in touch</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <svg class="hero-trees" width="420" height="300" viewBox="0 0 420 300" fill="none" aria-hidden="true">
+    <g stroke="#ffffff" stroke-width="3" stroke-linecap="round">
+      <path d="M90 300V170"/><path d="M90 170c0-45 28-70 62-75-5 45-28 70-62 75z"/><path d="M90 170c0-45-28-70-62-75 5 45 28 70 62 75z"/>
+      <path d="M210 300V140"/><path d="M210 140c0-55 34-86 76-92-6 55-34 86-76 92z"/><path d="M210 140c0-55-34-86-76-92 6 55 34 86 76 92z"/>
+      <path d="M330 300V180"/><path d="M330 180c0-42 26-66 58-70-5 42-26 66-58 70z"/><path d="M330 180c0-42-26-66-58-70 5 42 26 66 58 70z"/>
+    </g>
+  </svg>
+  <div class="wrap">
+    <p class="eyebrow">Tree Surgeon in Sacramento, CA</p>
+    <h1>From one overgrown oak to a whole yard clearance.</h1>
+    <p class="lede">Our friendly team will come and look, give you a simple quote, do the work safely and leave the place tidy.</p>
+    <div class="hero-cta">
+      <a class="btn btn-light" href="#contact">Request a free estimate</a>
+      <a class="phone" href="tel:+19167016839">Or call (916) 701-6839</a>
+    </div>
+    <div class="hero-badges">
+      <span>Serving Sacramento for 10+ years</span>
+      <span>Licensed &amp; insured</span>
+      <span>Free estimates</span>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2>What we do</h2>
+    <p class="section-intro">All aspects of tree care, for homeowners and businesses across the Sacramento area.</p>
+    <div class="services">
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 22v-8"/><path d="M12 14c0-4 2.5-6.5 6-7-.5 4-2.5 6.5-6 7z"/><path d="M12 14c0-4-2.5-6.5-6-7 .5 4 2.5 6.5 6 7z"/></svg></div>
+        <h3>Tree trimming</h3>
+        <p>Careful trimming and pruning to keep your trees healthy, shapely and clear of roofs, wires and walkways.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M6 20v-6l6-8 6 8v6"/><path d="M12 6V3"/><path d="M9 20v-4h6v4"/></svg></div>
+        <h3>Tree removal</h3>
+        <p>Safe removal of trees that have outgrown their space, are damaged, or need to make way for something new.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/><path d="M12 4v2M12 18v2M4 12h2M18 12h2"/></svg></div>
+        <h3>Stump grinding</h3>
+        <p>Grinding stumps out below ground level so you can plant, turf, pave or build over the spot.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 21c-4-3.5-7-6.6-7-10.5a7 7 0 0 1 14 0C19 14.4 16 17.5 12 21z"/><path d="M12 12.5c-1.5-1.2-2.5-2.5-2.5-4a2.5 2.5 0 0 1 5 0c0 1.5-1 2.8-2.5 4z"/></svg></div>
+        <h3>Tree care</h3>
+        <p>Ongoing care for the trees you want to keep — health checks, pruning and advice on what they need.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg></div>
+        <h3>Emergency tree services</h3>
+        <p>Storm-damaged, split, leaning or fallen trees made safe quickly. If you think a tree is a risk, call us first.</p>
+      </div>
+    </div>
+    <p style="margin-top:28px;font-size:16px"><strong>Not sure what you need?</strong> Send us a message on <a href="https://www.facebook.com/affordaletreeservice/" target="_blank" rel="noopener">Facebook</a> with a photo. We&rsquo;ll tell you what&rsquo;s possible and give you an idea of cost before anyone visits.</p>
+  </div>
+</section>
+
+<section class="alt" id="how-it-works">
+  <div class="wrap">
+    <h2>How a job works</h2>
+    <p class="section-intro">Tree work can feel like a big deal. We keep it to three steps and no surprises.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <h3>Tell us about the job</h3>
+        <p>Call or message us on Facebook. A photo and an address are enough to get started.</p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3>We visit and quote</h3>
+        <p>We come out promptly, talk through the options with you and give you a written quote. No obligation — estimates are free.</p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3>The work gets done, then we tidy up</h3>
+        <p>A licensed, insured team on an agreed date. We chip the brash, stack or remove the timber, and leave the site clear.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <h2>About Affordable Tree Service</h2>
+        <p><strong>Affordable Tree Service has served the Sacramento area for over 10 years. We pride ourselves on customer satisfaction and service.</strong></p>
+        <p>The business is run by Francisco and Gabriel, and the team looks after trees for homeowners and businesses across Sacramento and the surrounding area.</p>
+        <p>Tree work can feel overwhelming, so we keep it simple: respond quickly, visit promptly, listen to what you actually want, do the work safely and on time, and leave the site clear and tidy.</p>
+        <p>With a big storm coming, now is the time to get prepared — a quick check on a leaning or overhanging tree can save a lot of trouble later.</p>
+      </div>
+      <div class="facts">
+        <h3>Why choose us</h3>
+        <ul>
+          <li><b>Experience</b> — 10+ years serving Sacramento</li>
+          <li><b>Licensed</b> — Licensed tree service</li>
+          <li><b>Insured</b> — Fully insured for your peace of mind</li>
+          <li><b>Free estimates</b> — No obligation, no surprises</li>
+          <li><b>Based in</b> — Sacramento, California</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="emergency">
+      <h2>Dangerous or storm-damaged tree? Call us first.</h2>
+      <p>We&rsquo;ll come out quickly, make it safe and sort the rest afterwards. A crew who does this every day.</p>
+      <a class="btn" href="tel:+19167016839">Call (916) 701-6839</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p class="section-intro">Tell us what needs doing and we&rsquo;ll call you back to arrange a visit. Quotes are free and there&rsquo;s no obligation.</p>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Contact</h3>
+        <div class="contact-row"><span>Phone</span><a href="tel:+19167016839">(916) 701-6839</a></div>
+        <div class="contact-row"><span>Facebook</span><a href="https://www.facebook.com/affordaletreeservice/" target="_blank" rel="noopener">facebook.com/affordaletreeservice</a></div>
+        <div class="contact-row"><span>Based in</span>Sacramento, California, USA</div>
+        <div class="contact-row"><span>Estimates</span>Free — call or message us to arrange a visit</div>
+      </div>
+      <div class="contact-card">
+        <h3>Request a free quote</h3>
+        <form class="quote-form" action="#" method="post" onsubmit="return false;">
+          <label for="q-name">Your name</label>
+          <input id="q-name" type="text" placeholder="Enter your name">
+          <label for="q-phone">Phone number</label>
+          <input id="q-phone" type="tel" placeholder="Enter a number we can call you on">
+          <label for="q-service">What needs doing?</label>
+          <select id="q-service">
+            <option>Choose one</option>
+            <option>Tree trimming or pruning</option>
+            <option>Tree removal</option>
+            <option>Stump grinding</option>
+            <option>Tree care</option>
+            <option>Emergency tree service</option>
+            <option>Something else or not sure</option>
+          </select>
+          <label for="q-details">Tell us about the job</label>
+          <textarea id="q-details" placeholder="Tell us a little about the job."></textarea>
+          <button class="btn" type="submit">Send my enquiry</button>
+          <p class="form-note">Or call <a href="tel:+19167016839">(916) 701-6839</a> — we aim to reply within one working day.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <strong style="color:#fff">Affordable Tree Service</strong> — Sacramento, California<br>
+      <a href="tel:+19167016839">(916) 701-6839</a> &middot; <a href="https://www.facebook.com/affordaletreeservice/" target="_blank" rel="noopener">Facebook</a>
+    </div>
+    <p class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency">WebLodge</a> — a sample of what a proper website for Affordable Tree Service could look like.</p>
+  </div>
+</footer>
+
+</body>
+</html>
