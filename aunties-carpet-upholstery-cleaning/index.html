@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carpet &amp; Upholstery Cleaning in Glasgow | Aunties Carpet &amp; Upholstery Cleaning</title>
+<meta name="description" content="Aunties Carpet & Upholstery Cleaning — a well established carpet cleaning company with many years of experience, serving homes across Glasgow. Carpet cleaning and upholstery cleaning at a fraction of the cost.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#04070C; --bg2:#070B12; --panel:#0A0F18; --panel2:#0D1420;
+  --ink:#EAF4FF; --dim:#9FB0C2; --dim2:#5F80A8;
+  --volt:#0055FF; --volt2:#3D8FFF; --volt3:#0030AA;
+  --grn:#2EE6A0; --amber:#FFB03A; --red:#E8323F;
+  --line:rgba(224,237,255,.09);
+  --disp:'Chakra Petch',sans-serif; --sans:'Inter',sans-serif; --mono:'JetBrains Mono',monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--amber)}
+.eyebrow .dot{color:var(--grn)}
+h1,h2,h3{font-family:var(--disp);font-weight:700;line-height:1.05;text-transform:uppercase;letter-spacing:-.01em}
+.btn{display:inline-block;font-family:var(--disp);font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:14px;padding:15px 26px;border-radius:6px;transition:.15s}
+.btn-blue{background:var(--volt);color:#fff}
+.btn-blue:hover{background:var(--volt2)}
+.btn-ghost{border:1px solid var(--line);color:var(--ink);background:transparent}
+.btn-ghost:hover{border-color:var(--volt2);color:var(--volt2)}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(4,7,12,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{font-family:var(--disp);font-weight:700;font-size:22px;text-transform:uppercase;letter-spacing:.02em;line-height:1}
+.logo span{display:block;font-family:var(--mono);font-weight:500;font-size:10px;letter-spacing:.3em;color:var(--dim);margin-top:4px}
+.header-right{display:flex;align-items:center;gap:14px}
+.header-phone{font-family:var(--mono);font-size:13px;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:10px 14px}
+.header-phone:hover{border-color:var(--volt2);color:var(--volt2)}
+.header-cta{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:13px;letter-spacing:.05em;background:var(--volt);color:#fff;padding:11px 18px;border-radius:6px}
+.header-cta:hover{background:var(--volt2)}
+@media(max-width:640px){.header-phone{display:none}.logo{font-size:18px}}
+
+/* hero */
+.hero{padding:84px 0 64px;background:radial-gradient(900px 480px at 80% -10%,rgba(0,85,255,.28),transparent 60%),radial-gradient(700px 420px at 0% 110%,rgba(46,230,160,.10),transparent 60%),var(--bg)}
+.hero h1{font-size:clamp(38px,6.4vw,76px);margin:18px 0 20px;max-width:900px}
+.hero h1 .hl{color:var(--volt2)}
+.hero h1 .hl2{color:var(--grn)}
+.hero p.lede{font-size:18px;color:var(--dim);max-width:640px;margin-bottom:30px}
+.hero p.lede strong{color:var(--ink)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+.hero-note{font-family:var(--mono);font-size:12px;color:var(--dim2);letter-spacing:.08em}
+.hero-note b{color:var(--grn);font-weight:700}
+
+/* stats */
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
+.stats-in{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line)}
+.stat{background:var(--bg2);padding:26px 22px}
+.stat .num{font-family:var(--disp);font-weight:700;font-size:34px;line-height:1;color:var(--ink)}
+.stat .num em{font-style:normal;color:var(--volt2)}
+.stat .lbl{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-top:8px}
+@media(max-width:760px){.stats-in{grid-template-columns:repeat(2,1fr)}}
+
+/* sections */
+section{padding:72px 0}
+.sec-head{margin-bottom:40px}
+.sec-head h2{font-size:clamp(28px,4vw,44px);margin-top:14px}
+.sec-head p{color:var(--dim);max-width:640px;margin-top:14px}
+
+/* service picker */
+.services{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:680px){.services{grid-template-columns:1fr}}
+.service{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:32px 28px;transition:.15s}
+.service:hover{border-color:var(--volt2)}
+.service .tag{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--amber)}
+.service h3{font-size:24px;margin:14px 0 12px}
+.service p{color:var(--dim);font-size:15px}
+.service .more{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--volt2);margin-top:18px;display:block}
+.service .more span{color:var(--grn)}
+
+/* numbered list */
+.rules{display:flex;flex-direction:column}
+.rule{display:grid;grid-template-columns:90px 1fr;gap:20px;padding:30px 0;border-top:1px solid var(--line)}
+.rule:last-child{border-bottom:1px solid var(--line)}
+.rule .n{font-family:var(--mono);font-weight:700;font-size:15px;color:var(--amber);padding-top:6px}
+.rule h3{font-size:20px;margin-bottom:8px}
+.rule p{color:var(--dim);font-size:15px;max-width:720px}
+.rule blockquote{margin-top:14px;padding:14px 18px;border-left:3px solid var(--volt);background:var(--panel2);font-family:var(--disp);font-weight:600;font-size:16px;color:var(--ink)}
+@media(max-width:560px){.rule{grid-template-columns:52px 1fr}}
+
+/* quote */
+.quote-sec{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.quote-sec blockquote{font-family:var(--disp);font-weight:700;font-size:clamp(24px,3.4vw,38px);line-height:1.25;text-transform:uppercase}
+.quote-sec blockquote .hl{color:var(--grn)}
+.quote-sec cite{display:block;margin-top:22px;font-family:var(--mono);font-style:normal;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.quote-sec cite b{color:var(--amber)}
+
+/* schedule / contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:680px){.contact-grid{grid-template-columns:1fr}}
+.contact-card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:30px 28px}
+.contact-card h3{font-size:18px;margin-bottom:14px}
+.contact-card p{color:var(--dim);font-size:15px}
+.contact-card .big{font-family:var(--disp);font-weight:700;font-size:24px;color:var(--ink);display:block;margin:6px 0 4px}
+.contact-card .big:hover{color:var(--volt2)}
+.contact-card .mono{font-family:var(--mono);font-size:12px;letter-spacing:.1em;color:var(--dim2);text-transform:uppercase}
+
+/* final CTA */
+.final{text-align:center;padding:84px 0}
+.final h2{font-size:clamp(30px,4.6vw,52px)}
+.final h2 .hl{color:var(--volt2)}
+.final p{color:var(--dim);margin:18px auto 30px;max-width:520px}
+.final .mono{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim2);margin-top:26px}
+
+/* footer */
+footer{border-top:1px solid var(--line);background:var(--bg2);padding:44px 0 34px}
+.foot-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px}
+.foot-grid h4{font-family:var(--disp);font-size:15px;text-transform:uppercase;margin-bottom:12px}
+.foot-grid p,.foot-grid a{color:var(--dim);font-size:14px;line-height:1.9;display:block}
+.foot-grid a:hover{color:var(--volt2)}
+.demo-note{margin-top:34px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--dim2);line-height:1.7}
+.demo-note a{color:var(--volt2);display:inline}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="logo" href="#">Aunties<span>Carpet &amp; Upholstery Cleaning · Glasgow</span></a>
+    <div class="header-right">
+      <a class="header-phone" href="tel:+447907082095">+44 7907 082095</a>
+      <a class="header-cta" href="tel:+447907082095">Call Now</a>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <p class="eyebrow"><span class="dot">●</span>&nbsp; Carpet &amp; Upholstery Cleaning · Glasgow</p>
+    <h1>Get the same results as our competitors — <span class="hl">for a fraction</span> <span class="hl2">of the cost.</span></h1>
+    <p class="lede">A well established carpet cleaning company with <strong>many years of experience</strong>, cleaning carpets and upholstery in homes across Glasgow. The same clean. A fairer price.</p>
+    <div class="hero-cta">
+      <a class="btn btn-blue" href="tel:+447907082095">Call +44 7907 082095</a>
+      <a class="btn btn-ghost" href="https://www.facebook.com/auntiescarpetcleaning/" target="_blank" rel="noopener">Find us on Facebook</a>
+    </div>
+    <p class="hero-note"><b>4.9K</b> FOLLOWERS ON FACEBOOK &nbsp;·&nbsp; GLASGOW BASED &nbsp;·&nbsp; CARPET &amp; UPHOLSTERY</p>
+  </div>
+</div>
+
+<div class="stats">
+  <div class="stats-in">
+    <div class="stat"><div class="num">4.9K<em>+</em></div><div class="lbl">Facebook followers</div></div>
+    <div class="stat"><div class="num">2</div><div class="lbl">Services — carpet &amp; upholstery</div></div>
+    <div class="stat"><div class="num">Glasgow</div><div class="lbl">Crathie Drive · serving the city</div></div>
+    <div class="stat"><div class="num">Years<em>’</em></div><div class="lbl">Well established · many years’ experience</div></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="dot">●</span>&nbsp; Tap what needs cleaning</p>
+      <h2>Everything we clean gets the Aunties standard.</h2>
+      <p>Two services, done properly. No upsells, no surprises — a proper clean at a price that makes sense.</p>
+    </div>
+    <div class="services">
+      <div class="service">
+        <span class="tag">Service 01</span>
+        <h3>Carpet Cleaning</h3>
+        <p>Deep cleaning for the carpets your whole household walks on every day — lifting the dirt, dust and everyday grime that vacuuming alone leaves behind, so your carpets look and feel fresh again.</p>
+        <span class="more">Carpet cleaning <span>→</span></span>
+      </div>
+      <div class="service">
+        <span class="tag">Service 02</span>
+        <h3>Upholstery Cleaning</h3>
+        <p>Cleaning for sofas, chairs and upholstered furniture — the seats and cushions everyone sits on, brought back to life with the same care we give your carpets.</p>
+        <span class="more">Upholstery cleaning <span>→</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="dot">●</span>&nbsp; Read this before you book anything</p>
+      <h2>Five things that save your carpet.</h2>
+      <p>Most carpet damage is not caused by stains. It is caused by what gets walked in, day after day — and most of it is preventable, free, and worth knowing whether you hire us or not.</p>
+    </div>
+    <div class="rules">
+      <div class="rule">
+        <div class="n">01</div>
+        <div>
+          <h3>Vacuum slowly</h3>
+          <p>Slow passes lift the sand and grit that has worked down to the base of the pile. Fast passes skim the surface and leave it in place. This is free, and it is the single highest-impact thing you can do.</p>
+          <blockquote>Fast doesn’t count. You’re just petting it.</blockquote>
+        </div>
+      </div>
+      <div class="rule">
+        <div class="n">02</div>
+        <div>
+          <h3>Socks or slippers indoors</h3>
+          <p>Bare feet leave body oils in the pile — and oil is the glue that holds sand against the fibre instead of letting it fall loose where a vacuum could reach it.</p>
+        </div>
+      </div>
+      <div class="rule">
+        <div class="n">03</div>
+        <div>
+          <h3>Two mats at every entry</h3>
+          <p>A stiff, bristly mat outside to scrape grit out of shoe tread. A flat, absorbent cloth mat inside to take the oils. One without the other is half a system.</p>
+          <blockquote>Bristle outside. Cloth inside. Both.</blockquote>
+        </div>
+      </div>
+      <div class="rule">
+        <div class="n">04</div>
+        <div>
+          <h3>Protector, reapplied before you can see damage</h3>
+          <p>Carpet fibres carry a protective coating from the factory. Once sand grinds it off, the fibre opens up and the colour goes flat — permanently. Protection goes on before you can see anything, not after.</p>
+        </div>
+      </div>
+      <div class="rule">
+        <div class="n">05</div>
+        <div>
+          <h3>Clean before the lanes turn grey</h3>
+          <p>That grey lane past the couch is not dirt — it is wear. Professional cleaning keeps the fibre protected and the colour alive, but it cannot undo damage that has already happened. The time to clean is before you can see it.</p>
+          <blockquote>By the time your carpet tells you, it is already too late.</blockquote>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="quote-sec">
+  <div class="wrap">
+    <p class="eyebrow"><span class="dot">●</span>&nbsp; From Aunties, on Facebook</p>
+    <blockquote style="margin-top:16px">“Get the same results as our competitors <span class="hl">for a fraction the cost!!</span>”</blockquote>
+    <cite><b>16 November 2026</b> &nbsp;·&nbsp; Aunties Carpet &amp; Upholstery Cleaning on Facebook</cite>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="dot">●</span>&nbsp; Contact</p>
+      <h2>Ready when you are. One call.</h2>
+      <p>Message us on Facebook or give us a ring — tell us what needs cleaning and we will take it from there.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <span class="mono">Call or text</span>
+        <a class="big" href="tel:+447907082095">+44 7907 082095</a>
+        <p>Call us for a chat about your carpets or upholstery — no obligation, no pressure.</p>
+      </div>
+      <div class="contact-card">
+        <span class="mono">Find us</span>
+        <a class="big" href="https://www.facebook.com/auntiescarpetcleaning/" target="_blank" rel="noopener">Facebook — Aunties Carpet Cleaning</a>
+        <p>Crathie Drive, Glasgow, United Kingdom · 4.9K followers on Facebook</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="final">
+  <div class="wrap">
+    <p class="eyebrow"><span class="dot">●</span>&nbsp; Aunties Carpet &amp; Upholstery Cleaning</p>
+    <h2>Cleanest floors <span class="hl">you’ve had.</span><br>For a fraction of the cost.</h2>
+    <p>Carpet cleaning and upholstery cleaning across Glasgow, from a well established local company with many years of experience.</p>
+    <a class="btn btn-blue" href="tel:+447907082095">Call +44 7907 082095</a>
+    <p class="mono">Carpet Cleaning · Upholstery Cleaning · Glasgow</p>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Aunties Carpet &amp; Upholstery Cleaning</h4>
+        <p>Carpet &amp; upholstery cleaning in Glasgow.</p>
+        <p>Crathie Drive, Glasgow, United Kingdom</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="tel:+447907082095">+44 7907 082095</a>
+        <a href="https://www.facebook.com/auntiescarpetcleaning/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <p>Carpet Cleaning</p>
+        <p>Upholstery Cleaning</p>
+      </div>
+    </div>
+    <p class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> to show how a proper website could look for Aunties Carpet &amp; Upholstery Cleaning. The business currently has no working website of its own.</p>
+  </div>
+</footer>
+
+</body>
+</html>

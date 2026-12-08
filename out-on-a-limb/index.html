@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tree Surgeon in Blue Ash &amp; Milford | Out On A Limb Family Tree Service</title>
+<meta name="description" content="Out On A Limb Family Tree Service — tree trimming and removal, stump removal, landscaping and 24-hour emergency tree service in Blue Ash, Ohio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --slate-900:#24282C;
+    --slate-700:#3A3F44;
+    --slate:#5F6266;
+    --ink:#1E2124;
+    --chalk:#F2F3EF;
+    --white:#FFFFFF;
+    --amber:#D4821F;
+    --amber-deep:#B86C12;
+    --leaf:#4A7C59;
+    --line:#D8DBD4;
+    --on-dark:#F4F5F2;
+    --on-dark-muted:#B9BDB7;
+    --wrap:1200px;
+    --radius:12px;
+    --radius-sm:8px;
+    --display:"Big Shoulders Display", "Arial Narrow", sans-serif;
+    --body:"Work Sans", system-ui, -apple-system, sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--chalk);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3,h4{font-family:var(--display);font-weight:700;line-height:1;margin:0;letter-spacing:.005em;text-wrap:balance;color:var(--slate-900)}
+  h1{font-size:clamp(3.4rem,8vw,6.75rem);font-weight:800;line-height:.94;color:var(--white);max-width:12ch}
+  h2{font-size:clamp(2.2rem,4.5vw,3.4rem)}
+  h3{font-size:1.6rem}
+  p{margin:0 0 1rem}
+  a{color:inherit}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 1.5rem}
+  .eyebrow{font-family:var(--display);font-weight:700;font-size:1.05rem;letter-spacing:.14em;text-transform:uppercase;color:var(--leaf);margin:0 0 .6rem}
+  .eyebrow.on-dark{color:var(--amber)}
+  .btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--amber);color:#fff;text-decoration:none;font-family:var(--display);font-weight:700;font-size:1.15rem;letter-spacing:.03em;padding:.8rem 1.5rem;border-radius:var(--radius-sm);border:0;cursor:pointer;transition:background-color .15s ease,color .15s ease,transform .2s ease,box-shadow .2s ease}
+  .btn:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(212,130,31,.35)}
+  .btn.ghost{background:transparent;color:var(--white);box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}
+  .btn.ghost:hover{box-shadow:inset 0 0 0 2px #fff}
+  .btn.dark{background:var(--slate-900);color:var(--white)}
+  .btn.dark:hover{box-shadow:0 8px 20px rgba(36,40,44,.3)}
+
+  /* Header — sticky, dark slate fading over the hero */
+  .site-head{position:sticky;top:0;z-index:50;color:var(--on-dark);background:linear-gradient(to bottom,rgba(36,40,44,.94),rgba(36,40,44,.82))}
+  .site-head .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.9rem;padding-bottom:.9rem}
+  .wordmark{font-family:var(--display);font-weight:800;font-size:1.7rem;line-height:1;text-decoration:none;color:var(--white);letter-spacing:.01em}
+  .wordmark span{color:var(--amber)}
+  .site-head nav{display:flex;gap:1.4rem;align-items:center}
+  .site-head nav a{color:var(--on-dark);text-decoration:none;font-weight:500;border-bottom:2px solid transparent;padding-bottom:2px}
+  .site-head nav a:hover{border-bottom-color:var(--amber);opacity:1}
+  .head-phone{font-family:var(--display);font-weight:700;font-size:1.15rem;color:var(--white);text-decoration:none;white-space:nowrap}
+  .head-phone:hover{color:var(--amber)}
+  @media (max-width:760px){.site-head nav{display:none}}
+
+  /* Hero — dark slate band, huge condensed headline */
+  .hero{background:var(--slate-900);color:var(--on-dark);padding:4.5rem 0 4rem}
+  .hero .lede{font-size:1.25rem;color:var(--on-dark-muted);max-width:56ch;margin:1.4rem 0 2rem}
+  .hero .lede strong{color:var(--on-dark);font-weight:600}
+  .chips{display:flex;flex-wrap:wrap;gap:.6rem;margin:0 0 2rem}
+  .chips a{font-family:var(--display);font-weight:700;font-size:1.05rem;letter-spacing:.04em;color:var(--on-dark);text-decoration:none;border:1px solid rgba(244,245,242,.4);border-radius:999px;padding:.45rem 1rem}
+  .chips a:hover{border-color:var(--amber);color:var(--amber)}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+  .hero-call{color:var(--on-dark-muted);margin:0}
+  .hero-call a{color:var(--white);font-weight:600;text-decoration:none;border-bottom:2px solid var(--amber)}
+  .hero-call a:hover{color:var(--amber)}
+
+  section{padding:4rem 0}
+  .section-intro{max-width:62ch;margin:0 0 2.2rem}
+  .section-intro p{color:var(--slate);font-size:1.125rem}
+
+  /* Services — 4-col grid like the example */
+  .services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2rem 1.5rem}
+  @media (max-width:1000px){.services{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:560px){.services{grid-template-columns:1fr;gap:1.4rem}}
+  .service{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.5rem}
+  .service .num{font-family:var(--display);font-weight:800;font-size:1rem;letter-spacing:.14em;color:var(--leaf);text-transform:uppercase}
+  .service h3{margin:.5rem 0 .6rem}
+  .service p{color:var(--slate);margin:0}
+  .service .tag{display:inline-block;margin-top:1rem;font-size:.85rem;font-weight:600;color:var(--amber-deep)}
+  .not-sure{margin-top:2.2rem;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.6rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between}
+  .not-sure p{margin:0;font-weight:600;color:var(--slate-900)}
+  .not-sure p span{color:var(--slate);font-weight:400}
+
+  /* How a job works — 3 steps */
+  .how{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem 1.5rem}
+  @media (max-width:760px){.steps{grid-template-columns:1fr}}
+  .step .step-no{font-family:var(--display);font-weight:800;font-size:3rem;line-height:1;color:var(--amber)}
+  .step h3{margin:.5rem 0 .6rem}
+  .step p{color:var(--slate);margin:0}
+
+  /* Emergency band — dark slate */
+  .emergency{background:var(--slate-900);color:var(--on-dark)}
+  .emergency h2{color:var(--white)}
+  .emergency p{color:var(--on-dark-muted);max-width:62ch;font-size:1.125rem}
+  .emergency .btn{margin-top:.6rem}
+
+  /* Latest post */
+  .latest-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem}
+  .latest-card .date{font-family:var(--display);font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--leaf);font-size:.95rem}
+  .latest-card h3{margin:.5rem 0 .6rem}
+  .latest-card p{color:var(--slate)}
+  .latest-card a.more{font-weight:600;color:var(--amber-deep);text-decoration:none}
+  .latest-card a.more:hover{text-decoration:underline}
+
+  /* Areas */
+  .areas{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .areas ul{list-style:none;margin:0 0 1rem;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.4rem}
+  .areas li{font-family:var(--display);font-weight:700;font-size:1.25rem;color:var(--slate-900)}
+  .areas p{color:var(--slate);max-width:62ch}
+
+  /* Contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start}
+  @media (max-width:760px){.contact-grid{grid-template-columns:1fr}}
+  .contact-list{list-style:none;margin:0;padding:0}
+  .contact-list li{padding:.9rem 0;border-bottom:1px solid var(--line)}
+  .contact-list li:first-child{padding-top:0}
+  .contact-list .label{font-family:var(--display);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.95rem;color:var(--leaf);display:block}
+  .contact-list a{font-weight:600;color:var(--slate-900);text-decoration:none}
+  .contact-list a:hover{color:var(--amber-deep);text-decoration:underline}
+  .quote-form{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem}
+  .quote-form h3{margin-bottom:.4rem}
+  .quote-form p{color:var(--slate)}
+  .quote-form label{display:block;font-weight:600;margin:.9rem 0 .3rem}
+  .quote-form input,.quote-form select,.quote-form textarea{width:100%;font:inherit;padding:.7rem .8rem;border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--chalk);color:var(--ink)}
+  .quote-form textarea{min-height:110px;resize:vertical}
+  .quote-form .btn{margin-top:1.1rem}
+  .quote-form .fine{font-size:.9rem;color:var(--slate);margin:1rem 0 0}
+
+  footer{background:var(--slate-900);color:var(--on-dark-muted);padding:2.5rem 0}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between}
+  footer .who{font-family:var(--display);font-weight:700;font-size:1.3rem;color:var(--white)}
+  footer a{color:var(--white);text-decoration:none}
+  footer a:hover{color:var(--amber)}
+  footer .demo-note{font-size:.92rem}
+  footer .demo-note a{border-bottom:1px solid var(--amber)}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="wordmark" href="#">Out On A Limb<span>.</span></a>
+    <nav>
+      <a href="#services">What we do</a>
+      <a href="#how">How a job works</a>
+      <a href="#areas">Areas</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="head-phone" href="tel:+15132363424">(513) 236-3424</a>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow on-dark">Blue Ash, Ohio</p>
+      <h1>Tree Surgeon in Blue Ash &amp; Milford</h1>
+      <p class="lede">From a single overgrown tree to a whole site clearance. <strong>Our friendly team will come and look, give you a simple quote, do the work safely and leave the place tidy.</strong></p>
+      <div class="chips">
+        <a href="#services">Tree trimming &amp; removal</a>
+        <a href="#services">Stump removal</a>
+        <a href="#services">Landscaping</a>
+        <a href="#services">24-hour emergency</a>
+      </div>
+      <div class="hero-cta">
+        <a class="btn" href="#contact">Request a free quote</a>
+        <a class="btn ghost" href="tel:+15132363424">Call (513) 236-3424</a>
+      </div>
+      <p class="hero-call" style="margin-top:1.2rem">Dangerous or storm-damaged tree? <a href="tel:+15132363424">Call us first</a> — 24-hour emergency tree service.</p>
+    </div>
+  </div>
+
+  <!-- What we do -->
+  <section id="services">
+    <div class="wrap">
+      <p class="eyebrow">What we do</p>
+      <h2>All aspects of tree care</h2>
+      <div class="section-intro">
+        <p>Tree trimming and removal, stump removal and landscaping — for homeowners and businesses around Blue Ash and Milford, Ohio.</p>
+      </div>
+      <div class="services">
+        <article class="service">
+          <span class="num">01</span>
+          <h3>Tree trimming &amp; removal</h3>
+          <p>Bringing a tree&rsquo;s height or spread back while keeping its shape and health — or taking it down safely where it has outgrown its space.</p>
+        </article>
+        <article class="service">
+          <span class="num">02</span>
+          <h3>Stump removal</h3>
+          <p>Stumps taken out below ground level so you can plant, turf, pave or build over the spot.</p>
+        </article>
+        <article class="service">
+          <span class="num">03</span>
+          <h3>Landscaping</h3>
+          <p>Clearing and tidying the ground around your trees so the garden looks right once the tree work is done.</p>
+        </article>
+        <article class="service">
+          <span class="num">04</span>
+          <h3>24-hour emergency tree service</h3>
+          <p>Storm-damaged, split, leaning or dead trees made safe quickly. If you think a tree is a risk, call us first.</p>
+          <span class="tag">Call any time — day or night</span>
+        </article>
+      </div>
+      <div class="not-sure">
+        <p>Not sure what you need? <span>Send a photo and an address. We&rsquo;ll tell you what&rsquo;s possible and give you an idea of cost before anyone visits.</span></p>
+        <a class="btn dark" href="mailto:outonalimbtree@gmail.com?subject=Tree%20work%20enquiry%20—%20Out%20On%20A%20Limb">Send a photo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- How a job works -->
+  <section class="how" id="how">
+    <div class="wrap">
+      <p class="eyebrow">How a job works</p>
+      <h2>Tree work can feel like a big deal. We keep it to three steps and no surprises.</h2>
+      <div class="steps" style="margin-top:2.2rem">
+        <div class="step">
+          <div class="step-no">1</div>
+          <h3>Tell us about the job</h3>
+          <p>Call or email. A photo and an address are enough to get started.</p>
+        </div>
+        <div class="step">
+          <div class="step-no">2</div>
+          <h3>We visit and quote</h3>
+          <p>We come out promptly, talk through the options with you and give you a written quote. No obligation.</p>
+        </div>
+        <div class="step">
+          <div class="step-no">3</div>
+          <h3>The work gets done, then we tidy up</h3>
+          <p>A team on an agreed date. We chip the brash, stack or remove the timber, and leave the site clear.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Emergency band -->
+  <section class="emergency">
+    <div class="wrap">
+      <p class="eyebrow on-dark">Emergency call-out</p>
+      <h2>Dangerous or storm-damaged tree? Call us first.</h2>
+      <p>We&rsquo;ll come out quickly, make it safe and sort the rest afterwards. 24-hour emergency tree service, day or night.</p>
+      <a class="btn" href="tel:+15132363424">Call (513) 236-3424</a>
+    </div>
+  </section>
+
+  <!-- Latest from Facebook -->
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">Follow the work</p>
+      <h2>Latest from Facebook</h2>
+      <div class="latest-card" style="margin-top:2rem">
+        <span class="date">21 November 2026</span>
+        <h3>&ldquo;A very poplar pick&rdquo;</h3>
+        <p>Our latest job on video — shared on our Facebook page on 21 November 2026. See the work as it happens, and more jobs like it, on Facebook.</p>
+        <a class="more" href="https://www.facebook.com/outonalimbfamilytreeservice/" target="_blank" rel="noopener">See more on Facebook &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Areas -->
+  <section class="areas" id="areas">
+    <div class="wrap">
+      <p class="eyebrow">Where we work</p>
+      <h2>Based in Blue Ash. Working across the area.</h2>
+      <ul style="margin-top:1.6rem">
+        <li>Blue Ash</li>
+        <li>Milford</li>
+      </ul>
+      <p>Most of our work is in and around Blue Ash, Ohio — including Milford. Not on the list? Ask. If it&rsquo;s a job worth doing, distance is rarely the problem.</p>
+    </div>
+  </section>
+
+  <!-- Get in touch -->
+  <section id="contact">
+    <div class="wrap">
+      <p class="eyebrow">Get in touch</p>
+      <h2>Tell us what needs doing</h2>
+      <div class="section-intro">
+        <p>Tell us what needs doing and we&rsquo;ll call you back to arrange a visit. Quotes are free and there&rsquo;s no obligation.</p>
+      </div>
+      <div class="contact-grid">
+        <ul class="contact-list">
+          <li>
+            <span class="label">Phone</span>
+            <a href="tel:+15132363424">(513) 236-3424</a>
+          </li>
+          <li>
+            <span class="label">Email</span>
+            <a href="mailto:outonalimbtree@gmail.com">outonalimbtree@gmail.com</a>
+          </li>
+          <li>
+            <span class="label">Based in</span>
+            9350 Floral Ave, Blue Ash, OH 45242
+          </li>
+          <li>
+            <span class="label">Facebook</span>
+            <a href="https://www.facebook.com/outonalimbfamilytreeservice/" target="_blank" rel="noopener">Out On A Limb Family Tree Service</a> — 402 followers
+          </li>
+        </ul>
+        <form class="quote-form" action="mailto:outonalimbtree@gmail.com?subject=Tree%20work%20enquiry%20—%20Out%20On%20A%20Limb" method="post" enctype="text/plain">
+          <h3>Request a free quote</h3>
+          <p>Fill this in and it opens in your email — send it and we&rsquo;ll get back to you.</p>
+          <label for="q-name">Your name</label>
+          <input id="q-name" name="Name" type="text" placeholder="Enter your name.">
+          <label for="q-phone">Phone number</label>
+          <input id="q-phone" name="Phone" type="tel" placeholder="Enter a number we can call you on.">
+          <label for="q-email">Email</label>
+          <input id="q-email" name="Email" type="email" placeholder="Enter a valid email address.">
+          <label for="q-address">Address</label>
+          <input id="q-address" name="Address" type="text" placeholder="Enter the address of the job.">
+          <label for="q-what">What needs doing?</label>
+          <select id="q-what" name="What needs doing">
+            <option>Choose one</option>
+            <option>Tree trimming or pruning</option>
+            <option>Tree removal</option>
+            <option>Stump removal</option>
+            <option>Landscaping</option>
+            <option>Dangerous or storm-damaged tree</option>
+            <option>Something else or not sure</option>
+          </select>
+          <label for="q-job">Tell us about the job</label>
+          <textarea id="q-job" name="About the job" placeholder="Tell us a little about the job."></textarea>
+          <button class="btn" type="submit">Send my enquiry</button>
+          <p class="fine"><strong>Got photos?</strong> Text or email a couple to <a href="mailto:outonalimbtree@gmail.com">outonalimbtree@gmail.com</a> once you&rsquo;ve sent this — they help us quote faster. <strong>Dangerous or storm-damaged tree?</strong> Call rather than email and we&rsquo;ll prioritise it.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="who">Out On A Limb Family Tree Service</div>
+      <div>Blue Ash, Ohio &middot; (513) 236-3424 &middot; <a href="mailto:outonalimbtree@gmail.com">outonalimbtree@gmail.com</a></div>
+    </div>
+    <p class="demo-note">Free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> — a sample of what your own website could look like.</p>
+  </div>
+</footer>
+
+</body>
+</html>
