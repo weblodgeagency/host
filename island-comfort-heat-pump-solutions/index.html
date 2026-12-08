@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Island Comfort Heat Pump Solutions | Heat Pumps in Charlottetown, PEI</title>
+<meta name="description" content="Island Comfort Heat Pump Solutions — heat pump sales, service and professional deep cleaning in Charlottetown, Prince Edward Island. Rated 5.0 stars on Google. Open 7 days.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0e2a47;
+    --navy-dark:#0a1f36;
+    --navy-light:#16406b;
+    --orange:#f58220;
+    --orange-dark:#d96d0d;
+    --sky:#e8f1f8;
+    --grey:#5a6b7c;
+    --line:#dfe7ee;
+    --white:#ffffff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Open Sans',Arial,sans-serif;color:#1c2b3a;line-height:1.6;background:var(--white)}
+  h1,h2,h3,.display{font-family:'Archivo',Arial,sans-serif;color:var(--navy)}
+  a{text-decoration:none}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+
+  /* ---------- Top bar ---------- */
+  .topbar{background:var(--navy-dark);color:#cfe0ef;font-size:14px}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar a{color:#fff;font-weight:700}
+  .topbar .dot{color:var(--orange)}
+
+  /* ---------- Header ---------- */
+  header.site{background:var(--white);border-bottom:3px solid var(--orange);position:sticky;top:0;z-index:50}
+  header.site .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
+  .logo{font-family:'Archivo',sans-serif;font-weight:900;font-size:28px;line-height:1.05;color:var(--navy);letter-spacing:-.5px}
+  .logo span{color:var(--orange)}
+  .logo small{display:block;font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--grey)}
+  nav.main{display:flex;gap:28px;flex-wrap:wrap}
+  nav.main a{color:var(--navy);font-weight:700;font-size:15px}
+  nav.main a:hover{color:var(--orange)}
+  .btn{display:inline-block;background:var(--orange);color:#fff;font-family:'Archivo',sans-serif;font-weight:800;font-size:16px;padding:14px 28px;border-radius:4px;letter-spacing:.3px;transition:background .2s}
+  .btn:hover{background:var(--orange-dark)}
+  .btn-outline{background:transparent;color:var(--navy);border:2px solid var(--navy)}
+  .btn-outline:hover{background:var(--navy);color:#fff}
+
+  /* ---------- Hero ---------- */
+  .hero{background:linear-gradient(135deg,var(--navy-dark) 0%,var(--navy) 55%,var(--navy-light) 100%);color:#fff;padding:84px 0 96px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:rgba(245,130,32,.18)}
+  .hero::before{content:"";position:absolute;right:60px;bottom:-180px;width:300px;height:300px;border-radius:50%;background:rgba(245,130,32,.10)}
+  .hero .wrap{position:relative;z-index:2}
+  .hero .eyebrow{color:var(--orange);font-family:'Archivo',sans-serif;font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:14px;margin-bottom:14px}
+  .hero h1{color:#fff;font-size:clamp(38px,5.4vw,62px);line-height:1.08;font-weight:900;letter-spacing:-1px;max-width:640px}
+  .hero h1 em{font-style:normal;color:var(--orange)}
+  .hero p.lede{font-size:19px;color:#d7e5f2;max-width:600px;margin:20px 0 30px}
+  .hero .cta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+  .hero .cta-row .btn-outline{color:#fff;border-color:#fff}
+  .hero .cta-row .btn-outline:hover{background:#fff;color:var(--navy)}
+  .hero .trust{margin-top:34px;display:flex;gap:28px;flex-wrap:wrap;font-size:15px;color:#cfe0ef}
+  .hero .trust strong{color:#fff}
+  .stars{color:#ffb400;letter-spacing:2px;font-size:18px}
+
+  /* ---------- Intro strip ---------- */
+  .strip{background:var(--orange);color:#fff;padding:18px 0}
+  .strip .wrap{display:flex;justify-content:center;gap:40px;flex-wrap:wrap;font-family:'Archivo',sans-serif;font-weight:700;font-size:17px;text-align:center}
+  .strip span::before{content:"\2713  ";font-weight:900}
+
+  /* ---------- Sections ---------- */
+  section{padding:72px 0}
+  .section-head{text-align:center;max-width:720px;margin:0 auto 48px}
+  .section-head .kicker{color:var(--orange);font-family:'Archivo',sans-serif;font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:13px;margin-bottom:10px}
+  .section-head h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;line-height:1.15;letter-spacing:-.5px}
+  .section-head p{color:var(--grey);margin-top:14px;font-size:17px}
+
+  /* ---------- Services ---------- */
+  .services{background:var(--white)}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+  .card{border:1px solid var(--line);border-top:5px solid var(--orange);border-radius:8px;padding:34px 30px;background:#fff;box-shadow:0 6px 24px rgba(14,42,71,.06)}
+  .card .icon{width:64px;height:64px;border-radius:50%;background:var(--sky);display:flex;align-items:center;justify-content:center;font-size:30px;margin-bottom:20px}
+  .card h3{font-size:22px;font-weight:800;margin-bottom:10px}
+  .card p{color:var(--grey);font-size:15.5px}
+  .card ul{list-style:none;margin-top:16px}
+  .card li{font-size:15px;padding:6px 0 6px 26px;position:relative;color:#33475c}
+  .card li::before{content:"\2713";position:absolute;left:0;color:var(--orange);font-weight:900}
+
+  /* ---------- Why us ---------- */
+  .why{background:var(--navy);color:#fff}
+  .why h2{color:#fff}
+  .why .section-head p{color:#cfe0ef}
+  .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
+  .why-item{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:30px 26px}
+  .why-item h3{color:#fff;font-size:20px;margin-bottom:8px}
+  .why-item h3 span{color:var(--orange)}
+  .why-item p{color:#cfe0ef;font-size:15.5px}
+
+  /* ---------- Reviews ---------- */
+  .reviews{background:var(--sky)}
+  .review-box{max-width:760px;margin:0 auto;background:#fff;border-radius:10px;padding:44px 40px;text-align:center;box-shadow:0 8px 30px rgba(14,42,71,.08)}
+  .review-box .stars{font-size:26px}
+  .review-box .score{font-family:'Archivo',sans-serif;font-size:52px;font-weight:900;color:var(--navy);line-height:1;margin:10px 0 4px}
+  .review-box p{color:var(--grey);font-size:16px}
+  .review-box .note{margin-top:18px;font-size:15px;color:#33475c}
+  .review-box .note a{color:var(--orange-dark);font-weight:700}
+
+  /* ---------- Deep cleaning feature ---------- */
+  .feature .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .feature .panel{background:linear-gradient(160deg,var(--navy),var(--navy-light));border-radius:12px;padding:48px 40px;color:#fff;min-height:320px;display:flex;flex-direction:column;justify-content:center}
+  .feature .panel h3{color:#fff;font-size:28px;font-weight:800;line-height:1.2;margin-bottom:14px}
+  .feature .panel p{color:#d7e5f2}
+  .feature .panel .big{font-family:'Archivo',sans-serif;font-size:64px;font-weight:900;color:var(--orange);line-height:1}
+  .feature h2{font-size:clamp(26px,3vw,36px);font-weight:800;line-height:1.2;margin-bottom:16px}
+  .feature p{color:var(--grey);font-size:16.5px;margin-bottom:14px}
+
+  /* ---------- FAQ ---------- */
+  .faq{background:#f7fafc}
+  .faq-list{max-width:780px;margin:0 auto}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:8px;margin-bottom:14px;padding:22px 26px}
+  .faq-item h3{font-size:18px;margin-bottom:6px}
+  .faq-item p{color:var(--grey);font-size:15.5px}
+
+  /* ---------- CTA ---------- */
+  .cta{background:var(--orange);color:#fff;text-align:center;padding:64px 0}
+  .cta h2{color:#fff;font-size:clamp(28px,3.6vw,40px);font-weight:900}
+  .cta p{font-size:18px;margin:14px 0 28px;opacity:.95}
+  .cta .btn{background:var(--navy)}
+  .cta .btn:hover{background:var(--navy-dark)}
+
+  /* ---------- Contact ---------- */
+  .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+  .contact-card{border:1px solid var(--line);border-radius:8px;padding:30px 28px}
+  .contact-card h3{font-size:19px;margin-bottom:8px}
+  .contact-card p,.contact-card a{color:var(--grey);font-size:16px}
+  .contact-card a{color:var(--navy);font-weight:700}
+  .contact-card a:hover{color:var(--orange)}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--navy-dark);color:#9db4c9;padding:44px 0 30px;font-size:14.5px}
+  footer .wrap{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}
+  footer .flogo{font-family:'Archivo',sans-serif;font-weight:900;font-size:22px;color:#fff}
+  footer .flogo span{color:var(--orange)}
+  footer a{color:#fff;font-weight:700}
+  footer .fine{width:100%;border-top:1px solid rgba(255,255,255,.14);margin-top:28px;padding-top:20px;text-align:center;color:#7d94a9}
+  footer .fine a{color:#cfe0ef}
+
+  @media (max-width:760px){
+    .feature .wrap{grid-template-columns:1fr;gap:28px}
+    nav.main{display:none}
+    section{padding:52px 0}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div>Charlottetown, Prince Edward Island <span class="dot">&bull;</span> Open 7 Days</div>
+    <div>Call us: <a href="tel:+19024188469">(902) 418-8469</a></div>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#">Island <span>Comfort</span><small>Heat Pump Solutions</small></a>
+    <nav class="main">
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#cleaning">Deep Cleaning</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="tel:+19024188469">Call (902) 418-8469</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Heat Pump Sales &middot; Service &middot; Deep Cleaning</div>
+    <h1>The Standard in <em>Home Comfort</em> for Charlottetown</h1>
+    <p class="lede">Island Comfort Heat Pump Solutions keeps Prince Edward Island homes warm in winter and cool in summer &mdash; with heat pump sales, expert service, and professional deep cleaning that helps your system run cleaner and more efficiently.</p>
+    <div class="cta-row">
+      <a class="btn" href="tel:+19024188469">Call (902) 418-8469</a>
+      <a class="btn btn-outline" href="#services">Explore Our Services</a>
+    </div>
+    <div class="trust">
+      <div><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><br><strong>5.0 stars</strong> &mdash; 15 Google reviews</div>
+      <div><strong>Open 7 days</strong><br>Serving Charlottetown, PEI</div>
+      <div><strong>Professional deep cleaning</strong><br>Remove dirt, dust &amp; grease</div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <span>Heat Pump Sales</span>
+    <span>Service &amp; Repair</span>
+    <span>Professional Deep Cleaning</span>
+    <span>Open 7 Days</span>
+  </div>
+</div>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">What We Do</div>
+      <h2>Discover Expert Heat Pump Services</h2>
+      <p>At Island Comfort Heat Pump Solutions, we deliver reliable heat pump solutions tailored for Charlottetown and Prince Edward Island homes &mdash; keeping your system running at peak performance, all year round.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">&#127777;</div>
+        <h3>Heat Pump Sales</h3>
+        <p>Find the right heat pump for your home. We help you choose a system that keeps you warm through Island winters and cool through the summer.</p>
+        <ul>
+          <li>Heat pump sales &amp; installation</li>
+          <li>Systems sized for your home</li>
+          <li>Year-round heating &amp; cooling</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="icon">&#128736;</div>
+        <h3>Service &amp; Repair</h3>
+        <p>Expert service to keep your heat pump running efficiently. When your system needs attention, we get it working properly again.</p>
+        <ul>
+          <li>Heat pump servicing</li>
+          <li>Repairs &amp; troubleshooting</li>
+          <li>Keeping systems efficient</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="icon">&#10024;</div>
+        <h3>Professional Deep Cleaning</h3>
+        <p>Deep cleaning. Premium service. Happy customers. Our professional deep cleaning removes built-up dirt, dust and grease, helping your system run cleaner and more efficiently.</p>
+        <ul>
+          <li>Removes built-up dirt &amp; dust</li>
+          <li>Clears grease from the system</li>
+          <li>Cleaner, more efficient running</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Why Island Comfort</div>
+      <h2>Experience Unmatched Heat Pump Solutions</h2>
+      <p>We offer dependable heat pump solutions and expert service to ensure your comfort and satisfaction.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-item">
+        <h3><span>01.</span> Energy-Efficient</h3>
+        <p>Heat pumps are designed to be energy-efficient &mdash; and a clean, well-serviced system runs at its best, helping you save on utility bills.</p>
+      </div>
+      <div class="why-item">
+        <h3><span>02.</span> Expert Service</h3>
+        <p>Our specialists provide expert service for your heating and cooling needs, from sales through to servicing and deep cleaning.</p>
+      </div>
+      <div class="why-item">
+        <h3><span>03.</span> Rated 5.0 Stars</h3>
+        <p>Our customers rate us 5.0 stars on Google &mdash; 15 reviews from homeowners across Charlottetown and Prince Edward Island.</p>
+      </div>
+      <div class="why-item">
+        <h3><span>04.</span> Open 7 Days</h3>
+        <p>We are open seven days a week, so help with your heat pump is available when you need it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="feature" id="cleaning">
+  <div class="wrap">
+    <div>
+      <h2>Deep Cleaning. Premium Service. Happy Customers.</h2>
+      <p>Over time, dirt, dust and grease build up inside your heat pump &mdash; and a dirty system has to work harder to keep your home comfortable.</p>
+      <p>Our professional heat pump deep cleaning removes that build-up, helping your system run cleaner and more efficiently, so your home stays comfortable and your system lasts longer.</p>
+      <p><a class="btn" href="tel:+19024188469">Book a Deep Cleaning &mdash; (902) 418-8469</a></p>
+    </div>
+    <div class="panel">
+      <div class="big">5.0 &#9733;</div>
+      <h3>Rated 5.0 stars on Google</h3>
+      <p>15 Google reviews from customers in Charlottetown and across Prince Edward Island. See what your neighbours say &mdash; and experience the Island Comfort difference for yourself.</p>
+    </div>
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">What Others Say About Us</div>
+      <h2>Hear What Our Satisfied Customers Have to Say</h2>
+    </div>
+    <div class="review-box">
+      <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <div class="score">5.0</div>
+      <p><strong>out of 5 stars on Google &mdash; based on 15 reviews</strong></p>
+      <p class="note">Read our reviews and get in touch on <a href="https://www.facebook.com/p/Islands-Comfort-61590145303898" target="_blank" rel="noopener">Facebook</a> &mdash; or call <a href="tel:+19024188469">(902) 418-8469</a> to book your heat pump service or deep cleaning.</p>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Good to Know</div>
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3>What services do you offer?</h3>
+        <p>We offer heat pump sales, heat pump service and repair, and professional heat pump deep cleaning in Charlottetown, Prince Edward Island.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Why should I get my heat pump deep cleaned?</h3>
+        <p>Professional deep cleaning removes built-up dirt, dust and grease from your system, helping it run cleaner and more efficiently.</p>
+      </div>
+      <div class="faq-item">
+        <h3>When are you open?</h3>
+        <p>We are open 7 days a week. Call (902) 418-8469 to book a service or deep cleaning.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Where are you located?</h3>
+        <p>6 Brighton Rd, Charlottetown, PE &mdash; serving Charlottetown and Prince Edward Island. You can also reach us on Facebook.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How do I book a service?</h3>
+        <p>You can schedule a service by calling us directly at (902) 418-8469 or by messaging us on Facebook.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Get Started With Island Comfort Today</h2>
+    <p>Call now to book your heat pump service or professional deep cleaning.</p>
+    <a class="btn" href="tel:+19024188469">Call (902) 418-8469</a>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Get In Touch</div>
+      <h2>Contact Island Comfort Heat Pump Solutions</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>&#9742; Phone</h3>
+        <p><a href="tel:+19024188469">(902) 418-8469</a><br>Open 7 days</p>
+      </div>
+      <div class="contact-card">
+        <h3>&#9873; Visit Us</h3>
+        <p>6 Brighton Rd<br>Charlottetown, PE, Canada</p>
+      </div>
+      <div class="contact-card">
+        <h3>&#128172; Facebook</h3>
+        <p><a href="https://www.facebook.com/p/Islands-Comfort-61590145303898" target="_blank" rel="noopener">Islands Comfort on Facebook</a><br>Follow us for updates &amp; offers</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="flogo">Island <span>Comfort</span></div>
+      <p style="margin-top:8px">Heat Pump Solutions &mdash; Charlottetown, PEI</p>
+    </div>
+    <div>
+      <p><strong style="color:#fff">Contact</strong></p>
+      <p style="margin-top:8px">(902) 418-8469<br>6 Brighton Rd, Charlottetown, PE<br><a href="https://www.facebook.com/p/Islands-Comfort-61590145303898" target="_blank" rel="noopener">Facebook</a></p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="fine">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> to show how a proper website could look for Island Comfort Heat Pump Solutions.</div>
+  </div>
+</footer>
+
+</body>
+</html>

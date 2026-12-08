@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rita's Flowers — Florist in Limerick &amp; Tipperary | Fresh &amp; Silk Flowers, Weddings &amp; Funerals</title>
+<meta name="description" content="Rita's Flowers, Limerick — fresh and silk flowers, wedding flowers, funeral flowers and live sale shows on Facebook. Visit us at 22 Lower Gerald Griffin Street, Limerick.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ivory:#faf6f0;
+    --cream:#f3ece2;
+    --ink:#2b2b26;
+    --green:#2f4238;
+    --green-deep:#24332b;
+    --sage:#7d8b7a;
+    --terra:#c08552;
+    --blush:#e8cfc4;
+    --rose:#d9a08c;
+    --line:#e3d9cb;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Jost',sans-serif;background:var(--ivory);color:var(--ink);line-height:1.65;font-weight:300}
+  h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif;font-weight:500;line-height:1.12}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+  /* announcement bar */
+  .announce{background:var(--green);color:#f5efe4;text-align:center;font-size:12px;letter-spacing:.22em;text-transform:uppercase;padding:10px 16px}
+  .announce a{text-decoration:underline;text-underline-offset:3px}
+
+  /* header */
+  header{background:var(--ivory);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
+  .head{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:18px 24px;max-width:1180px;margin:0 auto}
+  .wordmark{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:600;letter-spacing:.02em;color:var(--green);line-height:1}
+  .wordmark em{font-style:italic;color:var(--terra)}
+  nav{display:flex;gap:34px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:400}
+  nav a{padding:4px 0;border-bottom:1px solid transparent;transition:border-color .2s}
+  nav a:hover{border-bottom-color:var(--terra)}
+  .head-phone{font-size:14px;letter-spacing:.08em;font-weight:500;color:var(--green);white-space:nowrap}
+  .head-phone span{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);font-weight:400}
+  @media(max-width:860px){nav{display:none}.head-phone span{display:none}}
+
+  /* hero */
+  .hero{padding:96px 0 80px;text-align:center;background:
+    radial-gradient(ellipse 60% 45% at 50% 0%, #f3e7d8 0%, transparent 70%),
+    var(--ivory)}
+  .eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--terra);font-weight:500;margin-bottom:22px}
+  .hero h1{font-size:clamp(48px,7.2vw,88px);color:var(--green);max-width:900px;margin:0 auto 8px}
+  .hero h1 em{font-style:italic;color:var(--terra)}
+  .hero p.lede{font-size:20px;color:#5b564c;max-width:640px;margin:18px auto 36px;font-weight:300}
+  .btn{display:inline-block;background:var(--green);color:#f7f2e9;font-size:13px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;padding:17px 42px;border-radius:999px;border:1px solid var(--green);transition:background .2s,color .2s}
+  .btn:hover{background:transparent;color:var(--green)}
+  .btn.ghost{background:transparent;color:var(--green)}
+  .btn.ghost:hover{background:var(--green);color:#f7f2e9}
+  .hero .btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+  .hero-note{margin-top:26px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--sage)}
+
+  /* bouquet panels (CSS art — no photos) */
+  .bouquets{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:64px}
+  @media(max-width:760px){.bouquets{grid-template-columns:1fr}}
+  .bouquet{border-radius:18px;min-height:340px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:28px;color:#fff;text-align:left}
+  .bouquet svg{position:absolute;inset:0;width:100%;height:100%}
+  .bouquet .b-label{position:relative;z-index:2}
+  .bouquet h3{font-size:30px;margin-bottom:4px}
+  .bouquet p{font-size:14px;letter-spacing:.06em;opacity:.92}
+  .b1{background:linear-gradient(160deg,#e9b8a4 0%,#c9856b 45%,#8a5a44 100%)}
+  .b2{background:linear-gradient(160deg,#a9b89a 0%,#5f7a5e 50%,#2f4238 100%)}
+  .b3{background:linear-gradient(160deg,#f0d9b5 0%,#d9a05f 48%,#9c6b34 100%)}
+
+  /* section base */
+  section{padding:84px 0}
+  .sec-head{text-align:center;max-width:720px;margin:0 auto 56px}
+  .sec-head h2{font-size:clamp(34px,4.4vw,52px);color:var(--green);margin:12px 0 14px}
+  .sec-head p{font-size:18px;color:#5b564c}
+
+  /* collections */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  @media(max-width:860px){.cards{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.cards{grid-template-columns:1fr}}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:38px 30px;text-align:center;transition:transform .25s,box-shadow .25s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(47,66,56,.10)}
+  .card .glyph{width:74px;height:74px;margin:0 auto 20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:34px;background:var(--cream);color:var(--terra)}
+  .card h3{font-size:27px;color:var(--green);margin-bottom:10px}
+  .card p{font-size:15.5px;color:#5b564c}
+  .card .tag{display:inline-block;margin-top:16px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--terra);font-weight:500}
+
+  /* occasions band */
+  .occasions{background:var(--green);color:#f2ecdf}
+  .occasions .sec-head h2{color:#f7f2e9}
+  .occasions .sec-head p{color:#cfd6c9}
+  .occ-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  @media(max-width:700px){.occ-grid{grid-template-columns:1fr}}
+  .occ{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:40px 34px}
+  .occ h3{font-size:31px;color:#f7f2e9;margin-bottom:12px}
+  .occ h3 em{font-style:italic;color:var(--blush)}
+  .occ p{font-size:16px;color:#d8ddd2}
+  .occ a{color:var(--blush);text-decoration:underline;text-underline-offset:3px;font-weight:400}
+
+  /* live shows */
+  .live{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+  @media(max-width:820px){.live{grid-template-columns:1fr}}
+  .live h2{font-size:clamp(34px,4.4vw,50px);color:var(--green);margin:12px 0 16px}
+  .live p{font-size:17.5px;color:#5b564c;margin-bottom:16px}
+  .live-panel{background:linear-gradient(150deg,#f6e3d3,#eec9ae 55%,#d9a08c);border-radius:20px;min-height:380px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:30px}
+  .live-panel svg{position:absolute;inset:0;width:100%;height:100%}
+  .live-panel .lp{position:relative;z-index:2;background:rgba(250,246,240,.94);border-radius:14px;padding:22px 24px;width:100%}
+  .live-panel .lp strong{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--green);display:block;line-height:1.2}
+  .live-panel .lp span{font-size:14px;color:#5b564c}
+
+  /* need help */
+  .help{background:var(--cream);text-align:center}
+  .help h2{font-size:clamp(34px,4.4vw,50px);color:var(--green);margin:12px 0 10px}
+  .help p{font-size:18px;color:#5b564c;max-width:600px;margin:0 auto 30px}
+  .help .phone-big{font-family:'Cormorant Garamond',serif;font-size:clamp(30px,4.6vw,44px);color:var(--green);font-weight:600;display:block;margin-bottom:22px}
+  .help .phone-big:hover{color:var(--terra)}
+
+  /* faq */
+  .faq-list{max-width:780px;margin:0 auto}
+  .faq{border-bottom:1px solid var(--line);padding:26px 4px}
+  .faq h3{font-size:25px;color:var(--green);margin-bottom:8px}
+  .faq p{font-size:16px;color:#5b564c}
+
+  /* visit */
+  .visit{background:var(--green-deep);color:#efe9db}
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+  @media(max-width:760px){.visit-grid{grid-template-columns:1fr}}
+  .visit h2{font-size:clamp(34px,4.4vw,48px);color:#f7f2e9;margin:12px 0 18px}
+  .visit p{font-size:17px;color:#cfd6c9;margin-bottom:14px}
+  .visit a{color:#f2e3c8;text-decoration:underline;text-underline-offset:3px}
+  .visit .v-label{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--blush);font-weight:500}
+  .visit address{font-style:normal;font-size:17px;color:#e9e4d6;line-height:1.7}
+  .social-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+  .social-row a{display:inline-block;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:12px 26px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;color:#f7f2e9}
+  .social-row a:hover{background:#f7f2e9;color:var(--green-deep)}
+
+  /* footer */
+  footer{background:#1d2a23;color:#a9b3a4;padding:44px 0;text-align:center;font-size:14px}
+  footer a{color:#e9e4d6;text-decoration:underline;text-underline-offset:3px}
+  footer .fmark{font-family:'Cormorant Garamond',serif;font-size:24px;color:#f7f2e9;display:block;margin-bottom:10px}
+</style>
+</head>
+<body>
+
+<div class="announce">Fresh &amp; silk flowers in Limerick &amp; Tipperary &nbsp;·&nbsp; <a href="https://wa.me/353852866229">WhatsApp Rita</a></div>
+
+<header>
+  <div class="head">
+    <a class="wordmark" href="#">Rita&rsquo;s <em>Flowers</em></a>
+    <nav>
+      <a href="#flowers">Flowers</a>
+      <a href="#occasions">Weddings</a>
+      <a href="#occasions">Funerals</a>
+      <a href="#live">Live Sales</a>
+      <a href="#visit">Visit Us</a>
+    </nav>
+    <a class="head-phone" href="tel:+353852866229"><span>Call or WhatsApp</span>+353 85 286 6229</a>
+  </div>
+</header>
+
+<!-- HERO — modelled on Wildflower's "Designed for Meaningful Moments / Floral Design Reimagined" -->
+<section class="hero" style="padding-top:96px">
+  <div class="wrap">
+    <p class="eyebrow">Designed for Meaningful Moments</p>
+    <h1>Floral Design <em>Reimagined</em></h1>
+    <p class="lede">We design moments people remember. Fresh and silk flowers, lovingly made in Limerick &mdash; for weddings, funerals, and every day in between.</p>
+    <div class="btns">
+      <a class="btn" href="#flowers">Shop Flowers</a>
+      <a class="btn ghost" href="https://wa.me/353852866229">WhatsApp Rita</a>
+    </div>
+    <p class="hero-note">Limerick &middot; Tipperary &middot; Fresh &amp; Silk Flowers</p>
+
+    <div class="bouquets">
+      <div class="bouquet b1">
+        <svg viewBox="0 0 400 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <g fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.6">
+            <circle cx="200" cy="120" r="46"/><circle cx="200" cy="120" r="22"/>
+            <circle cx="120" cy="180" r="34"/><circle cx="285" cy="175" r="38"/>
+            <path d="M200 166 C 200 230, 200 280, 200 330"/><path d="M120 214 C 140 260, 160 300, 175 330"/><path d="M285 213 C 265 260, 245 300, 228 330"/>
+            <path d="M200 240 C 170 225, 150 235, 140 255"/><path d="M200 250 C 230 235, 252 245, 262 265"/>
+          </g>
+        </svg>
+        <div class="b-label"><h3>Fresh Flowers</h3><p>Seasonal bouquets &amp; arrangements</p></div>
+      </div>
+      <div class="bouquet b2">
+        <svg viewBox="0 0 400 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <g fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.6">
+            <circle cx="200" cy="110" r="50"/><circle cx="200" cy="110" r="24"/>
+            <circle cx="115" cy="170" r="30"/><circle cx="290" cy="165" r="33"/>
+            <path d="M200 160 C 200 225, 200 280, 200 330"/><path d="M115 200 C 135 250, 155 295, 170 330"/><path d="M290 198 C 270 250, 250 295, 232 330"/>
+            <path d="M200 235 C 168 218, 148 228, 138 250"/><path d="M200 245 C 232 228, 254 238, 264 260"/>
+          </g>
+        </svg>
+        <div class="b-label"><h3>Silk Flowers</h3><p>Beautiful blooms that last &amp; last</p></div>
+      </div>
+      <div class="bouquet b3">
+        <svg viewBox="0 0 400 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <g fill="none" stroke="rgba(255,255,255,.6)" stroke-width="1.6">
+            <circle cx="200" cy="115" r="48"/><circle cx="200" cy="115" r="23"/>
+            <circle cx="118" cy="178" r="32"/><circle cx="288" cy="172" r="36"/>
+            <path d="M200 163 C 200 228, 200 282, 200 330"/><path d="M118 210 C 138 258, 158 298, 173 330"/><path d="M288 208 C 268 256, 248 298, 230 330"/>
+            <path d="M200 238 C 170 222, 150 232, 140 254"/><path d="M200 248 C 230 232, 252 242, 262 264"/>
+          </g>
+        </svg>
+        <div class="b-label"><h3>Weddings &amp; Funerals</h3><p>Thoughtful flowers for life&rsquo;s big days</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COLLECTIONS -->
+<section id="flowers" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Our Flowers</p>
+      <h2>Flowers for Every Moment</h2>
+      <p>From a simple bunch to say &ldquo;I&rsquo;m thinking of you&rdquo; to flowers for the most important days of your life &mdash; every arrangement is made with care.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="glyph">&#10086;</div>
+        <h3>Fresh Flowers</h3>
+        <p>Fresh seasonal bouquets and arrangements, made to order for birthdays, anniversaries, thank-yous &mdash; or just because.</p>
+        <span class="tag">Made to Order</span>
+      </div>
+      <div class="card">
+        <div class="glyph">&#10087;</div>
+        <h3>Silk Flowers</h3>
+        <p>Beautiful silk flowers and lasting arrangements &mdash; all the beauty of fresh blooms, made to be enjoyed for years.</p>
+        <span class="tag">Lasting Beauty</span>
+      </div>
+      <div class="card">
+        <div class="glyph">&#10085;</div>
+        <h3>Live Sale Shows</h3>
+        <p>Join Rita&rsquo;s live sale shows on Facebook &mdash; fresh flowers, special offers and one-off pieces, sold live while you watch.</p>
+        <span class="tag">On Facebook Live</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OCCASIONS — modelled on Wildflower's wedding/services storytelling -->
+<section class="occasions" id="occasions">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" style="color:var(--blush)">Weddings &amp; Funerals</p>
+      <h2>Flowers That Say What Words Can&rsquo;t</h2>
+      <p>Some moments deserve flowers that feel truly personal. Rita works with you to create designs that fit your day, your loved one, and your story.</p>
+    </div>
+    <div class="occ-grid">
+      <div class="occ">
+        <h3>Wedding <em>Flowers</em></h3>
+        <p>From romantic bridal bouquets to ceremony and reception flowers, we love helping couples bring their vision to life &mdash; organic, elevated and deeply personal designs for your day.</p>
+        <p style="margin-top:14px">Planning a wedding in Limerick or Tipperary? <a href="https://wa.me/353852866229">Message Rita on WhatsApp</a> to talk through your flowers.</p>
+      </div>
+      <div class="occ">
+        <h3>Funeral <em>Flowers</em></h3>
+        <p>Thoughtful, gentle funeral flowers &mdash; wreaths, sprays and tributes made with care, to honour a life and comfort those left behind.</p>
+        <p style="margin-top:14px">For funeral flowers, please <a href="tel:+353852866229">call Rita on +353 85 286 6229</a> and she will look after everything for you.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIVE SALE SHOWS -->
+<section id="live">
+  <div class="wrap">
+    <div class="live">
+      <div>
+        <p class="eyebrow">Live on Facebook</p>
+        <h2>Join Our Live Sale Shows</h2>
+        <p>Rita&rsquo;s Flowers runs live sale shows on Facebook &mdash; a chance to see fresh flowers up close, grab a special piece, and chat with Rita while she&rsquo;s live.</p>
+        <p>Follow the Facebook page so you never miss a show, and keep an eye out for new dates and times.</p>
+        <a class="btn" href="https://www.facebook.com/p/Ritas-Flowers-Limerick-Tipperary-100063749480260">Follow on Facebook</a>
+      </div>
+      <div class="live-panel">
+        <svg viewBox="0 0 500 380" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <g fill="none" stroke="rgba(255,255,255,.6)" stroke-width="1.6">
+            <circle cx="250" cy="130" r="58"/><circle cx="250" cy="130" r="28"/>
+            <circle cx="140" cy="190" r="38"/><circle cx="360" cy="185" r="42"/>
+            <path d="M250 188 C 250 260, 250 320, 250 380"/><path d="M140 228 C 165 285, 190 335, 205 380"/><path d="M360 227 C 335 285, 312 335, 295 380"/>
+            <path d="M250 270 C 210 250, 185 262, 172 288"/><path d="M250 280 C 292 260, 318 272, 330 298"/>
+          </g>
+        </svg>
+        <div class="lp">
+          <strong>Live Sale Shows on Facebook</strong>
+          <span>Fresh flowers, special offers &amp; one-off pieces &mdash; sold live. Follow Rita&rsquo;s Flowers on Facebook for the next show.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEED HELP — modelled on Wildflower's "Need Help?" section -->
+<section class="help">
+  <div class="wrap">
+    <p class="eyebrow">Need Help?</p>
+    <h2>Talk to Rita Directly</h2>
+    <p>Not seeing what you&rsquo;re looking for? We&rsquo;d love to create a custom design just for you. Call or WhatsApp Rita to speak directly about your flowers.</p>
+    <a class="phone-big" href="tel:+353852866229">+353 85 286 6229</a>
+    <a class="btn" href="https://wa.me/353852866229">WhatsApp Rita</a>
+  </div>
+</section>
+
+<!-- FAQ — modelled on Wildflower's FAQ -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Good to Know</p>
+      <h2>Questions, Answered</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq">
+        <h3>Where are you based?</h3>
+        <p>We&rsquo;re at 22 Lower Gerald Griffin Street, Limerick, Ireland &mdash; serving Limerick and Tipperary.</p>
+      </div>
+      <div class="faq">
+        <h3>I&rsquo;m not seeing what I am looking for&hellip;</h3>
+        <p>We&rsquo;d love to create a custom design just for you! Give Rita a call or send a WhatsApp message to talk through what you have in mind.</p>
+      </div>
+      <div class="faq">
+        <h3>How do I order?</h3>
+        <p>Call or WhatsApp Rita on +353 85 286 6229, message the Facebook page, or pop into the shop on Lower Gerald Griffin Street.</p>
+      </div>
+      <div class="faq">
+        <h3>How long will my flowers last?</h3>
+        <p>With proper care, a fresh arrangement should last around 4&ndash;7 days. Keep it in fresh water, out of direct sunlight, and trim the stems every couple of days. Silk flowers, of course, last for years.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="visit" id="visit" style="padding:84px 0">
+  <div class="wrap">
+    <div class="visit-grid">
+      <div>
+        <p class="v-label">Visit the Shop</p>
+        <h2>Rita&rsquo;s Flowers, Limerick</h2>
+        <address>
+          22 Lower Gerald Griffin Street<br>
+          Limerick, Ireland
+        </address>
+        <p style="margin-top:18px">Phone / WhatsApp: <a href="tel:+353852866229">+353 85 286 6229</a></p>
+        <p>Serving Limerick &amp; Tipperary</p>
+      </div>
+      <div>
+        <p class="v-label">Follow Along</p>
+        <h2>Find Us Online</h2>
+        <p>See our latest flowers, live sale shows and new arrivals on Facebook and Instagram.</p>
+        <div class="social-row">
+          <a href="https://www.facebook.com/p/Ritas-Flowers-Limerick-Tipperary-100063749480260">Facebook</a>
+          <a href="https://www.instagram.com/ritasflowerslimerick_tipperary">Instagram</a>
+          <a href="https://wa.me/353852866229">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="fmark">Rita&rsquo;s Flowers &mdash; Limerick &amp; Tipperary</span>
+    <p>Fresh &amp; silk flowers &middot; Weddings &middot; Funerals &middot; Live sale shows on Facebook</p>
+    <p style="margin-top:14px">This is a free preview demo website made by <a href="https://weblodge.agency">WebLodge</a> &mdash; a sample of what your business website could look like.</p>
+  </div>
+</footer>
+
+</body>
+</html>
