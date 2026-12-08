@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tree Surgeon in Newtownards, County Down | JR Love Tree and Garden Services</title>
+<meta name="description" content="JR Love Tree and Garden Services — tree surgery, stump removal and garden services in Newtownards, County Down. Call 07562 140785.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --slate-900:#24282C; --slate-700:#3A3F44; --slate:#5F6266; --ink:#1E2124;
+  --chalk:#F2F3EF; --white:#FFFFFF; --amber:#D4821F; --amber-deep:#B86C12;
+  --leaf:#4A7C59; --line:#D8DBD4; --on-dark:#F4F5F2; --on-dark-muted:#B9BDB7;
+  --display:"Big Shoulders Display","Barlow Condensed","Arial Narrow",Impact,sans-serif;
+  --body:"Work Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --wrap:1200px; --radius:12px;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--chalk);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1;margin:0;letter-spacing:.005em;color:var(--slate-900)}
+h1{font-size:clamp(3.2rem,8vw,6.5rem);font-weight:800;line-height:.94}
+h2{font-size:clamp(2.5rem,4.6vw,3.9rem)}
+h3{font-size:1.75rem}
+p{margin:0}
+a{color:inherit}
+ul{margin:0;padding:0;list-style:none}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+
+/* ---------- header ---------- */
+.site-head{background:var(--slate-900);color:var(--on-dark);position:sticky;top:0;z-index:50}
+.head-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:76px}
+.brand{font-family:var(--display);font-weight:700;font-size:1.65rem;letter-spacing:.01em;line-height:1;white-space:nowrap;text-decoration:none}
+.brand span{color:var(--amber)}
+.nav{display:flex;gap:1.4rem}
+.nav a{text-decoration:none;font-weight:500;font-size:.98rem;opacity:.92;padding:.4em 0;border-bottom:2px solid transparent;white-space:nowrap}
+.nav a:hover{border-bottom-color:var(--amber);opacity:1}
+.head-phone{display:inline-flex;align-items:center;gap:.5em;text-decoration:none;font-family:var(--display);font-weight:700;font-size:1.35rem;letter-spacing:.02em;white-space:nowrap;background:var(--amber);color:var(--slate-900);border-radius:999px;padding:.45em 1.1em}
+.head-phone:hover{background:var(--amber-deep);color:var(--white)}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;font-weight:600;font-size:1rem;line-height:1;padding:.95em 1.45em;border-radius:999px;border:2px solid transparent;text-decoration:none;cursor:pointer;white-space:nowrap;transition:background-color .15s ease,color .15s ease,border-color .15s ease,transform .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-lg{font-size:1.0625rem;padding:1.05em 1.5em}
+.btn-amber{background:var(--amber);color:var(--slate-900);border-color:var(--amber)}
+.btn-amber:hover{background:var(--amber-deep);border-color:var(--amber-deep);color:var(--white);box-shadow:0 8px 20px rgba(212,130,31,.35)}
+.btn-ghost{background:transparent;color:var(--on-dark);border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);border-color:var(--white)}
+
+/* ---------- hero ---------- */
+.hero{background:var(--slate-900);color:var(--on-dark);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(60rem 30rem at 85% -10%,rgba(74,124,89,.45),transparent 60%),
+  radial-gradient(40rem 22rem at -10% 110%,rgba(212,130,31,.22),transparent 60%)}
+.hero-inner{position:relative;padding-block:clamp(3.5rem,7vw,6rem) clamp(4rem,7vw,6.5rem)}
+.hero .eyebrow{font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.95rem;color:var(--amber)}
+.hero h1{color:var(--white);margin-top:.9rem;max-width:14ch}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero p.lede{margin-top:1.2rem;font-size:1.15rem;line-height:1.55;max-width:36rem;color:var(--on-dark);opacity:.92}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.8rem}
+.hero-tree{position:absolute;right:2%;bottom:-8px;width:clamp(180px,26vw,340px);opacity:.16;pointer-events:none}
+
+/* ---------- quote card riding the hero ---------- */
+.quote-card{position:relative;z-index:2;margin-top:-3.2rem}
+.quote-card .card{background:var(--white);border-radius:16px;box-shadow:0 16px 36px rgba(36,40,44,.14);padding:clamp(1.4rem,3vw,2rem) clamp(1.4rem,3vw,2.2rem);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.2rem 2rem}
+.quote-card h2{font-size:1.9rem}
+.quote-card p{color:var(--slate);margin-top:.35rem;font-size:.98rem}
+.quote-card .card-links{display:flex;flex-wrap:wrap;gap:.7rem}
+
+/* ---------- sections ---------- */
+section{padding-block:clamp(3.5rem,7vw,5.5rem)}
+.sec-head{margin-bottom:clamp(1.6rem,3vw,2.5rem)}
+.sec-head .kicker{font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.9rem;color:var(--leaf)}
+.sec-head h2{margin-top:.6rem}
+.sec-head p{margin-top:1rem;font-size:1.1rem;line-height:1.6;color:var(--slate);max-width:44rem}
+
+/* ---------- services ---------- */
+.services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem 1.5rem}
+.svc{display:grid;gap:.9rem;min-width:0;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.svc:hover{transform:translateY(-4px)}
+.svc-img{aspect-ratio:4/3;overflow:hidden;border-radius:var(--radius);background:var(--leaf);display:flex;align-items:flex-end;justify-content:flex-start;padding:1.2rem}
+.svc-img.stump{background:var(--slate-700)}
+.svc-img.garden{background:var(--amber)}
+.svc-img svg{width:64px;height:64px;flex:none}
+.svc-img .tile-word{font-family:var(--display);font-weight:800;font-size:2.6rem;line-height:.9;color:rgba(255,255,255,.9);margin-left:auto;text-align:right}
+.svc h3{font-size:1.75rem}
+.svc p{font-size:.97rem;line-height:1.55;color:var(--slate)}
+.svc p strong{color:var(--slate-900)}
+.nudge{margin-top:clamp(2.5rem,5vw,4rem);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.2rem 2rem;padding:1.6rem 2rem;background:var(--white);border-radius:16px}
+.nudge p{font-size:1.08rem;max-width:46rem;line-height:1.5}
+.nudge p strong{color:var(--slate-900)}
+
+/* ---------- latest post ---------- */
+.latest{background:var(--white);border-radius:24px;padding:clamp(1.6rem,4vw,3rem)}
+.latest blockquote{margin:1.2rem 0 0;font-size:1.25rem;line-height:1.5;color:var(--slate-900);font-weight:500;max-width:44rem}
+.latest .post-meta{margin-top:1rem;color:var(--slate);font-size:.95rem}
+.latest .post-meta a{color:var(--slate-900);font-weight:600}
+
+/* ---------- cta band ---------- */
+.cta-band{position:relative;color:var(--on-dark);background:var(--slate-900)}
+.cta-band::before{content:"";position:absolute;inset:0;background:radial-gradient(50rem 26rem at 90% 0%,rgba(74,124,89,.4),transparent 60%)}
+.cta-inner{position:relative;padding-block:clamp(3.5rem,7vw,5.5rem)}
+.cta-band h2{color:var(--white);max-width:16ch}
+.cta-band p{margin-top:1rem;font-size:1.1rem;line-height:1.55;max-width:34rem;color:var(--on-dark);opacity:.92}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.8rem}
+
+/* ---------- contact ---------- */
+.contact{background:var(--slate-900);color:var(--on-dark);padding-block:clamp(3.5rem,7vw,5.5rem)}
+.contact h2{color:var(--white)}
+.contact-copy>p{margin-top:1.4rem;font-size:1.1rem;line-height:1.6;color:var(--on-dark-muted);max-width:36rem}
+.contact-details{display:grid;gap:1.2rem;margin:2rem 0 0;padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.18)}
+.contact-details dt{font-weight:600;font-size:.9rem;color:var(--on-dark-muted)}
+.contact-details dd{margin:.15rem 0 0;font-size:1.15rem}
+.contact-details dd a{color:var(--white);text-decoration:none;font-family:var(--display);font-weight:700;font-size:1.9rem;letter-spacing:.01em}
+.contact-details dd a.plain{font-family:var(--body);font-weight:500;font-size:1.1rem}
+.contact-details dd a:hover{color:var(--amber)}
+.contact-details .socials{display:flex;gap:.8rem;flex-wrap:wrap}
+.contact-details .socials a{font-family:var(--body);font-weight:600;font-size:1rem;border:2px solid rgba(255,255,255,.55);border-radius:999px;padding:.55em 1.1em}
+.contact-details .socials a:hover{border-color:var(--white);color:var(--white)}
+
+/* ---------- footer ---------- */
+.site-foot{background:var(--ink);color:var(--on-dark-muted);padding-block:2rem;font-size:.92rem}
+.site-foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem 2rem;align-items:center}
+.site-foot a{color:var(--on-dark);font-weight:600}
+.demo-note{background:var(--amber);color:var(--slate-900);text-align:center;padding:.7rem 1rem;font-size:.92rem;font-weight:600}
+.demo-note a{color:var(--slate-900);text-decoration:underline}
+
+@media (max-width:1000px){.services{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:860px){.nav{display:none}.head-phone{display:none}}
+@media (max-width:560px){
+  .services{grid-template-columns:1fr;gap:1.4rem}
+  .svc{grid-template-columns:38% minmax(0,1fr);gap:1rem;align-items:start}
+  .svc-img{aspect-ratio:auto;min-height:110px;padding:.8rem}
+  .svc-img svg{width:44px;height:44px}
+  .svc-img .tile-word{display:none}
+  .svc h3{font-size:1.5rem}
+  .contact-details dd a{font-size:1.5rem}
+  .hero-tree{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="#top">JR Love <span>Tree &amp; Garden</span> Services</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">What we do</a>
+      <a href="#latest">Latest work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="head-phone" href="tel:+447562140785">&#9742; 07562 140785</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero">
+    <svg class="hero-tree" viewBox="0 0 200 260" fill="none" aria-hidden="true">
+      <path d="M100 8 L150 90 L125 90 L170 165 L115 165 L160 250 L40 250 L85 165 L30 165 L75 90 L50 90 Z" fill="#F4F5F2"/>
+      <rect x="92" y="250" width="16" height="10" fill="#F4F5F2"/>
+    </svg>
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Newtownards, County Down</p>
+      <h1>Tree surgery &amp; garden services, <em>done properly.</em></h1>
+      <p class="lede">From tree surgery to stubborn stump removal and garden services — call us and tell us what needs doing.</p>
+      <div class="hero-actions">
+        <a class="btn btn-amber btn-lg" href="tel:+447562140785">Call 07562 140785</a>
+        <a class="btn btn-ghost btn-lg" href="#services">What we do</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quote card riding the hero -->
+  <div class="wrap quote-card">
+    <div class="card">
+      <div>
+        <h2>Get in touch</h2>
+        <p>Call or email — tell us about the job and we&rsquo;ll take it from there.</p>
+      </div>
+      <div class="card-links">
+        <a class="btn btn-amber" href="tel:+447562140785">07562 140785</a>
+        <a class="btn btn-outline" href="mailto:jamie@jrlovetreeandgarden.co.uk" style="background:transparent;color:var(--slate-900);border-color:var(--slate-900)">Email Jamie</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">What we do</p>
+        <h2>Tree care &amp; garden services</h2>
+        <p>Tree surgery, stump removal and garden services for homes and gardens in Newtownards and across County Down.</p>
+      </div>
+      <div class="services">
+        <article class="svc">
+          <div class="svc-img">
+            <svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M32 4 L48 26 L40 26 L54 44 L36 44 L44 58 L20 58 L28 44 L10 44 L24 26 L16 26 Z" fill="#fff"/><rect x="29" y="58" width="6" height="4" fill="#fff"/></svg>
+            <span class="tile-word">TREE<br>SURGERY</span>
+          </div>
+          <h3>Tree surgery</h3>
+          <p>Tree care for homes and gardens — pruning, shaping and removing trees that have outgrown their space.</p>
+        </article>
+        <article class="svc">
+          <div class="svc-img stump">
+            <svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><ellipse cx="32" cy="26" rx="22" ry="12" fill="#fff"/><ellipse cx="32" cy="26" rx="13" ry="7" fill="none" stroke="#3A3F44" stroke-width="2"/><ellipse cx="32" cy="26" rx="6" ry="3" fill="none" stroke="#3A3F44" stroke-width="2"/><path d="M12 28 L52 28 L48 56 L16 56 Z" fill="#fff" opacity=".85"/></svg>
+            <span class="tile-word">STUMP<br>REMOVAL</span>
+          </div>
+          <h3>Stump removal</h3>
+          <p><strong>Got stumps? Give us a call.</strong> Stubborn stumps removed so you can use the ground again.</p>
+        </article>
+        <article class="svc">
+          <div class="svc-img garden">
+            <svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M32 10 C40 20 40 30 32 38 C24 30 24 20 32 10Z" fill="#fff"/><path d="M18 34 C26 40 34 40 40 34 C36 44 26 46 18 34Z" fill="#fff" opacity=".8"/><path d="M32 38 L32 58" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg>
+            <span class="tile-word">GARDEN<br>SERVICES</span>
+          </div>
+          <h3>Garden services</h3>
+          <p>General garden services alongside our tree work — keeping your garden tidy and looked after.</p>
+        </article>
+      </div>
+      <div class="nudge">
+        <p><strong>Not sure what you need?</strong> Send us a message or give us a call — tell us what needs doing and we&rsquo;ll talk it through.</p>
+        <a class="btn btn-amber" href="tel:+447562140785">Call 07562 140785</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest post -->
+  <section id="latest" style="padding-top:0">
+    <div class="wrap">
+      <div class="latest">
+        <p class="kicker" style="font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.9rem;color:var(--leaf)">Latest work</p>
+        <h2 style="margin-top:.6rem">Fresh from the job</h2>
+        <blockquote>&ldquo;Another stubborn stump removed. Got stumps? Give us a call.&rdquo;</blockquote>
+        <p class="post-meta">Posted on Facebook, 28 November 2026 &middot; More on <a href="https://www.facebook.com/JRlovetreeandGardenServices/" target="_blank" rel="noopener">our Facebook page</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA band -->
+  <div class="cta-band">
+    <div class="wrap cta-inner">
+      <h2>Got a stubborn stump?</h2>
+      <p>Give us a call. Tell us what needs doing and we&rsquo;ll sort it.</p>
+      <div class="cta-actions">
+        <a class="btn btn-amber btn-lg" href="tel:+447562140785">Call 07562 140785</a>
+        <a class="btn btn-ghost btn-lg" href="mailto:jamie@jrlovetreeandgarden.co.uk">Email Jamie</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact -->
+  <div class="contact" id="contact">
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <div class="contact-copy">
+        <p>Tell us what needs doing and we&rsquo;ll call you back to arrange a visit.</p>
+      </div>
+      <dl class="contact-details">
+        <div>
+          <dt>Phone</dt>
+          <dd><a href="tel:+447562140785">07562 140785</a></dd>
+        </div>
+        <div>
+          <dt>Email</dt>
+          <dd><a class="plain" href="mailto:jamie@jrlovetreeandgarden.co.uk">jamie@jrlovetreeandgarden.co.uk</a></dd>
+        </div>
+        <div>
+          <dt>Based in</dt>
+          <dd><a class="plain" href="https://www.google.com/maps/search/?api=1&amp;query=34+Mandeville+Avenue%2C+Newtownards%2C+County+Down" target="_blank" rel="noopener">34 Mandeville Avenue, Newtownards, County Down</a></dd>
+        </div>
+        <div>
+          <dt>Follow us</dt>
+          <dd>
+            <div class="socials">
+              <a href="https://www.facebook.com/JRlovetreeandGardenServices/" target="_blank" rel="noopener">Facebook</a>
+            </div>
+          </dd>
+        </div>
+      </dl>
+    </div>
+  </div>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>JR Love Tree and Garden Services &middot; Newtownards, County Down</span>
+    <span><a href="tel:+447562140785">07562 140785</a> &middot; <a href="mailto:jamie@jrlovetreeandgarden.co.uk">jamie@jrlovetreeandgarden.co.uk</a></span>
+  </div>
+</footer>
+<div class="demo-note">This is a free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> &mdash; <a href="https://weblodge.agency" target="_blank" rel="noopener">weblodge.agency</a></div>
+
+</body>
+</html>

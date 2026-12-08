@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mid Ohio Wash &amp; Detail — Car Wash &amp; Auto Detailing in Stow, Ohio</title>
+<meta name="description" content="Mid Ohio Wash & Detail — car wash, auto detailing and headlight restoration in Stow, Ohio. Call (330) 542-8786.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0d0d0d;
+    --ink-2:#161616;
+    --ink-3:#1f1f1f;
+    --paper:#ffffff;
+    --paper-soft:#f4f4f2;
+    --muted:#6b6b6b;
+    --muted-light:#b9b9b9;
+    --accent:#ff6b1a;
+    --accent-dark:#e85a0d;
+    --line:#e6e6e3;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:'Archivo',sans-serif;line-height:1.08;letter-spacing:-.02em}
+  a{color:inherit}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+
+  /* Header — like Elevate: name left, nav centre, phone button right */
+  header{position:sticky;top:0;z-index:50;background:rgba(13,13,13,.97);color:#fff}
+  .header-in{display:flex;align-items:center;justify-content:space-between;gap:24px;height:72px}
+  .brand{font-family:'Archivo',sans-serif;font-weight:900;font-size:19px;letter-spacing:.02em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+  .brand span{color:var(--accent)}
+  nav{display:flex;gap:28px}
+  nav a{color:#d8d8d8;text-decoration:none;font-size:14px;font-weight:600}
+  nav a:hover{color:#fff}
+  .btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;font-size:15px;text-decoration:none;padding:13px 26px;border-radius:999px;border:0;cursor:pointer;transition:background .2s}
+  .btn:hover{background:var(--accent-dark)}
+  .btn.small{padding:10px 20px;font-size:14px}
+  .btn.ghost{background:transparent;border:2px solid rgba(255,255,255,.55);color:#fff}
+  .btn.ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+  .btn.dark{background:var(--ink);color:#fff}
+  .btn.dark:hover{background:#000}
+
+  /* Hero — dark, full-width, big bold headline, like Elevate's video hero */
+  .hero{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;inset:0;background:
+    radial-gradient(700px 320px at 85% 10%, rgba(255,107,26,.22), transparent 60%),
+    radial-gradient(500px 260px at 5% 95%, rgba(255,107,26,.12), transparent 60%);pointer-events:none}
+  .hero-in{position:relative;z-index:1;padding:96px 0 88px}
+  .eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+  .hero h1{font-size:clamp(42px,6.4vw,76px);font-weight:900;max-width:820px}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero p.lede{font-size:19px;color:#d5d5d5;max-width:640px;margin:22px 0 32px}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+  .trust{display:flex;gap:0;flex-wrap:wrap;margin-top:56px;border-top:1px solid rgba(255,255,255,.14);padding-top:28px}
+  .trust div{flex:1;min-width:160px;padding-right:20px}
+  .trust strong{display:block;font-family:'Archivo',sans-serif;font-size:22px;font-weight:800}
+  .trust span{font-size:13px;color:var(--muted-light)}
+
+  /* Sections */
+  section{padding:84px 0}
+  .kicker{font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+  h2{font-size:clamp(30px,4vw,46px);font-weight:800;margin-bottom:16px}
+  .section-sub{font-size:18px;color:var(--muted);max-width:680px}
+
+  /* Services */
+  .services{background:var(--paper)}
+  .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+  .card{background:var(--paper-soft);border:1px solid var(--line);border-radius:20px;padding:32px 28px}
+  .card .num{font-family:'Archivo',sans-serif;font-weight:900;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .card h3{font-size:24px;font-weight:800;margin:14px 0 10px}
+  .card p{color:#555;font-size:15px}
+  .card .tag{display:inline-block;margin-top:18px;font-size:13px;font-weight:700;color:var(--ink);border-bottom:2px solid var(--accent);padding-bottom:2px}
+
+  /* Comparison — Elevate's "More than a car wash" section */
+  .compare{background:var(--ink);color:#fff}
+  .compare h2{color:#fff}
+  .compare .section-sub{color:#bdbdbd}
+  .compare-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:48px}
+  .compare-box{border-radius:20px;padding:36px 32px}
+  .compare-box.usual{background:var(--ink-3);border:1px solid #2c2c2c}
+  .compare-box.elevate{background:var(--accent);color:#fff}
+  .compare-box h3{font-size:24px;font-weight:800;margin-bottom:18px}
+  .compare-box ul{list-style:none}
+  .compare-box li{padding:10px 0 10px 30px;position:relative;font-size:15px;border-top:1px solid rgba(255,255,255,.14)}
+  .compare-box.usual li{border-top-color:rgba(255,255,255,.1);color:#cfcfcf}
+  .compare-box li::before{content:"";position:absolute;left:0;top:16px;width:14px;height:14px;border-radius:50%}
+  .compare-box.usual li::before{background:transparent;border:2px solid #777}
+  .compare-box.elevate li::before{background:#fff}
+  .compare-box li:first-child{border-top:0}
+
+  /* Headlight feature */
+  .feature{background:var(--paper-soft)}
+  .feature-in{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+  .feature h2{margin-bottom:16px}
+  .feature p{color:#555;font-size:17px;margin-bottom:16px}
+  .feature ul{list-style:none;margin-top:8px}
+  .feature li{padding:10px 0 10px 30px;position:relative;font-size:16px;color:#333;border-top:1px solid var(--line)}
+  .feature li:first-child{border-top:0}
+  .feature li::before{content:"✓";position:absolute;left:0;top:10px;color:var(--accent);font-weight:800}
+  .feature-visual{background:var(--ink);border-radius:20px;color:#fff;padding:44px 36px;position:relative;overflow:hidden}
+  .feature-visual::after{content:"";position:absolute;inset:0;background:radial-gradient(420px 220px at 90% 0%, rgba(255,107,26,.35), transparent 65%)}
+  .feature-visual h3{position:relative;z-index:1;font-size:28px;font-weight:800;margin-bottom:12px}
+  .feature-visual p{position:relative;z-index:1;color:#d5d5d5;font-size:15px}
+  .feature-visual .big{position:relative;z-index:1;font-family:'Archivo',sans-serif;font-weight:900;font-size:64px;line-height:1;color:var(--accent);margin-top:24px}
+
+  /* Contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:48px}
+  .contact-card{background:var(--paper-soft);border:1px solid var(--line);border-radius:20px;padding:32px 28px}
+  .contact-card h3{font-size:20px;font-weight:800;margin-bottom:8px}
+  .contact-card p{color:#555;font-size:15px}
+  .contact-card a.big-link{display:block;font-family:'Archivo',sans-serif;font-weight:800;font-size:22px;color:var(--ink);text-decoration:none;margin:6px 0}
+  .contact-card a.big-link:hover{color:var(--accent-dark)}
+  .contact-card .label{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .cta-band{background:var(--accent);border-radius:20px;padding:40px 36px;color:#fff;text-align:center;margin-top:48px}
+  .cta-band h3{font-size:30px;font-weight:800;margin-bottom:10px}
+  .cta-band p{color:rgba(255,255,255,.9);margin-bottom:22px}
+  .cta-band .btn{background:#fff;color:var(--ink)}
+  .cta-band .btn:hover{background:#f0f0f0}
+
+  footer{background:var(--ink);color:#fff;padding:56px 0 32px}
+  .footer-in{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
+  footer .brand{font-size:20px}
+  footer p{color:#9a9a9a;font-size:14px;max-width:420px}
+  footer .foot-links a{display:block;color:#d8d8d8;text-decoration:none;font-size:14px;padding:4px 0}
+  footer .foot-links a:hover{color:#fff}
+  .foot-base{border-top:1px solid rgba(255,255,255,.12);margin-top:40px;padding-top:24px;font-size:13px;color:#8a8a8a;text-align:center}
+  .foot-base a{color:#c9c9c9}
+
+  @media (max-width:860px){
+    nav{display:none}
+    .service-grid{grid-template-columns:1fr}
+    .compare-grid{grid-template-columns:1fr}
+    .feature-in{grid-template-columns:1fr}
+    .contact-grid{grid-template-columns:1fr}
+    section{padding:64px 0}
+    .hero-in{padding:72px 0 64px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#">Mid Ohio <span>Wash &amp; Detail</span></a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#headlights">Headlight Restoration</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn small" href="tel:+13305428786">(330) 542-8786</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <span class="eyebrow">Car Wash &amp; Auto Detailing — Stow, Ohio</span>
+    <h1>Your car, <em>washed &amp; detailed</em> to a higher standard.</h1>
+    <p class="lede">Mid Ohio Wash &amp; Detail brings careful, professional car care to drivers in Stow, Ohio — from a proper wash to a full detail and headlight restoration that clears foggy, yellowed headlights.</p>
+    <div class="hero-cta">
+      <a class="btn" href="tel:+13305428786">Call (330) 542-8786</a>
+      <a class="btn ghost" href="https://www.facebook.com/people/Mid-Ohio-Wash-Detail/100093738511376/" target="_blank" rel="noopener">See Us on Facebook</a>
+    </div>
+    <div class="trust">
+      <div><strong>Car Wash</strong><span>A proper wash, done with care</span></div>
+      <div><strong>Auto Detailing</strong><span>Interior &amp; exterior detailing</span></div>
+      <div><strong>Headlight Restoration</strong><span>Wet-sanding &amp; polishing</span></div>
+      <div><strong>Stow, Ohio</strong><span>887 Hampshire Rd, Suite D</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <p class="kicker">What we do</p>
+    <h2>Our Services</h2>
+    <p class="section-sub">Straightforward, professional car care — no fuss, just a clean car done properly.</p>
+    <div class="service-grid">
+      <div class="card">
+        <span class="num">01</span>
+        <h3>Car Wash</h3>
+        <p>A thorough wash that leaves your car looking fresh — the simple, reliable clean your car needs, done with attention to detail.</p>
+        <span class="tag">Book a wash</span>
+      </div>
+      <div class="card">
+        <span class="num">02</span>
+        <h3>Auto Detailing</h3>
+        <p>A deeper clean inside and out. Detailing goes beyond a wash to bring back that just-detailed look and feel to your vehicle.</p>
+        <span class="tag">Book a detail</span>
+      </div>
+      <div class="card">
+        <span class="num">03</span>
+        <h3>Headlight Restoration</h3>
+        <p>Foggy or yellowed headlights restored by wet-sanding and polishing — clearer lenses, better light, and a fresher front end.</p>
+        <span class="tag">Restore your headlights</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="compare" id="why">
+  <div class="wrap">
+    <p class="kicker">Car wash vs. detailing</p>
+    <h2>More than a car wash.<br>A higher standard of care.</h2>
+    <p class="section-sub">Your vehicle deserves more than a quick wash. Careful hand work and proper techniques make the difference you can see.</p>
+    <div class="compare-grid">
+      <div class="compare-box usual">
+        <h3>The Usual Option</h3>
+        <ul>
+          <li>Quick, high-volume cleaning</li>
+          <li>Brushes and shared equipment that may introduce swirl marks</li>
+          <li>Basic interior cleaning with limited attention to detail</li>
+          <li>Standardized services with little personalization</li>
+        </ul>
+      </div>
+      <div class="compare-box elevate">
+        <h3>The Mid Ohio Standard</h3>
+        <ul>
+          <li>Careful hand washing with professional-grade products</li>
+          <li>Interior and exterior services tailored to your vehicle</li>
+          <li>Headlight restoration for foggy, yellowed lenses</li>
+          <li>Personalized attention focused on quality and lasting results</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="feature" id="headlights">
+  <div class="wrap feature-in">
+    <div>
+      <p class="kicker">Headlight restoration</p>
+      <h2>See clearly again.</h2>
+      <p>Foggy, yellowed headlights don't just look tired — they cut down the light on the road. We restore them by wet-sanding and polishing the lenses back to clear.</p>
+      <ul>
+        <li>Wet-sanding to remove haze and yellowing</li>
+        <li>Polishing to bring back a clear, bright finish</li>
+        <li>A fresher look for the whole front of your car</li>
+      </ul>
+    </div>
+    <div class="feature-visual">
+      <h3>Headlight Restoration</h3>
+      <p>Our most recent work: a headlight restoration job, shared on our Facebook page on 30 November 2026.</p>
+      <div class="big">Clear.<br>Bright.<br>Like new.</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <p class="kicker">Get in touch</p>
+    <h2>Book your wash or detail.</h2>
+    <p class="section-sub">Call, email, or message us on Facebook — we'll get your car booked in.</p>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <span class="label">Call or text</span>
+        <a class="big-link" href="tel:+13305428786">(330) 542-8786</a>
+        <p>Call us to book a wash, a detail, or a headlight restoration.</p>
+      </div>
+      <div class="contact-card">
+        <span class="label">Email</span>
+        <a class="big-link" href="mailto:themowd@gmail.com">themowd@gmail.com</a>
+        <p>Send us a message and we'll get back to you.</p>
+      </div>
+      <div class="contact-card">
+        <span class="label">Visit us</span>
+        <a class="big-link" href="https://www.google.com/maps/search/?api=1&amp;query=887+Hampshire+Rd+Stow+OH+44224" target="_blank" rel="noopener">887 Hampshire Rd, Suite D</a>
+        <p>Stow, OH 44224, USA</p>
+      </div>
+      <div class="contact-card">
+        <span class="label">Follow us</span>
+        <a class="big-link" href="https://www.facebook.com/people/Mid-Ohio-Wash-Detail/100093738511376/" target="_blank" rel="noopener">Facebook</a>
+        <p>See our latest work and updates on our Facebook page.</p>
+      </div>
+    </div>
+    <div class="cta-band">
+      <h3>Ready for a cleaner car?</h3>
+      <p>Call now and book your wash, detail, or headlight restoration.</p>
+      <a class="btn" href="tel:+13305428786">Call (330) 542-8786</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-in">
+      <div>
+        <a class="brand" href="#">Mid Ohio <span>Wash &amp; Detail</span></a>
+        <p style="margin-top:14px">Car wash, auto detailing and headlight restoration in Stow, Ohio.</p>
+      </div>
+      <div class="foot-links">
+        <a href="#services">Services</a>
+        <a href="#why">Why Us</a>
+        <a href="#headlights">Headlight Restoration</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="foot-links">
+        <a href="tel:+13305428786">(330) 542-8786</a>
+        <a href="mailto:themowd@gmail.com">themowd@gmail.com</a>
+        <a href="https://www.facebook.com/people/Mid-Ohio-Wash-Detail/100093738511376/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+    <div class="foot-base">
+      This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> for Mid Ohio Wash &amp; Detail.
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
