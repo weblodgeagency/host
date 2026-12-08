@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Handyman Services Heger | Grande Prairie Home Repairs</title>
+<meta name="description" content="Handyman Services Heger — general handyman services, home repairs and improvements in Grande Prairie, Alberta. Call or text +1 825-973-7676.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1e2a38;
+    --navy-dark:#16202c;
+    --accent:#e8722a;
+    --accent-dark:#c95f1d;
+    --ink:#22292f;
+    --muted:#5b6670;
+    --line:#e6e2dc;
+    --cream:#f7f5f1;
+    --white:#ffffff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  /* ---------- header ---------- */
+  header{border-bottom:1px solid var(--line);background:var(--white);position:sticky;top:0;z-index:10}
+  .header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 24px;max-width:1080px;margin:0 auto}
+  .brand{font-weight:900;font-size:21px;line-height:1.15;color:var(--navy);letter-spacing:-.02em;text-decoration:none}
+  .brand span{display:block;font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.04em;margin-top:2px}
+  .header-cta{display:flex;align-items:center;gap:12px}
+  .phone-link{font-weight:700;font-size:15px;color:var(--navy);text-decoration:none;white-space:nowrap}
+  .btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;font-size:15px;padding:12px 22px;border-radius:8px;text-decoration:none;border:none;cursor:pointer;transition:background .15s ease;white-space:nowrap}
+  .btn:hover{background:var(--accent-dark)}
+  .btn-outline{background:transparent;color:var(--navy);border:2px solid var(--navy)}
+  .btn-outline:hover{background:var(--navy);color:#fff}
+
+  /* ---------- hero ---------- */
+  .hero{padding:72px 0 64px;background:var(--white)}
+  .hero h1{font-size:clamp(36px,5.4vw,58px);line-height:1.08;font-weight:900;letter-spacing:-.03em;color:var(--navy);max-width:760px}
+  .hero p.lede{font-size:19px;color:var(--muted);max-width:680px;margin:20px 0 28px}
+  .ticks{list-style:none;display:flex;flex-wrap:wrap;gap:10px 28px;margin-bottom:32px}
+  .ticks li{font-weight:600;font-size:16px;color:var(--navy);display:flex;align-items:center;gap:9px}
+  .ticks li::before{content:"✓";display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font-size:13px;font-weight:800;flex:none}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+  .hero-note{margin-top:18px;font-size:14px;color:var(--muted)}
+
+  /* ---------- estimate band ---------- */
+  .estimate{background:var(--navy);color:#fff;padding:56px 0}
+  .estimate h2{font-size:30px;font-weight:800;letter-spacing:-.02em}
+  .estimate p{color:#c7d0d8;max-width:640px;margin:10px 0 24px;font-size:17px}
+  .estimate .btn{font-size:16px;padding:14px 26px}
+  .estimate-badges{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;font-size:14px;color:#c7d0d8}
+  .estimate-badges span::before{content:"✓ ";color:var(--accent);font-weight:800}
+
+  /* ---------- sections ---------- */
+  section{padding:64px 0}
+  section.alt{background:var(--cream)}
+  h2.sec{font-size:clamp(26px,3.4vw,36px);font-weight:800;letter-spacing:-.02em;color:var(--navy);margin-bottom:12px}
+  .sec-sub{font-size:18px;color:var(--muted);max-width:680px;margin-bottom:36px}
+
+  .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+  .feature{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:26px 24px}
+  .feature h3{font-size:18px;font-weight:700;color:var(--navy);margin-bottom:8px}
+  .feature p{font-size:15px;color:var(--muted)}
+  .feature .num{font-size:13px;font-weight:800;color:var(--accent);letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+
+  /* ---------- services ---------- */
+  .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+  .service{border-top:3px solid var(--accent);background:var(--white);border-left:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0 0 12px 12px;padding:24px}
+  .service h3{font-size:18px;font-weight:700;color:var(--navy);margin-bottom:8px}
+  .service p{font-size:15px;color:var(--muted)}
+
+  /* ---------- areas ---------- */
+  .area-card{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:28px}
+  .area-card h3{font-size:20px;font-weight:800;color:var(--navy);margin-bottom:8px}
+  .area-card p{color:var(--muted);font-size:16px}
+
+  /* ---------- plain talk ---------- */
+  .plain{max-width:760px}
+  .plain p{font-size:18px;color:var(--muted);margin-bottom:16px}
+  .plain p strong{color:var(--navy)}
+
+  /* ---------- steps ---------- */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;counter-reset:step}
+  .step{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:26px 24px}
+  .step .step-no{font-size:15px;font-weight:900;color:var(--accent);letter-spacing:.05em}
+  .step h3{font-size:18px;font-weight:700;color:var(--navy);margin:10px 0 8px}
+  .step p{font-size:15px;color:var(--muted)}
+
+  /* ---------- faq ---------- */
+  .faq{max-width:780px}
+  .faq-item{border-bottom:1px solid var(--line);padding:22px 0}
+  .faq-item:first-child{border-top:1px solid var(--line)}
+  .faq-item h3{font-size:18px;font-weight:700;color:var(--navy);margin-bottom:8px}
+  .faq-item p{font-size:16px;color:var(--muted)}
+
+  /* ---------- contact / footer ---------- */
+  .contact{background:var(--navy);color:#fff;padding:64px 0 40px}
+  .contact h2{font-size:30px;font-weight:800;letter-spacing:-.02em;margin-bottom:12px}
+  .contact p{color:#c7d0d8;max-width:640px;font-size:17px}
+  .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;margin-top:36px}
+  .contact-grid h3{font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+  .contact-grid p,.contact-grid a{color:#e8edf0;font-size:16px;text-decoration:none;line-height:1.7}
+  .contact-grid a:hover{text-decoration:underline}
+  .contact-actions{margin-top:36px;display:flex;flex-wrap:wrap;gap:12px}
+  footer{border-top:1px solid rgba(255,255,255,.14);margin-top:48px;padding-top:24px;font-size:14px;color:#9fb0bc}
+  footer a{color:#fff}
+
+  @media (max-width:640px){
+    .hero{padding:48px 0}
+    section{padding:48px 0}
+    .phone-link{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a class="brand" href="#">Handyman Services Heger<span>Handyman services · Grande Prairie, AB</span></a>
+    <div class="header-cta">
+      <a class="phone-link" href="tel:+18259737676">+1 (825) 973-7676</a>
+      <a class="btn" href="#estimate">Request a Free Estimate</a>
+    </div>
+  </div>
+</header>
+
+<!-- Hero — mirrors the example's opening: big headline, plain intro, three ticked promises -->
+<div class="hero">
+  <div class="wrap">
+    <h1>Grande Prairie&rsquo;s handyman, for home repairs big and small.</h1>
+    <p class="lede">Sticking door, sagging fence, or a wall that needs attention: it&rsquo;s the same phone number, the same standard, and a handyman who knows what&rsquo;s behind the drywall. Call or text and talk to the person who actually does the work.</p>
+    <ul class="ticks">
+      <li>Quality Workmanship</li>
+      <li>Quoted Before Work Starts</li>
+      <li>Call or Text Day or Night</li>
+    </ul>
+    <div class="hero-actions">
+      <a class="btn" href="tel:+18259737676">Call +1 (825) 973-7676</a>
+      <a class="btn btn-outline" href="mailto:Handymanservicesheger@gmail.com">Email Us</a>
+    </div>
+    <p class="hero-note">Recent work: permanent lights installation &mdash; see our latest photos on Facebook.</p>
+  </div>
+</div>
+
+<!-- Estimate band — mirrors the example's dark "Request a Free Estimate" section -->
+<div class="estimate" id="estimate">
+  <div class="wrap">
+    <h2>Request a Free Estimate</h2>
+    <p>Tell us what needs doing and we&rsquo;ll give you a free estimate. No obligation, no pressure &mdash; just a straight answer on what the job takes.</p>
+    <a class="btn" href="tel:+18259737676">Call or Text +1 (825) 973-7676</a>
+    <div class="estimate-badges">
+      <span>Free Estimates</span>
+      <span>Local &middot; Grande Prairie, AB</span>
+      <span>Reliable &amp; Professional</span>
+    </div>
+  </div>
+</div>
+
+<!-- Services — general handyman work only, as verified -->
+<section>
+  <div class="wrap">
+    <h2 class="sec">What we do</h2>
+    <p class="sec-sub">General handyman services for homes around Grande Prairie &mdash; repairs, improvements and installations, done properly.</p>
+    <div class="services">
+      <div class="service">
+        <h3>Home Repairs</h3>
+        <p>Everyday fixes around the house &mdash; doors, walls, trim, fixtures and the small jobs that keep a home working.</p>
+      </div>
+      <div class="service">
+        <h3>Home Improvements</h3>
+        <p>Upgrades and improvements that make your home work better and look better, from small changes to bigger projects.</p>
+      </div>
+      <div class="service">
+        <h3>Installations</h3>
+        <p>Installation work around the home &mdash; including permanent lighting, as shown in our recent work.</p>
+      </div>
+      <div class="service">
+        <h3>Maintenance &amp; Odd Jobs</h3>
+        <p>The jobs on your list that never quite get done. One call covers them &mdash; no job too small to ask about.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Better experience — the example's four feature cards -->
+<section class="alt">
+  <div class="wrap">
+    <h2 class="sec">A better handyman experience</h2>
+    <p class="sec-sub">A clear scope, an upfront price, and help with the work on your list.</p>
+    <div class="features">
+      <div class="feature">
+        <div class="num">Upfront pricing</div>
+        <h3>Quoted before work starts</h3>
+        <p>Every job is priced and agreed with you before work starts.</p>
+      </div>
+      <div class="feature">
+        <div class="num">Real local handyman</div>
+        <h3>You talk to the person doing the work</h3>
+        <p>When you call, you reach Handyman Services Heger directly &mdash; not a call centre.</p>
+      </div>
+      <div class="feature">
+        <div class="num">Independent local business</div>
+        <h3>Local &middot; Grande Prairie, AB</h3>
+        <p>Handyman Services Heger is a local Grande Prairie business, serving homes in the area.</p>
+      </div>
+      <div class="feature">
+        <div class="num">Small fixes to bigger projects</div>
+        <h3>One call for all the things your home needs</h3>
+        <p>From a single repair to a longer list of jobs around the house.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Areas we serve -->
+<section>
+  <div class="wrap">
+    <h2 class="sec">Areas we serve</h2>
+    <p class="sec-sub">We work in Grande Prairie, Alberta, and the surrounding area.</p>
+    <div class="area-card">
+      <h3>Grande Prairie area</h3>
+      <p>Based in Mission Heights, Grande Prairie &mdash; serving homes across the city and nearby communities. Get in touch to check whether we cover your area.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Plain talk — mirrors the example's "Not a call center" section -->
+<section class="alt">
+  <div class="wrap plain">
+    <h2 class="sec">Not a call center. A real local handyman.</h2>
+    <p>When you contact us, your name doesn&rsquo;t get sold to six strangers who all call during dinner. It goes to us. We&rsquo;re <strong>Handyman Services Heger</strong>, and we&rsquo;re the people who show up, do the job, and pick up the phone if something isn&rsquo;t right.</p>
+  </div>
+</section>
+
+<!-- How a job works — the example's four numbered steps -->
+<section>
+  <div class="wrap">
+    <h2 class="sec">How a job works</h2>
+    <p class="sec-sub">Simple, from first call to finished job.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="step-no">01</div>
+        <h3>Tell us the job</h3>
+        <p>Call, text or email with what needs doing &mdash; a photo or two helps.</p>
+      </div>
+      <div class="step">
+        <div class="step-no">02</div>
+        <h3>We follow up</h3>
+        <p>We get in touch the way you prefer, to ask anything the photos don&rsquo;t show.</p>
+      </div>
+      <div class="step">
+        <div class="step-no">03</div>
+        <h3>You get a quote</h3>
+        <p>The quote covers the work described, and nothing starts until you agree to it.</p>
+      </div>
+      <div class="step">
+        <div class="step-no">04</div>
+        <h3>The work is scheduled</h3>
+        <p>Once you&rsquo;ve agreed to the quote, the work goes on the calendar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ — adapted from the example, kept general -->
+<section class="alt">
+  <div class="wrap">
+    <h2 class="sec">Questions, answered</h2>
+    <div class="faq">
+      <div class="faq-item">
+        <h3>Will I know the price before work starts?</h3>
+        <p>Yes. Every job is priced and agreed with you before work starts. The quote is based on what you describe and the photos you send, and it covers the work it describes.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Should I send photos with an estimate request?</h3>
+        <p>Yes, if you can. Photos show things a description can miss, such as the wall surface, the size of the damage and how easy the spot is to reach, so the quote can be more accurate and there are fewer questions afterward.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How soon can work start?</h3>
+        <p>That depends on the job and on what is already booked when you ask. Ask about timing when you call or send a message, and say if you have a deadline.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What if my job needs a licensed trade?</h3>
+        <p>Some electrical and plumbing work needs a licensed trade. If your job needs that, we&rsquo;ll tell you upfront before any work starts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact / footer -->
+<div class="contact">
+  <div class="wrap">
+    <h2>Have a project in mind?</h2>
+    <p>Describe what needs doing and add a photo or two. Call, text or email &mdash; we&rsquo;ll get back to you with a free estimate.</p>
+    <div class="contact-grid">
+      <div>
+        <h3>Business</h3>
+        <p>Handyman Services Heger<br>Handyman services<br>Grande Prairie, Alberta, Canada</p>
+      </div>
+      <div>
+        <h3>Address</h3>
+        <p>7830 Mission Heights Dr<br>Grande Prairie, Alberta, Canada</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>
+          <a href="tel:+18259737676">+1 (825) 973-7676</a><br>
+          <a href="mailto:Handymanservicesheger@gmail.com">Handymanservicesheger@gmail.com</a><br>
+          <a href="https://www.facebook.com/people/Handyman-Services-Heger/61577571242385/" target="_blank" rel="noopener">Facebook &mdash; Handyman Services Heger</a>
+        </p>
+      </div>
+    </div>
+    <div class="contact-actions">
+      <a class="btn" href="tel:+18259737676">Call +1 (825) 973-7676</a>
+      <a class="btn btn-outline" style="color:#fff;border-color:#fff" href="mailto:Handymanservicesheger@gmail.com">Email Us</a>
+    </div>
+    <footer>
+      <p>This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> for Handyman Services Heger.</p>
+    </footer>
+  </div>
+</div>
+
+</body>
+</html>

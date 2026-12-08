@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bemac HVAC | Heat Pump Installation &amp; Cleaning — Sydney, Nova Scotia</title>
+<meta name="description" content="Bemac HVAC — licensed, Red Seal certified heat pump installation and cleaning in Sydney, Nova Scotia. Call (902) 304-5217.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Open Sans',Arial,sans-serif;color:#1c2b36;background:#fff;line-height:1.6}
+  a{text-decoration:none}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+  /* Top bar */
+  .topbar{background:#082338;color:#fff;font-size:14px}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar a{color:#fff;font-weight:700}
+  .topbar .cta{background:#1f8ecd;color:#fff;padding:6px 16px;border-radius:4px;font-weight:700}
+  /* Header */
+  header{background:#fff;border-bottom:1px solid #e6ebef;position:sticky;top:0;z-index:10}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px;flex-wrap:wrap;gap:12px}
+  .logo{font-family:'Montserrat',sans-serif;font-weight:900;font-size:28px;letter-spacing:1px;color:#0b2e4f;line-height:1}
+  .logo span{color:#1f8ecd}
+  .logo small{display:block;font-size:11px;font-weight:700;letter-spacing:4px;color:#5b6b78;margin-top:4px}
+  nav a{font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:#0b2e4f;margin-left:28px}
+  nav a:hover{color:#1f8ecd}
+  /* Hero */
+  .hero{background:#0b2e4f;color:#fff;text-align:center;padding:84px 24px 72px;position:relative;overflow:hidden}
+  .hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0%,rgba(31,142,205,.35),transparent 60%)}
+  .hero .wrap{position:relative}
+  .hero .kicker{font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px;letter-spacing:5px;text-transform:uppercase;color:#7cc4ea;margin-bottom:18px}
+  .hero h1{font-family:'Montserrat',sans-serif;font-weight:900;font-size:52px;line-height:1.08;letter-spacing:-.5px}
+  .hero h1 em{font-style:normal;color:#7cc4ea}
+  .hero p{font-size:18px;color:#c8d8e4;max-width:640px;margin:20px auto 0}
+  .hero .sub{font-family:'Montserrat',sans-serif;font-weight:600;font-size:15px;letter-spacing:3px;text-transform:uppercase;color:#fff;margin-top:22px}
+  .hero .buttons{margin-top:32px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;font-family:'Montserrat',sans-serif;font-weight:700;font-size:15px;padding:15px 32px;border-radius:4px}
+  .btn-blue{background:#1f8ecd;color:#fff}
+  .btn-blue:hover{background:#1776ad}
+  .btn-outline{border:2px solid #fff;color:#fff}
+  .btn-outline:hover{background:rgba(255,255,255,.12)}
+  /* Schedule strip */
+  .strip{background:#f4f6f8;text-align:center;padding:26px 24px;font-size:17px;color:#33475b}
+  .strip strong{color:#0b2e4f}
+  /* Sections */
+  section{padding:72px 0}
+  .eyebrow{font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px;letter-spacing:4px;text-transform:uppercase;color:#1f8ecd;text-align:center}
+  h2{font-family:'Montserrat',sans-serif;font-weight:800;font-size:38px;line-height:1.15;color:#0b2e4f;text-align:center;margin:12px 0 14px}
+  .lead{max-width:720px;margin:0 auto;text-align:center;color:#4a5d6c;font-size:17px}
+  /* Services */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+  .card{background:#fff;border:1px solid #e6ebef;border-radius:8px;padding:36px 28px;text-align:center;box-shadow:0 4px 18px rgba(11,46,79,.06)}
+  .card .icon{width:64px;height:64px;margin:0 auto 20px;border-radius:50%;background:#e8f3fa;color:#1f8ecd;display:flex;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif;font-weight:900;font-size:26px}
+  .card h3{font-family:'Montserrat',sans-serif;font-weight:800;font-size:21px;color:#0b2e4f;margin-bottom:10px}
+  .card p{color:#4a5d6c;font-size:15px}
+  /* Why */
+  .why{background:#0b2e4f;color:#fff}
+  .why h2{color:#fff}
+  .why .lead{color:#c8d8e4}
+  .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:48px}
+  .why-box{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:32px}
+  .why-box h3{font-family:'Montserrat',sans-serif;font-weight:800;font-size:20px;color:#7cc4ea;margin-bottom:10px}
+  .why-box p{color:#d6e4ee;font-size:15px}
+  .badges{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:40px}
+  .badge{font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px;letter-spacing:2px;text-transform:uppercase;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 20px;color:#fff}
+  /* Rebate banner */
+  .rebate{background:#1f8ecd;color:#fff;text-align:center;padding:44px 24px}
+  .rebate h2{color:#fff;font-size:30px;margin-bottom:8px}
+  .rebate p{color:#e3f2fb;font-size:17px;max-width:640px;margin:0 auto}
+  /* FAQ */
+  .faq{max-width:760px;margin:40px auto 0}
+  .faq-item{border-bottom:1px solid #e6ebef;padding:20px 4px}
+  .faq-item h3{font-family:'Montserrat',sans-serif;font-weight:700;font-size:17px;color:#0b2e4f;margin-bottom:6px}
+  .faq-item p{color:#4a5d6c;font-size:15px}
+  /* Contact */
+  .contact{background:#f4f6f8}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:48px}
+  .contact-box{background:#fff;border:1px solid #e6ebef;border-radius:8px;padding:36px 32px}
+  .contact-box h3{font-family:'Montserrat',sans-serif;font-weight:800;font-size:20px;color:#0b2e4f;margin-bottom:14px}
+  .contact-box p{color:#4a5d6c;font-size:16px;margin-bottom:8px}
+  .contact-box a{color:#1f8ecd;font-weight:700}
+  .contact-box .big{font-family:'Montserrat',sans-serif;font-weight:800;font-size:26px;color:#0b2e4f}
+  .contact-box .big a{color:#0b2e4f}
+  footer{background:#082338;color:#9db4c4;text-align:center;padding:28px 24px;font-size:14px}
+  footer a{color:#7cc4ea;font-weight:700}
+  @media(max-width:760px){
+    .hero h1{font-size:36px}
+    h2{font-size:29px}
+    .cards,.why-grid,.contact-grid{grid-template-columns:1fr}
+    nav a{margin-left:16px}
+    section{padding:52px 0}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>Licensed &amp; Red Seal Certified &mdash; Sydney, Nova Scotia</span>
+    <span><a href="tel:+19023045217">(902) 304-5217</a> &nbsp;&middot;&nbsp; <a class="cta" href="tel:+19023045217">Schedule a Service</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <div class="logo">BEMAC <span>HVAC</span><small>HEAT PUMPS &middot; SYDNEY, NS</small></div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#why">Why Bemac</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="kicker">Heating &amp; Cooling &mdash; Done Right</div>
+    <h1>The Standard in <em>Climate Control</em></h1>
+    <p>Expert heat pump installation and cleaning for homes in Sydney, Nova Scotia &mdash; installed properly, cleaned properly, and built to keep you comfortable all year round.</p>
+    <div class="sub">Residential &middot; Heat Pumps &middot; Sydney, Nova Scotia</div>
+    <div class="buttons">
+      <a class="btn btn-blue" href="tel:+19023045217">Call (902) 304-5217</a>
+      <a class="btn btn-outline" href="#services">Our Services</a>
+    </div>
+  </div>
+</div>
+
+<div class="strip">
+  <div class="wrap">You can schedule a service by <strong>calling us directly</strong> at <strong>(902) 304-5217</strong> &mdash; or message us on <strong>Facebook</strong>.</div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow">What We Do</div>
+    <h2>Discover Expert HVAC Services</h2>
+    <p class="lead">At Bemac HVAC, we deliver reliable heat pump solutions tailored for Sydney and Cape Breton homes. Our licensed, Red Seal certified technicians make sure your system runs at peak performance &mdash; year-round comfort and energy efficiency.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">&#10003;</div>
+        <h3>Heat Pump Installation</h3>
+        <p>Professional heat pump installation for your home, done right the first time &mdash; so you stay warm in winter and cool in summer with an efficient system.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#8635;</div>
+        <h3>Heat Pump Cleaning</h3>
+        <p>Thorough heat pump cleaning that keeps your system running efficiently, your air cleaner, and your unit lasting longer.</p>
+      </div>
+      <div class="card">
+        <div class="icon">$</div>
+        <h3>Heat Pump Rebates</h3>
+        <p>Ask us about current heat pump rebates &mdash; we can help you understand what savings may be available when you upgrade your heating and cooling.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="eyebrow">Why Bemac</div>
+    <h2>Experience Unmatched HVAC Solutions with Bemac HVAC</h2>
+    <p class="lead">We offer energy-efficient heat pump solutions and expert service to ensure your comfort and satisfaction.</p>
+    <div class="why-grid">
+      <div class="why-box">
+        <h3>Energy-Efficient</h3>
+        <p>Our heat pump solutions are designed to be energy-efficient, helping you save on utility bills while keeping your home comfortable in every season.</p>
+      </div>
+      <div class="why-box">
+        <h3>Expert Service</h3>
+        <p>Our technicians are licensed and Red Seal certified, with the training and experience to install and clean your heat pump to a professional standard.</p>
+      </div>
+    </div>
+    <div class="badges">
+      <span class="badge">Licensed</span>
+      <span class="badge">Red Seal Certified</span>
+      <span class="badge">Sydney, Nova Scotia</span>
+    </div>
+  </div>
+</section>
+
+<div class="rebate">
+  <div class="wrap">
+    <h2>Thinking About a Heat Pump?</h2>
+    <p>Ask us about current heat pump rebates and whether a heat pump is right for your home. Call (902) 304-5217 or send us a message on Facebook.</p>
+  </div>
+</div>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="eyebrow">Questions</div>
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq">
+      <div class="faq-item">
+        <h3>What services does Bemac HVAC offer?</h3>
+        <p>We offer heat pump installation and heat pump cleaning for homes in Sydney, Nova Scotia.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Are your technicians certified?</h3>
+        <p>Yes &mdash; Bemac HVAC is licensed and Red Seal certified.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Where are you located?</h3>
+        <p>We are based at 165 Bison Dr, Sydney, Nova Scotia, Canada.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How do I schedule a service?</h3>
+        <p>You can schedule a service by calling us directly at (902) 304-5217 or by messaging us on Facebook.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="eyebrow">Get Started</div>
+    <h2>Get in Touch</h2>
+    <p class="lead">Call us directly or message us on Facebook to book your heat pump installation or cleaning.</p>
+    <div class="contact-grid">
+      <div class="contact-box">
+        <h3>Call Us</h3>
+        <p class="big"><a href="tel:+19023045217">(902) 304-5217</a></p>
+        <p>Call to schedule a service or ask about heat pump rebates.</p>
+        <p><a href="tel:+19023045217">Schedule a service &rarr;</a></p>
+      </div>
+      <div class="contact-box">
+        <h3>Visit or Message Us</h3>
+        <p><strong>Address:</strong> 165 Bison Dr, Sydney, Nova Scotia, Canada</p>
+        <p><strong>Facebook:</strong> <a href="https://www.facebook.com/profile.php?id=100094767036185" target="_blank" rel="noopener">Bemac HVAC on Facebook</a></p>
+        <p>Message us on Facebook for quotes, bookings and questions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Bemac HVAC &mdash; 165 Bison Dr, Sydney, Nova Scotia, Canada &middot; (902) 304-5217</p>
+    <p style="margin-top:8px">This is a free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>
