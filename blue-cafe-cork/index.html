@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blue Café | Specialty Coffee in Cork, Ireland</title>
+<meta name="description" content="Blue Café is an independent specialty-coffee café and bistro at 4 French Church St, Cork, Ireland. Pop in — we can't wait to see you!">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700&family=Rethink+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --indigo:#2c3795;
+    --indigo-dark:#232c78;
+    --pink:#fad4f3;
+    --lavender:#dfa9f8;
+    --cream:#f9f8f4;
+    --gold:#f0b61b;
+    --gold-light:#f3c54b;
+    --ink:#1a1a1a;
+    --grey:#494948;
+    --white:#ffffff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Rethink Sans',sans-serif;color:var(--grey);background:var(--white);line-height:1.6;font-size:17px}
+  h1,h2,h3{font-family:'Montserrat',sans-serif;color:var(--ink);font-weight:800;line-height:1.15}
+  a{color:var(--indigo);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+
+  /* Announcement bar — black, like Brio's top bar */
+  .announce{background:#000;color:#fff;text-align:center;font-family:'Montserrat',sans-serif;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:10px 16px}
+  .announce span{color:var(--gold-light)}
+
+  /* Header — white, text logo left, nav + social right */
+  header{background:var(--white);border-bottom:1px solid #eee;position:sticky;top:0;z-index:50}
+  .header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 24px;max-width:1140px;margin:0 auto}
+  .logo{font-family:'Montserrat',sans-serif;font-weight:900;font-size:26px;letter-spacing:.06em;color:var(--ink);text-transform:uppercase;line-height:1}
+  .logo em{font-style:normal;color:var(--indigo)}
+  .logo small{display:block;font-size:10px;font-weight:700;letter-spacing:.42em;color:var(--gold);margin-top:4px}
+  nav{display:flex;align-items:center;gap:28px}
+  nav a{font-family:'Montserrat',sans-serif;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
+  nav a:hover{color:var(--indigo);text-decoration:none}
+  .fb-icon{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:var(--indigo);color:#fff;font-family:'Montserrat',sans-serif;font-weight:800;font-size:18px}
+  .fb-icon:hover{background:var(--indigo-dark);text-decoration:none}
+
+  /* Buttons — indigo pill buttons, white text */
+  .btn{display:inline-block;font-family:'Montserrat',sans-serif;font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--indigo);border:2px solid var(--indigo);border-radius:999px;padding:14px 30px;transition:.2s}
+  .btn:hover{background:var(--indigo-dark);border-color:var(--indigo-dark);text-decoration:none}
+  .btn-outline{background:transparent;color:var(--indigo)}
+  .btn-outline:hover{background:var(--indigo);color:#fff}
+
+  /* Hero — lavender-pink panel, big Montserrat headline */
+  .hero{background:linear-gradient(135deg,var(--pink) 0%,var(--lavender) 100%);padding:84px 0 96px;overflow:hidden}
+  .hero-in{display:flex;align-items:center;gap:56px;flex-wrap:wrap}
+  .hero-copy{flex:1 1 480px}
+  .eyebrow{font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:var(--indigo);margin-bottom:18px}
+  .hero h1{font-size:clamp(40px,6vw,64px);text-transform:uppercase;letter-spacing:-.01em;margin-bottom:20px}
+  .hero h1 .gold{color:var(--gold)}
+  .hero p{font-size:19px;max-width:520px;margin-bottom:32px}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+  /* CSS coffee cup — no photos in this demo */
+  .cup-art{flex:0 0 300px;margin:0 auto;text-align:center}
+  .cup{width:230px;height:170px;margin:0 auto;position:relative}
+  .cup-body{width:230px;height:150px;background:var(--indigo);border-radius:12px 12px 90px 90px;position:absolute;bottom:0;left:0}
+  .cup-body::before{content:"";position:absolute;top:26px;left:24px;right:24px;height:10px;background:rgba(255,255,255,.25);border-radius:99px}
+  .cup-handle{width:70px;height:90px;border:16px solid var(--indigo);border-left:none;border-radius:0 60px 60px 0;position:absolute;top:34px;right:-52px}
+  .cup-saucer{width:280px;height:16px;background:var(--gold);border-radius:99px;position:absolute;bottom:-16px;left:-25px}
+  .steam{position:absolute;top:-6px;left:50%;width:8px;height:44px;background:rgba(255,255,255,.85);border-radius:99px;transform:translateX(-50%);animation:steam 2.4s ease-in-out infinite}
+  .steam.s2{left:38%;animation-delay:.8s}
+  .steam.s3{left:62%;animation-delay:1.6s}
+  @keyframes steam{0%,100%{opacity:.25;transform:translateX(-50%) translateY(6px)}50%{opacity:.9;transform:translateX(-50%) translateY(-4px)}}
+  .cup-caption{font-family:'Montserrat',sans-serif;font-weight:700;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--indigo);margin-top:34px}
+
+  /* Welcome — cream band, centred text */
+  .welcome{background:var(--cream);text-align:center;padding:72px 0}
+  .welcome h2{font-size:clamp(28px,4vw,40px);text-transform:uppercase;margin-bottom:16px}
+  .welcome p{max-width:680px;margin:0 auto;font-size:18px}
+  .rule{width:64px;height:4px;background:var(--gold);border-radius:99px;margin:22px auto 0}
+
+  /* What we do — three cards, indigo headings, gold rule */
+  .services{padding:80px 0;background:var(--white)}
+  .section-head{text-align:center;margin-bottom:48px}
+  .section-head h2{font-size:clamp(28px,4vw,38px);text-transform:uppercase}
+  .section-head p{margin-top:10px;font-size:18px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+  .card{border:1px solid #eee;border-radius:20px;padding:36px 30px;background:var(--white);box-shadow:0 10px 30px rgba(0,0,0,.05)}
+  .card .num{font-family:'Montserrat',sans-serif;font-weight:900;font-size:15px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+  .card h3{font-size:21px;margin:12px 0 10px;text-transform:uppercase}
+  .card p{font-size:16px}
+
+  /* Visit us — black panel, white text, indigo buttons */
+  .visit{background:#000;color:#fff;padding:80px 0}
+  .visit h2{color:#fff;font-size:clamp(28px,4vw,38px);text-transform:uppercase;text-align:center;margin-bottom:8px}
+  .visit .sub{text-align:center;color:rgba(255,255,255,.75);margin-bottom:48px;font-size:18px}
+  .visit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+  .visit-box{border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:32px 28px}
+  .visit-box h3{color:var(--gold-light);font-size:14px;letter-spacing:.22em;text-transform:uppercase;margin-bottom:14px}
+  .visit-box p,.visit-box a{color:#fff;font-size:17px}
+  .visit-box a{color:var(--gold-light)}
+  .visit-box .big{font-size:19px;font-weight:600}
+  .visit-cta{text-align:center;margin-top:48px}
+  .visit-cta .btn{background:var(--gold);border-color:var(--gold);color:#000}
+  .visit-cta .btn:hover{background:var(--gold-light);border-color:var(--gold-light)}
+
+  /* Contact strip */
+  .contact{background:var(--pink);padding:64px 0;text-align:center}
+  .contact h2{font-size:clamp(26px,4vw,36px);text-transform:uppercase;margin-bottom:12px}
+  .contact p{font-size:18px;max-width:560px;margin:0 auto 28px}
+
+  /* Footer — black */
+  footer{background:#000;color:rgba(255,255,255,.7);padding:44px 0 36px;font-size:14px}
+  .foot-in{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+  footer .flogo{font-family:'Montserrat',sans-serif;font-weight:900;font-size:20px;letter-spacing:.06em;color:#fff;text-transform:uppercase}
+  footer a{color:var(--gold-light)}
+  .demo-note{margin-top:18px;padding-top:18px;border-top:1px solid rgba(255,255,255,.15);text-align:center;color:rgba(255,255,255,.55)}
+
+  @media (max-width:640px){
+    nav{display:none}
+    .hero{padding:56px 0 64px}
+    .cup-art{display:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="announce">Specialty coffee in the heart of Cork <span>&mdash; pop in, we can&rsquo;t wait to see you!</span></div>
+
+<header>
+  <div class="header-in">
+    <a class="logo" href="#">Blue <em>Caf&eacute;</em><small>Cork &middot; Ireland</small></a>
+    <nav>
+      <a href="#welcome">Welcome</a>
+      <a href="#what-we-do">What We Do</a>
+      <a href="#visit">Visit Us</a>
+      <a href="#contact">Contact</a>
+      <a class="fb-icon" href="https://www.facebook.com/p/Blues-Cafe-61558825682183/" target="_blank" rel="noopener" aria-label="Blue Café on Facebook">f</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="eyebrow">Independent Specialty-Coffee Caf&eacute; &middot; Cork</p>
+      <h1>Good coffee, <span class="gold">warm welcome.</span></h1>
+      <p>Blue Caf&eacute; is an independent specialty-coffee caf&eacute; and bistro in the heart of Cork city &mdash; a friendly spot to slow down, catch up and enjoy a proper cup of coffee.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#visit">Visit Us</a>
+        <a class="btn btn-outline" href="https://www.facebook.com/p/Blues-Cafe-61558825682183/" target="_blank" rel="noopener">Follow on Facebook</a>
+      </div>
+    </div>
+    <div class="cup-art" aria-hidden="true">
+      <div class="cup">
+        <div class="steam"></div>
+        <div class="steam s2"></div>
+        <div class="steam s3"></div>
+        <div class="cup-handle"></div>
+        <div class="cup-body"></div>
+        <div class="cup-saucer"></div>
+      </div>
+      <p class="cup-caption">Brewed with care in Cork</p>
+    </div>
+  </div>
+</section>
+
+<section class="welcome" id="welcome">
+  <div class="wrap">
+    <h2>We&rsquo;re glad you&rsquo;re here</h2>
+    <p>Pull up a chair and make yourself at home. Blue Caf&eacute; is a small, independent caf&eacute; on French Church Street &mdash; right in the middle of Cork city, just steps from the English Market and the city&rsquo;s best streets to wander.</p>
+    <div class="rule"></div>
+  </div>
+</section>
+
+<section class="services" id="what-we-do">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Choose Your Coffee Adventure</p>
+      <h2>What We Do</h2>
+      <p>A specialty-coffee caf&eacute; and bistro, made for slow mornings and good company.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <p class="num">01 &mdash; Coffee</p>
+        <h3>Specialty Coffee</h3>
+        <p>Proper specialty coffee, brewed with care &mdash; the kind of cup worth sitting down for, whether you take it black or milky.</p>
+      </div>
+      <div class="card">
+        <p class="num">02 &mdash; Bistro</p>
+        <h3>Caf&eacute; &amp; Bistro</h3>
+        <p>A relaxed bistro table in the heart of the city &mdash; a friendly place to meet, eat and unwind, right on French Church Street.</p>
+      </div>
+      <div class="card">
+        <p class="num">03 &mdash; Cork City</p>
+        <h3>In the Heart of Cork</h3>
+        <p>Find us at 4 French Church St, in the middle of Cork&rsquo;s historic centre &mdash; easy to reach, hard to leave.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <h2>Visit Us</h2>
+    <p class="sub">Pop into our caf&eacute; &mdash; we can&rsquo;t wait to see you!</p>
+    <div class="visit-grid">
+      <div class="visit-box">
+        <h3>Find Us</h3>
+        <p class="big">4 French Church St<br>Cork, Ireland</p>
+        <p style="margin-top:12px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Blue+Caf%C3%A9%2C+4+French+Church+St%2C+Cork%2C+Ireland" target="_blank" rel="noopener">Find us on Google Maps &rarr;</a></p>
+      </div>
+      <div class="visit-box">
+        <h3>Get in Touch</h3>
+        <p class="big"><a href="tel:+353868451136">+353 86 845 1136</a></p>
+        <p style="margin-top:8px"><a href="mailto:Khaled.azrag@gmail.com">Khaled.azrag@gmail.com</a></p>
+        <p style="margin-top:8px"><a href="https://wa.me/353868451136" target="_blank" rel="noopener">Chat on WhatsApp &rarr;</a></p>
+      </div>
+      <div class="visit-box">
+        <h3>Follow Along</h3>
+        <p>See what&rsquo;s new at the caf&eacute; &mdash; our latest posts and videos are on Facebook.</p>
+        <p style="margin-top:12px"><a href="https://www.facebook.com/p/Blues-Cafe-61558825682183/" target="_blank" rel="noopener">Blue Caf&eacute; on Facebook &rarr;</a></p>
+      </div>
+    </div>
+    <div class="visit-cta">
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Blue+Caf%C3%A9%2C+4+French+Church+St%2C+Cork%2C+Ireland" target="_blank" rel="noopener">Get Directions</a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Say Hello</h2>
+    <p>Questions, feedback or just want to say hi? Drop us a line &mdash; we&rsquo;d love to hear from you.</p>
+    <a class="btn" href="mailto:Khaled.azrag@gmail.com">Khaled.azrag@gmail.com</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <span class="flogo">Blue Caf&eacute;</span>
+      <span>4 French Church St, Cork, Ireland &middot; <a href="tel:+353868451136">+353 86 845 1136</a></span>
+      <a href="https://www.facebook.com/p/Blues-Cafe-61558825682183/" target="_blank" rel="noopener">Facebook</a>
+    </div>
+    <p class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> &mdash; a sample of what a proper website for Blue Caf&eacute; could look like.</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leonardo's Cafe Kimbo | Family-Run Italian Café in Cobh, Co. Cork</title>
+<meta name="description" content="Leonardo's Cafe Kimbo — a family-run Italian café at 5 West Beach, Cobh, Co. Cork. MOAK coffee, Italian cooking, cakes, pastries and lunch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#ffffff;
+    --ink:#0c0c0b;
+    --gold:#f3c54b;
+    --gold-dark:#d9a92e;
+    --grey-bg:#f2f2f2;
+    --grey-ink:#595354;
+    --dark:#242833;
+    --black:#121212;
+    --line:#dbdbdb;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:"Open Sans",sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:var(--gold-dark);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+
+  /* Announcement bar — like Brio's uppercase 12px bar */
+  .announce{background:var(--black);color:#fff;text-align:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:10px 16px}
+  .announce span{color:var(--gold)}
+
+  /* Header */
+  header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+  .header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 24px;max-width:1100px;margin:0 auto}
+  .logo{font-size:22px;font-weight:800;letter-spacing:-.01em;color:var(--ink);line-height:1.15}
+  .logo em{font-style:normal;color:var(--gold-dark)}
+  nav{display:flex;gap:28px;font-size:14px;font-weight:600}
+  nav a{color:var(--ink)}
+  nav a:hover{color:var(--gold-dark);text-decoration:none}
+  .btn{display:inline-block;background:var(--gold);color:#fff;font-weight:700;font-size:15px;padding:13px 28px;border-radius:999px;border:2px solid var(--gold);cursor:pointer;text-align:center}
+  .btn:hover{background:var(--gold-dark);border-color:var(--gold-dark);text-decoration:none;color:#fff}
+  .btn-outline{background:#fff;color:var(--gold-dark);border:2px solid var(--gold)}
+  .btn-outline:hover{background:var(--gold);color:#fff}
+  .btn-sm{padding:9px 20px;font-size:14px}
+
+  /* Hero */
+  .hero{background:var(--gold);color:var(--ink);text-align:center;padding:84px 24px 76px;position:relative;overflow:hidden}
+  .hero::before,.hero::after{content:"";position:absolute;border:2px solid rgba(255,255,255,.55);border-radius:50%}
+  .hero::before{width:340px;height:340px;top:-170px;left:-120px}
+  .hero::after{width:420px;height:420px;bottom:-260px;right:-140px}
+  .hero .kicker{font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;margin-bottom:18px}
+  .hero h1{font-size:clamp(38px,6vw,64px);font-weight:800;line-height:1.08;letter-spacing:-.02em;max-width:820px;margin:0 auto 18px}
+  .hero p.lede{font-size:19px;max-width:640px;margin:0 auto 30px;font-weight:400}
+  .hero .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;position:relative;z-index:1}
+  .hero .btn{background:#fff;color:var(--ink);border-color:#fff}
+  .hero .btn:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+  .hero .btn-outline{background:transparent;color:var(--ink);border-color:var(--ink)}
+  .hero .btn-outline:hover{background:var(--ink);color:#fff}
+  .hero .welcome{margin-top:34px;font-size:16px;font-weight:600}
+
+  /* Divider — Brio's "━" rule */
+  .rule{text-align:center;color:var(--gold);font-size:26px;letter-spacing:.4em;line-height:1;padding:8px 0}
+  .eyebrow{text-align:center;font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-dark)}
+
+  /* Sections */
+  section{padding:64px 0}
+  section h2{font-size:clamp(28px,4vw,40px);font-weight:800;letter-spacing:-.01em;text-align:center;margin:14px 0 10px}
+  section .sub{text-align:center;color:var(--grey-ink);max-width:640px;margin:0 auto 40px;font-size:17px}
+
+  /* Collections / offerings — three cards like Brio's Collections */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:36px 28px;text-align:center;transition:transform .2s ease, box-shadow .2s ease}
+  .card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(12,12,11,.10)}
+  .card .icon{width:72px;height:72px;border-radius:50%;background:var(--gold);margin:0 auto 20px;display:flex;align-items:center;justify-content:center;font-size:34px;line-height:1}
+  .card h3{font-size:21px;font-weight:800;margin-bottom:8px}
+  .card p{color:var(--grey-ink);font-size:15px}
+
+  /* Gift / popular-now band */
+  .gift{background:var(--grey-bg)}
+  .gift-in{display:flex;align-items:center;gap:48px;flex-wrap:wrap}
+  .gift-text{flex:1 1 420px}
+  .gift-text h2{text-align:left;margin:14px 0 12px}
+  .gift-text p{color:var(--grey-ink);font-size:17px;margin-bottom:22px}
+  .gift-badge{flex:0 0 240px;margin:0 auto;text-align:center}
+  .gift-badge .cup{width:220px;height:220px;border-radius:50%;background:var(--gold);display:flex;flex-direction:column;align-items:center;justify-content:center;margin:0 auto}
+  .gift-badge .cup .big{font-size:64px;line-height:1}
+  .gift-badge .cup .cap{font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;margin-top:10px}
+
+  /* Welcome / about — white, Brio-style long text block */
+  .about p{font-size:17px;color:var(--grey-ink);max-width:760px;margin:0 auto 16px;text-align:center}
+  .about p strong{color:var(--ink)}
+
+  /* Visit — grey section like Brio's visit block */
+  .visit{background:var(--grey-bg);text-align:center}
+  .visit h2{margin-bottom:8px}
+  .visit .pop{font-size:17px;color:var(--grey-ink);margin-bottom:36px}
+  .visit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;text-align:left}
+  .visit-box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px}
+  .visit-box h3{font-size:13px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-dark);margin-bottom:10px}
+  .visit-box p{font-size:16px}
+  .visit-box a{color:var(--ink);font-weight:600}
+  .visit-box a:hover{color:var(--gold-dark)}
+
+  /* Footer — Brio's black accent */
+  footer{background:var(--black);color:#fff;padding:48px 0 32px}
+  footer .foot-in{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;max-width:1100px;margin:0 auto;padding:0 24px}
+  footer .fname{font-size:20px;font-weight:800;margin-bottom:8px}
+  footer .fname em{font-style:normal;color:var(--gold)}
+  footer p{color:#b9b9b9;font-size:14px;max-width:420px}
+  footer a{color:var(--gold)}
+  footer .demo-note{border-top:1px solid #333;margin-top:36px;padding-top:20px;text-align:center;font-size:13px;color:#999;max-width:1100px;margin-left:auto;margin-right:auto;padding-left:24px;padding-right:24px}
+
+  @media (max-width:760px){
+    nav{display:none}
+    .cards,.visit-grid{grid-template-columns:1fr}
+    section{padding:48px 0}
+    .hero{padding:64px 20px 56px}
+    .gift-in{gap:28px}
+  }
+</style>
+</head>
+<body>
+
+<div class="announce">Family-run Italian café <span>·</span> Cobh, Co. Cork <span>·</span> MOAK Coffee &amp; Italian Cooking</div>
+
+<header>
+  <div class="header-in">
+    <a class="logo" href="#">Leonardo&rsquo;s <em>Cafe&nbsp;Kimbo</em></a>
+    <nav>
+      <a href="#taste">Our Café</a>
+      <a href="#gift">Coffee &amp; Food</a>
+      <a href="#visit">Find Us</a>
+    </nav>
+    <a class="btn btn-sm" href="tel:+353214816435">Call Us</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="kicker">Family-Run Italian Café · Cobh, Co. Cork</div>
+  <h1>Great MOAK coffee &amp; Italian cooking, on the Cobh waterfront.</h1>
+  <p class="lede">Leonardo&rsquo;s Cafe Kimbo is a family-run Italian café at 5 West Beach, Cobh — serving MOAK coffee, Italian cooking, cakes, pastries and lunch.</p>
+  <div class="cta">
+    <a class="btn" href="tel:+353214816435">Call +353 21 481 6435</a>
+    <a class="btn btn-outline" href="https://www.facebook.com/leonardiskimbo/" target="_blank" rel="noopener">Find Us on Facebook</a>
+  </div>
+  <p class="welcome">We&rsquo;re glad you&rsquo;re here — make yourself at home!</p>
+</section>
+
+<section id="taste">
+  <div class="wrap">
+    <div class="rule">━</div>
+    <p class="eyebrow">Choose Your Coffee Adventure</p>
+    <h2>Taste a Little Italy in Cobh</h2>
+    <p class="sub">Everything we serve is made the Italian way — good coffee, honest cooking, and something sweet to finish.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">☕</div>
+        <h3>MOAK Coffee</h3>
+        <p>Great MOAK coffee, brewed properly — the heart of our café and the perfect start to any visit to Cobh.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🍝</div>
+        <h3>Italian Cooking</h3>
+        <p>Proper Italian cooking and lunch, served family-style in our café on West Beach.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🍰</div>
+        <h3>Cakes &amp; Pastries</h3>
+        <p>Fresh cakes and pastries to enjoy with your coffee — or to take away and share at home.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gift" id="gift">
+  <div class="wrap gift-in">
+    <div class="gift-text">
+      <div class="rule" style="text-align:left">━</div>
+      <p class="eyebrow" style="text-align:left">Popular Now!</p>
+      <h2>Give the Gift of Great MOAK Coffee &amp; Italian Cooking!</h2>
+      <p>Looking for a gift that&rsquo;s a little different? Treat someone to the taste of Leonardo&rsquo;s — great MOAK coffee and Italian cooking from our family-run café in Cobh. Pop in and ask us in the café, or send us a message on Facebook.</p>
+      <a class="btn" href="https://www.facebook.com/leonardiskimbo/" target="_blank" rel="noopener">Message Us on Facebook</a>
+    </div>
+    <div class="gift-badge">
+      <div class="cup">
+        <span class="big">☕</span>
+        <span class="cap">MOAK Coffee</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap">
+    <div class="rule">━</div>
+    <p class="eyebrow">Welcome to Leonardo&rsquo;s Cafe Kimbo</p>
+    <h2>A Family-Run Italian Café in Cobh</h2>
+    <p>Welcome to Leonardo&rsquo;s Cafe Kimbo — a family-run Italian café at <strong>5 West Beach, Cobh, Co. Cork</strong>. We&rsquo;re a place for coffee lovers and food lovers to slow down, connect and indulge, right on the waterfront.</p>
+    <p>If you&rsquo;re looking for a proper espresso, a cappuccino, a latte or a hot coffee, or a relaxed Italian lunch with cakes and pastries to finish, we&rsquo;d love to share our café with you. Pop into our café and we can&rsquo;t wait to see you!</p>
+    <p>We&rsquo;re glad you&rsquo;re here — make yourself at home!</p>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="rule">━</div>
+    <p class="eyebrow">Pop Into Our Café</p>
+    <h2>Visit Leonardo&rsquo;s Cafe Kimbo</h2>
+    <p class="pop">Pop into our café on West Beach, Cobh. We can&rsquo;t wait to see you!</p>
+    <div class="visit-grid">
+      <div class="visit-box">
+        <h3>Find Us</h3>
+        <p>5 West Beach<br>Cobh, Co. Cork<br>Ireland</p>
+      </div>
+      <div class="visit-box">
+        <h3>Call Us</h3>
+        <p><a href="tel:+353214816435">+353 21 481 6435</a></p>
+        <p style="color:var(--grey-ink);font-size:15px;margin-top:6px">Call us to ask about the café, our coffee or what&rsquo;s cooking today.</p>
+      </div>
+      <div class="visit-box">
+        <h3>Follow Us</h3>
+        <p><a href="https://www.facebook.com/leonardiskimbo/" target="_blank" rel="noopener">Facebook — Leonardo&rsquo;s Cafe Kimbo</a></p>
+        <p style="color:var(--grey-ink);font-size:15px;margin-top:6px">Follow us for our latest news, coffee and Italian cooking.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-in">
+    <div>
+      <div class="fname">Leonardo&rsquo;s <em>Cafe Kimbo</em></div>
+      <p>Family-run Italian café in Cobh, Co. Cork — MOAK coffee, Italian cooking, cakes, pastries and lunch.</p>
+    </div>
+    <div>
+      <p><strong style="color:#fff">Visit</strong><br>5 West Beach, Cobh, Co. Cork, Ireland<br><a href="tel:+353214816435">+353 21 481 6435</a><br><a href="https://www.facebook.com/leonardiskimbo/" target="_blank" rel="noopener">facebook.com/leonardiskimbo</a></p>
+    </div>
+  </div>
+  <p class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> — a sample of what a proper website for Leonardo&rsquo;s Cafe Kimbo could look like.</p>
+</footer>
+
+</body>
+</html>
