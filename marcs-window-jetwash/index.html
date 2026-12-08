@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Window Cleaning &amp; Jetwash Cleaning Neath Port Talbot | Marc's Window &amp; Jetwash</title>
+<meta name="description" content="Marc's Window & Jetwash — window cleaning and jetwash cleaning service in Neath Port Talbot. Call 07866 841683 or message us on Facebook.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0b2a4a;
+    --navy-deep:#071d33;
+    --blue:#1f8acb;
+    --sky:#2ea3e6;
+    --sky-soft:#e8f4fc;
+    --ink:#14202b;
+    --muted:#5a6b7a;
+    --line:#dfe9f1;
+    --white:#ffffff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:'Archivo',sans-serif;color:var(--navy);line-height:1.12;letter-spacing:-.01em}
+  a{color:var(--blue);text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+  /* ---------- Header ---------- */
+  header{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
+  .header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
+  .brand{display:flex;flex-direction:column;line-height:1.15}
+  .brand-name{font-family:'Archivo',sans-serif;font-weight:900;font-size:22px;color:var(--navy);letter-spacing:-.01em}
+  .brand-name span{color:var(--blue)}
+  .brand-area{font-size:13px;font-weight:600;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+  .header-cta{display:flex;align-items:center;gap:12px}
+  .phone-link{font-weight:700;color:var(--navy);font-size:15px;white-space:nowrap}
+  .btn{display:inline-block;font-weight:700;font-size:15px;padding:13px 26px;border-radius:999px;border:2px solid transparent;transition:.2s;white-space:nowrap}
+  .btn-primary{background:var(--blue);color:#fff}
+  .btn-primary:hover{background:var(--navy)}
+  .btn-outline{background:transparent;color:var(--navy);border-color:var(--navy)}
+  .btn-outline:hover{background:var(--navy);color:#fff}
+  .btn-white{background:#fff;color:var(--navy)}
+  .btn-white:hover{background:var(--sky-soft)}
+
+  /* ---------- Hero ---------- */
+  .hero{background:linear-gradient(135deg,var(--navy-deep) 0%,var(--navy) 55%,#125a86 100%);color:#fff;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;right:-40px;top:-40px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(46,163,230,.35),rgba(46,163,230,0) 65%)}
+  .hero::after{content:"";position:absolute;right:60px;bottom:-120px;width:420px;height:420px;border-radius:50%;border:70px solid rgba(255,255,255,.05)}
+  .hero-in{position:relative;z-index:2;padding:88px 0 84px}
+  .eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#9fd4f2;margin-bottom:18px}
+  .hero h1{color:#fff;font-size:clamp(38px,5.4vw,60px);font-weight:800;max-width:760px}
+  .hero p.lede{font-size:19px;color:#d7e9f5;max-width:640px;margin:20px 0 30px}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-note{margin-top:26px;font-size:14px;color:#9fc6dd}
+  .hero-note a{color:#fff;text-decoration:underline}
+  /* decorative window panes */
+  .window-art{position:absolute;right:48px;top:50%;transform:translateY(-50%);z-index:1;display:grid;grid-template-columns:repeat(2,110px);grid-template-rows:repeat(3,84px);gap:10px;opacity:.9}
+  .window-art i{display:block;border:5px solid rgba(255,255,255,.55);border-radius:6px;background:linear-gradient(160deg,rgba(159,212,242,.55),rgba(31,138,203,.25))}
+  .window-art i:nth-child(2){background:linear-gradient(160deg,rgba(255,255,255,.75),rgba(159,212,242,.35))}
+  .window-art i:nth-child(5){background:linear-gradient(160deg,rgba(255,255,255,.65),rgba(46,163,230,.3))}
+
+  /* ---------- Trust chips ---------- */
+  .chips{background:var(--sky-soft);border-bottom:1px solid var(--line)}
+  .chips-in{display:flex;flex-wrap:wrap;gap:10px 28px;padding:18px 0;justify-content:center}
+  .chip{display:flex;align-items:center;gap:9px;font-weight:600;font-size:15px;color:var(--navy)}
+  .chip svg{flex:none}
+
+  /* ---------- Sections ---------- */
+  section{padding:76px 0}
+  .section-head{max-width:720px;margin-bottom:44px}
+  .section-head.center{margin-left:auto;margin-right:auto;text-align:center}
+  .kicker{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px}
+  .section-head h2{font-size:clamp(30px,3.6vw,42px);font-weight:800}
+  .section-head p{color:var(--muted);font-size:17px;margin-top:14px}
+  .alt{background:#f4f9fc}
+
+  /* ---------- Services ---------- */
+  .services-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .service-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:36px 32px;box-shadow:0 6px 24px rgba(11,42,74,.06)}
+  .service-icon{width:60px;height:60px;border-radius:16px;background:var(--sky-soft);display:flex;align-items:center;justify-content:center;margin-bottom:22px}
+  .service-card h3{font-size:23px;font-weight:800;margin-bottom:10px}
+  .service-card p{color:var(--muted);font-size:16px}
+  .service-card ul{list-style:none;margin-top:18px}
+  .service-card li{padding:7px 0 7px 28px;position:relative;font-size:15px;font-weight:500;color:var(--ink)}
+  .service-card li::before{content:"✓";position:absolute;left:0;color:var(--blue);font-weight:800}
+
+  /* ---------- Why ---------- */
+  .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .why-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px 28px}
+  .why-card h3{font-size:19px;font-weight:800;margin-bottom:8px}
+  .why-card p{color:var(--muted);font-size:15.5px}
+
+  /* ---------- Recent update ---------- */
+  .update-box{max-width:760px;margin:0 auto;background:var(--navy);border-radius:20px;padding:44px 40px;color:#fff;position:relative;overflow:hidden}
+  .update-box::after{content:"";position:absolute;right:-70px;bottom:-70px;width:220px;height:220px;border-radius:50%;background:rgba(46,163,230,.25)}
+  .update-box .kicker{color:#9fd4f2}
+  .update-box h2{color:#fff;font-size:clamp(26px,3vw,34px);font-weight:800;margin-bottom:18px}
+  .update-box blockquote{font-size:19px;line-height:1.55;color:#e6f2fa;border-left:4px solid var(--sky);padding-left:20px;margin-bottom:16px;position:relative;z-index:2}
+  .update-box .update-meta{font-size:14px;color:#9fc6dd;position:relative;z-index:2}
+  .update-box .update-meta a{color:#fff;text-decoration:underline}
+
+  /* ---------- Areas ---------- */
+  .areas-list{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+  .area-tag{background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:11px 22px;font-weight:600;font-size:15px;color:var(--navy)}
+
+  /* ---------- Quote / contact ---------- */
+  .quote{background:linear-gradient(135deg,var(--navy-deep),var(--navy) 60%,#125a86);color:#fff;text-align:center}
+  .quote h2{color:#fff;font-size:clamp(30px,3.6vw,42px);font-weight:800}
+  .quote p{color:#d7e9f5;font-size:17px;max-width:620px;margin:16px auto 30px}
+  .quote .hero-actions{justify-content:center}
+  .quote .contact-line{margin-top:26px;font-size:15px;color:#9fc6dd}
+  .quote .contact-line a{color:#fff;font-weight:700}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--navy-deep);color:#8fb0c7;padding:44px 0 30px;font-size:14px}
+  .footer-in{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:flex-start}
+  .footer-brand{font-family:'Archivo',sans-serif;font-weight:900;font-size:19px;color:#fff}
+  .footer-brand span{color:var(--sky)}
+  footer a{color:#cfe6f5}
+  footer a:hover{color:#fff}
+  .footer-note{margin-top:28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);color:#7ea3bb;font-size:13px}
+
+  @media (max-width:860px){
+    .window-art{display:none}
+    .services-grid,.why-grid{grid-template-columns:1fr}
+    section{padding:56px 0}
+    .hero-in{padding:64px 0}
+    .phone-link{display:none}
+    .update-box{padding:34px 26px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#">
+      <span class="brand-name">Marc's <span>Window &amp; Jetwash</span></span>
+      <span class="brand-area">Neath Port Talbot</span>
+    </a>
+    <div class="header-cta">
+      <a class="phone-link" href="tel:+447866841683">07866 841683</a>
+      <a class="btn btn-primary" href="tel:+447866841683">Get a Free Quote</a>
+    </div>
+  </div>
+</header>
+
+<!-- Hero -->
+<div class="hero">
+  <div class="window-art" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="wrap hero-in">
+    <span class="eyebrow">Marc's Window &amp; Jetwash · Neath Port Talbot</span>
+    <h1>Window Cleaning &amp; Jetwash Cleaning in Neath Port Talbot</h1>
+    <p class="lede">Sparkling windows and freshly jet-washed outdoor surfaces across Neath Port Talbot — from a local business you can reach directly.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="tel:+447866841683">Call 07866 841683</a>
+      <a class="btn btn-white" href="https://www.facebook.com/people/Marcs-window-and-jetwash-cleaning-service/61591710820451/" target="_blank" rel="noopener">Message us on Facebook</a>
+    </div>
+    <p class="hero-note">No website forms, no waiting around — call or message and we'll get you booked in.</p>
+  </div>
+</div>
+
+<!-- Trust chips -->
+<div class="chips">
+  <div class="wrap chips-in">
+    <span class="chip"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1f8acb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Local Neath Port Talbot Business</span>
+    <span class="chip"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1f8acb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Window Cleaning</span>
+    <span class="chip"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1f8acb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Jetwash Cleaning</span>
+    <span class="chip"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1f8acb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Free Quotes</span>
+  </div>
+</div>
+
+<!-- Services -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Services</p>
+      <h2>Everything exterior, one trusted local business</h2>
+      <p>From sparkling glass to freshly washed outdoor surfaces, every job is delivered with the same care and attention.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1f8acb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="12" y1="4" x2="12" y2="20"/><line x1="3" y1="12" x2="21" y2="12"/><path d="M17 3l2 2"/></svg>
+        </div>
+        <h3>Window Cleaning</h3>
+        <p>Clean, streak-free windows — glass left looking its best.</p>
+        <ul>
+          <li>Sparkling, streak-free glass</li>
+          <li>A careful finish on every visit</li>
+        </ul>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1f8acb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7s6.5 7 6.5 11.3a6.5 6.5 0 1 1-13 0C5.5 9.7 12 2.7 12 2.7z"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/></svg>
+        </div>
+        <h3>Jetwash Cleaning</h3>
+        <p>High-pressure jet washing that lifts built-up dirt and grime from outdoor surfaces, leaving them looking fresh again.</p>
+        <ul>
+          <li>Built-up dirt and grime lifted away</li>
+          <li>Outdoor surfaces left looking fresh</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Why choose us -->
+<section class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Why Marc's</p>
+      <h2>Care, reach and reliability</h2>
+      <p>The difference is in the detail: the same careful, professional finish on every visit.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <h3>A local business that shows up</h3>
+        <p>Based in Neath Port Talbot. Reliable, professional, and easy to reach — call or message us on Facebook.</p>
+      </div>
+      <div class="why-card">
+        <h3>Windows and jetwash, done properly</h3>
+        <p>Two services, one visit if you need it — clean glass and freshly washed outdoor surfaces, finished with care.</p>
+      </div>
+      <div class="why-card">
+        <h3>Straightforward to book</h3>
+        <p>No forms, no fuss. Call 07866 841683 or send us a message on Facebook and we'll arrange a time that suits you.</p>
+      </div>
+      <div class="why-card">
+        <h3>Windows and jetwash in one visit</h3>
+        <p>Get your windows cleaned and your outdoor surfaces jet-washed together — two services from the one local business.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Recent update -->
+<section>
+  <div class="wrap">
+    <div class="update-box">
+      <p class="kicker">Latest update</p>
+      <h2>Availability this week</h2>
+      <blockquote>&ldquo;I've got some avaliablity towards the end of this week...&rdquo;</blockquote>
+      <p class="update-meta">Posted on our Facebook page, 7 December 2026 — <a href="https://www.facebook.com/people/Marcs-window-and-jetwash-cleaning-service/61591710820451/" target="_blank" rel="noopener">follow us on Facebook</a> for the latest availability.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Areas covered -->
+<section class="alt">
+  <div class="wrap">
+    <div class="section-head center">
+      <p class="kicker">Areas Covered</p>
+      <h2>Across Neath Port Talbot</h2>
+      <p>If you're in or around Neath Port Talbot, we've got you covered.</p>
+    </div>
+    <div class="areas-list">
+      <span class="area-tag">Neath</span>
+      <span class="area-tag">Port Talbot</span>
+      <span class="area-tag">Neath Port Talbot</span>
+    </div>
+  </div>
+</section>
+
+<!-- Free quote / contact -->
+<section class="quote">
+  <div class="wrap">
+    <p class="kicker" style="color:#9fd4f2">Free Quote</p>
+    <h2>Get your free quote</h2>
+    <p>A quick call or message is all it takes — no obligation and no pressure. Or skip the form and call or message us on Facebook.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="tel:+447866841683">Call 07866 841683</a>
+      <a class="btn btn-white" href="https://www.facebook.com/people/Marcs-window-and-jetwash-cleaning-service/61591710820451/" target="_blank" rel="noopener">Message us on Facebook</a>
+    </div>
+    <p class="contact-line">Phone: <a href="tel:+447866841683">07866 841683</a> &nbsp;·&nbsp; Facebook: <a href="https://www.facebook.com/people/Marcs-window-and-jetwash-cleaning-service/61591710820451/" target="_blank" rel="noopener">Marc's Window and Jetwash Cleaning Service</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-in">
+      <div>
+        <div class="footer-brand">Marc's <span>Window &amp; Jetwash</span></div>
+        <p style="margin-top:8px">Window cleaning &amp; jetwash cleaning service<br>Neath Port Talbot, United Kingdom</p>
+      </div>
+      <div>
+        <p><strong style="color:#fff">Contact</strong></p>
+        <p style="margin-top:8px">Phone: <a href="tel:+447866841683">07866 841683</a><br>
+        Facebook: <a href="https://www.facebook.com/people/Marcs-window-and-jetwash-cleaning-service/61591710820451/" target="_blank" rel="noopener">Marc's Window and Jetwash Cleaning Service</a></p>
+      </div>
+    </div>
+    <p class="footer-note">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> — <a href="https://weblodge.agency" target="_blank" rel="noopener">https://weblodge.agency</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

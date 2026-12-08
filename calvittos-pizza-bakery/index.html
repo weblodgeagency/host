@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calvitto's Pizza &amp; Bakery — Family Italian Bakery in Cranston, RI</title>
+<meta name="description" content="Calvitto's Pizza & Bakery — a family Italian bakery in Cranston, Rhode Island since 1985. Pizza strips, zeppole, calzones. Two Park Avenue locations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Caveat:wght@600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Open Sans',Arial,sans-serif;color:#3b2a20;background:#fdf8ef;line-height:1.6}
+  a{color:#a63d2f;text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+
+  /* ---------- Header ---------- */
+  header{background:#fffdf8;border-bottom:3px solid #a63d2f;position:sticky;top:0;z-index:10}
+  .header-in{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 0;flex-wrap:wrap}
+  .brand{font-family:'Playfair Display',Georgia,serif;font-weight:800;font-size:30px;color:#5a3a28;letter-spacing:.3px;line-height:1.05}
+  .brand span{display:block;font-family:'Caveat',cursive;font-weight:700;font-size:22px;color:#a63d2f;letter-spacing:.5px}
+  nav{display:flex;gap:26px;flex-wrap:wrap}
+  nav a{font-weight:700;font-size:14px;letter-spacing:1.2px;text-transform:uppercase;color:#5a3a28}
+  nav a:hover{color:#a63d2f;text-decoration:none}
+  .header-call{background:#a63d2f;color:#fff;font-weight:700;font-size:14px;padding:10px 18px;border-radius:999px;letter-spacing:.4px}
+  .header-call:hover{background:#8c2f22;color:#fff;text-decoration:none}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    background:
+      radial-gradient(circle at 18% 30%, rgba(217,164,65,.28) 0 90px, transparent 91px),
+      radial-gradient(circle at 82% 68%, rgba(166,61,47,.16) 0 120px, transparent 121px),
+      radial-gradient(circle at 70% 18%, rgba(217,164,65,.20) 0 60px, transparent 61px),
+      linear-gradient(160deg,#f7ead2 0%,#fdf8ef 55%,#f3e3c8 100%);
+    text-align:center;padding:84px 22px 78px;border-bottom:1px solid #e8d9bd;
+  }
+  .hero .script{font-family:'Caveat',cursive;font-size:34px;color:#a63d2f;font-weight:700}
+  .hero h1{font-family:'Playfair Display',Georgia,serif;font-size:56px;font-weight:800;color:#5a3a28;line-height:1.08;margin:8px 0 18px}
+  .hero p{max-width:640px;margin:0 auto 30px;font-size:18px;color:#6b4a35}
+  .btn{display:inline-block;background:#a63d2f;color:#fff;font-weight:700;padding:14px 30px;border-radius:999px;font-size:16px;letter-spacing:.3px}
+  .btn:hover{background:#8c2f22;color:#fff;text-decoration:none}
+  .btn.ghost{background:transparent;color:#5a3a28;border:2px solid #5a3a28;margin-left:12px}
+  .btn.ghost:hover{background:#5a3a28;color:#fff}
+  .hero-strip{margin-top:34px;font-family:'Caveat',cursive;font-size:26px;color:#8a6a4a}
+  .hero-strip b{color:#a63d2f}
+
+  /* ---------- Sections ---------- */
+  section{padding:64px 0}
+  .eyebrow{font-family:'Caveat',cursive;font-size:28px;color:#a63d2f;font-weight:700;text-align:center}
+  h2{font-family:'Playfair Display',Georgia,serif;font-size:38px;font-weight:700;color:#5a3a28;text-align:center;line-height:1.15;margin:4px 0 14px}
+  .lead{max-width:680px;margin:0 auto;text-align:center;font-size:17px;color:#6b4a35}
+  .divider{width:64px;height:3px;background:#d9a441;margin:22px auto 0;border-radius:2px}
+
+  /* About */
+  .about{background:#fffdf8}
+  .about .lead{text-align:left;max-width:760px}
+  .about p{max-width:760px;margin:0 auto 14px;font-size:17px;color:#6b4a35}
+  .about p strong{color:#5a3a28}
+
+  /* Specialities */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:38px}
+  .card{background:#fff;border:1px solid #eadfc8;border-top:5px solid #a63d2f;border-radius:10px;padding:30px 24px;text-align:center;box-shadow:0 4px 14px rgba(90,58,40,.07)}
+  .card .icon{font-size:44px;line-height:1}
+  .card h3{font-family:'Playfair Display',Georgia,serif;font-size:24px;color:#5a3a28;margin:14px 0 8px}
+  .card p{font-size:15px;color:#6b4a35}
+  .card .tag{display:inline-block;margin-top:14px;font-family:'Caveat',cursive;font-size:21px;color:#a63d2f;font-weight:700}
+
+  /* Locations */
+  .locations{background:#f7ead2}
+  .loc-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:38px}
+  .loc{background:#fffdf8;border:1px solid #e8d9bd;border-radius:10px;padding:30px 28px;box-shadow:0 4px 14px rgba(90,58,40,.07)}
+  .loc h3{font-family:'Playfair Display',Georgia,serif;font-size:24px;color:#5a3a28;margin-bottom:6px}
+  .loc address{font-style:normal;font-size:17px;color:#3b2a20;margin-bottom:10px}
+  .loc .phone{font-size:19px;font-weight:700;color:#a63d2f}
+  .loc .phone:hover{color:#8c2f22}
+  .loc p{font-size:15px;color:#6b4a35;margin-top:10px}
+
+  /* Visit / contact */
+  .visit{text-align:center}
+  .visit .social-btn{display:inline-block;margin-top:26px;background:#1877f2;color:#fff;font-weight:700;padding:13px 26px;border-radius:999px;font-size:16px}
+  .visit .social-btn:hover{background:#0f5fc2;color:#fff;text-decoration:none}
+  .visit p{max-width:620px;margin:0 auto;font-size:17px;color:#6b4a35}
+
+  /* ---------- Footer ---------- */
+  footer{background:#5a3a28;color:#f3e3c8;padding:38px 0 30px;text-align:center}
+  footer .fname{font-family:'Playfair Display',Georgia,serif;font-size:24px;font-weight:700;color:#fff}
+  footer p{font-size:15px;margin-top:8px}
+  footer a{color:#f0c96a}
+  .demo-note{margin-top:22px;padding-top:18px;border-top:1px solid rgba(243,227,200,.3);font-size:13px;color:#d9c3a8}
+
+  @media (max-width:760px){
+    .hero h1{font-size:38px}
+    .hero .script{font-size:28px}
+    .cards,.loc-grid{grid-template-columns:1fr}
+    .brand{font-size:25px}
+    .btn.ghost{margin-left:0;margin-top:10px}
+    h2{font-size:30px}
+    section{padding:48px 0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a href="#" class="brand">Calvitto&rsquo;s<span>Pizza &amp; Bakery</span></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#specialities">Specialities</a>
+      <a href="#locations">Locations</a>
+      <a href="#visit">Visit Us</a>
+    </nav>
+    <a class="header-call" href="tel:+14019418863">Call (401) 941-8863</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="script">Family Italian Bakery &mdash; Est. 1985</div>
+    <h1>Start Your Day<br>The Calvitto&rsquo;s Way</h1>
+    <p>A family Italian bakery in the heart of Cranston, Rhode Island &mdash; baking pizza strips, zeppole and calzones the way we have since 1985.</p>
+    <a class="btn" href="#locations">Find Your Location</a>
+    <a class="btn ghost" href="#specialities">Our Specialities</a>
+    <div class="hero-strip">Pizza Strips <b>&middot;</b> Zeppole <b>&middot;</b> Calzones</div>
+  </div>
+</div>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="eyebrow">Since 1985</div>
+    <h2>A Cranston Family Tradition</h2>
+    <div class="divider"></div>
+    <p style="margin-top:26px;">For forty years, <strong>Calvitto&rsquo;s Pizza &amp; Bakery</strong> has been a beloved family Italian bakery in Cranston, Rhode Island. What began as a neighbourhood bakery has grown into a local favourite &mdash; known for its pizza strips, zeppole and calzones, and for the same warmth, care and homemade goodness that started it all.</p>
+    <p>Today you&rsquo;ll find us at two Park Avenue locations, serving the Cranston community with fresh-baked favourites every day.</p>
+  </div>
+</section>
+
+<section id="specialities">
+  <div class="wrap">
+    <div class="eyebrow">Baked Fresh</div>
+    <h2>Our Specialities</h2>
+    <div class="divider"></div>
+    <p class="lead">Three Cranston favourites, made the Calvitto&rsquo;s way.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">&#127829;</div>
+        <h3>Pizza Strips</h3>
+        <p>Our signature Rhode Island pizza strips &mdash; a Cranston classic, baked fresh at both locations.</p>
+        <span class="tag">A local favourite</span>
+      </div>
+      <div class="card">
+        <div class="icon">&#127856;</div>
+        <h3>Zeppole</h3>
+        <p>Golden, pillowy Italian zeppole &mdash; a sweet treat that has kept families coming back since 1985.</p>
+        <span class="tag">Sweet &amp; golden</span>
+      </div>
+      <div class="card">
+        <div class="icon">&#129375;</div>
+        <h3>Calzones</h3>
+        <p>Calzones filled and baked to order &mdash; hearty, homemade and made with care.</p>
+        <span class="tag">Baked to order</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="locations" id="locations">
+  <div class="wrap">
+    <div class="eyebrow">Two Park Avenue Locations</div>
+    <h2>Visit Us in Cranston</h2>
+    <div class="divider"></div>
+    <p class="lead">Two convenient locations on Park Avenue &mdash; stop by whichever is closest to you.</p>
+    <div class="loc-grid">
+      <div class="loc">
+        <h3>Park Avenue</h3>
+        <address>285 Park Ave<br>Cranston, RI, USA</address>
+        <a class="phone" href="tel:+14019418863">(401) 941-8863</a>
+        <p>Our original Park Avenue bakery &mdash; call ahead or just stop in.</p>
+      </div>
+      <div class="loc">
+        <h3>Park Avenue &mdash; East</h3>
+        <address>1401 Park Ave<br>Cranston, RI, USA</address>
+        <a class="phone" href="tel:+14014644200">(401) 464-4200</a>
+        <p>Our second Park Avenue location &mdash; same family recipes, same warm welcome.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="eyebrow">Stay in Touch</div>
+    <h2>Follow Us on Facebook</h2>
+    <div class="divider"></div>
+    <p style="margin-top:26px;">See what&rsquo;s fresh from the oven, and hear about specials and seasonal treats &mdash; follow Calvitto&rsquo;s Pizza &amp; Bakery on Facebook.</p>
+    <a class="social-btn" href="https://www.facebook.com/CalvittosBakery/" target="_blank" rel="noopener">Visit Our Facebook Page</a>
+    <p style="margin-top:22px;font-size:15px;">Or call us: <a href="tel:+14019418863">(401) 941-8863</a> &middot; <a href="tel:+14014644200">(401) 464-4200</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fname">Calvitto&rsquo;s Pizza &amp; Bakery</div>
+    <p>285 Park Ave, Cranston, RI &middot; (401) 941-8863<br>1401 Park Ave, Cranston, RI &middot; (401) 464-4200</p>
+    <p><a href="https://www.facebook.com/CalvittosBakery/" target="_blank" rel="noopener">Facebook</a></p>
+    <p class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>

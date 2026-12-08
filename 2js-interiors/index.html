@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2J's Interiors | Carpentry, Plastering &amp; Drylining in Bristol</title>
+<meta name="description" content="2J's Interiors — carpentry, plastering and drylining in Bristol. Call or text 07768 045822 for a free estimate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --base:#fcfdfd; --charcoal:#282c26; --teal:#247fa1; --teal-dark:#1a6a86;
+    --gold:#cbbe8e; --green:#4caf50; --green-dark:#3d8b40; --olive:#696c5d;
+    --line:#e3e6ee; --ink:#282c26; --muted:#696c5d;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--base);color:var(--ink);line-height:1.6}
+  a{color:var(--teal);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  /* top utility strip */
+  .utility{background:var(--charcoal);color:#fff;font-size:13px}
+  .utility .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .utility a{color:#fff;font-weight:600}
+  .utility .tag{color:var(--gold);font-weight:600}
+  /* nav */
+  header.nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+  header.nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px;gap:16px;flex-wrap:wrap}
+  .brand{font-size:26px;font-weight:900;letter-spacing:-.5px;color:var(--ink)}
+  .brand span{color:var(--teal)}
+  nav.links{display:flex;gap:25px;font-size:14px;font-weight:500}
+  nav.links a{color:var(--ink)}
+  .btn{display:inline-block;background:var(--green);color:#fff;font-weight:700;padding:12px 26px;border-radius:999px;border:0;cursor:pointer;font-size:16px;text-align:center}
+  .btn:hover{background:var(--green-dark);text-decoration:none}
+  .btn.teal{background:var(--teal)}
+  .btn.teal:hover{background:var(--teal-dark)}
+  .btn.ghost{background:#fff;color:var(--teal);border:2px solid var(--teal)}
+  .btn.small{padding:9px 20px;font-size:14px}
+  /* hero */
+  .hero{background:linear-gradient(115deg,#1d2b33 0%,#247fa1 58%,#2f9db8 100%);color:#fff;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;inset:0;background:
+    repeating-linear-gradient(45deg,rgba(255,255,255,.045) 0 2px,transparent 2px 26px),
+    radial-gradient(600px 300px at 85% 10%,rgba(203,190,142,.35),transparent 60%);pointer-events:none}
+  .hero .wrap{position:relative;z-index:1;padding-top:72px;padding-bottom:72px;max-width:1120px}
+  .eyebrow{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);color:#fff;font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:20px}
+  .hero h1{font-size:clamp(30px,4.6vw,52px);font-weight:800;line-height:1.12;max-width:640px;margin-bottom:18px}
+  .hero p.lede{font-size:18px;max-width:620px;opacity:.95;margin-bottom:26px}
+  .hero .cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:30px}
+  .hero .cta-row .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+  .trust{display:flex;gap:10px 28px;flex-wrap:wrap;font-size:15px;font-weight:600}
+  .trust span::before{content:"✓ ";color:var(--gold);font-weight:800}
+  /* estimate bar */
+  .estimate{background:#fff;border-bottom:1px solid var(--line)}
+  .estimate .wrap{padding-top:44px;padding-bottom:44px}
+  .estimate h2{font-size:28px;font-weight:800;margin-bottom:6px}
+  .estimate p{color:var(--muted);margin-bottom:20px}
+  .estimate form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .estimate form .full{grid-column:1/-1}
+  .estimate label{font-size:13px;font-weight:700;display:block;margin-bottom:5px}
+  .estimate input,.estimate textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:15px;background:var(--base)}
+  .estimate textarea{min-height:96px;resize:vertical}
+  .estimate .chips{display:flex;gap:10px 26px;flex-wrap:wrap;margin-top:18px;font-size:14px;font-weight:600;color:var(--olive)}
+  .estimate .chips span::before{content:"✓ ";color:var(--green);font-weight:800}
+  /* sections */
+  section{padding:64px 0}
+  section.alt{background:#f4f6f8}
+  h2.sec{font-size:32px;font-weight:800;line-height:1.2;margin-bottom:10px}
+  p.sec-sub{color:var(--muted);max-width:640px;margin-bottom:32px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px}
+  .card .icon{width:52px;height:52px;border-radius:50%;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:800;margin-bottom:16px}
+  .card h3{font-size:19px;font-weight:700;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:15px}
+  .card .goldline{width:44px;height:4px;background:var(--gold);border-radius:2px;margin-bottom:14px}
+  /* services */
+  .service-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px 26px}
+  .service-card h3{font-size:21px;font-weight:800;margin-bottom:8px}
+  .service-card h3::before{content:"";display:block;width:44px;height:4px;background:var(--gold);border-radius:2px;margin-bottom:14px}
+  .service-card p{color:var(--muted);font-size:15px;margin-bottom:14px}
+  .service-card a{font-weight:700}
+  /* areas */
+  .areas{background:var(--charcoal);color:#fff}
+  .areas h2.sec{color:#fff}
+  .areas p.sec-sub{color:#c9cfc9}
+  .area-pills{display:flex;gap:12px;flex-wrap:wrap}
+  .area-pills span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);padding:10px 20px;border-radius:999px;font-weight:600}
+  .area-pills span b{color:var(--gold)}
+  /* update */
+  .update-card{background:#fff;border:1px solid var(--line);border-left:6px solid var(--teal);border-radius:14px;padding:28px;display:flex;gap:20px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+  .update-card .date{font-size:13px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--teal)}
+  .update-card h3{font-size:21px;font-weight:800;margin:6px 0}
+  .update-card p{color:var(--muted);max-width:560px}
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:step}
+  .step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px}
+  .step .num{font-size:40px;font-weight:900;color:var(--teal);line-height:1;margin-bottom:12px}
+  .step h3{font-size:18px;font-weight:700;margin-bottom:6px}
+  .step p{color:var(--muted);font-size:15px}
+  /* faq */
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin-bottom:12px}
+  .faq-item h3{font-size:17px;font-weight:700;margin-bottom:6px}
+  .faq-item p{color:var(--muted);font-size:15px}
+  /* cta band */
+  .cta-band{background:var(--teal);color:#fff;text-align:center}
+  .cta-band h2{font-size:32px;font-weight:800;margin-bottom:10px}
+  .cta-band p{opacity:.95;margin-bottom:24px}
+  .cta-band .btn{background:var(--green)}
+  .cta-band .phone-big{display:block;margin-top:20px;font-size:26px;font-weight:800;color:#fff}
+  /* contact strip */
+  .contact-strip{background:#fff}
+  .contact-strip .grid3{text-align:center}
+  .contact-strip h3{font-size:14px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--olive);margin-bottom:8px}
+  .contact-strip a{font-size:18px;font-weight:700;color:var(--ink);word-break:break-word}
+  /* footer */
+  footer{background:var(--charcoal);color:#c9cfc9;font-size:14px}
+  footer .wrap{padding-top:36px;padding-bottom:36px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  footer a{color:#fff;font-weight:600}
+  footer .demo-note{max-width:560px}
+  @media (max-width:820px){
+    .grid3,.grid4,.steps{grid-template-columns:1fr}
+    .estimate form{grid-template-columns:1fr}
+    nav.links{display:none}
+    section{padding:48px 0}
+  }
+</style>
+</head>
+<body>
+
+<div class="utility">
+  <div class="wrap">
+    <span>Carpentry · Plastering · Drylining — <span class="tag">Bristol, UK</span></span>
+    <span>Call or text: <a href="tel:+447768045822">07768 045822</a></span>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#">2J's <span>Interiors</span></a>
+    <nav class="links">
+      <a href="#services">Services</a>
+      <a href="#experience">Why us</a>
+      <a href="#areas">Areas</a>
+      <a href="#how">How it works</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn small" href="tel:+447768045822">Call 07768 045822</a>
+  </div>
+</header>
+
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <span class="eyebrow">Interiors · Bristol</span>
+    <h1>Bristol's interiors team, for carpentry, plastering &amp; drylining.</h1>
+    <p class="lede">A sticking door, a wall that needs skimming, or a room that needs lining out: it's the same phone number, the same standard, and a team who knows what's behind the plasterboard. Call or text and talk to the people who actually do the work.</p>
+    <div class="cta-row">
+      <a class="btn" href="#estimate">Request a Free Estimate</a>
+      <a class="btn ghost" href="tel:+447768045822">Call 07768 045822</a>
+    </div>
+    <div class="trust">
+      <span>Quality Workmanship</span>
+      <span>Quoted Before Work Starts</span>
+      <span>Call or Text Day or Night</span>
+    </div>
+  </div>
+</section>
+
+<section class="estimate" id="estimate">
+  <div class="wrap">
+    <h2>Request a Free Estimate</h2>
+    <p>Complete the form below for a free estimate — or call or text us instead.</p>
+    <form action="mailto:2jsinteriors@gmail.com?subject=Free%20estimate%20request%20—%202J's%20Interiors" method="post" enctype="text/plain">
+      <div><label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Your name" required></div>
+      <div><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" placeholder="Your phone number" required></div>
+      <div class="full"><label for="job">Tell us about the job</label><textarea id="job" name="job" placeholder="What needs doing? Carpentry, plastering, drylining…"></textarea></div>
+      <div class="full"><button class="btn teal" type="submit">Send Estimate Request</button></div>
+    </form>
+    <div class="chips"><span>Free Estimates</span><span>Local · Bristol</span><span>Reliable &amp; Professional</span></div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2 class="sec">A better interiors experience</h2>
+    <p class="sec-sub">A clear scope, an upfront price, and help with the work on your list.</p>
+    <div class="grid4">
+      <div class="card"><div class="icon">£</div><h3>Upfront pricing</h3><p>Every job is priced and agreed with you before work starts.</p></div>
+      <div class="card"><div class="icon">⌂</div><h3>Real local business</h3><p>You deal directly with 2J's Interiors — a Bristol interiors team, not a call centre.</p></div>
+      <div class="card"><div class="icon">✦</div><h3>Interiors specialists</h3><p>Carpentry, plastering and drylining — the trades that finish a room properly.</p></div>
+      <div class="card"><div class="icon">✓</div><h3>From small fixes to bigger projects</h3><p>One call for all the things your home needs.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="services">
+  <div class="wrap">
+    <h2 class="sec">What we do</h2>
+    <p class="sec-sub">Interiors work in Bristol — carpentry, plastering and drylining.</p>
+    <div class="grid3">
+      <div class="service-card">
+        <h3>Carpentry</h3>
+        <p>Carpentry work for your home's interiors — fitted and finished to a high standard.</p>
+        <a href="#estimate">Get an estimate →</a>
+      </div>
+      <div class="service-card">
+        <h3>Plastering</h3>
+        <p>Plastering to leave your walls smooth and ready for decorating.</p>
+        <a href="#estimate">Get an estimate →</a>
+      </div>
+      <div class="service-card">
+        <h3>Drylining</h3>
+        <p>Drylining to shape and finish rooms quickly and cleanly.</p>
+        <a href="#estimate">Get an estimate →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="areas" style="padding:64px 0">
+  <div class="wrap">
+    <h2 class="sec">Areas we serve</h2>
+    <p class="sec-sub">We work in Bristol. Get in touch to talk about your job.</p>
+    <div class="area-pills"><span><b>●</b> Bristol</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="sec">Latest update</h2>
+    <p class="sec-sub">Fresh from our Facebook page.</p>
+    <div class="update-card">
+      <div>
+        <div class="date">1 December 2026 · Facebook</div>
+        <h3>Our Christmas post is live</h3>
+        <p>We shared a Christmas post on our Facebook page on 1 December 2026. Follow the page for our latest work and updates.</p>
+      </div>
+      <a class="btn teal" href="https://www.facebook.com/jcarpscarpentry/" target="_blank" rel="noopener">See it on Facebook →</a>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="how">
+  <div class="wrap">
+    <h2 class="sec">How a job works</h2>
+    <p class="sec-sub">Simple, from first call to finished work.</p>
+    <div class="steps">
+      <div class="step"><div class="num">01</div><h3>Tell us the job</h3><p>Use the estimate form with a photo or two, or call us.</p></div>
+      <div class="step"><div class="num">02</div><h3>We follow up</h3><p>We get in touch the way you prefer, to ask anything the photos don't show.</p></div>
+      <div class="step"><div class="num">03</div><h3>You get a quote</h3><p>The quote covers the work described, and nothing starts until you agree to it.</p></div>
+      <div class="step"><div class="num">04</div><h3>The work is scheduled</h3><p>Once you've agreed to the quote, the work goes on the calendar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2 class="sec">Questions, answered</h2>
+    <p class="sec-sub">Anything else — just ask when you call or send the form.</p>
+    <div class="faq-item">
+      <h3>Will I know the price before work starts?</h3>
+      <p>Yes. Every job is priced and agreed with you before work starts. The quote is based on what you describe and the photos you send, and it covers the work it describes.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Should I send photos with an estimate request?</h3>
+      <p>Yes, if you can. Photos show things a description can miss, such as the wall surface and the size of the job, so the quote can be more accurate and there are fewer questions afterwards.</p>
+    </div>
+    <div class="faq-item">
+      <h3>How soon can work start?</h3>
+      <p>That depends on the job and on what is already booked when you ask. Ask about timing when you call or send the form, and say if you have a deadline, such as a move-in day.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2>Have a project in mind?</h2>
+    <p>Tell us about the job. Describe what needs doing and add a photo or two.</p>
+    <a class="btn" href="#estimate">Request a Free Estimate</a>
+    <a class="phone-big" href="tel:+447768045822">Call (07768) 045822</a>
+  </div>
+</section>
+
+<section class="contact-strip" id="contact">
+  <div class="wrap">
+    <div class="grid3">
+      <div><h3>Call or text</h3><a href="tel:+447768045822">07768 045822</a></div>
+      <div><h3>Email</h3><a href="mailto:2jsinteriors@gmail.com">2jsinteriors@gmail.com</a></div>
+      <div><h3>Facebook</h3><a href="https://www.facebook.com/jcarpscarpentry/" target="_blank" rel="noopener">2J's Interiors on Facebook</a></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="demo-note">
+      <strong style="color:#fff">2J's Interiors</strong> — Carpentry, plastering &amp; drylining in Bristol.<br>
+      This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.
+    </div>
+    <div>
+      <a href="tel:+447768045822">07768 045822</a> · <a href="mailto:2jsinteriors@gmail.com">2jsinteriors@gmail.com</a><br>
+      <a href="https://www.facebook.com/jcarpscarpentry/" target="_blank" rel="noopener">Facebook</a> · <a href="https://weblodge.agency" target="_blank" rel="noopener">weblodge.agency</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
