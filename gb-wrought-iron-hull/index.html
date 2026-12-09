@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GB Wrought Iron Hull | Wrought Iron Gates &amp; Railings in Hull</title>
+<meta name="description" content="GB Wrought Iron Hull — custom-made wrought iron gates, railings and bifold gates, manufactured and installed locally in Hull & East Yorkshire. Open 24 hours.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0e2a47;
+    --navy-dark:#081c31;
+    --navy-mid:#14395e;
+    --red:#c1272d;
+    --red-dark:#a01e24;
+    --gold:#c9a227;
+    --gold-light:#e3c766;
+    --grey:#f4f5f6;
+    --ink:#1c2733;
+    --muted:#5a6b7a;
+    --line:#dde3e8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Open Sans',Arial,sans-serif;color:var(--ink);line-height:1.65;background:#fff}
+  h1,h2,h3,h4{font-family:'Montserrat',Arial,sans-serif;line-height:1.2;color:var(--navy)}
+  a{text-decoration:none}
+  img,svg{display:block}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+
+  /* ---------- top bar ---------- */
+  .topbar{background:var(--navy-dark);color:#cfe0ee;font-size:13.5px}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+  .topbar a{color:#fff;font-weight:600}
+  .topbar .tb-right{display:flex;gap:22px;flex-wrap:wrap}
+  .topbar .tb-right span{white-space:nowrap}
+  .topbar .dot{color:var(--gold)}
+
+  /* ---------- header ---------- */
+  header.site{background:#fff;border-bottom:4px solid var(--red);position:sticky;top:0;z-index:50;box-shadow:0 2px 14px rgba(8,28,49,.08)}
+  .header-in{display:flex;align-items:center;gap:18px;padding:12px 22px}
+  .brand{display:flex;align-items:center;gap:14px;min-width:0}
+  .crest{flex:0 0 auto;width:64px;height:74px}
+  .brand-name{font-family:'Montserrat',sans-serif;font-weight:900;font-size:24px;color:var(--navy);line-height:1.05;letter-spacing:.2px}
+  .brand-name small{display:block;font-size:12.5px;font-weight:700;letter-spacing:3.5px;color:var(--red);text-transform:uppercase;margin-top:3px}
+  nav.main{margin-left:auto;display:flex;gap:26px;align-items:center}
+  nav.main a{font-family:'Montserrat',sans-serif;font-weight:700;font-size:14px;color:var(--navy);text-transform:uppercase;letter-spacing:.4px}
+  nav.main a:hover{color:var(--red)}
+  .btn{display:inline-block;font-family:'Montserrat',sans-serif;font-weight:800;font-size:15px;text-transform:uppercase;letter-spacing:.5px;color:#fff;background:var(--red);padding:14px 26px;border-radius:4px;border:0;cursor:pointer;transition:background .2s}
+  .btn:hover{background:var(--red-dark)}
+  .btn.navy{background:var(--navy)}
+  .btn.navy:hover{background:var(--navy-mid)}
+  .btn.ghost{background:transparent;color:#fff;border:2px solid #fff}
+  .btn.ghost:hover{background:rgba(255,255,255,.12)}
+  .header-cta{flex:0 0 auto}
+
+  /* ---------- hero ---------- */
+  .hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;opacity:.16;
+    background-image:repeating-linear-gradient(90deg,transparent 0 26px,#fff 26px 28px,transparent 28px 54px),
+      linear-gradient(180deg,rgba(255,255,255,.25) 0 2px,transparent 2px);
+    background-size:100% 100%,100% 100%;}
+  .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:120px;
+    background:linear-gradient(180deg,transparent,rgba(8,28,49,.85));}
+  .hero .wrap{position:relative;z-index:2;padding-top:86px;padding-bottom:96px;text-align:center}
+  .hero .eyebrow{display:inline-block;font-family:'Montserrat',sans-serif;font-weight:800;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--gold-light);border:1px solid rgba(227,199,102,.6);border-radius:40px;padding:8px 18px;margin-bottom:22px}
+  .hero h1{color:#fff;font-size:52px;font-weight:900;max-width:900px;margin:0 auto 18px}
+  .hero h1 em{font-style:normal;color:var(--gold-light)}
+  .hero p.lead{font-size:19px;color:#d7e4ef;max-width:760px;margin:0 auto 30px}
+  .hero .cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .hero .hero-note{margin-top:26px;font-size:14px;color:#a9c0d4}
+  .hero .hero-note b{color:#fff}
+
+  /* ---------- trust strip ---------- */
+  .trust{background:var(--gold);color:var(--navy-dark)}
+  .trust .wrap{display:flex;justify-content:center;gap:44px;flex-wrap:wrap;padding-top:16px;padding-bottom:16px;text-align:center}
+  .trust .t{font-family:'Montserrat',sans-serif;font-weight:800;font-size:15px}
+  .trust .t span{display:block;font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;opacity:.75}
+  .stars{color:var(--navy-dark);letter-spacing:2px;font-size:17px}
+
+  /* ---------- services ---------- */
+  section{padding:72px 0}
+  .section-head{text-align:center;max-width:820px;margin:0 auto 46px}
+  .section-head .kicker{font-family:'Montserrat',sans-serif;font-weight:800;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--red)}
+  .section-head h2{font-size:36px;font-weight:800;margin:10px 0 14px}
+  .section-head p{color:var(--muted);font-size:17px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .card{background:#fff;border:1px solid var(--line);border-top:5px solid var(--navy);border-radius:6px;padding:30px 26px 28px;box-shadow:0 4px 18px rgba(8,28,49,.06);display:flex;flex-direction:column}
+  .card .icon{width:62px;height:62px;border-radius:50%;background:var(--navy);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+  .card h3{font-size:21px;font-weight:800;margin-bottom:10px}
+  .card p{color:var(--muted);font-size:15.5px;flex:1}
+  .card a.more{margin-top:18px;font-family:'Montserrat',sans-serif;font-weight:800;font-size:13.5px;letter-spacing:1px;text-transform:uppercase;color:var(--red)}
+  .card a.more:hover{color:var(--red-dark)}
+
+  /* ---------- about / best ---------- */
+  .about{background:var(--grey)}
+  .about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+  .about h2{font-size:34px;font-weight:800;margin-bottom:16px}
+  .about p{color:#41525f;margin-bottom:14px;font-size:16.5px}
+  .about p b{color:var(--navy)}
+  .checklist{list-style:none;margin:20px 0 26px}
+  .checklist li{padding:9px 0 9px 34px;position:relative;font-weight:600;color:var(--ink)}
+  .checklist li::before{content:"✓";position:absolute;left:0;top:9px;width:22px;height:22px;border-radius:50%;background:var(--red);color:#fff;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center}
+  .panel{background:var(--navy);color:#fff;border-radius:8px;padding:38px 34px;position:relative;overflow:hidden}
+  .panel::before{content:"";position:absolute;inset:0;opacity:.12;
+    background-image:repeating-linear-gradient(90deg,transparent 0 22px,#fff 22px 24px,transparent 24px 46px);}
+  .panel .inner{position:relative;z-index:2}
+  .panel .tag{font-family:'Montserrat',sans-serif;font-weight:800;font-size:12px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold-light)}
+  .panel h3{color:#fff;font-size:26px;font-weight:800;margin:10px 0 12px}
+  .panel p{color:#d7e4ef;margin-bottom:20px}
+  .panel .btn{margin-top:4px}
+
+  /* ---------- bifold feature ---------- */
+  .bifold .wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:center}
+  .bifold h2{font-size:34px;font-weight:800;margin-bottom:16px}
+  .bifold p{color:#41525f;margin-bottom:14px;font-size:16.5px}
+  .bifold .post-date{font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+  .gate-art{background:var(--navy-dark);border-radius:8px;min-height:340px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:30px;position:relative;overflow:hidden}
+  .gate-art::before{content:"";position:absolute;inset:0;opacity:.18;
+    background-image:repeating-linear-gradient(90deg,transparent 0 30px,#fff 30px 32px,transparent 32px 62px);}
+  .gate-art .art-label{position:relative;z-index:2;font-family:'Montserrat',sans-serif;font-weight:800;color:var(--gold-light);letter-spacing:3px;text-transform:uppercase;font-size:13px}
+  .gate-art .art-big{position:relative;z-index:2;font-family:'Montserrat',sans-serif;font-weight:900;color:#fff;font-size:30px;text-align:center;line-height:1.25}
+  .gate-art .art-sub{position:relative;z-index:2;color:#a9c0d4;font-size:15px;text-align:center;max-width:380px}
+
+  /* ---------- reviews / rating ---------- */
+  .rating{background:var(--navy);color:#fff;text-align:center}
+  .rating .kicker{font-family:'Montserrat',sans-serif;font-weight:800;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--gold-light)}
+  .rating h2{color:#fff;font-size:36px;font-weight:800;margin:12px 0 10px}
+  .rating .big-stars{font-size:34px;letter-spacing:6px;color:var(--gold-light);margin:8px 0}
+  .rating .score{font-family:'Montserrat',sans-serif;font-size:22px;font-weight:800}
+  .rating p{color:#cfe0ee;max-width:640px;margin:14px auto 0}
+  .rating .btn{margin-top:28px}
+
+  /* ---------- why / process ---------- */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;counter-reset:step}
+  .step{border:1px solid var(--line);border-radius:6px;padding:28px 24px;background:#fff}
+  .step .num{font-family:'Montserrat',sans-serif;font-weight:900;font-size:44px;color:var(--gold);line-height:1}
+  .step h3{font-size:19px;font-weight:800;margin:12px 0 8px}
+  .step p{color:var(--muted);font-size:15.5px}
+
+  /* ---------- contact ---------- */
+  .contact{background:var(--grey)}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .contact-card{background:#fff;border:1px solid var(--line);border-radius:6px;padding:34px 30px}
+  .contact-card h3{font-size:22px;font-weight:800;margin-bottom:18px}
+  .contact-card dl{display:grid;grid-template-columns:110px 1fr;row-gap:12px;font-size:16px}
+  .contact-card dt{font-family:'Montserrat',sans-serif;font-weight:700;color:var(--navy);font-size:14px;text-transform:uppercase;letter-spacing:.5px}
+  .contact-card dd{color:#41525f}
+  .contact-card dd a{color:var(--red);font-weight:700}
+  .contact-card dd a:hover{color:var(--red-dark)}
+  .contact-card .hours-note{margin-top:18px;background:var(--grey);border-left:4px solid var(--gold);padding:12px 16px;font-size:15px;color:#41525f}
+  .contact-card .cta-row{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
+  .areas{margin-top:26px}
+  .areas h4{font-size:15px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+  .areas p{font-size:15.5px;color:#41525f}
+  .areas p b{color:var(--navy)}
+
+  /* ---------- footer ---------- */
+  footer.site{background:var(--navy-dark);color:#a9c0d4;padding:44px 0 26px}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:30px;border-bottom:1px solid rgba(255,255,255,.12)}
+  footer.site h4{color:#fff;font-size:16px;font-weight:800;margin-bottom:14px;text-transform:uppercase;letter-spacing:1px}
+  footer.site p, footer.site li{font-size:14.5px}
+  footer.site ul{list-style:none}
+  footer.site li{padding:4px 0}
+  footer.site a{color:#d7e4ef}
+  footer.site a:hover{color:var(--gold-light)}
+  .foot-brand{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+  .foot-brand .brand-name{color:#fff;font-size:20px}
+  .foot-bottom{padding-top:22px;text-align:center;font-size:13.5px;color:#8ba3b8}
+  .foot-bottom a{color:#cfe0ee}
+  .demo-note{margin-top:10px;font-size:13px;color:#8ba3b8}
+
+  @media (max-width:900px){
+    .hero h1{font-size:36px}
+    .cards,.steps{grid-template-columns:1fr}
+    .about-grid,.bifold .wrap,.contact-grid{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    nav.main{display:none}
+    .header-cta{display:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- top bar: phone / email / hours, like the example's contact strip -->
+<div class="topbar">
+  <div class="wrap">
+    <div><a href="tel:+447534063159">07534 063159</a> <span class="dot">•</span> <a href="mailto:gbwroughtiron@gmail.com">gbwroughtiron@gmail.com</a></div>
+    <div class="tb-right">
+      <span>Open 24 hours</span>
+      <span>Hull &amp; East Yorkshire</span>
+      <span><a href="https://www.facebook.com/GBWroughtiron" target="_blank" rel="noopener">Facebook</a></span>
+    </div>
+  </div>
+</div>
+
+<!-- header -->
+<header class="site">
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="GB Wrought Iron Hull — home">
+      <!-- Gold crest logo, recreated in SVG from the business's designed profile-picture logo -->
+      <svg class="crest" viewBox="0 0 64 76" role="img" aria-label="GB Wrought Iron Hull crest logo">
+        <defs>
+          <linearGradient id="goldg" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#e3c766"/><stop offset=".5" stop-color="#c9a227"/><stop offset="1" stop-color="#9c7d1a"/>
+          </linearGradient>
+        </defs>
+        <path d="M32 2 L60 10 V38 C60 56 48 68 32 74 C16 68 4 56 4 38 V10 Z" fill="url(#goldg)" stroke="#0e2a47" stroke-width="2"/>
+        <path d="M32 7 L55 14 V38 C55 52 46 62 32 68 C18 62 9 52 9 38 V14 Z" fill="none" stroke="#0e2a47" stroke-width="1" opacity=".45"/>
+        <text x="32" y="36" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="21" font-weight="900" fill="#0e2a47">GB</text>
+        <line x1="16" y1="43" x2="48" y2="43" stroke="#0e2a47" stroke-width="1.4"/>
+        <text x="32" y="56" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="6.4" font-weight="800" letter-spacing="1.4" fill="#0e2a47">WROUGHT IRON</text>
+        <text x="32" y="65" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="6.4" font-weight="800" letter-spacing="2.6" fill="#0e2a47">HULL</text>
+      </svg>
+      <span class="brand-name">GB Wrought Iron Hull<small>Gates &amp; Railings Hull Ltd</small></span>
+    </a>
+    <nav class="main" aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#bifold">Bifold Gates</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn header-cta" href="tel:+447534063159">Get a Free Quote</a>
+  </div>
+</header>
+
+<!-- hero -->
+<section class="hero" id="top" style="padding:0">
+  <div class="wrap">
+    <span class="eyebrow">Hull Fence &amp; Gate Company</span>
+    <h1>Custom Wrought Iron Gates &amp; Railings in <em>Hull</em></h1>
+    <p class="lead">GB Wrought Iron Hull is a trusted local fencing contractor providing custom-made wrought iron gates and railings in Hull and the surrounding areas — manufactured and installed locally.</p>
+    <div class="cta-row">
+      <a class="btn" href="tel:+447534063159">Call 07534 063159</a>
+      <a class="btn ghost" href="#services">Our Gates &amp; Railings</a>
+    </div>
+    <p class="hero-note"><b>Rated 5.0 out of 5 on Google</b> &nbsp;•&nbsp; Open 24 hours &nbsp;•&nbsp; Hull &amp; East Yorkshire</p>
+  </div>
+</section>
+
+<!-- trust strip -->
+<div class="trust">
+  <div class="wrap">
+    <div class="t"><span>Google Rating</span><span class="stars">★★★★★</span> 5.0 — 8 reviews</div>
+    <div class="t"><span>Hours</span>Open 24 hours</div>
+    <div class="t"><span>Service Area</span>Hull &amp; East Yorkshire</div>
+    <div class="t"><span>Made Locally</span>Manufactured &amp; installed locally</div>
+  </div>
+</div>
+
+<!-- services: three cards, mirroring the example's Wood / Chain Link / Access Control cards -->
+<section id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">What We Do</p>
+      <h2>Wrought Iron Gates &amp; Railings, Made for Your Property</h2>
+      <p>From a new driveway gate to railings for your front garden, we manufacture and install everything locally — built to fit your property, not off the shelf.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="icon" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 34 34" fill="none"><path d="M4 30 V10 M10 30 V6 M17 30 V4 M24 30 V6 M30 30 V10" stroke="#e3c766" stroke-width="2.4" stroke-linecap="round"/><path d="M2 12 H32 M2 26 H32" stroke="#e3c766" stroke-width="2"/><circle cx="10" cy="4" r="1.8" fill="#e3c766"/><circle cx="17" cy="2.4" r="1.8" fill="#e3c766"/><circle cx="24" cy="4" r="1.8" fill="#e3c766"/></svg>
+        </div>
+        <h3>Wrought Iron Gates</h3>
+        <p>Custom-made wrought iron gates for driveways and pedestrian entrances — designed around your property, manufactured locally and installed by our own team.</p>
+        <a class="more" href="#contact">Get a quote →</a>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 34 34" fill="none"><path d="M3 28 V8 M9 28 V5 M15 28 V8 M21 28 V5 M27 28 V8 M31 28 V12" stroke="#e3c766" stroke-width="2.2" stroke-linecap="round"/><path d="M2 10 H32 M2 24 H32" stroke="#e3c766" stroke-width="2"/></svg>
+        </div>
+        <h3>Railings</h3>
+        <p>Wrought iron railings for front gardens, boundaries and steps — a smart, secure finish that adds kerb appeal to your home while keeping it protected.</p>
+        <a class="more" href="#contact">Get a quote →</a>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 34 34" fill="none"><rect x="3" y="8" width="12" height="20" rx="1" stroke="#e3c766" stroke-width="2"/><rect x="19" y="8" width="12" height="20" rx="1" stroke="#e3c766" stroke-width="2"/><path d="M15 8 V28 M19 8 V28" stroke="#e3c766" stroke-width="2"/><circle cx="14" cy="18" r="1.6" fill="#e3c766"/><circle cx="20" cy="18" r="1.6" fill="#e3c766"/></svg>
+        </div>
+        <h3>Bifold Gates</h3>
+        <p>Custom-made bifold gates for tight driveways — smart security without sacrificing the parking space. Manufactured and installed locally.</p>
+        <a class="more" href="#bifold">See bifold gates →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- about: mirrors the example's "Best Fence Installation Company" section -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <p class="kicker" style="font-family:'Montserrat',sans-serif;font-weight:800;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--red)">About GB Wrought Iron Hull</p>
+      <h2>GB Wrought Iron Hull is the Best Wrought Iron Gate Company in Hull</h2>
+      <p>We are a Hull-based fencing contractor specialising in <b>custom-made wrought iron gates, railings and bifold gates</b>. Everything is manufactured and installed locally, so your gate is built to fit your driveway — not the other way round.</p>
+      <p>Whether you are replacing old gates, securing your driveway, or adding railings to the front of your home, we work with you from the first measurement to the final fitting.</p>
+      <ul class="checklist">
+        <li>Custom-made — every gate built to your measurements</li>
+        <li>Manufactured and installed locally in Hull</li>
+        <li>Driveway gates, pedestrian gates &amp; railings</li>
+        <li>Bifold gates for tight driveways</li>
+        <li>Open 24 hours — call any time</li>
+      </ul>
+      <a class="btn" href="tel:+447534063159">Call 07534 063159</a>
+    </div>
+    <div class="panel">
+      <div class="inner">
+        <p class="tag">Top Rated &amp; Certified</p>
+        <h3>Top Rated Wrought Iron Gate Contractor in Hull</h3>
+        <p>If you are looking for a Hull fencing company that provides custom wrought iron gates and railings and focuses on quality workmanship, look no further than GB Wrought Iron Hull.</p>
+        <p><b style="color:#fff">Rated 5.0 out of 5 on Google — 8 reviews.</b></p>
+        <a class="btn" href="https://www.google.com/maps/search/Gates+%26+Railings+Hull+LTD,+6+Bromley+Street,+Hull" target="_blank" rel="noopener">Find Us on Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- bifold feature: built from the newest post, 21 Nov 2026 -->
+<section class="bifold" id="bifold">
+  <div class="wrap">
+    <div class="gate-art" aria-label="Decorative wrought iron gate artwork">
+      <svg width="150" height="110" viewBox="0 0 150 110" fill="none" aria-hidden="true">
+        <path d="M8 104 V22 M28 104 V12 M48 104 V6 M68 104 V12 M88 104 V6 M108 104 V12 M128 104 V22 M142 104 V30" stroke="#e3c766" stroke-width="3" stroke-linecap="round"/>
+        <path d="M4 26 H146 M4 92 H146" stroke="#e3c766" stroke-width="3"/>
+        <circle cx="28" cy="9" r="3" fill="#e3c766"/><circle cx="48" cy="3.5" r="3" fill="#e3c766"/><circle cx="68" cy="9" r="3" fill="#e3c766"/><circle cx="88" cy="3.5" r="3" fill="#e3c766"/><circle cx="108" cy="9" r="3" fill="#e3c766"/>
+      </svg>
+      <p class="art-label">Bifold Gates</p>
+      <p class="art-big">Smart security,<br>without losing the<br>parking space.</p>
+      <p class="art-sub">Custom-made bifold gates for tight driveways in Hull &amp; East Yorkshire.</p>
+    </div>
+    <div>
+      <p class="post-date">Latest — 21 November 2026</p>
+      <h2>Custom-Made Bifold Gates for Tight Driveways</h2>
+      <p>Short on space? Our custom-made bifold gates are manufactured and installed locally for tight driveways — <b>smart security without sacrificing the parking space</b>.</p>
+      <p>Because each gate is made to order, a bifold design folds neatly back instead of swinging out across the pavement or into your drive, so you keep every inch of parking.</p>
+      <p>Serving Hull &amp; East Yorkshire. Call us to talk through your driveway and get a free quote.</p>
+      <a class="btn navy" href="tel:+447534063159">Call 07534 063159</a>
+    </div>
+  </div>
+</section>
+
+<!-- rating: mirrors the example's "We're the Talk of the Town!" reviews section — rating only, no invented quotes -->
+<section class="rating">
+  <div class="wrap">
+    <p class="kicker">Customer Reviews</p>
+    <h2>We&rsquo;re the Talk of the Town!</h2>
+    <div class="big-stars" aria-label="Rated 5 out of 5 stars">★★★★★</div>
+    <p class="score">5.0 out of 5 — 8 reviews on Google</p>
+    <p>Our customers rate us 5 out of 5 on Google. See what Hull homeowners say about our gates and railings — and add your own review after your installation.</p>
+    <a class="btn" href="https://www.google.com/maps/search/Gates+%26+Railings+Hull+LTD,+6+Bromley+Street,+Hull" target="_blank" rel="noopener">Read Our Google Reviews</a>
+  </div>
+</section>
+
+<!-- process -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">How It Works</p>
+      <h2>From First Call to Fitted Gate</h2>
+      <p>Three simple steps — and a gate made for your property, not off the shelf.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="num">01</div><h3>Call or Message Us</h3><p>Tell us what you need — a driveway gate, railings, or a bifold gate for a tight space. We are open 24 hours.</p></div>
+      <div class="step"><div class="num">02</div><h3>We Measure &amp; Design</h3><p>We visit your property in Hull or East Yorkshire, measure up, and design a gate or railings to fit — made to order.</p></div>
+      <div class="step"><div class="num">03</div><h3>Manufactured &amp; Installed</h3><p>Your gate is manufactured locally and installed by our own team, with a smart, secure finish.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- contact: mirrors the example's Business / Address / Hours / Email footer block -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Get in Touch</p>
+      <h2>Contact GB Wrought Iron Hull</h2>
+      <p>Call, email or message us on Facebook — we are open 24 hours.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Business Details</h3>
+        <dl>
+          <dt>Business</dt><dd><b>GB Wrought Iron Hull</b><br>(Gates &amp; Railings Hull LTD)</dd>
+          <dt>Address</dt><dd>6 Bromley Street, Kingston upon Hull HU1 2JD</dd>
+          <dt>Phone</dt><dd><a href="tel:+447534063159">07534 063159</a></dd>
+          <dt>Email</dt><dd><a href="mailto:gbwroughtiron@gmail.com">gbwroughtiron@gmail.com</a></dd>
+          <dt>Hours</dt><dd>Open 24 hours</dd>
+          <dt>Facebook</dt><dd><a href="https://www.facebook.com/GBWroughtiron" target="_blank" rel="noopener">facebook.com/GBWroughtiron</a></dd>
+          <dt>Maps</dt><dd><a href="https://www.google.com/maps/search/Gates+%26+Railings+Hull+LTD,+6+Bromley+Street,+Hull" target="_blank" rel="noopener">View on Google Maps</a></dd>
+        </dl>
+        <div class="hours-note"><b>Open 24 hours</b> — call any time for a free quote on gates, railings or bifold gates.</div>
+      </div>
+      <div class="contact-card">
+        <h3>Request a Free Quote</h3>
+        <p style="color:#41525f;margin-bottom:18px">Tell us about your driveway or garden and we will come back to you with a free, no-obligation quote.</p>
+        <div class="cta-row">
+          <a class="btn" href="tel:+447534063159">Call 07534 063159</a>
+          <a class="btn navy" href="mailto:gbwroughtiron@gmail.com">Email Us</a>
+        </div>
+        <div class="cta-row">
+          <a class="btn ghost" style="color:var(--navy);border-color:var(--navy)" href="https://www.facebook.com/GBWroughtiron" target="_blank" rel="noopener">Message on Facebook</a>
+        </div>
+        <div class="areas">
+          <h4>Areas We Serve</h4>
+          <p><b>Hull &amp; East Yorkshire</b> — Kingston upon Hull and surrounding areas.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- footer -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <svg width="40" height="47" viewBox="0 0 64 76" aria-hidden="true">
+            <path d="M32 2 L60 10 V38 C60 56 48 68 32 74 C16 68 4 56 4 38 V10 Z" fill="#c9a227" stroke="#e3c766" stroke-width="1.5"/>
+            <text x="32" y="36" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="21" font-weight="900" fill="#0e2a47">GB</text>
+            <text x="32" y="56" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="6.4" font-weight="800" letter-spacing="1.4" fill="#0e2a47">WROUGHT IRON</text>
+            <text x="32" y="65" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="6.4" font-weight="800" letter-spacing="2.6" fill="#0e2a47">HULL</text>
+          </svg>
+          <span class="brand-name">GB Wrought Iron Hull</span>
+        </div>
+        <p>Custom-made wrought iron gates, railings and bifold gates — manufactured and installed locally in Hull &amp; East Yorkshire.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Wrought Iron Gates</a></li>
+          <li><a href="#services">Railings</a></li>
+          <li><a href="#bifold">Bifold Gates</a></li>
+          <li><a href="#services">Driveway Gates</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>6 Bromley Street, Kingston upon Hull HU1 2JD</li>
+          <li><a href="tel:+447534063159">07534 063159</a></li>
+          <li><a href="mailto:gbwroughtiron@gmail.com">gbwroughtiron@gmail.com</a></li>
+          <li>Open 24 hours</li>
+          <li><a href="https://www.facebook.com/GBWroughtiron" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2026 GB Wrought Iron Hull (Gates &amp; Railings Hull LTD) — Hull, UK.</p>
+      <p class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

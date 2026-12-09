@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Huddersfield Lock and Key Centre — Locksmith in Huddersfield</title>
+<meta name="description" content="Huddersfield Lock and Key Centre — your friendly local locksmiths in Paddock, Huddersfield. Emergency lockouts, lock changes, key cutting, car keys and safes. Family run, trusted and reliable.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Nunito:wght@400;600;700;800&family=Raleway:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:"Nunito",sans-serif;font-size:16px;line-height:1.65;color:#7A7A7A;background:#fff}
+  h1,h2,h3{font-family:"Montserrat",sans-serif;font-weight:700;text-transform:uppercase;color:#0A4B7C;line-height:1.2}
+  a{color:#0F74B8;text-decoration:none}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+  /* ---- Top bar ---- */
+  .topbar{background:#09394D;color:#fff;font-size:14px}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar a{color:#fff;font-weight:700}
+  .topbar .addr{color:#CAD5DC}
+  /* ---- Header ---- */
+  header{background:#fff;border-bottom:3px solid #0A4B7C;position:sticky;top:0;z-index:50}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+  .brand{font-family:"Montserrat",sans-serif;font-weight:800;text-transform:uppercase;color:#0A4B7C;font-size:22px;line-height:1.15;letter-spacing:.5px}
+  .brand span{display:block;font-size:13px;color:#0F74B8;letter-spacing:3px}
+  nav a{font-family:"Montserrat",sans-serif;font-weight:600;font-size:13px;text-transform:uppercase;color:#09394D;margin-left:22px}
+  nav a:hover{color:#0F74B8}
+  .btn{display:inline-block;font-family:"Montserrat",sans-serif;font-weight:600;text-transform:uppercase;font-size:14px;letter-spacing:.5px;color:#fff;background:#0F74B8;border:2px solid #0F74B8;padding:12px 26px;border-radius:4px;transition:.2s}
+  .btn:hover{background:#0A4B7C;border-color:#0A4B7C}
+  .btn-outline{background:transparent;color:#09394D;border:2px solid #09394D}
+  .btn-outline:hover{background:#09394D;color:#fff}
+  .btn-light{background:#fff;color:#0A4B7C;border:2px solid #fff}
+  .btn-light:hover{background:#F0AD4E;border-color:#F0AD4E;color:#222}
+  /* ---- Hero (B1 gradient: #0A4B7C -> #232E37) ---- */
+  .hero{background:linear-gradient(180deg,#0A4B7C 0%,#232E37 100%);color:#fff;text-align:center;padding:72px 20px 64px}
+  .hero .key{width:74px;height:74px;margin:0 auto 22px;display:block}
+  .hero h1{color:#fff;font-size:55px;font-weight:800;max-width:900px;margin:0 auto 18px}
+  .hero p.lead{color:#CAD5DC;font-size:20px;max-width:760px;margin:0 auto 28px}
+  .hero .cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .emergency{background:#F0AD4E;color:#222;text-align:center;padding:16px 20px}
+  .emergency strong{font-family:"Montserrat",sans-serif;font-size:22px;font-weight:800;text-transform:uppercase;letter-spacing:.5px}
+  .emergency a{color:#222;font-weight:800;text-decoration:underline}
+  /* ---- Sections ---- */
+  section{padding:64px 0}
+  .section-head{text-align:center;max-width:820px;margin:0 auto 44px}
+  .section-head h2{font-size:28px;margin-bottom:14px}
+  .section-head h2:after{content:"";display:block;width:70px;height:4px;background:#0F74B8;margin:16px auto 0}
+  .section-head p{font-size:17px}
+  .alt{background:#F1F1F0}
+  /* ---- Service blocks (mirrors B1's three blocks) ---- */
+  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .service{background:#fff;border:1px solid #DEDEDE;border-top:5px solid #0A4B7C;padding:32px 28px}
+  .service .icon{width:56px;height:56px;background:#0A4B7C;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+  .service .icon svg{width:28px;height:28px;fill:#fff}
+  .service h3{font-size:20px;margin-bottom:14px}
+  .service ul{list-style:none;margin-bottom:16px}
+  .service ul li{font-weight:700;color:#2E2E2E;font-size:14px;text-transform:uppercase;letter-spacing:.4px;padding:5px 0 5px 18px;position:relative}
+  .service ul li:before{content:"–";position:absolute;left:0;color:#0F74B8;font-weight:800}
+  .service p{font-size:15px}
+  .service .trust{margin-top:16px;padding-top:14px;border-top:1px solid #E1E1E1;font-weight:700;color:#0A4B7C;font-size:15px}
+  /* ---- Why choose (B1's four pillars) ---- */
+  .pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+  .pillar{background:#fff;border:1px solid #DEDEDE;padding:32px 18px}
+  .pillar .icon{width:64px;height:64px;background:#0A4B7C;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 16px}
+  .pillar .icon svg{width:30px;height:30px;fill:#fff}
+  .pillar h3{font-size:16px;margin-bottom:8px}
+  .pillar p{font-size:14px}
+  /* ---- Visit / contact ---- */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  .contact-card{background:#fff;border:1px solid #DEDEDE;padding:32px}
+  .contact-card h3{font-size:20px;margin-bottom:18px}
+  .contact-card p{margin-bottom:10px;font-size:16px;color:#2E2E2E}
+  .contact-card p b{color:#09394D}
+  table.hours{width:100%;border-collapse:collapse;font-size:15px;color:#2E2E2E}
+  table.hours td{padding:9px 0;border-bottom:1px solid #E1E1E1}
+  table.hours td:last-child{text-align:right;font-weight:700;color:#09394D}
+  .contact-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+  form label{display:block;font-family:"Montserrat",sans-serif;font-size:12px;font-weight:600;text-transform:uppercase;color:#09394D;margin:14px 0 5px}
+  form input,form textarea,form select{width:100%;font-family:"Nunito",sans-serif;font-size:15px;color:#2E2E2E;padding:11px 12px;border:1px solid #DEDEDE;border-radius:4px;background:#F8F8F8}
+  form textarea{min-height:110px;resize:vertical}
+  form button{margin-top:20px;cursor:pointer}
+  .form-note{font-size:13px;margin-top:14px}
+  /* ---- Footer ---- */
+  footer{background:#232E37;color:#CAD5DC;padding:48px 0 0;font-size:15px}
+  footer h3{color:#fff;font-size:17px;margin-bottom:14px}
+  footer a{color:#fff}
+  footer a:hover{color:#F0AD4E}
+  .foot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;padding-bottom:36px}
+  .foot-grid p{margin-bottom:8px}
+  .demo-note{background:#09394D;text-align:center;padding:16px 20px;font-size:13px;color:#CAD5DC}
+  .demo-note a{color:#fff;font-weight:700;text-decoration:underline}
+  @media(max-width:900px){
+    .hero h1{font-size:36px}
+    .services{grid-template-columns:1fr}
+    .pillars{grid-template-columns:repeat(2,1fr)}
+    .contact-grid{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    nav{display:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="addr">8 Church Street, Paddock, Huddersfield HD1 4TR</span>
+    <span>Call us: <a href="tel:+441484315288">01484 315288</a> &nbsp;·&nbsp; <a href="tel:+447921783228">07921 783228</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <div class="brand">Huddersfield<br>Lock &amp; Key Centre<span>Family Run Locksmiths</span></div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#why">Why Choose Us</a>
+      <a href="#visit">Visit Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="tel:+441484315288">Call Now</a>
+  </div>
+</header>
+
+<div class="hero">
+  <svg class="key" viewBox="0 0 24 24" fill="#F0AD4E" aria-hidden="true"><path d="M14.5 3a5.5 5.5 0 0 0-5.4 6.6L3 15.7V21h5.3l1.5-1.5v-2h2l1.5-1.5h2l1.2-1.2A5.5 5.5 0 1 0 14.5 3zm1 5.5a1.75 1.75 0 1 1 0-3.5 1.75 1.75 0 0 1 0 3.5z"/></svg>
+  <h1>A Trusted Huddersfield Locksmith</h1>
+  <p class="lead">Your friendly local locksmiths — family run and local, trusted and reliable. Emergency lockouts, lock changes, key cutting, cars and safes, right here in Paddock, Huddersfield.</p>
+  <div class="cta-row">
+    <a class="btn btn-light" href="tel:+441484315288">Call 01484 315288</a>
+    <a class="btn btn-outline" style="border-color:#fff;color:#fff" href="#services">Our Services</a>
+  </div>
+</div>
+
+<div class="emergency">
+  <strong>Emergency? Locked out? Call now!</strong><br>
+  24-hour emergency door opening — call <a href="tel:+441484315288">01484 315288</a> or <a href="tel:+447921783228">07921 783228</a>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Locked out of your car, home or business? Let us help!</h2>
+      <p>Huddersfield Lock and Key Centre is your local, family-run locksmith shop in Paddock. No job is too big or too small — our friendly team is ready to help get you back inside, with a smile on our face. Your satisfaction is our priority!</p>
+    </div>
+    <div class="services">
+      <div class="service">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 10.6l4.2 2.5-.8 1.3L11 13.5V7h2z"/></svg></div>
+        <h3>Emergency Lockouts</h3>
+        <ul>
+          <li>Emergency lockouts</li>
+          <li>24-hour emergency door opening</li>
+          <li>Locked out of home or business</li>
+        </ul>
+        <p>Locked out? We are available right away for emergencies. You should never have to feel stranded when you find yourself locked out — call us and we will help get you back inside.</p>
+        <p class="trust">You can trust the team at Huddersfield Lock and Key Centre for all your emergency locksmith needs.</p>
+      </div>
+      <div class="service">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 1a9 9 0 0 0-9 9v7a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-7a9 9 0 0 0-9-9zm-4 9a4 4 0 1 1 8 0v1h-8zm4 8a2.5 2.5 0 1 1 1.4-4.5V15h-2.8v1.5A2.5 2.5 0 0 1 12 18z"/></svg></div>
+        <h3>Locks &amp; Key Cutting</h3>
+        <ul>
+          <li>Lock changes</li>
+          <li>Lock fitting &amp; repairs</li>
+          <li>Key cutting</li>
+          <li>Locks supplied &amp; fitted</li>
+        </ul>
+        <p>The priority for your home or business should be security and safety. We can change, fit or repair your locks — call in to the shop or get in touch and we will help you choose the right lock for your door.</p>
+        <p class="trust">You can trust the team at Huddersfield Lock and Key Centre for all your lock and key cutting needs.</p>
+      </div>
+      <div class="service">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M5 11l1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11v6h-2v2h-2v-2H9v2H7v-2H5zm3.2-4L7.4 9h9.2l-.8-2zM7.5 13.5A1.5 1.5 0 1 1 9 12a1.5 1.5 0 0 1-1.5 1.5zm9 0A1.5 1.5 0 1 1 18 12a1.5 1.5 0 0 1-1.5 1.5z"/></svg></div>
+        <h3>Cars &amp; Safes</h3>
+        <ul>
+          <li>Car locks &amp; keys</li>
+          <li>Safes</li>
+          <li>Locked out of your car</li>
+        </ul>
+        <p>Locked out of your car, or need help with a safe? We cover car locks and keys as well as safes — get in touch and tell us what you need and we will do our best to help.</p>
+        <p class="trust">You can trust the team at Huddersfield Lock and Key Centre for all your car and safe locksmith needs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Why Choose Huddersfield Lock and Key Centre?</h2>
+      <p>A family-run independent locksmith shop in the heart of Paddock, Huddersfield — friendly, local, trusted and reliable.</p>
+    </div>
+    <div class="pillars">
+      <div class="pillar">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5zm0 2c-3.3 0-10 1.7-10 5v3h20v-3c0-3.3-6.7-5-10-5z"/></svg></div>
+        <h3>Family Run</h3>
+        <p>A family-run independent locksmith shop — friendly faces you can trust.</p>
+      </div>
+      <div class="pillar">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.6 3.8 10.7 9 12 5.2-1.3 9-6.4 9-12V5zm-2 14.6l-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4z"/></svg></div>
+        <h3>Trusted &amp; Reliable</h3>
+        <p>Trusted and reliable — your local locksmiths, here when you need us.</p>
+      </div>
+      <div class="pillar">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 14.5 9 2.5 2.5 0 0 1 12 11.5z"/></svg></div>
+        <h3>Local</h3>
+        <p>Based on Church Street in Paddock, Huddersfield — your local locksmiths.</p>
+      </div>
+      <div class="pillar">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zM7 9h10v2H7zm6 5H7v-2h6z"/></svg></div>
+        <h3>Friendly Service</h3>
+        <p>Your friendly local locksmiths — pop in to the shop or give us a call.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Visit Us in Paddock, Huddersfield</h2>
+      <p>Pop in to the shop on Church Street, or call us — we are happy to help.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Opening Hours</h3>
+        <table class="hours">
+          <tr><td>Monday – Friday</td><td>9:00 AM – 5:30 PM</td></tr>
+          <tr><td>Saturday</td><td>10:00 AM – 2:00 PM</td></tr>
+          <tr><td>Sunday</td><td>Closed</td></tr>
+        </table>
+        <p style="margin-top:18px"><b>24-hour emergency door opening</b> — call any time.</p>
+        <div class="contact-links">
+          <a class="btn" href="https://www.google.com/maps/place/Huddersfield+Lock+%26+Key+Centre/@53.6424445,-1.8027647,17z/data=!3m1!4b1!4m6!3m5!1s0x487bdc7dff23b12f:0x668b6b8d71244c56!8m2!3d53.6424445!4d-1.8027647!16s%2Fg%2F1tf076py" target="_blank" rel="noopener">Get Directions</a>
+          <a class="btn btn-outline" href="https://www.facebook.com/huddersfieldlockandkeycentre" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+      <div class="contact-card" id="contact">
+        <h3>Request Service</h3>
+        <p>Tell us what you need and how we can help. If this is an emergency, please call us directly on <b><a href="tel:+441484315288">01484 315288</a></b>.</p>
+        <form onsubmit="return false;">
+          <label for="f-name">Name</label>
+          <input id="f-name" type="text" placeholder="Your name">
+          <label for="f-phone">Phone</label>
+          <input id="f-phone" type="tel" placeholder="Your phone number">
+          <label for="f-email">Email</label>
+          <input id="f-email" type="email" placeholder="Your email address">
+          <label for="f-service">Service Needed</label>
+          <select id="f-service">
+            <option>Emergency lockout</option>
+            <option>Lock change / fitting / repair</option>
+            <option>Key cutting</option>
+            <option>Car locks &amp; keys</option>
+            <option>Safe</option>
+            <option>Other</option>
+          </select>
+          <label for="f-msg">How can we help?</label>
+          <textarea id="f-msg" placeholder="Tell us about your lock or key problem…"></textarea>
+          <button class="btn" type="submit">Send Request</button>
+          <p class="form-note">Or email us at <a href="mailto:Locksmiths2009@hotmail.co.uk">Locksmiths2009@hotmail.co.uk</a></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>Huddersfield Lock and Key Centre</h3>
+        <p>Your friendly local locksmiths — family run and local, trusted and reliable.</p>
+        <p>Emergency lockouts, lock changes, key cutting, cars and safes.</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>8 Church Street, Paddock,<br>Huddersfield HD1 4TR</p>
+        <p>Phone: <a href="tel:+441484315288">01484 315288</a><br>Mobile: <a href="tel:+447921783228">07921 783228</a></p>
+        <p>Email: <a href="mailto:Locksmiths2009@hotmail.co.uk">Locksmiths2009@hotmail.co.uk</a></p>
+      </div>
+      <div>
+        <h3>Find Us Online</h3>
+        <p><a href="https://www.facebook.com/huddersfieldlockandkeycentre" target="_blank" rel="noopener">Facebook — Huddersfield Lock and Key Centre</a></p>
+        <p><a href="https://www.google.com/maps/place/Huddersfield+Lock+%26+Key+Centre/@53.6424445,-1.8027647,17z/data=!3m1!4b1!4m6!3m5!1s0x487bdc7dff23b12f:0x668b6b8d71244c56!8m2!3d53.6424445!4d-1.8027647!16s%2Fg%2F1tf076py" target="_blank" rel="noopener">Google Maps</a></p>
+        <p>Mon–Fri 9:00 AM–5:30 PM<br>Sat 10:00 AM–2:00 PM · Sun closed</p>
+      </div>
+    </div>
+  </div>
+  <div class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> — <a href="https://weblodge.agency" target="_blank" rel="noopener">https://weblodge.agency</a></div>
+</footer>
+
+</body>
+</html>

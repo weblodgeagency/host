@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lytham Road Launderette | Washing &amp; Dry Cleaning in Blackpool</title>
+<meta name="description" content="Lytham Road Launderette — washing and dry cleaning, all types of wash. 320 Lytham Road, Blackpool FY1 6EY. Call +44 1253 341523.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Changa+One&family=Jost:wght@400;500;600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#1E6733;
+    --green-dark:#173d22;
+    --navy:#101e33;
+    --cream:#FFEECB;
+    --aqua:#68ccd1;
+    --paper:#faf9f9;
+    --ink:#101e33;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Jost',sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+  /* ---------- Header ---------- */
+  header{background:#fff;border-bottom:4px solid var(--green);position:sticky;top:0;z-index:10}
+  .header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px;max-width:1120px;margin:0 auto}
+  .logo{display:flex;align-items:center;gap:14px;text-decoration:none}
+  .logo svg{width:58px;height:58px;flex:none}
+  .logo-name{font-family:'Changa One',cursive;font-size:22px;line-height:1.05;color:var(--green);text-transform:uppercase;letter-spacing:.5px}
+  .logo-name span{display:block;font-family:'Jost',sans-serif;font-size:12px;font-weight:600;letter-spacing:3px;color:var(--navy);text-transform:uppercase}
+  .header-cta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+  .btn{display:inline-block;background:var(--green);color:#fff;font-weight:700;font-size:15px;letter-spacing:.4px;text-decoration:none;padding:12px 22px;border-radius:999px;border:2px solid var(--green);transition:.2s}
+  .btn:hover{background:var(--green-dark);border-color:var(--green-dark)}
+  .btn.ghost{background:#fff;color:var(--green)}
+  .btn.ghost:hover{background:var(--cream);color:var(--green-dark)}
+
+  /* ---------- Hero ---------- */
+  .hero{background:var(--cream);text-align:center;padding:72px 24px 64px;position:relative;overflow:hidden}
+  .hero .script{font-family:'Caveat',cursive;font-size:44px;color:var(--green);line-height:1}
+  .hero h1{font-family:'Changa One',cursive;font-size:clamp(56px,9vw,110px);line-height:.95;color:var(--navy);text-transform:uppercase;letter-spacing:1px;margin:6px 0 18px}
+  .hero h1 em{font-style:normal;color:var(--green)}
+  .hero p.lede{max-width:640px;margin:0 auto 26px;font-size:19px;color:#2b3a4d}
+  .hero .hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .hero .washer-row{display:flex;justify-content:center;gap:18px;margin-top:44px;flex-wrap:wrap}
+  .hero .washer-row svg{width:92px;height:92px;opacity:.9}
+
+  /* ---------- Info strip ---------- */
+  .info-strip{background:#fff;padding:0 24px}
+  .info-grid{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+  .info-cell{padding:30px 22px;text-align:center;border-left:1px solid #e8e4dc}
+  .info-cell:first-child{border-left:none}
+  .info-cell h3{font-family:'Changa One',cursive;font-size:19px;letter-spacing:1.5px;color:var(--green);text-transform:uppercase;margin-bottom:6px}
+  .info-cell p{font-size:16px;color:#333f4f}
+  .info-cell p strong{color:var(--navy)}
+
+  /* ---------- Sections ---------- */
+  section{padding:72px 0}
+  .eyebrow{font-family:'Caveat',cursive;font-size:30px;color:var(--green);text-align:center;line-height:1}
+  h2{font-family:'Changa One',cursive;font-size:clamp(34px,5vw,52px);line-height:1.05;text-transform:uppercase;text-align:center;color:var(--navy);margin:4px 0 14px}
+  .sub{max-width:620px;margin:0 auto 40px;text-align:center;font-size:18px;color:#3a4757}
+
+  /* Two ways */
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:960px;margin:0 auto}
+  .card{background:#fff;border:2px solid #e8e4dc;border-radius:18px;padding:36px 32px;text-align:center}
+  .card .icon{width:74px;height:74px;margin:0 auto 18px;background:var(--cream);border-radius:50%;display:flex;align-items:center;justify-content:center}
+  .card .icon svg{width:42px;height:42px}
+  .card h3{font-family:'Changa One',cursive;font-size:26px;text-transform:uppercase;color:var(--green);letter-spacing:.5px;margin-bottom:10px}
+  .card p{font-size:17px;color:#3a4757}
+  .card ul{list-style:none;margin-top:16px;text-align:left;display:inline-block}
+  .card ul li{font-size:16px;padding:5px 0 5px 28px;position:relative}
+  .card ul li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700}
+
+  /* How it works */
+  .how{background:var(--green);color:#fff}
+  .how h2{color:#fff}
+  .how .sub{color:#dcead9}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;max-width:960px;margin:0 auto}
+  .step{text-align:center;padding:0 10px}
+  .step .num{width:64px;height:64px;margin:0 auto 16px;border:3px solid var(--cream);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Changa One',cursive;font-size:28px;color:var(--cream)}
+  .step h3{font-family:'Changa One',cursive;font-size:22px;text-transform:uppercase;letter-spacing:1px;color:var(--cream);margin-bottom:8px}
+  .step p{font-size:16px;color:#eef5ee}
+
+  /* Tip */
+  .tip{max-width:820px;margin:0 auto;background:var(--cream);border-left:6px solid var(--green);border-radius:12px;padding:28px 32px}
+  .tip h3{font-family:'Changa One',cursive;font-size:24px;text-transform:uppercase;color:var(--green);margin-bottom:8px}
+  .tip p{font-size:17px;color:#333f4f}
+
+  /* FAQ */
+  .faq{max-width:760px;margin:0 auto}
+  .faq-item{background:#fff;border:2px solid #e8e4dc;border-radius:14px;padding:22px 26px;margin-bottom:14px}
+  .faq-item h3{font-size:19px;font-weight:700;color:var(--navy);margin-bottom:6px}
+  .faq-item p{font-size:16px;color:#3a4757}
+  .faq-item a{color:var(--green);font-weight:600}
+
+  /* Visit */
+  .visit{background:var(--navy);color:#fff;text-align:center}
+  .visit h2{color:#fff}
+  .visit .script{color:var(--aqua)}
+  .visit address{font-style:normal;font-size:19px;line-height:1.7;color:#e8eef4}
+  .visit .hours{margin:22px auto 28px;max-width:420px;text-align:left;font-size:17px;line-height:1.9;color:#e8eef4}
+  .visit .hours span{float:right;color:var(--cream);font-weight:600}
+  .visit .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .visit .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+  .visit .btn.ghost:hover{background:#fff;color:var(--navy)}
+
+  /* Footer */
+  footer{background:var(--green-dark);color:#cfe0d2;text-align:center;padding:26px 24px;font-size:14px}
+  footer a{color:#fff;font-weight:600}
+  footer .f-logo{font-family:'Changa One',cursive;font-size:20px;color:#fff;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
+
+  @media (max-width:760px){
+    .info-grid{grid-template-columns:1fr}
+    .info-cell{border-left:none;border-top:1px solid #e8e4dc}
+    .info-cell:first-child{border-top:none}
+    .two-col,.steps{grid-template-columns:1fr}
+    .logo-name{font-size:18px}
+    section{padding:52px 0}
+    .header-cta .btn.ghost{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a class="logo" href="#">
+      <!-- Recreated logo: washing machine with "Lytham Road Launderette" -->
+      <svg viewBox="0 0 64 64" role="img" aria-label="Lytham Road Launderette logo">
+        <rect x="6" y="4" width="52" height="56" rx="8" fill="#1E6733"/>
+        <rect x="12" y="10" width="40" height="8" rx="3" fill="#FFEECB"/>
+        <circle cx="20" cy="14" r="2.4" fill="#1E6733"/>
+        <circle cx="32" cy="38" r="13" fill="#fff"/>
+        <circle cx="32" cy="38" r="9.5" fill="#68ccd1"/>
+        <circle cx="32" cy="38" r="5.5" fill="#fff" opacity=".55"/>
+        <path d="M26 38a6 6 0 0 1 12 0" stroke="#1E6733" stroke-width="2" fill="none" stroke-linecap="round"/>
+      </svg>
+      <span class="logo-name">Lytham Road<br>Launderette<span>Blackpool</span></span>
+    </a>
+    <div class="header-cta">
+      <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Lytham+Road+Launderette+320+Lytham+Road+Blackpool+FY1+6EY" target="_blank" rel="noopener">Get Directions</a>
+      <a class="btn" href="tel:+441253341523">Call 01253 341523</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="script">Fresh</div>
+    <h1>Wash. Dry.<br><em>Clean.</em></h1>
+    <p class="lede">Blackpool's friendly neighbourhood launderette on Lytham Road. Washing and dry cleaning — all types of wash, looked after by people who know their fabrics.</p>
+    <div class="hero-btns">
+      <a class="btn" href="tel:+441253341523">Call 01253 341523</a>
+      <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Lytham+Road+Launderette+320+Lytham+Road+Blackpool+FY1+6EY" target="_blank" rel="noopener">Find Us on Lytham Road</a>
+    </div>
+    <div class="washer-row" aria-hidden="true">
+      <svg viewBox="0 0 64 64"><rect x="6" y="4" width="52" height="56" rx="8" fill="#1E6733"/><rect x="12" y="10" width="40" height="8" rx="3" fill="#FFEECB"/><circle cx="32" cy="38" r="13" fill="#fff"/><circle cx="32" cy="38" r="9.5" fill="#68ccd1"/></svg>
+      <svg viewBox="0 0 64 64"><rect x="6" y="4" width="52" height="56" rx="8" fill="#101e33"/><rect x="12" y="10" width="40" height="8" rx="3" fill="#FFEECB"/><circle cx="32" cy="38" r="13" fill="#fff"/><circle cx="32" cy="38" r="9.5" fill="#1E6733"/></svg>
+      <svg viewBox="0 0 64 64"><rect x="6" y="4" width="52" height="56" rx="8" fill="#68ccd1"/><rect x="12" y="10" width="40" height="8" rx="3" fill="#FFEECB"/><circle cx="32" cy="38" r="13" fill="#fff"/><circle cx="32" cy="38" r="9.5" fill="#101e33"/></svg>
+    </div>
+  </div>
+</section>
+
+<div class="info-strip">
+  <div class="info-grid">
+    <div class="info-cell">
+      <h3>Open Weekdays</h3>
+      <p><strong>Mon–Fri 9am–5pm</strong><br>Sat 10am–4pm · Sun closed</p>
+    </div>
+    <div class="info-cell">
+      <h3>Lytham Road</h3>
+      <p><strong>320 Lytham Road</strong><br>Blackpool FY1 6EY</p>
+    </div>
+    <div class="info-cell">
+      <h3>Call Us</h3>
+      <p><strong><a href="tel:+441253341523">01253 341523</a></strong><br>Ask us about your wash</p>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Two ways we look after your laundry</div>
+    <h2>What We Do</h2>
+    <p class="sub">Drop your laundry with us on Lytham Road and we'll take care of the rest — washing and dry cleaning for all types of wash.</p>
+    <div class="two-col">
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 64 64"><rect x="8" y="6" width="48" height="52" rx="8" fill="none" stroke="#1E6733" stroke-width="4"/><circle cx="32" cy="36" r="13" fill="none" stroke="#1E6733" stroke-width="4"/><circle cx="32" cy="36" r="6" fill="#68ccd1"/></svg>
+        </div>
+        <h3>Washing</h3>
+        <p>Everyday laundry, washed with care — whatever the fabric, whatever the load.</p>
+        <ul>
+          <li>All types of wash</li>
+          <li>Everyday laundry</li>
+          <li>Washed with care</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 64 64"><path d="M32 8 L52 22 V50 a4 4 0 0 1-4 4 H16 a4 4 0 0 1-4-4 V22 Z" fill="none" stroke="#1E6733" stroke-width="4"/><path d="M24 30 h16 M24 38 h16" stroke="#68ccd1" stroke-width="4" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Dry Cleaning</h3>
+        <p>Delicate items and garments that need a gentler touch, cleaned properly.</p>
+        <ul>
+          <li>Dry cleaning service</li>
+          <li>Delicate garments</li>
+          <li>Ask us first — we're happy to advise</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="how">
+  <div class="wrap">
+    <div class="eyebrow" style="color:#FFEECB">Simple as that</div>
+    <h2>How It Works</h2>
+    <p class="sub">Three easy steps to clean laundry.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <h3>Bring It In</h3>
+        <p>Bring your laundry to 320 Lytham Road, Blackpool — we're open Monday to Saturday.</p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3>We Wash It</h3>
+        <p>Washed or dry cleaned by our team, with care for every type of fabric.</p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3>Pick It Up</h3>
+        <p>Collect your clean laundry, fresh and ready to wear.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Good to know</div>
+    <h2>A Note From The Shop</h2>
+    <p class="sub">A word of advice from your local cleaners.</p>
+    <div class="tip">
+      <h3>Designer clothing? Ask first.</h3>
+      <p>Fake designer clothing colours can run in the wash, and prints can peel. Before washing an item you're unsure about, ask your cleaner — we're always happy to advise.</p>
+    </div>
+    <div style="height:36px"></div>
+    <div class="faq">
+      <div class="faq-item">
+        <h3>What are your hours?</h3>
+        <p>We're open Monday to Friday, 9am to 5pm, and Saturday 10am to 4pm. We're closed on Sundays.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Where are you located?</h3>
+        <p>320 Lytham Road, Blackpool FY1 6EY. <a href="https://www.google.com/maps/search/?api=1&amp;query=Lytham+Road+Launderette+320+Lytham+Road+Blackpool+FY1+6EY" target="_blank" rel="noopener">Get directions on Google Maps</a>.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Do you offer dry cleaning?</h3>
+        <p>Yes — we offer washing and dry cleaning, all types of wash.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How can I get in touch?</h3>
+        <p>Call us on <a href="tel:+441253341523">01253 341523</a> or message us on <a href="https://www.facebook.com/lythamroadlaunderette/" target="_blank" rel="noopener">Facebook</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="visit">
+  <div class="wrap">
+    <div class="script">Come and see us</div>
+    <h2>Visit Us</h2>
+    <address>
+      Lytham Road Launderette<br>
+      320 Lytham Road<br>
+      Blackpool FY1 6EY
+    </address>
+    <div class="hours">
+      Monday – Friday <span>9:00am – 5:00pm</span><br>
+      Saturday <span>10:00am – 4:00pm</span><br>
+      Sunday <span>Closed</span>
+    </div>
+    <div class="btns">
+      <a class="btn" href="tel:+441253341523">Call 01253 341523</a>
+      <a class="btn ghost" href="https://www.facebook.com/lythamroadlaunderette/" target="_blank" rel="noopener">Follow Us on Facebook</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="f-logo">Lytham Road Launderette</div>
+  <p>320 Lytham Road, Blackpool FY1 6EY · <a href="tel:+441253341523">01253 341523</a> · <a href="https://www.facebook.com/lythamroadlaunderette/" target="_blank" rel="noopener">Facebook</a></p>
+  <p style="margin-top:10px">This is a free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</p>
+</footer>
+
+</body>
+</html>
