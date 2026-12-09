@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Serviced Cleaning — Professional Cleaning in Edinburgh | Homes, Serviced Accommodation &amp; Airbnb</title>
+<meta name="description" content="Serviced Cleaning — general cleaning for homes, serviced accommodation and Airbnbs in Edinburgh. House and apartment cleaning, linen pristine, property checked and guest-ready.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Lato:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{
+    --navy:#0a1628;
+    --navy-soft:#12233d;
+    --gold:#d4af37;
+    --gold-dark:#b8962a;
+    --grey:#4b5563;
+    --grey-mid:#374151;
+    --light:#f2f3f6;
+    --line:#e5e7eb;
+    --dark:#0d141a;
+  }
+  body{font-family:'Lato',Arial,sans-serif;color:var(--grey);background:#fff;line-height:1.6}
+  h1,h2,h3,h4{font-family:'Montserrat',sans-serif;color:var(--navy);line-height:1.2}
+  a{text-decoration:none}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+
+  /* Header */
+  header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:50}
+  .head{display:flex;align-items:center;justify-content:space-between;height:76px}
+  .logo{font-family:'Montserrat',sans-serif;font-weight:800;font-size:20px;letter-spacing:.04em;color:var(--navy);text-transform:uppercase}
+  .logo span{color:var(--gold)}
+  nav{display:flex;gap:34px;align-items:center}
+  nav a{font-family:'Montserrat',sans-serif;font-size:14px;font-weight:600;color:var(--navy)}
+  nav a:hover{color:var(--gold-dark)}
+  .btn{display:inline-block;font-family:'Montserrat',sans-serif;font-weight:700;font-size:15px;padding:14px 28px;border-radius:6px;transition:.2s}
+  .btn-gold{background:var(--gold);color:var(--navy)}
+  .btn-gold:hover{background:var(--gold-dark);color:#fff}
+  .btn-navy{background:var(--navy);color:#fff}
+  .btn-navy:hover{background:var(--navy-soft)}
+  .btn-outline{border:2px solid #fff;color:#fff}
+  .btn-outline:hover{background:#fff;color:var(--navy)}
+  .btn-sm{padding:11px 22px;font-size:14px}
+
+  /* Hero */
+  .hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:
+    radial-gradient(circle at 85% 15%,rgba(212,175,55,.22),transparent 42%),
+    radial-gradient(circle at 8% 90%,rgba(212,175,55,.14),transparent 40%)}
+  .hero::after{content:"✦ ✦ ✦";position:absolute;right:6%;bottom:26px;font-size:22px;letter-spacing:18px;color:rgba(212,175,55,.5)}
+  .hero-in{position:relative;padding:96px 24px 110px;max-width:1140px;margin:0 auto}
+  .eyebrow{font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:20px}
+  .hero h1{color:#fff;font-size:56px;font-weight:800;max-width:640px}
+  .hero h1 em{font-style:normal;color:var(--gold)}
+  .hero p.lead{color:#e5e7eb;font-size:19px;max-width:620px;margin:24px 0 8px}
+  .hero p.sub{color:#c9d1d9;font-size:16px;max-width:620px;margin-bottom:34px}
+  .hero-cta{display:flex;gap:16px;flex-wrap:wrap}
+  .hero-meta{margin-top:44px;display:flex;gap:36px;flex-wrap:wrap;color:#d1d5db;font-size:14px}
+  .hero-meta b{color:#fff;font-family:'Montserrat',sans-serif}
+
+  /* Trust strip */
+  .strip{background:#fff;border-bottom:1px solid var(--line)}
+  .strip-in{display:flex;justify-content:center;gap:0;flex-wrap:wrap;padding:26px 24px}
+  .strip-item{padding:6px 42px;text-align:center;border-left:1px solid var(--line)}
+  .strip-item:first-child{border-left:none}
+  .strip-item .big{font-family:'Montserrat',sans-serif;font-weight:800;font-size:26px;color:var(--navy)}
+  .strip-item .big span{color:var(--gold)}
+  .strip-item .lbl{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--grey)}
+
+  /* Sections */
+  section{padding:84px 0}
+  .sec-head{text-align:center;max-width:720px;margin:0 auto 52px}
+  .sec-head .kicker{font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+  .sec-head h2{font-size:38px;font-weight:800}
+  .sec-head p{margin-top:14px;font-size:17px}
+
+  /* About */
+  .about{background:#fff}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .about h2{font-size:38px;font-weight:800;margin-bottom:8px}
+  .about h2 span{color:var(--gold)}
+  .about p{margin:16px 0;font-size:16.5px}
+  .about-card{background:var(--navy);color:#fff;border-radius:12px;padding:40px 36px;position:relative;overflow:hidden}
+  .about-card::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 90% 0%,rgba(212,175,55,.28),transparent 45%)}
+  .about-card h3{color:#fff;font-size:22px;margin-bottom:6px;position:relative}
+  .about-card .rule{width:56px;height:4px;background:var(--gold);border-radius:2px;margin:14px 0 20px;position:relative}
+  .about-card p{color:#d1d5db;position:relative}
+  .about-card ul{list-style:none;margin-top:18px;position:relative}
+  .about-card li{padding:9px 0 9px 30px;position:relative;color:#e5e7eb;font-size:15.5px}
+  .about-card li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
+
+  /* Services */
+  .services{background:var(--light)}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:36px 30px;transition:.2s}
+  .card:hover{border-color:var(--gold);transform:translateY(-4px);box-shadow:0 14px 30px rgba(10,22,40,.08)}
+  .card .icon{width:56px;height:56px;border-radius:50%;background:var(--navy);color:var(--gold);display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:20px}
+  .card h3{font-size:20px;margin-bottom:10px}
+  .card p{font-size:15.5px}
+
+  /* Areas */
+  .areas{background:#fff}
+  .area-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:stretch}
+  .area-box{background:var(--light);border-radius:12px;padding:40px 36px}
+  .area-box h3{font-size:24px;margin-bottom:12px}
+  .area-box p{font-size:16px}
+  .area-box .addr{margin-top:20px;font-size:16px;color:var(--navy);font-weight:700}
+  .area-box .addr small{display:block;font-weight:400;color:var(--grey);margin-top:4px}
+  .area-cta{background:var(--navy);border-radius:12px;padding:40px 36px;color:#fff;display:flex;flex-direction:column;justify-content:center}
+  .area-cta h3{color:#fff;font-size:24px;margin-bottom:10px}
+  .area-cta p{color:#d1d5db;margin-bottom:24px}
+
+  /* Contact */
+  .contact{background:var(--light)}
+  .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;text-align:center}
+  .c-item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:36px 24px}
+  .c-item .icon{font-size:28px;margin-bottom:12px}
+  .c-item h3{font-size:18px;margin-bottom:8px}
+  .c-item p{font-size:15.5px}
+  .c-item a{color:var(--navy);font-weight:700}
+  .c-item a:hover{color:var(--gold-dark)}
+  .contact-cta{text-align:center;margin-top:48px}
+  .contact-cta p{margin-bottom:20px;font-size:17px;color:var(--navy);font-weight:700;font-family:'Montserrat',sans-serif}
+
+  /* Footer */
+  footer{background:var(--dark);color:#9ca3af;padding:56px 0 0}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px;padding-bottom:44px}
+  footer h4{color:#fff;font-size:16px;margin-bottom:16px}
+  footer p,footer a{font-size:15px;color:#9ca3af}
+  footer a:hover{color:var(--gold)}
+  footer ul{list-style:none}
+  footer li{padding:5px 0}
+  .foot-logo{font-family:'Montserrat',sans-serif;font-weight:800;font-size:19px;color:#fff;text-transform:uppercase;letter-spacing:.04em}
+  .foot-logo span{color:var(--gold)}
+  .foot-bottom{border-top:1px solid #1f2937;padding:22px 0;text-align:center;font-size:13.5px}
+  .foot-bottom a{color:var(--gold)}
+
+  @media(max-width:900px){
+    .hero h1{font-size:40px}
+    .about-grid,.area-grid{grid-template-columns:1fr}
+    .cards,.contact-grid{grid-template-columns:1fr}
+    nav{display:none}
+    .foot-grid{grid-template-columns:1fr}
+    section{padding:60px 0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap head">
+    <a class="logo" href="#">Serviced <span>Cleaning</span></a>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#areas">Service Area</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-navy btn-sm" href="mailto:servicedcleaning@gmail.com?subject=Free%20cleaning%20quote%20—%20Serviced%20Cleaning">Get a Free Quote</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" style="padding:0">
+  <div class="hero-in">
+    <div class="eyebrow">Serviced Cleaning &nbsp;·&nbsp; Edinburgh</div>
+    <h1>Professional <em>Cleaning</em> Excellence</h1>
+    <p class="lead">Do you want your house or apartment shining, managed, with linen pristine?</p>
+    <p class="sub">General cleaning for homes, serviced accommodation and Airbnbs across Edinburgh — tailored around your needs and schedule, so every stay is guest-ready.</p>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href="mailto:servicedcleaning@gmail.com?subject=Free%20cleaning%20quote%20—%20Serviced%20Cleaning">Get a Free Quote</a>
+      <a class="btn btn-outline" href="tel:+447508164180">Call 07508 164180</a>
+    </div>
+    <div class="hero-meta">
+      <div><b>5.0 ★</b> &nbsp;on Google</div>
+      <div><b>Edinburgh</b> &nbsp;· Old Town, EH1</div>
+      <div><b>Homes</b> &nbsp;· Serviced accommodation · Airbnb</div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="strip-in">
+    <div class="strip-item"><div class="big">5.0<span> ★</span></div><div class="lbl">Google rating</div></div>
+    <div class="strip-item"><div class="big">EH1</div><div class="lbl">Based in Old Town</div></div>
+    <div class="strip-item"><div class="big">Airbnb</div><div class="lbl">Guest-ready turnovers</div></div>
+  </div>
+</div>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="sec-head" style="text-align:left;margin:0 0 8px">
+        <div class="kicker">About us</div>
+      </div>
+      <h2>A clean space, <span>beautifully managed</span></h2>
+      <p>Serviced Cleaning is a general cleaning service for homes, serviced accommodation and Airbnbs in Edinburgh. We keep your house or apartment shining — managed from end to end, with linen pristine.</p>
+      <p>When we leave, everything is checked and guest-ready: lights switched off, heating looked after, and the place ready for whoever walks through the door next.</p>
+      <a class="btn btn-navy" href="mailto:servicedcleaning@gmail.com?subject=Free%20cleaning%20quote%20—%20Serviced%20Cleaning">Get a Free Quote</a>
+    </div>
+    <div class="about-card">
+      <h3>Our Mission</h3>
+      <div class="rule"></div>
+      <p>A clean space is more than just appearances — it is about creating healthy, comfortable places where people feel at home, whether they live there or are just staying the night.</p>
+      <ul>
+        <li>House &amp; apartment cleaning</li>
+        <li>Serviced accommodation &amp; Airbnb turnovers</li>
+        <li>Linen kept pristine</li>
+        <li>Final checks before every guest arrives</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">What we do</div>
+      <h2>Cleaning services, tailored to you</h2>
+      <p>Cleaning designed around your home and your schedule — for houses, serviced lets and short stays.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">⌂</div>
+        <h3>House Cleaning</h3>
+        <p>General cleaning that keeps your house shining — regular cleans for the home you live in, done properly and reliably.</p>
+      </div>
+      <div class="card">
+        <div class="icon">▦</div>
+        <h3>Apartment Cleaning</h3>
+        <p>Cleaning for flats and apartments across Edinburgh, managed from end to end so your place always feels fresh.</p>
+      </div>
+      <div class="card">
+        <div class="icon">✦</div>
+        <h3>Serviced Accommodation</h3>
+        <p>Cleaning and management for serviced accommodation — linen pristine, rooms reset and ready for the next guest.</p>
+      </div>
+      <div class="card">
+        <div class="icon">◐</div>
+        <h3>Airbnb Cleaning</h3>
+        <p>Turnover cleans for Airbnb hosts, so every stay starts with a spotless, guest-ready home.</p>
+      </div>
+      <div class="card">
+        <div class="icon">❋</div>
+        <h3>Linen Care</h3>
+        <p>Fresh, pristine linen as part of every serviced clean — beds made and towels ready for arrival.</p>
+      </div>
+      <div class="card">
+        <div class="icon">✓</div>
+        <h3>Property Checks</h3>
+        <p>A final walk-through before guests arrive: lights switched off, heating looked after, everything in order.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="areas">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Service Area</div>
+      <h2>Proudly serving Edinburgh</h2>
+      <p>Based in the heart of Edinburgh&rsquo;s Old Town, cleaning homes, serviced accommodation and Airbnbs across the city.</p>
+    </div>
+    <div class="area-grid">
+      <div class="area-box">
+        <h3>Edinburgh</h3>
+        <p>Our home city. From the Old Town to the wider city, we bring the same careful, guest-ready standard to every clean.</p>
+        <div class="addr">50 St Mary&rsquo;s St, Edinburgh EH1 1SX<small>Find us on Google Maps — rated 5.0 ★</small></div>
+      </div>
+      <div class="area-cta">
+        <h3>Don&rsquo;t see your area listed?</h3>
+        <p>Contact us today to check if we can serve your location — we&rsquo;re committed to bringing our cleaning excellence to more homes across Edinburgh.</p>
+        <div><a class="btn btn-gold" href="mailto:servicedcleaning@gmail.com?subject=Free%20cleaning%20quote%20—%20Serviced%20Cleaning">Contact Us</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Contact Us</div>
+      <h2>Get your free quote today</h2>
+      <p>Tell us about your home, serviced accommodation or Airbnb — we&rsquo;ll get back to you with a quote.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="c-item">
+        <div class="icon">☎</div>
+        <h3>Call Us</h3>
+        <p><a href="tel:+447508164180">07508 164180</a></p>
+      </div>
+      <div class="c-item">
+        <div class="icon">✉</div>
+        <h3>Email Us</h3>
+        <p><a href="mailto:servicedcleaning@gmail.com">servicedcleaning@gmail.com</a></p>
+      </div>
+      <div class="c-item">
+        <div class="icon">⌖</div>
+        <h3>Visit / Find Us</h3>
+        <p>50 St Mary&rsquo;s St<br>Edinburgh EH1 1SX<br><a href="https://www.google.com/maps/place/Serviced+Cleaning/@55.9496507,-3.1833651,17z/data=!3m1!4b1!4m6!3m5!1s0x4887b9628c07a10b:0x6da995699d8c7ace!8m2!3d55.9496507!4d-3.1833651!16s%2Fg%2F11jcbnbzsb" target="_blank" rel="noopener">View on Google Maps →</a></p>
+      </div>
+    </div>
+    <div class="contact-cta">
+      <p>Ready for a home that shines?</p>
+      <a class="btn btn-gold" href="mailto:servicedcleaning@gmail.com?subject=Free%20cleaning%20quote%20—%20Serviced%20Cleaning">Get a Free Quote</a>
+      &nbsp;&nbsp;
+      <a class="btn btn-navy" href="https://www.facebook.com/Servicedcleaning/" target="_blank" rel="noopener">Follow us on Facebook</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <div class="foot-logo">Serviced <span>Cleaning</span></div>
+      <p style="margin-top:14px">General cleaning for homes, serviced accommodation and Airbnbs in Edinburgh — houses and apartments shining, linen pristine, and every stay guest-ready.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#areas">Service Area</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li>50 St Mary&rsquo;s St, Edinburgh EH1 1SX</li>
+        <li><a href="tel:+447508164180">07508 164180</a></li>
+        <li><a href="mailto:servicedcleaning@gmail.com">servicedcleaning@gmail.com</a></li>
+        <li><a href="https://www.facebook.com/Servicedcleaning/" target="_blank" rel="noopener">Facebook — Serviced Cleaning</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    © 2026 Serviced Cleaning, Edinburgh. All rights reserved. &nbsp;·&nbsp; This is a free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.
+  </div>
+</footer>
+
+</body>
+</html>

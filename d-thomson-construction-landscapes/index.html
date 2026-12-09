@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>D.Thomson Construction &amp; Landscapes — Landscaping &amp; Construction in Newmarket</title>
+<meta name="description" content="Landscaping, construction, brickwork, block paving, fencing, groundwork, driveways, patios, garden rooms, extensions, conversions, garages, new builds and renovations in the Newmarket area. Message us for a free quote. No job too big or too small.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#496e59; --green-dark:#416350; --green-light:#507961;
+  --green-pale:#d9e6dd; --cream:#f6f7f4; --ink:#1a1a1a; --ink-soft:#3f3f3f;
+  --gold:#fcd34d; --white:#ffffff;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Montserrat',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+h1,h2,h3{font-family:'Libre Baskerville',Georgia,serif;font-weight:700;line-height:1.2}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+/* Header — deep green bar like JMB */
+header{background:var(--green-dark);color:#fff;position:sticky;top:0;z-index:10}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 24px;max-width:1120px;margin:0 auto}
+.logo{font-family:'Libre Baskerville',Georgia,serif;font-size:21px;font-weight:700;line-height:1.15;text-decoration:none}
+.logo span{display:block;font-family:'Montserrat',sans-serif;font-size:11px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--green-pale);margin-top:3px}
+nav{display:flex;gap:26px;font-size:14px;font-weight:600}
+nav a{text-decoration:none;opacity:.92}
+nav a:hover{opacity:1;text-decoration:underline}
+.btn{display:inline-block;background:var(--gold);color:var(--ink);font-weight:700;font-size:15px;padding:13px 26px;border-radius:999px;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:#fbd738}
+.btn-ghost{display:inline-block;background:transparent;color:#fff;font-weight:600;font-size:15px;padding:12px 24px;border-radius:999px;text-decoration:none;border:2px solid #fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+@media(max-width:760px){nav{display:none}.logo{font-size:18px}}
+/* Hero — deep green, serif headline, like JMB */
+.hero{background:linear-gradient(160deg,var(--green-dark) 0%,var(--green) 55%,var(--green-light) 100%);color:#fff;padding:84px 0 96px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-140px;top:-140px;width:420px;height:420px;border:1px solid rgba(255,255,255,.16);border-radius:50%}
+.hero::before{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border:1px solid rgba(255,255,255,.12);border-radius:50%}
+.hero h1{font-size:clamp(34px,5.2vw,58px);max-width:720px}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero p.lede{font-size:18px;max-width:640px;margin:22px 0 30px;opacity:.95}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.hero-note{margin-top:26px;font-size:14px;opacity:.85}
+.hero-note strong{color:var(--gold)}
+/* Trust strip */
+.trust{background:#fff;border-bottom:1px solid #e5e7eb;padding:20px 0}
+.trust-in{display:flex;gap:36px;flex-wrap:wrap;align-items:center;justify-content:center;text-align:center}
+.trust-in div{font-size:14px}
+.stars{color:#b98a00;font-size:17px;letter-spacing:2px}
+.trust-in strong{font-size:16px}
+/* Sections */
+section{padding:72px 0}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--green);margin-bottom:12px}
+section h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:14px}
+section .intro{max-width:680px;color:var(--ink-soft);font-size:17px}
+/* Services grid — cards like JMB */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:40px}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:30px 28px}
+.card .icon{width:52px;height:52px;border-radius:12px;background:var(--green-pale);color:var(--green-dark);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:18px}
+.card h3{font-size:21px;margin-bottom:10px}
+.card p{font-size:15px;color:var(--ink-soft)}
+/* About — green panel */
+.about{background:var(--green);color:#fff}
+.about h2{color:#fff}
+.about p{max-width:720px;font-size:17px;opacity:.96;margin-bottom:16px}
+.about .quote{font-family:'Libre Baskerville',Georgia,serif;font-size:clamp(20px,2.6vw,26px);font-style:italic;border-left:4px solid var(--gold);padding-left:20px;margin:28px 0 0;max-width:680px}
+/* Recent work */
+.work-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:40px}
+.work{background:#fff;border:1px solid #e5e7eb;border-radius:14px;overflow:hidden}
+.work .thumb{height:170px;background:linear-gradient(135deg,var(--green-dark),var(--green-light));display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Libre Baskerville',Georgia,serif;font-size:20px;font-style:italic;padding:20px;text-align:center}
+.work .body{padding:24px 26px}
+.work h3{font-size:20px;margin-bottom:8px}
+.work p{font-size:15px;color:var(--ink-soft)}
+.work .date{font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--green);margin-top:14px}
+/* Reviews band */
+.reviews{background:#fff;text-align:center}
+.reviews .big{font-family:'Libre Baskerville',Georgia,serif;font-size:clamp(24px,3vw,32px);max-width:720px;margin:18px auto 0}
+.reviews .meta{margin-top:16px;font-size:14px;color:var(--ink-soft)}
+/* CTA band */
+.cta{background:var(--green-dark);color:#fff;text-align:center;padding:72px 0}
+.cta h2{color:#fff;font-size:clamp(28px,3.6vw,40px)}
+.cta p{opacity:.92;max-width:560px;margin:14px auto 28px;font-size:17px}
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:36px;align-items:start}
+@media(max-width:760px){.contact-grid{grid-template-columns:1fr}}
+.contact-box{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:32px 30px}
+.contact-box h3{font-size:22px;margin-bottom:12px}
+.contact-box p{font-size:15px;color:var(--ink-soft);margin-bottom:20px}
+.fb-btn{display:inline-block;background:#1877f2;color:#fff;font-weight:700;font-size:15px;padding:13px 26px;border-radius:999px;text-decoration:none}
+.fb-btn:hover{background:#0f66d6}
+.fine{font-size:13px;color:var(--ink-soft);margin-top:16px}
+/* Footer */
+footer{background:var(--ink);color:#cfcfcf;padding:36px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer a{color:#fff}
+footer .demo-note{opacity:.75;font-size:13px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a class="logo" href="#">D.Thomson <span>Construction &amp; Landscapes</span></a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#work">Recent Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="#contact">Get a Free Quote</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>Landscaping &amp; construction, <em>built to last</em> — in Newmarket.</h1>
+    <p class="lede">Landscaping, construction, brickwork, block paving, fencing, groundwork, driveways, patios, garden rooms, extensions, conversions, garages, new builds and renovations.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#contact">Get a Free Quote</a>
+      <a class="btn-ghost" href="#services">See What We Do</a>
+    </div>
+    <p class="hero-note">Message us for a free quote. <strong>No job too big or too small.</strong></p>
+  </div>
+</div>
+
+<div class="trust">
+  <div class="wrap trust-in">
+    <div><span class="stars">★★★★★</span><br><strong>100% recommend</strong> — 40 reviews on Facebook</div>
+    <div><strong>404 followers</strong><br>on Facebook</div>
+    <div><strong>Newmarket area</strong><br>Landscaping &amp; construction</div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <p class="eyebrow">What we do</p>
+    <h2>One team, from groundwork to garden room.</h2>
+    <p class="intro">From a new driveway to a full new build, we handle the whole job — landscaping and construction together, so nothing gets lost between trades.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">🌿</div>
+        <h3>Landscaping</h3>
+        <p>Landscaping and garden transformations — designed and built to suit your outdoor space.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🧱</div>
+        <h3>Brickwork &amp; Block Paving</h3>
+        <p>Brickwork and block paving, built properly to last.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🛣️</div>
+        <h3>Driveways &amp; Patios</h3>
+        <p>Driveways and patios that make the front and back of your home work harder.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🚧</div>
+        <h3>Fencing &amp; Groundwork</h3>
+        <p>Fencing and groundwork — the solid foundations every good project starts with.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🏡</div>
+        <h3>Garden Rooms &amp; Conversions</h3>
+        <p>Garden rooms, conversions and garages — extra space without moving house.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🏗️</div>
+        <h3>Extensions &amp; New Builds</h3>
+        <p>Extensions, new builds and renovations — no job too big or too small.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <p class="eyebrow" style="color:var(--gold)">About us</p>
+    <h2>Landscaping, construction — and everything in between.</h2>
+    <p>D.Thomson Construction &amp; Landscapes works across the Newmarket area, covering landscaping, construction, brickwork, block paving, fencing, groundwork, driveways, patios, garden rooms, extensions, conversions, garages, new builds and renovations.</p>
+    <p>One team for the whole job, from the first dig to the finishing touches.</p>
+    <p class="quote">“Message us for a free quote. No job too big or too small.”</p>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <p class="eyebrow">Recent work</p>
+    <h2>What we&rsquo;ve been working on.</h2>
+    <p class="intro">A look at our latest projects around Newmarket.</p>
+    <div class="work-list">
+      <div class="work">
+        <div class="thumb">Garage to Games Room</div>
+        <div class="body">
+          <h3>Garage-to-games-room conversion</h3>
+          <p>A garage converted into a games room in Newmarket — turning unused space into somewhere the whole family can enjoy.</p>
+          <p class="date">December 2026</p>
+        </div>
+      </div>
+      <div class="work">
+        <div class="thumb">Landscaping &amp; Construction</div>
+        <div class="body">
+          <h3>Landscaping &amp; construction projects</h3>
+          <p>Follow our Facebook page for our latest landscaping and construction work across the Newmarket area.</p>
+          <p class="date">November 2026</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="wrap">
+    <p class="eyebrow">What people say</p>
+    <div class="stars" style="font-size:22px">★★★★★</div>
+    <p class="big">100% of reviewers recommend D.Thomson Construction &amp; Landscapes.</p>
+    <p class="meta">Based on 40 reviews on Facebook · 404 followers</p>
+  </div>
+</section>
+
+<div class="cta" id="contact">
+  <div class="wrap">
+    <h2>Ready to get started?</h2>
+    <p>Message us for a free quote — no job too big or too small.</p>
+    <a class="btn" href="https://www.facebook.com/p/DThomson-Construction-Landscapes-100085237325561/" target="_blank" rel="noopener">Message Us on Facebook</a>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h2>Get in touch.</h2>
+    <div class="contact-grid">
+      <div class="contact-box">
+        <h3>Message us on Facebook</h3>
+        <p>The quickest way to reach us is through our Facebook page. Send us a message with a few details about your project and we&rsquo;ll get back to you with a free quote.</p>
+        <a class="fb-btn" href="https://www.facebook.com/p/DThomson-Construction-Landscapes-100085237325561/" target="_blank" rel="noopener">D.Thomson Construction &amp; Landscapes on Facebook</a>
+        <p class="fine">Serving the Newmarket area.</p>
+      </div>
+      <div class="contact-box">
+        <h3>What to include in your message</h3>
+        <p>Tell us a little about the job — what you&rsquo;d like done, where you are in the Newmarket area, and when you&rsquo;d like it started. Photos of the space help too.</p>
+        <p class="fine">Landscaping · Construction · Brickwork · Block paving · Fencing · Groundwork · Driveways · Patios · Garden rooms · Extensions · Conversions · Garages · New builds · Renovations</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <strong style="color:#fff">D.Thomson Construction &amp; Landscapes</strong><br>
+      Landscaping &amp; construction in the Newmarket area.
+    </div>
+    <div class="demo-note">This is a free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</div>
+  </div>
+</footer>
+
+</body>
+</html>

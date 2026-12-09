@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ACI Carpentry and Joinery | Bespoke Kitchens, Cabinets &amp; Wardrobes in Portsmouth</title>
+<meta name="description" content="Home improvement carpentry and joinery in Portsmouth. Bespoke kitchens, cabinets and wardrobes, designed around you and fitted with care.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#faf8f3;
+    --bg-soft:#f2efe7;
+    --ink:#1f1e1b;
+    --muted:#6d6a61;
+    --green:#2e4a3a;
+    --green-deep:#243b2e;
+    --green-soft:#e7ebe4;
+    --line:#e3ded2;
+    --white:#ffffff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:500;line-height:1.12;letter-spacing:-.01em}
+  h1 em,h2 em{font-style:italic;font-weight:400}
+  a{color:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+  .eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:50;background:rgba(250,248,243,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px 0}
+  .brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+  .brand-mark{width:52px;height:52px;flex:0 0 52px;border-radius:50%;background:#141412;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.05;border:2px solid #141412}
+  .brand-mark .m1{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:15px;letter-spacing:.06em}
+  .brand-mark .m2{font-size:6.5px;letter-spacing:.22em;font-weight:600;color:#cdbf9a}
+  .brand-name{font-family:'Fraunces',Georgia,serif;font-size:21px;font-weight:600;line-height:1.1}
+  .brand-name small{display:block;font-family:'Inter',sans-serif;font-size:11px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+  nav{display:flex;align-items:center;gap:30px}
+  nav a{font-size:14.5px;font-weight:500;text-decoration:none;color:var(--ink)}
+  nav a:hover{color:var(--green)}
+  .btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-size:15px;font-weight:600;padding:14px 28px;border-radius:999px;transition:background .2s}
+  .btn:hover{background:var(--green-deep)}
+  .btn.small{padding:11px 22px;font-size:14px}
+  .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+  .btn.ghost:hover{background:var(--ink);color:#fff}
+
+  /* Hero */
+  .hero{padding:76px 0 0}
+  .hero h1{font-size:clamp(44px,6.4vw,84px);max-width:900px}
+  .hero p.lede{font-size:19px;color:#4a473f;max-width:640px;margin:26px 0 34px}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .hero-panel{margin-top:56px;border-radius:18px;overflow:hidden;background:var(--green-deep);color:#f4f1e8;position:relative;min-height:480px;display:flex;align-items:flex-end}
+  .hero-panel::before{content:"";position:absolute;inset:0;background:
+    repeating-linear-gradient(90deg,rgba(255,255,255,.028) 0 2px,transparent 2px 90px),
+    linear-gradient(115deg,#2e4a3a 0%,#243b2e 55%,#1d2f24 100%)}
+  .hero-panel::after{content:"";position:absolute;right:-70px;top:-70px;width:340px;height:340px;border-radius:50%;border:1.5px solid rgba(244,241,232,.22)}
+  .hero-panel-inner{position:relative;z-index:2;padding:56px;display:flex;justify-content:space-between;align-items:flex-end;gap:40px;width:100%}
+  .hero-panel .big-mark{width:120px;height:120px;flex:0 0 120px;border-radius:50%;border:2px solid rgba(244,241,232,.85);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1}
+  .hero-panel .big-mark .m1{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:34px;letter-spacing:.05em}
+  .hero-panel .big-mark .m2{font-size:12px;letter-spacing:.3em;font-weight:600;color:#d8cfae}
+  .hero-panel h2{font-size:clamp(28px,3.4vw,44px);color:#f4f1e8;max-width:520px}
+  .hero-panel h2 em{color:#d8cfae}
+  .hero-panel p{color:rgba(244,241,232,.78);max-width:420px;margin-top:14px;font-size:16px}
+
+  /* Trust strip */
+  .trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:64px}
+  .trust-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:26px 0}
+  .trust-item{font-size:15px;font-weight:600}
+  .trust-item span{display:block;font-family:'Fraunces',Georgia,serif;font-size:17px;font-weight:500;color:var(--green);margin-bottom:2px}
+  .trust-item small{display:block;font-weight:400;color:var(--muted);font-size:13.5px;margin-top:2px}
+
+  /* Sections */
+  section{padding:88px 0}
+  section h2{font-size:clamp(34px,4.4vw,54px);max-width:640px}
+  .section-intro{font-size:17.5px;color:#4a473f;max-width:620px;margin-top:18px}
+  .section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap}
+
+  /* What we make cards */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+  .card{background:var(--white);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+  .card-visual{height:190px;display:flex;align-items:center;justify-content:center;position:relative}
+  .card-visual.v1{background:linear-gradient(140deg,#33503f,#22382b)}
+  .card-visual.v2{background:linear-gradient(140deg,#4a3b2c,#2e241a)}
+  .card-visual.v3{background:linear-gradient(140deg,#5c6650,#39412f)}
+  .card-visual .glyph{font-family:'Fraunces',Georgia,serif;font-size:64px;color:rgba(255,255,255,.9);font-weight:500}
+  .card-visual .tag{position:absolute;left:16px;top:14px;background:rgba(255,255,255,.92);color:var(--ink);font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+  .card-body{padding:28px}
+  .card-body h3{font-size:25px;margin-bottom:10px}
+  .card-body p{font-size:15.5px;color:#4a473f}
+  .card-body a{font-size:14.5px;font-weight:600;color:var(--green);text-decoration:none}
+  .card-body a:hover{text-decoration:underline}
+
+  /* Process */
+  .process{background:var(--green-deep);color:#f4f1e8;border-radius:18px;padding:64px 56px}
+  .process .eyebrow{color:#c9c2ae}
+  .process h2{color:#f4f1e8;margin-top:12px}
+  .process h2 em{color:#d8cfae}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:48px}
+  .step-num{font-family:'Fraunces',Georgia,serif;font-size:15px;font-weight:600;color:#d8cfae;letter-spacing:.1em}
+  .step h3{color:#f4f1e8;font-size:24px;margin:12px 0 10px}
+  .step p{color:rgba(244,241,232,.78);font-size:15.5px}
+  .process .btn{margin-top:44px}
+
+  /* Spotlight */
+  .spotlight{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .spotlight-visual{border-radius:16px;min-height:420px;background:linear-gradient(150deg,#e9e4d6,#d5cdb4);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+  .spotlight-visual::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(46,74,58,.06) 0 2px,transparent 2px 64px)}
+  .spotlight-visual .quote{position:relative;z-index:2;max-width:340px;text-align:center;padding:32px}
+  .spotlight-visual .quote p{font-family:'Fraunces',Georgia,serif;font-size:26px;line-height:1.35;color:var(--green-deep)}
+  .spotlight-visual .quote span{display:block;margin-top:16px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  .spotlight h2{margin:12px 0 18px}
+  .spotlight p{font-size:17px;color:#4a473f}
+  .spotlight p + p{margin-top:14px}
+  .spotlight .btn{margin-top:28px}
+
+  /* Contact */
+  .contact{background:var(--bg-soft);border-radius:18px;padding:64px 56px}
+  .contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;margin-top:36px}
+  .contact h2{margin-top:12px}
+  .contact p{font-size:17px;color:#4a473f;margin-top:16px;max-width:520px}
+  .contact-list{list-style:none;margin-top:28px}
+  .contact-list li{padding:16px 0;border-top:1px solid var(--line);display:flex;gap:18px;align-items:baseline}
+  .contact-list li:first-child{border-top:none}
+  .contact-list .label{flex:0 0 110px;font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .contact-list a{font-size:17px;font-weight:600;text-decoration:none;color:var(--ink)}
+  .contact-list a:hover{color:var(--green)}
+  .contact-list .plain{font-size:17px;font-weight:600}
+  .hours-box{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:30px}
+  .hours-box h3{font-size:23px;margin-bottom:8px}
+  .hours-box p{font-size:15.5px;color:#4a473f;margin-top:8px}
+  .hours-box .btn{margin-top:22px}
+
+  /* Footer */
+  footer{background:var(--ink);color:#cfcbc0;padding:56px 0 34px}
+  .footer-inner{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;align-items:flex-start}
+  .footer-brand .brand-name{color:#fff}
+  .footer-brand p{font-size:14.5px;margin-top:12px;max-width:340px}
+  .footer-links{display:flex;gap:56px;flex-wrap:wrap}
+  .footer-links h4{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#8f8b7f;margin-bottom:14px}
+  .footer-links ul{list-style:none}
+  .footer-links li{margin-bottom:9px}
+  .footer-links a{font-size:15px;color:#cfcbc0;text-decoration:none}
+  .footer-links a:hover{color:#fff}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:44px;padding-top:22px;font-size:13.5px;color:#8f8b7f;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .footer-bottom a{color:#cfcbc0}
+
+  @media (max-width:860px){
+    nav{display:none}
+    .trust-inner{grid-template-columns:repeat(2,1fr)}
+    .cards{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+    .spotlight{grid-template-columns:1fr}
+    .contact-grid{grid-template-columns:1fr}
+    .hero-panel-inner{flex-direction:column;align-items:flex-start;padding:40px 28px}
+    .process,.contact{padding:44px 28px}
+    .hero{padding-top:52px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-inner">
+    <a class="brand" href="#">
+      <span class="brand-mark" aria-hidden="true"><span class="m1">ACI</span><span class="m2">CARPENTRY</span></span>
+      <span class="brand-name">ACI Carpentry <small>&amp; Joinery · Portsmouth</small></span>
+    </a>
+    <nav>
+      <a href="#what-we-make">What we make</a>
+      <a href="#process">How it works</a>
+      <a href="#project">Recent work</a>
+      <a href="#contact">Contact</a>
+      <a class="btn small" href="#contact">Get a quote</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <div class="wrap hero">
+    <p class="eyebrow">ACI Carpentry and Joinery · Portsmouth, UK</p>
+    <h1>Custom-made kitchens &amp; joinery, <em>designed around you.</em></h1>
+    <p class="lede">From first sketch to final fitting. Home improvement carpentry and joinery — bespoke kitchens, cabinets and wardrobes, made to measure and fitted with care.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#contact">Let&rsquo;s create your space</a>
+      <a class="btn ghost" href="tel:+447780000156">Call 07780 000156</a>
+    </div>
+
+    <div class="hero-panel">
+      <div class="hero-panel-inner">
+        <div>
+          <h2>Bespoke furniture, made <em>for your home.</em></h2>
+          <p>A kitchen planned around family life. Storage that makes an awkward space useful. A wardrobe that fits your room exactly.</p>
+        </div>
+        <div class="big-mark" aria-hidden="true"><span class="m1">ACI</span><span class="m2">CARPENTRY</span></div>
+      </div>
+    </div>
+
+    <div class="trust">
+      <div class="trust-inner">
+        <div class="trust-item"><span>Designed with you</span>Your ideas, your room, your way of living<small>Every project starts with listening.</small></div>
+        <div class="trust-item"><span>Made to measure</span>Bespoke kitchens, cabinets &amp; wardrobes<small>Built to fit your space exactly.</small></div>
+        <div class="trust-item"><span>Expertly installed</span>Fitted with the same care it was made<small>Finished properly, down to the last detail.</small></div>
+        <div class="trust-item"><span>5.0 ★ on Google</span>Rated 5 out of 5 by customers<small>Home improvement carpentry &amp; joinery.</small></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- What we make -->
+  <section id="what-we-make">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Bespoke furniture, made in Portsmouth</p>
+          <h2>Explore what <em>we make.</em></h2>
+        </div>
+        <a class="btn ghost" href="#contact">Discuss your project</a>
+      </div>
+      <p class="section-intro">A kitchen planned around family life. Storage that makes an awkward space useful. A wardrobe that belongs in your home. Choose the room you have in mind.</p>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card-visual v1"><span class="tag">Kitchens</span><span class="glyph" aria-hidden="true">K</span></div>
+          <div class="card-body">
+            <h3>Bespoke kitchens</h3>
+            <p>Bespoke kitchens with the layout, colour and finish chosen around the way you cook, gather and live — designed with you, from first sketch to final fitting.</p>
+            <p style="margin-top:16px"><a href="#contact">Talk about your kitchen &rarr;</a></p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-visual v2"><span class="tag">Cabinets</span><span class="glyph" aria-hidden="true">C</span></div>
+          <div class="card-body">
+            <h3>Cabinets &amp; storage</h3>
+            <p>Individual cabinets and fitted storage with space shaped around you — make alcoves and awkward spaces useful with furniture that fits.</p>
+            <p style="margin-top:16px"><a href="#contact">Talk about your cabinets &rarr;</a></p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-visual v3"><span class="tag">Wardrobes</span><span class="glyph" aria-hidden="true">W</span></div>
+          <div class="card-body">
+            <h3>Fitted wardrobes</h3>
+            <p>Made-to-measure wardrobes that make the most of your room, with storage planned around you — a dressing space with a place for everything.</p>
+            <p style="margin-top:16px"><a href="#contact">Talk about your wardrobe &rarr;</a></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process" style="padding-top:0">
+    <div class="wrap">
+      <div class="process">
+        <p class="eyebrow">From the first sketch to the final fitting</p>
+        <h2>An idea, brought <em>beautifully to life.</em></h2>
+        <div class="steps">
+          <div class="step">
+            <span class="step-num">01 · DESIGN</span>
+            <h3>Design</h3>
+            <p>It starts with listening. We explore your ideas, your room and the way you want to use it, then work with you on a design that feels right for your home — and a quote for the work.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">02 · MAKE</span>
+            <h3>Manufacture</h3>
+            <p>Traditional craftsmanship, made to your specification. Every piece is built with care given to the materials, proportions and finish.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">03 · FIT</span>
+            <h3>Install</h3>
+            <p>Our team fits your furniture with the same care that goes into making it. We plan the installation to minimise disruption and take time over the finishing touches.</p>
+          </div>
+        </div>
+        <a class="btn" href="#contact">Tell us about your project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spotlight -->
+  <section id="project" style="padding-top:0">
+    <div class="wrap">
+      <div class="spotlight">
+        <div class="spotlight-visual">
+          <div class="quote">
+            <p>&ldquo;If you are looking to design your dream kitchen and would like a quote, give me a call.&rdquo;</p>
+            <span>ACI Carpentry and Joinery · Facebook, Nov 2026</span>
+          </div>
+        </div>
+        <div>
+          <p class="eyebrow">Details from recent work</p>
+          <h2>Look a little <em>closer.</em></h2>
+          <p>Recent work includes bespoke joinery projects and kitchens in progress — including a new Howdens kitchen range, shared on our Facebook page in November 2026.</p>
+          <p>Every project is different. Tell us about your room, and we&rsquo;ll talk through the next step together.</p>
+          <a class="btn" href="https://www.facebook.com/p/Aci-Property-100089320792793/" target="_blank" rel="noopener">See recent work on Facebook</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" style="padding-top:0">
+    <div class="wrap">
+      <div class="contact">
+        <p class="eyebrow">Made locally. Fitted personally.</p>
+        <h2>What would you <em>like to make?</em></h2>
+        <div class="contact-grid">
+          <div>
+            <p>A room to rethink, an awkward space to solve, or a design you&rsquo;ve been imagining. Tell us what you need and we&rsquo;ll talk through the next step.</p>
+            <ul class="contact-list">
+              <li><span class="label">Phone</span><a href="tel:+447780000156">07780 000156</a></li>
+              <li><span class="label">Email</span><a href="mailto:Aci-carpentry@outlook.com">Aci-carpentry@outlook.com</a></li>
+              <li><span class="label">Facebook</span><a href="https://www.facebook.com/p/Aci-Property-100089320792793/" target="_blank" rel="noopener">ACI Property on Facebook</a></li>
+              <li><span class="label">Find us</span><a href="https://www.google.com/maps/place/Aci+carpentry+and+joinery/@51.0449522,-1.3433104,9z/data=!3m1!4b1!4m6!3m5!1s0x26e3dd01f013bd4d:0x348a2943799d9555!8m2!3d51.0449522!4d-1.3433104!16s%2Fg%2F11zc9dq4bz" target="_blank" rel="noopener">ACI Carpentry and Joinery on Google Maps</a></li>
+              <li><span class="label">Area</span><span class="plain">Portsmouth, UK</span></li>
+            </ul>
+          </div>
+          <div class="hours-box">
+            <h3>Looking to design your dream kitchen?</h3>
+            <p>Give us a call or send an email — we&rsquo;ll talk through your ideas and arrange a quote.</p>
+            <p>Follow our latest kitchens and joinery projects on Facebook, where we share work as it happens.</p>
+            <a class="btn" href="mailto:Aci-carpentry@outlook.com">Email ACI Carpentry</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">ACI Carpentry <small style="display:block;font-family:'Inter',sans-serif;font-size:11px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:#8f8b7f;margin-top:2px">&amp; Joinery · Portsmouth</small></span>
+        <p>Home improvement carpentry and joinery — bespoke kitchens, cabinets and wardrobes in Portsmouth, UK.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#what-we-make">What we make</a></li>
+            <li><a href="#process">How it works</a></li>
+            <li><a href="#project">Recent work</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+447780000156">07780 000156</a></li>
+            <li><a href="mailto:Aci-carpentry@outlook.com">Aci-carpentry@outlook.com</a></li>
+            <li><a href="https://www.facebook.com/p/Aci-Property-100089320792793/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.google.com/maps/place/Aci+carpentry+and+joinery/@51.0449522,-1.3433104,9z/data=!3m1!4b1!4m6!3m5!1s0x26e3dd01f013bd4d:0x348a2943799d9555!8m2!3d51.0449522!4d-1.3433104!16s%2Fg%2F11zc9dq4bz" target="_blank" rel="noopener">Google Maps</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 ACI Carpentry and Joinery · Portsmouth, UK</span>
+      <span>This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
