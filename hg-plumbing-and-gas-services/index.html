@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plumbing &amp; Gas Services in Lowestoft | HG Plumbing and Gas Services Ltd</title>
+<meta name="description" content="HG Plumbing and Gas Services Ltd — plumbing and gas services, boiler installation and boiler swaps in Lowestoft. Call 07757 790915.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter',sans-serif;color:#373737;background:#fff;line-height:1.6}
+  h1,h2,h3{font-family:'Poppins',sans-serif;color:#333;line-height:1.15}
+  a{color:#18881e;text-decoration:none}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+
+  /* Header — white, logo left, nav + green Book Now button (as on myplumberps.com) */
+  header{background:#fff;border-bottom:1px solid #eee;position:sticky;top:0;z-index:50}
+  .header-in{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:1140px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:14px}
+  /* Recreated logo: the business's profile picture is a black circle with HG PLUMBING & GAS SERVICES LTD text */
+  .logo-circle{width:64px;height:64px;flex:0 0 64px;border-radius:50%;background:#111;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;border:2px solid #fff;box-shadow:0 0 0 2px #111;text-align:center}
+  .logo-circle .hg{font-family:'Poppins',sans-serif;font-weight:800;font-size:22px;line-height:1;letter-spacing:1px}
+  .logo-circle .lg-sub{font-size:4.6px;letter-spacing:.4px;font-weight:600;margin-top:3px;text-transform:uppercase}
+  .brand-name{font-family:'Poppins',sans-serif;font-weight:700;font-size:19px;color:#333;line-height:1.2}
+  .brand-name span{display:block;font-size:12px;font-weight:500;color:#18881e;letter-spacing:1px;text-transform:uppercase}
+  nav{display:flex;align-items:center;gap:28px}
+  nav a{color:#333;font-weight:500;font-size:15px}
+  nav a:hover{color:#18881e}
+  .btn{display:inline-block;background:#18881e;color:#fff!important;font-family:'Poppins',sans-serif;font-weight:600;font-size:16px;padding:13px 28px;border-radius:6px;border:none;cursor:pointer}
+  .btn:hover{background:#146f18}
+  .btn.dark{background:#333}
+  .btn.dark:hover{background:#222}
+  .header-phone{font-family:'Poppins',sans-serif;font-weight:700;color:#333;font-size:17px;white-space:nowrap}
+  @media(max-width:860px){nav a{display:none}.header-phone{display:none}}
+
+  /* Hero */
+  .hero{background:#f7f7f7;padding:72px 0 64px}
+  .hero h1{font-size:52px;font-weight:800;max-width:640px}
+  .hero h1 em{font-style:normal;color:#18881e}
+  .hero p.lead{font-size:19px;max-width:600px;margin:20px 0 28px;color:#555}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .hero-phone{font-family:'Poppins',sans-serif;font-weight:700;font-size:20px;color:#333}
+  .hero-badges{display:flex;gap:36px;flex-wrap:wrap;margin-top:44px;padding-top:28px;border-top:1px solid #e3e3e3}
+  .badge b{font-family:'Poppins',sans-serif;font-size:26px;color:#333;display:block;line-height:1.1}
+  .badge span{font-size:14px;color:#666}
+  .stars{color:#18881e;letter-spacing:2px;font-size:18px}
+
+  /* Services — grid of cards with icon, heading, text (as on myplumberps.com) */
+  section{padding:64px 0}
+  .sec-head{text-align:center;max-width:640px;margin:0 auto 44px}
+  .sec-head h2{font-size:36px;font-weight:700}
+  .sec-head p{margin-top:12px;color:#555}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+  @media(max-width:700px){.grid{grid-template-columns:1fr}.hero h1{font-size:36px}}
+  .card{background:#fff;border:1px solid #e8e8e8;border-radius:10px;padding:32px 28px}
+  .card:hover{border-color:#18881e}
+  .icon{width:56px;height:56px;border-radius:50%;background:#18881e;color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:18px}
+  .card h3{font-size:22px;margin-bottom:10px}
+  .card p{color:#555;font-size:15.5px}
+
+  /* Latest work strip */
+  .work{background:#333;color:#fff}
+  .work h2{color:#fff;font-size:32px}
+  .work p{color:#ddd;max-width:720px;margin-top:14px}
+  .work .date{display:inline-block;background:#18881e;color:#fff;font-size:13px;font-weight:600;padding:5px 12px;border-radius:20px;margin-bottom:16px}
+
+  /* Why / contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  @media(max-width:700px){.contact-grid{grid-template-columns:1fr}}
+  .contact-grid h2{font-size:32px;margin-bottom:18px}
+  .contact-grid ul{list-style:none}
+  .contact-grid li{padding:10px 0;border-bottom:1px solid #eee;font-size:16px}
+  .contact-grid li b{font-family:'Poppins',sans-serif;color:#333}
+  .hours{width:100%;border-collapse:collapse;margin-top:8px}
+  .hours td{padding:9px 0;border-bottom:1px solid #eee;font-size:15.5px}
+  .hours td:last-child{text-align:right;font-weight:600;color:#333}
+
+  /* CTA band */
+  .cta{background:#18881e;color:#fff;text-align:center;padding:56px 0}
+  .cta h2{color:#fff;font-size:34px}
+  .cta p{margin:12px 0 26px;color:#e6f5e7}
+  .cta .btn{background:#fff;color:#18881e!important}
+  .cta .btn:hover{background:#f0f0f0}
+
+  /* Footer — dark charcoal like the example */
+  footer{background:#333;color:#bbb;padding:44px 0 28px;font-size:14.5px}
+  footer .foot-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
+  footer h3{color:#fff;font-size:18px;margin-bottom:12px}
+  footer a{color:#fff}
+  footer .phone-big{font-family:'Poppins',sans-serif;font-size:22px;font-weight:700;color:#fff}
+  .demo-note{border-top:1px solid #4a4a4a;margin-top:32px;padding-top:20px;text-align:center;color:#999}
+  .demo-note a{color:#7ed488}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a class="brand" href="#">
+      <span class="logo-circle"><span class="hg">HG</span><span class="lg-sub">Plumbing &amp; Gas<br>Services Ltd</span></span>
+      <span class="brand-name">HG Plumbing &amp; Gas<span>Services Ltd &middot; Lowestoft</span></span>
+    </a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#work">Recent Work</a>
+      <a href="#contact">Contact</a>
+      <a class="header-phone" href="tel:+447757790915">&#9742; 07757 790915</a>
+      <a class="btn" href="#contact">Book Now!</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Plumbing &amp; Gas Services in <em>Lowestoft</em></h1>
+    <p class="lead">HG Plumbing and Gas Services Ltd — your local plumbing and gas specialists. From everyday plumbing repairs to brand-new boiler installations, we get the job done properly, first time.</p>
+    <div class="hero-cta">
+      <a class="btn" href="tel:+447757790915">Book Now!</a>
+      <a class="btn dark" href="mailto:Hgplumbingservicesltd@gmail.com">Email Us</a>
+      <a class="hero-phone" href="tel:+447757790915">&#9742; 07757 790915</a>
+    </div>
+    <div class="hero-badges">
+      <div class="badge"><b><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 5.0</b><span>Rated 5.0 on Google Maps (4 reviews)</span></div>
+      <div class="badge"><b>Mon&ndash;Fri</b><span>8 AM &ndash; 5 PM &middot; Sat&ndash;Sun closed</span></div>
+      <div class="badge"><b>Lowestoft</b><span>74 The Avenue, Lowestoft NR33 7LN</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Our Services</h2>
+      <p>Plumbing and gas services for homes across Lowestoft — carried out by qualified, local engineers who take pride in a tidy, reliable job.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div class="icon">&#128167;</div>
+        <h3>Plumbing Services</h3>
+        <p>General plumbing work for your home — repairs, maintenance and installations, carried out neatly and to a high standard. If it involves water in your home, we can help.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#128293;</div>
+        <h3>Gas Services</h3>
+        <p>Gas work by qualified engineers — safe, certified and done properly. From gas appliances to pipework, we make sure your home&rsquo;s gas is working safely and efficiently.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#127968;</div>
+        <h3>Boiler Installation</h3>
+        <p>New boiler installations, including modern system boilers, fitted with care and set up for efficient, reliable heating. We&rsquo;ll talk you through the right boiler for your home.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#8646;</div>
+        <h3>Boiler Swaps</h3>
+        <p>Upgrading an old boiler? We swap tired, inefficient boilers for new ones — a clean, professional changeover with minimal disruption to your home.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <span class="date">Latest work &middot; 27 November 2026</span>
+    <h2>New Ideal Logic System Boiler Swap</h2>
+    <p>Our most recent job: a brand-new Ideal Logic system boiler, swapped in and up and running for a happy Lowestoft household. Follow us on Instagram to see our latest boiler installs and plumbing work as it happens.</p>
+    <p style="margin-top:22px"><a class="btn" href="https://www.instagram.com/hgplumbingservicesltd/" target="_blank" rel="noopener">See Our Work on Instagram</a></p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div>
+        <h2>Get in Touch</h2>
+        <p style="color:#555;margin-bottom:16px">Call us today for all your plumbing and gas needs — or send us an email and we&rsquo;ll get back to you.</p>
+        <ul>
+          <li><b>Phone:</b> <a href="tel:+447757790915">07757 790915</a> &middot; <a href="https://wa.me/447757790915" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><b>Email:</b> <a href="mailto:Hgplumbingservicesltd@gmail.com">Hgplumbingservicesltd@gmail.com</a></li>
+          <li><b>Address:</b> 74 The Avenue, Lowestoft NR33 7LN</li>
+          <li><b>Instagram:</b> <a href="https://www.instagram.com/hgplumbingservicesltd/" target="_blank" rel="noopener">@hgplumbingservicesltd</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Opening Hours</h2>
+        <table class="hours">
+          <tr><td>Monday &ndash; Friday</td><td>8 AM &ndash; 5 PM</td></tr>
+          <tr><td>Saturday</td><td>Closed</td></tr>
+          <tr><td>Sunday</td><td>Closed</td></tr>
+        </table>
+        <p style="margin-top:22px"><a class="btn" href="tel:+447757790915">Call 07757 790915</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Need a Plumber in Lowestoft?</h2>
+    <p>Call us today for all your plumbing and gas needs!</p>
+    <a class="btn" href="tel:+447757790915">Book Now!</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>HG Plumbing and Gas Services Ltd</h3>
+        <p>Plumbing &amp; gas services in Lowestoft.<br>74 The Avenue, Lowestoft NR33 7LN</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p><a class="phone-big" href="tel:+447757790915">07757 790915</a><br>
+        <a href="mailto:Hgplumbingservicesltd@gmail.com">Hgplumbingservicesltd@gmail.com</a><br>
+        <a href="https://www.instagram.com/hgplumbingservicesltd/" target="_blank" rel="noopener">Instagram: @hgplumbingservicesltd</a></p>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <p>Mon&ndash;Fri: 8 AM &ndash; 5 PM<br>Sat&ndash;Sun: Closed</p>
+      </div>
+    </div>
+    <p class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> for HG Plumbing and Gas Services Ltd.</p>
+  </div>
+</footer>
+
+</body>
+</html>

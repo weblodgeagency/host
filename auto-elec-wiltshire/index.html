@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auto Elec Wiltshire | Campervan &amp; Motorhome Electrician in Devizes</title>
+<meta name="description" content="Auto Elec Wiltshire — campervan and motorhome electrical specialists in Devizes. Lithium battery installs, Victron inverters, solar upgrades and power management.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Roboto',Helvetica,Arial,sans-serif;color:#333;font-size:16px;line-height:1.7;background:#fff}
+  h1,h2,h3,h4{font-family:'Bai Jamjuree',Helvetica,Arial,sans-serif;color:#171e3e;line-height:1.2}
+  a{text-decoration:none}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+  /* Top bar */
+  .topbar{background:#010328;color:#fff;font-size:14px}
+  .topbar .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:center;justify-content:space-between;padding-top:10px;padding-bottom:10px}
+  .topbar a{color:#fff}
+  .topbar a:hover{color:#f37400}
+  .topbar span{white-space:nowrap}
+  .topbar .orange{color:#f37400;font-weight:700}
+  /* Header */
+  header{background:#171e3e;position:sticky;top:0;z-index:50;box-shadow:0 2px 12px rgba(0,0,0,.25)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:16px;padding-bottom:16px}
+  .logo{font-family:'Bai Jamjuree',sans-serif;color:#fff;font-size:26px;font-weight:700;line-height:1.1;letter-spacing:.3px}
+  .logo em{font-style:normal;color:#f37400}
+  .logo small{display:block;font-size:12px;font-weight:500;letter-spacing:2.5px;text-transform:uppercase;color:#c8cbe0;margin-top:3px}
+  nav{display:flex;gap:28px;align-items:center}
+  nav a{color:#fff;font-family:'Bai Jamjuree',sans-serif;font-weight:600;font-size:15px}
+  nav a:hover{color:#f37400}
+  .btn{display:inline-block;background:#f37400;color:#fff;font-family:'Bai Jamjuree',sans-serif;font-weight:700;font-size:16px;padding:13px 30px;border-radius:4px;border:2px solid #f37400;transition:.2s}
+  .btn:hover{background:#d96400;border-color:#d96400}
+  .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+  .btn.ghost:hover{background:#fff;color:#171e3e}
+  .btn.small{padding:10px 22px;font-size:15px}
+  /* Hero */
+  .hero{background:#171e3e;color:#fff;padding:84px 0 96px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-140px;top:-140px;width:420px;height:420px;border:70px solid rgba(243,116,0,.14);border-radius:50%}
+  .hero::before{content:"";position:absolute;right:120px;bottom:-190px;width:300px;height:300px;border:50px solid rgba(243,116,0,.10);border-radius:50%}
+  .hero .wrap{position:relative;z-index:2}
+  .hero .eyebrow{color:#f37400;font-family:'Bai Jamjuree',sans-serif;font-weight:700;letter-spacing:3px;text-transform:uppercase;font-size:14px;margin-bottom:14px}
+  .hero h1{color:#fff;font-size:52px;font-weight:700;max-width:760px}
+  .hero h1 span{color:#f37400}
+  .hero p.lead{color:#d6d8e6;font-size:19px;max-width:680px;margin:22px 0 14px}
+  .hero ul{list-style:none;margin:18px 0 30px}
+  .hero ul li{color:#fff;font-size:17px;padding:6px 0 6px 34px;position:relative}
+  .hero ul li::before{content:"\2713";position:absolute;left:0;top:6px;color:#f37400;font-weight:700;font-size:18px}
+  .hero .cta{display:flex;flex-wrap:wrap;gap:16px}
+  .hero .rating{margin-top:30px;color:#d6d8e6;font-size:15px}
+  .hero .rating strong{color:#f37400;font-size:18px}
+  /* Trust strip */
+  .strip{background:#f37400;color:#fff}
+  .strip .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px;padding-top:16px;padding-bottom:16px;font-family:'Bai Jamjuree',sans-serif;font-weight:600;font-size:16px}
+  /* Sections */
+  section{padding:80px 0}
+  .eyebrow{color:#f37400;font-family:'Bai Jamjuree',sans-serif;font-weight:700;letter-spacing:3px;text-transform:uppercase;font-size:14px;margin-bottom:10px}
+  .sec-title{font-size:38px;font-weight:700;margin-bottom:18px}
+  .about{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start}
+  .about .text{flex:1 1 520px}
+  .about .text p{margin-bottom:16px;color:#555}
+  .about .card{flex:1 1 300px;background:#171e3e;color:#fff;border-radius:8px;padding:36px 32px}
+  .about .card h3{color:#fff;font-size:24px;margin-bottom:6px}
+  .about .card .big{font-family:'Bai Jamjuree',sans-serif;font-size:64px;font-weight:700;color:#f37400;line-height:1}
+  .about .card p{color:#c8cbe0;margin-top:12px}
+  .about .card a{color:#f37400;font-weight:700}
+  /* Services */
+  .services{background:#f5f6f8}
+  .services .sec-head{text-align:center;max-width:720px;margin:0 auto 48px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+  .service{background:#fff;border-radius:8px;padding:36px 30px;border-top:4px solid #f37400;box-shadow:0 4px 20px rgba(23,30,62,.07)}
+  .service .icon{width:58px;height:58px;border-radius:50%;background:#171e3e;color:#f37400;display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+  .service .icon svg{width:28px;height:28px;fill:#f37400}
+  .service h3{font-size:22px;margin-bottom:10px}
+  .service p{color:#555;font-size:15px}
+  /* Recent work */
+  .work .box{background:#171e3e;border-radius:8px;padding:56px 48px;color:#fff;display:flex;flex-wrap:wrap;gap:36px;align-items:center}
+  .work .box h2{color:#fff;font-size:32px;margin-bottom:14px}
+  .work .box p{color:#c8cbe0;max-width:640px}
+  .work .box .tag{display:inline-block;background:#f37400;color:#fff;font-family:'Bai Jamjuree',sans-serif;font-weight:700;font-size:13px;letter-spacing:2px;text-transform:uppercase;padding:6px 14px;border-radius:4px;margin-bottom:16px}
+  /* Why choose us */
+  .why .cols{display:flex;flex-wrap:wrap;gap:48px}
+  .why .left{flex:1 1 480px}
+  .why .left p{color:#555;margin-bottom:16px}
+  .why .right{flex:1 1 380px}
+  .check{list-style:none}
+  .check li{padding:12px 0 12px 40px;position:relative;font-family:'Bai Jamjuree',sans-serif;font-weight:600;font-size:18px;color:#171e3e;border-bottom:1px solid #eee}
+  .check li::before{content:"\2713";position:absolute;left:0;top:12px;width:26px;height:26px;border-radius:50%;background:#f37400;color:#fff;text-align:center;line-height:26px;font-size:14px}
+  /* Contact */
+  .contact{background:#f5f6f8}
+  .contact .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+  .cbox{background:#fff;border-radius:8px;padding:32px 28px;box-shadow:0 4px 20px rgba(23,30,62,.07)}
+  .cbox h3{font-size:20px;margin-bottom:12px}
+  .cbox p,.cbox a{color:#555}
+  .cbox a{color:#f37400;font-weight:700}
+  .cbox a:hover{text-decoration:underline}
+  .hours{width:100%;border-collapse:collapse}
+  .hours td{padding:8px 0;border-bottom:1px solid #eee;color:#555}
+  .hours td:last-child{text-align:right;font-weight:500;color:#171e3e}
+  /* CTA band */
+  .ctaband{background:#f37400;color:#fff;text-align:center;padding:64px 0}
+  .ctaband h2{color:#fff;font-size:36px;margin-bottom:12px}
+  .ctaband p{font-size:18px;margin-bottom:28px}
+  .ctaband .btn{background:#171e3e;border-color:#171e3e}
+  .ctaband .btn:hover{background:#010328;border-color:#010328}
+  /* Footer */
+  footer{background:#010328;color:#c8cbe0;padding:56px 0 28px}
+  footer .cols{display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between}
+  footer h4{color:#fff;font-size:18px;margin-bottom:14px}
+  footer p,footer a{color:#c8cbe0;font-size:15px}
+  footer a:hover{color:#f37400}
+  footer .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:40px;padding-top:22px;font-size:14px;text-align:center}
+  footer .bottom a{color:#f37400}
+  @media(max-width:760px){
+    .hero h1{font-size:36px}
+    .sec-title{font-size:30px}
+    nav{display:none}
+    section{padding:56px 0}
+    .work .box{padding:36px 24px}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><span class="orange">&#9742;</span> <a href="tel:+447542844822">07542 844822</a></span>
+    <span><span class="orange">&#9993;</span> <a href="mailto:autoelec-wiltshire@outlook.com">autoelec-wiltshire@outlook.com</a></span>
+    <span>Mon&ndash;Fri: 9 AM &ndash; 5:30 PM &nbsp;|&nbsp; Sat &amp; Sun: Closed</span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#">Auto Elec <em>Wiltshire</em><small>Campervan &amp; Motorhome Electrics</small></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#work">Recent Work</a>
+      <a href="#why">Why Choose Us</a>
+      <a href="#contact">Contact</a>
+      <a class="btn small" href="#contact">Contact Us</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Auto Electrician &mdash; Devizes, Wiltshire</p>
+    <h1>Devizes&rsquo; Campervan &amp; <span>Motorhome Electrical</span> Specialist</h1>
+    <p class="lead">Auto Elec Wiltshire fits and upgrades the electrics in campervans and motorhomes &mdash; from lithium batteries and inverters to solar power and smart monitoring.</p>
+    <ul>
+      <li>Lithium battery installs</li>
+      <li>Victron inverters, chargers &amp; solar controllers</li>
+      <li>Upgraded solar panels &amp; power management</li>
+    </ul>
+    <div class="cta">
+      <a class="btn" href="tel:+447542844822">Call 07542 844822</a>
+      <a class="btn ghost" href="mailto:autoelec-wiltshire@outlook.com">Email Us</a>
+    </div>
+    <p class="rating"><strong>&#9733; 5.0</strong> &nbsp;rated on Google Maps &mdash; 61 reviews</p>
+  </div>
+</div>
+
+<div class="strip">
+  <div class="wrap">
+    <span>Campervan Electrics</span>
+    <span>Motorhome Electrics</span>
+    <span>Lithium Batteries</span>
+    <span>Victron Systems</span>
+    <span>Solar Upgrades</span>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap about">
+    <div class="text">
+      <p class="eyebrow">About Company</p>
+      <h2 class="sec-title">Providing High-Quality Campervan &amp; Motorhome Electrical Services</h2>
+      <p>Auto Elec Wiltshire is your specialist auto electrician in Devizes, Wiltshire. We focus on campervan and motorhome electrics &mdash; the systems that let you travel and live off-grid with confidence.</p>
+      <p>From lithium battery installs and Victron Multiplus inverter/chargers to Smart Solar MPPT controllers, Cerbo GX monitoring and upgraded solar panels, we fit quality components and set them up properly, so your power works when you need it.</p>
+      <p>Whether you are upgrading an existing setup or starting fresh, we give you a tailored solution for your vehicle and how you use it.</p>
+      <p><a class="btn" href="#contact">Book An Appointment</a></p>
+    </div>
+    <div class="card">
+      <p class="eyebrow">Call for services</p>
+      <h3>Speak to us today</h3>
+      <p class="big">07542 844822</p>
+      <p>Mon&ndash;Fri 9 AM&ndash;5:30 PM<br>Sat &amp; Sun: Closed</p>
+      <p><a href="https://www.facebook.com/AutoElecWiltshire/" target="_blank" rel="noopener">Follow us on Facebook &rarr;</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Our Services</p>
+      <h2 class="sec-title">We Take Care of All Types of Campervan &amp; Motorhome Electrical Work</h2>
+    </div>
+    <div class="grid">
+      <div class="service">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M16 2H8a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zm-2 18h-4v-1h4v1zm1-3H9V5h6v12z"/></svg></div>
+        <h3>Lithium Battery Installs</h3>
+        <p>High-capacity lithium battery upgrades for campervans and motorhomes &mdash; including Roamer 230Ah installs &mdash; for longer off-grid stays.</p>
+      </div>
+      <div class="service">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></div>
+        <h3>Victron Multiplus Inverters &amp; Chargers</h3>
+        <p>Victron Multiplus inverter/charger installs, giving you mains power on the road and fast, reliable charging on hook-up.</p>
+      </div>
+      <div class="service">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0-13 1.2 2.6L16 7l-1.5 2.5L17 11h-2.8l-.7 2.8L12 11l-1.5 2.8L9.8 11H7l2.5-1.5L8 7l2.8-.4L12 4z" opacity=".0"/><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4" stroke="#f37400" stroke-width="2" stroke-linecap="round" fill="none"/></svg></div>
+        <h3>Upgraded Solar Panels</h3>
+        <p>Upgraded solar panel installs to keep your leisure batteries topped up while you are parked up and off-grid.</p>
+      </div>
+      <div class="service">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9c0-.5-.4-1-1-1h-8V4c0-.6-.5-1-1-1zM12 5.5V11h5.5A7 7 0 0 1 12 5.5zM21 3l-9 9 2 2 9-9-2-2z"/></svg></div>
+        <h3>Smart Solar MPPT Controllers</h3>
+        <p>Victron Smart Solar MPPT controllers for efficient charging from your solar panels, with smart monitoring from your phone.</p>
+      </div>
+      <div class="service">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2v2h4V7H5zm0 4v2h7v-2H5zm0 4v2h10v-2H5z"/></svg></div>
+        <h3>Cerbo GX Monitoring</h3>
+        <p>Victron Cerbo GX systems so you can see your battery, solar and power use at a glance, wherever you are.</p>
+      </div>
+      <div class="service">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M7 2v11a4 4 0 0 0 2 3.5V20a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1v-3.5A4 4 0 0 0 17 13V2h-2v11a2 2 0 1 1-4 0V2h-2v11a2 2 0 1 1-4 0V2H7z" transform="rotate(90 12 12)"/></svg></div>
+        <h3>Victron Orion XS DC-DC Charging</h3>
+        <p>Victron Orion XS charging so your leisure batteries charge efficiently from the engine while you drive.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="box">
+      <div>
+        <span class="tag">Recent Work &mdash; November 2026</span>
+        <h2>Carthago C-Compactline Motorhome Electrical Install</h2>
+        <p>Our latest install: a Carthago C-Compactline motorhome fitted out with a full electrical upgrade. See the video of the finished install on our Facebook page &mdash; and get in touch if you would like the same for your motorhome or campervan.</p>
+        <p style="margin-top:22px"><a class="btn" href="https://www.facebook.com/AutoElecWiltshire/" target="_blank" rel="noopener">See Our Latest Work on Facebook</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="cols">
+      <div class="left">
+        <p class="eyebrow">We Can Help</p>
+        <h2 class="sec-title">Fix Your Troubles With Our Experts</h2>
+        <h3 style="font-size:22px;margin-bottom:14px">Top Reasons to Choose a Specialist Auto Electrician</h3>
+        <p><strong>Saves money:</strong> A proper install done once, with the right components for your vehicle, costs less than fixing a poor setup later.</p>
+        <p><strong>Saves time:</strong> We know campervan and motorhome systems inside out, so your upgrade is fitted efficiently and correctly.</p>
+        <p><strong>Ensure safety:</strong> Vehicle electrics done badly can be dangerous. We fit quality Victron components and wire them to a safe, professional standard.</p>
+        <p><strong>Peace of mind:</strong> With lithium power, solar and smart monitoring fitted properly, you can travel off-grid knowing your electrics will work.</p>
+      </div>
+      <div class="right">
+        <p class="eyebrow">Why Choose Us</p>
+        <h2 class="sec-title" style="font-size:28px">Why Choose Auto Elec Wiltshire</h2>
+        <ul class="check">
+          <li>Campervan &amp; motorhome electrical specialists</li>
+          <li>Quality Victron components fitted properly</li>
+          <li>Rated 5.0 on Google Maps &mdash; 61 reviews</li>
+          <li>Based in Devizes, serving Wiltshire</li>
+          <li>Mon&ndash;Fri 9 AM &ndash; 5:30 PM</li>
+        </ul>
+        <p style="margin-top:28px"><a class="btn" href="#contact">Request A Quote</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="eyebrow">Get In Touch</p>
+    <h2 class="sec-title">Contact Auto Elec Wiltshire</h2>
+    <div class="grid2" style="margin-top:36px">
+      <div class="cbox">
+        <h3>Visit Us</h3>
+        <p>Hopton Industrial Estate<br>7 Hopton Rd<br>Devizes SN10 2EU<br>United Kingdom</p>
+        <p style="margin-top:12px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Auto+Elec+Wiltshire+Devizes" target="_blank" rel="noopener">Find us on Google Maps &rarr;</a></p>
+      </div>
+      <div class="cbox">
+        <h3>Call or Email</h3>
+        <p>Phone: <a href="tel:+447542844822">07542 844822</a><br>
+        Email: <a href="mailto:autoelec-wiltshire@outlook.com">autoelec-wiltshire@outlook.com</a><br>
+        Facebook: <a href="https://www.facebook.com/AutoElecWiltshire/" target="_blank" rel="noopener">AutoElecWiltshire</a></p>
+        <p style="margin-top:12px"><a class="btn small" href="tel:+447542844822">Call Now</a></p>
+      </div>
+      <div class="cbox">
+        <h3>Opening Hours</h3>
+        <table class="hours">
+          <tr><td>Monday &ndash; Friday</td><td>9 AM &ndash; 5:30 PM</td></tr>
+          <tr><td>Saturday</td><td>Closed</td></tr>
+          <tr><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ctaband">
+  <div class="wrap">
+    <h2>Ready to Upgrade Your Campervan Electrics?</h2>
+    <p>Get in touch today and tell us about your vehicle and what you need.</p>
+    <a class="btn" href="tel:+447542844822">Call 07542 844822</a>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Auto Elec Wiltshire</h4>
+        <p>Campervan &amp; motorhome electrical specialists<br>in Devizes, Wiltshire.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Hopton Industrial Estate, 7 Hopton Rd<br>Devizes SN10 2EU<br><a href="tel:+447542844822">07542 844822</a><br><a href="mailto:autoelec-wiltshire@outlook.com">autoelec-wiltshire@outlook.com</a></p>
+      </div>
+      <div>
+        <h4>Follow Us</h4>
+        <p><a href="https://www.facebook.com/AutoElecWiltshire/" target="_blank" rel="noopener">Facebook &mdash; AutoElecWiltshire</a></p>
+        <p style="margin-top:8px">Mon&ndash;Fri: 9 AM &ndash; 5:30 PM<br>Sat &amp; Sun: Closed</p>
+      </div>
+    </div>
+    <div class="bottom">
+      <p>&copy; 2026 Auto Elec Wiltshire &nbsp;|&nbsp; This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

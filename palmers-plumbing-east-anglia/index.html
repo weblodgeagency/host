@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plumbers in Great Yarmouth | Palmers Plumbing East Anglia Ltd</title>
+<meta name="description" content="Palmers Plumbing East Anglia Ltd — plumbing services and bathroom fitting in Great Yarmouth, Lowestoft and across East Anglia. Call 07786 373804.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0e3a5d;
+    --navy-dark:#0a2c47;
+    --blue:#1f7ac0;
+    --blue-light:#e8f2f9;
+    --orange:#f26a1b;
+    --orange-dark:#d95510;
+    --teal:#0e7c7b;
+    --ink:#1c2b36;
+    --grey:#5b6b78;
+    --line:#dfe7ec;
+    --bg-soft:#f4f7f9;
+    --white:#ffffff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Open Sans',Arial,sans-serif;color:var(--ink);line-height:1.65;background:var(--white)}
+  h1,h2,h3{font-family:'Poppins',Arial,sans-serif;line-height:1.2;color:var(--navy)}
+  a{text-decoration:none}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+
+  /* ---------- top bar ---------- */
+  .topbar{background:var(--navy-dark);color:#cfe0ec;font-size:14px}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar a{color:#fff;font-weight:700}
+  .topbar .tb-right{display:flex;gap:22px;flex-wrap:wrap}
+  .topbar .tb-right span{white-space:nowrap}
+
+  /* ---------- header ---------- */
+  header.site{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
+  header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:14px;padding-bottom:14px}
+  .brand{display:flex;align-items:center;gap:14px}
+  .logo-circle{width:74px;height:74px;flex:0 0 74px;border-radius:50%;background:var(--teal);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;border:3px solid #0a5e5d;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35)}
+  .logo-circle .lc-top{font-family:'Poppins',sans-serif;font-weight:800;font-size:12.5px;letter-spacing:.5px;line-height:1.15}
+  .logo-circle .lc-mid{font-size:22px;line-height:1;margin:1px 0}
+  .logo-circle .lc-bot{font-family:'Poppins',sans-serif;font-weight:700;font-size:10.5px;letter-spacing:2.5px}
+  .brand-text .bt-name{font-family:'Poppins',sans-serif;font-weight:800;font-size:22px;color:var(--navy);line-height:1.1}
+  .brand-text .bt-sub{font-size:13px;color:var(--grey);letter-spacing:2px;text-transform:uppercase;font-weight:700}
+  nav.main{display:flex;gap:26px;align-items:center}
+  nav.main a{font-family:'Poppins',sans-serif;font-weight:600;font-size:15px;color:var(--navy)}
+  nav.main a:hover{color:var(--blue)}
+  .btn{display:inline-block;font-family:'Poppins',sans-serif;font-weight:700;font-size:16px;padding:14px 28px;border-radius:6px;transition:background .2s,transform .2s}
+  .btn-orange{background:var(--orange);color:#fff}
+  .btn-orange:hover{background:var(--orange-dark)}
+  .btn-blue{background:var(--blue);color:#fff}
+  .btn-blue:hover{background:#16679f}
+  .btn-outline{background:transparent;color:var(--navy);border:2px solid var(--navy)}
+  .btn-outline:hover{background:var(--navy);color:#fff}
+  .btn-sm{padding:11px 22px;font-size:15px}
+
+  /* ---------- hero ---------- */
+  .hero{background:linear-gradient(180deg,var(--navy) 0%,#14507e 100%);color:#fff;padding:84px 0 90px;text-align:center}
+  .hero .eyebrow{display:inline-block;font-family:'Poppins',sans-serif;font-weight:600;font-size:14px;letter-spacing:3px;text-transform:uppercase;color:#ffd9c2;background:rgba(242,106,27,.18);border:1px solid rgba(255,255,255,.25);padding:8px 18px;border-radius:100px;margin-bottom:22px}
+  .hero h1{color:#fff;font-size:52px;font-weight:800;max-width:820px;margin:0 auto 18px}
+  .hero p.lede{font-size:19px;color:#d7e6f0;max-width:680px;margin:0 auto 32px}
+  .hero .cta-row{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+  .hero .trust{margin-top:30px;font-size:15px;color:#bcd2e2}
+  .hero .trust strong{color:#fff}
+  .stars{color:#ffb400;letter-spacing:2px;font-size:17px}
+
+  /* ---------- trust strip ---------- */
+  .strip{background:var(--blue-light);border-bottom:1px solid var(--line)}
+  .strip .wrap{display:flex;justify-content:center;gap:44px;flex-wrap:wrap;padding-top:18px;padding-bottom:18px;text-align:center}
+  .strip .item{font-family:'Poppins',sans-serif;font-weight:600;color:var(--navy);font-size:15px}
+  .strip .item span{display:block;font-size:13px;color:var(--grey);font-family:'Open Sans',sans-serif;font-weight:400}
+
+  /* ---------- sections ---------- */
+  section{padding:72px 0}
+  .sec-head{text-align:center;max-width:720px;margin:0 auto 48px}
+  .sec-head .kicker{font-family:'Poppins',sans-serif;font-weight:700;font-size:14px;letter-spacing:3px;text-transform:uppercase;color:var(--blue)}
+  .sec-head h2{font-size:38px;font-weight:800;margin:10px 0 14px}
+  .sec-head p{color:var(--grey);font-size:17px}
+
+  /* ---------- services grid (mirrors example service cards) ---------- */
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .svc{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:38px 30px 34px;text-align:center;transition:box-shadow .2s,transform .2s}
+  .svc:hover{box-shadow:0 14px 34px rgba(14,58,93,.12);transform:translateY(-4px)}
+  .svc .icon{width:84px;height:84px;margin:0 auto 20px;border-radius:50%;background:var(--blue-light);display:flex;align-items:center;justify-content:center}
+  .svc .icon svg{width:42px;height:42px;stroke:var(--blue);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .svc h3{font-size:22px;font-weight:700;margin-bottom:12px}
+  .svc p{color:var(--grey);font-size:15.5px;margin-bottom:20px}
+  .svc .link{font-family:'Poppins',sans-serif;font-weight:700;color:var(--orange);font-size:15px}
+  .svc.cta-card{background:var(--navy);border-color:var(--navy)}
+  .svc.cta-card h3{color:#fff}
+  .svc.cta-card p{color:#cfe0ec}
+  .svc.cta-card .icon{background:rgba(255,255,255,.12)}
+  .svc.cta-card .icon svg{stroke:#fff}
+
+  /* ---------- about ---------- */
+  .about{background:var(--bg-soft)}
+  .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:start}
+  .about-grid h2{font-size:36px;font-weight:800;margin-bottom:18px}
+  .about-grid p{color:var(--grey);font-size:17px;margin-bottom:16px}
+  .check-list{list-style:none;margin:22px 0 30px}
+  .check-list li{padding:9px 0 9px 34px;position:relative;font-weight:600;color:var(--ink);font-size:16px}
+  .check-list li::before{content:"✓";position:absolute;left:0;top:9px;width:24px;height:24px;border-radius:50%;background:var(--teal);color:#fff;font-size:14px;line-height:24px;text-align:center;font-weight:700}
+  .hours-card{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:34px 32px;box-shadow:0 10px 30px rgba(14,58,93,.08)}
+  .hours-card h3{font-size:22px;margin-bottom:6px}
+  .hours-card .hc-sub{color:var(--grey);font-size:15px;margin-bottom:20px}
+  .hours-table{width:100%;border-collapse:collapse;font-size:15.5px}
+  .hours-table td{padding:10px 0;border-bottom:1px solid var(--line)}
+  .hours-table td:last-child{text-align:right;font-weight:700;color:var(--navy)}
+  .hours-table tr:last-child td{border-bottom:none}
+  .rating-box{margin-top:22px;background:var(--blue-light);border-radius:10px;padding:16px 18px;text-align:center}
+  .rating-box .stars{font-size:20px}
+  .rating-box p{font-size:15px;color:var(--navy);font-weight:700;margin-top:4px}
+
+  /* ---------- recent work ---------- */
+  .work-card{max-width:760px;margin:0 auto;background:var(--white);border:1px solid var(--line);border-left:6px solid var(--teal);border-radius:12px;padding:34px 36px;box-shadow:0 10px 30px rgba(14,58,93,.07)}
+  .work-card .wk-tag{font-family:'Poppins',sans-serif;font-weight:700;font-size:13px;letter-spacing:2.5px;text-transform:uppercase;color:var(--teal)}
+  .work-card h3{font-size:26px;margin:10px 0 10px}
+  .work-card p{color:var(--grey);font-size:16.5px}
+  .work-card .wk-date{margin-top:14px;font-size:14px;color:var(--grey)}
+  .work-card .wk-date strong{color:var(--navy)}
+
+  /* ---------- areas ---------- */
+  .areas{background:var(--navy);color:#fff;text-align:center}
+  .areas h2{color:#fff;font-size:36px;font-weight:800;margin-bottom:14px}
+  .areas p{color:#cfe0ec;font-size:17px;max-width:640px;margin:0 auto 28px}
+  .area-tags{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .area-tags span{font-family:'Poppins',sans-serif;font-weight:600;font-size:15px;padding:10px 22px;border:1px solid rgba(255,255,255,.4);border-radius:100px}
+
+  /* ---------- contact ---------- */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .contact-grid h2{font-size:36px;font-weight:800;margin-bottom:16px}
+  .contact-grid p{color:var(--grey);font-size:17px;margin-bottom:22px}
+  .contact-line{display:flex;gap:14px;align-items:flex-start;padding:13px 0;border-bottom:1px solid var(--line);font-size:16px}
+  .contact-line:last-of-type{border-bottom:none}
+  .contact-line .cl-label{font-family:'Poppins',sans-serif;font-weight:700;color:var(--navy);min-width:86px}
+  .contact-line a{color:var(--blue);font-weight:700;word-break:break-word}
+  .contact-line a:hover{text-decoration:underline}
+  .contact-card{background:var(--navy);border-radius:12px;padding:40px 36px;color:#fff;text-align:center}
+  .contact-card h3{color:#fff;font-size:26px;margin-bottom:10px}
+  .contact-card p{color:#cfe0ec;font-size:16px;margin-bottom:26px}
+  .contact-card .big-phone{display:block;font-family:'Poppins',sans-serif;font-weight:800;font-size:30px;color:#fff;margin-bottom:8px}
+  .contact-card .big-phone:hover{color:#ffd9c2}
+  .contact-card .btn{margin-top:10px}
+  .contact-card .alt{margin-top:20px;font-size:14.5px;color:#bcd2e2}
+  .contact-card .alt a{color:#fff;font-weight:700;text-decoration:underline}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--navy-dark);color:#9fb6c6;font-size:14.5px;padding:38px 0 30px;text-align:center}
+  footer .f-brand{font-family:'Poppins',sans-serif;font-weight:700;color:#fff;font-size:18px;margin-bottom:8px}
+  footer a{color:#fff;font-weight:700}
+  footer a:hover{text-decoration:underline}
+  footer .demo-note{margin-top:16px;padding-top:18px;border-top:1px solid rgba(255,255,255,.15);font-size:13.5px;color:#8ba3b4}
+
+  @media (max-width:900px){
+    .services-grid{grid-template-columns:1fr 1fr}
+    .about-grid,.contact-grid{grid-template-columns:1fr;gap:36px}
+    nav.main{display:none}
+    .hero h1{font-size:38px}
+    section{padding:56px 0}
+  }
+  @media (max-width:600px){
+    .services-grid{grid-template-columns:1fr}
+    .hero h1{font-size:31px}
+    .hero p.lede{font-size:17px}
+    .sec-head h2,.about-grid h2,.contact-grid h2,.areas h2{font-size:29px}
+    .topbar .tb-right{display:none}
+    .brand-text .bt-name{font-size:18px}
+    .contact-card .big-phone{font-size:24px}
+  }
+</style>
+</head>
+<body>
+
+<!-- top bar -->
+<div class="topbar">
+  <div class="wrap">
+    <div>Call us: <a href="tel:+447786373804">07786 373804</a></div>
+    <div class="tb-right">
+      <span>Mon–Fri: 9 AM – 5 PM</span>
+      <span>Great Yarmouth, East Anglia</span>
+      <span><a href="https://www.facebook.com/people/Palmers-Plumbing-East-Anglia-Ltd/61558506058047/" target="_blank" rel="noopener">Facebook</a></span>
+    </div>
+  </div>
+</div>
+
+<!-- header -->
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#">
+      <span class="logo-circle" aria-label="Palmers Plumbing logo">
+        <span class="lc-top">PALMERS</span>
+        <span class="lc-mid">🔧</span>
+        <span class="lc-bot">PLUMBING</span>
+      </span>
+      <span class="brand-text">
+        <span class="bt-name">Palmers Plumbing</span><br>
+        <span class="bt-sub">East Anglia Ltd</span>
+      </span>
+    </a>
+    <nav class="main">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#work">Recent Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-orange btn-sm" href="tel:+447786373804">Book Now!</a>
+  </div>
+</header>
+
+<!-- hero -->
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Plumbers in Great Yarmouth &amp; East Anglia</span>
+    <h1>Plumbing Services in Great Yarmouth, UK</h1>
+    <p class="lede">Your local plumbers for homes and businesses across Great Yarmouth, Lowestoft and East Anglia — from everyday plumbing work to complete bathroom fitting and installation.</p>
+    <div class="cta-row">
+      <a class="btn btn-orange" href="tel:+447786373804">Call 07786 373804</a>
+      <a class="btn btn-outline" style="color:#fff;border-color:#fff" href="#contact">Book Now!</a>
+    </div>
+    <p class="trust"><span class="stars">★★★★★</span> &nbsp;<strong>5.0 stars on Google</strong> &nbsp;·&nbsp; Mon–Fri 9 AM – 5 PM</p>
+  </div>
+</section>
+
+<!-- trust strip -->
+<div class="strip">
+  <div class="wrap">
+    <div class="item">5.0 ★ on Google<span>7 reviews</span></div>
+    <div class="item">Local &amp; Independent<span>Based in Great Yarmouth</span></div>
+    <div class="item">Bathroom Fitting<span>Full installations</span></div>
+    <div class="item">Mon–Fri 9–5<span>Sat–Sun closed</span></div>
+  </div>
+</div>
+
+<!-- services -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">What We Do</span>
+      <h2>Plumbing Services for Your Home</h2>
+      <p>Straightforward, reliable plumbing work — done properly, by a local team you can reach on the phone.</p>
+    </div>
+    <div class="services-grid">
+      <div class="svc">
+        <div class="icon">
+          <svg viewBox="0 0 24 24"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 5.6L3 17.6V21h3.4l5.7-5.7a4.5 4.5 0 0 0 5.6-6L14.7 12l-2.7-2.7 2.7-3z"/><path d="M9 15l-4 4"/></svg>
+        </div>
+        <h3>Plumbing Services</h3>
+        <p>General plumbing services for homes and businesses across Great Yarmouth and East Anglia. If it involves pipes, taps or water, give us a call and we will sort it.</p>
+        <a class="link" href="tel:+447786373804">Call to book →</a>
+      </div>
+      <div class="svc">
+        <div class="icon">
+          <svg viewBox="0 0 24 24"><path d="M4 12h16v2a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5v-2z"/><path d="M6 12V6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v6"/><path d="M8 19l-1 2M16 19l1 2"/></svg>
+        </div>
+        <h3>Bathroom Fitting &amp; Installation</h3>
+        <p>Complete bathroom fitting and installation — from a fresh new bathroom to a full refit. Our most recent bathroom was finished in Oulton Broad in November 2026.</p>
+        <a class="link" href="tel:+447786373804">Call to book →</a>
+      </div>
+      <div class="svc cta-card">
+        <div class="icon">
+          <svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
+        </div>
+        <h3>Need a Plumber?</h3>
+        <p>Call us during opening hours and tell us what needs doing. We will talk it through and arrange a visit.</p>
+        <a class="btn btn-orange btn-sm" href="tel:+447786373804">Book Now!</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- about -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <span class="kicker" style="font-family:'Poppins',sans-serif;font-weight:700;font-size:14px;letter-spacing:3px;text-transform:uppercase;color:var(--blue)">About Us</span>
+        <h2>Your Local Plumbers in East Anglia</h2>
+        <p>Palmers Plumbing East Anglia Ltd is a plumbing business based in Great Yarmouth, serving homes and businesses across Great Yarmouth, Lowestoft and the wider East Anglia area.</p>
+        <p>From everyday plumbing services to full bathroom fitting and installation, we do the work properly and leave things tidy. Our customers rate us 5.0 stars on Google.</p>
+        <ul class="check-list">
+          <li>Plumbing services for homes &amp; businesses</li>
+          <li>Bathroom fitting &amp; installation</li>
+          <li>Based in Great Yarmouth — serving East Anglia</li>
+          <li>5.0-star rated on Google (7 reviews)</li>
+        </ul>
+        <a class="btn btn-blue" href="#contact">Get in Touch</a>
+      </div>
+      <div class="hours-card">
+        <h3>Opening Hours</h3>
+        <p class="hc-sub">Call or email us during opening hours — we will get back to you as soon as we can.</p>
+        <table class="hours-table">
+          <tr><td>Monday – Friday</td><td>9 AM – 5 PM</td></tr>
+          <tr><td>Saturday</td><td>Closed</td></tr>
+          <tr><td>Sunday</td><td>Closed</td></tr>
+        </table>
+        <div class="rating-box">
+          <span class="stars">★★★★★</span>
+          <p>5.0 stars · 7 Google reviews</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- recent work -->
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Recent Work</span>
+      <h2>Fresh From the Job</h2>
+      <p>A look at what we have been working on lately.</p>
+    </div>
+    <div class="work-card">
+      <span class="wk-tag">Bathroom Fitting</span>
+      <h3>Bathroom Finished in Oulton Broad</h3>
+      <p>A full bathroom finished this week in Oulton Broad — fitted and installed by the Palmers Plumbing team.</p>
+      <p class="wk-date"><strong>Completed:</strong> week of 27 November 2026 · Oulton Broad, Lowestoft</p>
+    </div>
+  </div>
+</section>
+
+<!-- service areas -->
+<section class="areas">
+  <div class="wrap">
+    <h2>Areas We Serve</h2>
+    <p>Proudly serving homes and businesses across the East Anglia coast and beyond.</p>
+    <div class="area-tags">
+      <span>Great Yarmouth</span>
+      <span>Lowestoft</span>
+      <span>Oulton Broad</span>
+      <span>East Anglia</span>
+    </div>
+  </div>
+</section>
+
+<!-- contact -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div>
+        <span class="kicker" style="font-family:'Poppins',sans-serif;font-weight:700;font-size:14px;letter-spacing:3px;text-transform:uppercase;color:var(--blue)">Contact Us</span>
+        <h2>Get in Touch</h2>
+        <p>Need a plumber, or planning a new bathroom? Call us, email us, or message us on Facebook — we will be happy to help.</p>
+        <div class="contact-line"><span class="cl-label">Phone</span><span><a href="tel:+447786373804">07786 373804</a></span></div>
+        <div class="contact-line"><span class="cl-label">WhatsApp</span><span><a href="https://wa.me/447786373804">Chat on WhatsApp</a></span></div>
+        <div class="contact-line"><span class="cl-label">Email</span><span><a href="mailto:ashley@palmers-plumbing.co.uk">ashley@palmers-plumbing.co.uk</a></span></div>
+        <div class="contact-line"><span class="cl-label">Address</span><span>Wellesley Rd, Great Yarmouth NR30 2AP</span></div>
+        <div class="contact-line"><span class="cl-label">Facebook</span><span><a href="https://www.facebook.com/people/Palmers-Plumbing-East-Anglia-Ltd/61558506058047/" target="_blank" rel="noopener">Palmers Plumbing East Anglia Ltd</a></span></div>
+        <div class="contact-line"><span class="cl-label">Hours</span><span>Mon–Fri 9 AM – 5 PM · Sat–Sun closed</span></div>
+      </div>
+      <div class="contact-card">
+        <h3>Book Your Plumber Today</h3>
+        <p>Call now during opening hours and tell us what needs doing — or send us a message on Facebook.</p>
+        <a class="big-phone" href="tel:+447786373804">07786 373804</a>
+        <p style="margin-bottom:0">Mon–Fri 9 AM – 5 PM</p>
+        <a class="btn btn-orange" href="tel:+447786373804">Book Now!</a>
+        <p class="alt">Prefer to write? Email <a href="mailto:ashley@palmers-plumbing.co.uk">ashley@palmers-plumbing.co.uk</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- footer -->
+<footer>
+  <div class="wrap">
+    <p class="f-brand">Palmers Plumbing East Anglia Ltd</p>
+    <p>Wellesley Rd, Great Yarmouth NR30 2AP &nbsp;·&nbsp; <a href="tel:+447786373804">07786 373804</a> &nbsp;·&nbsp; <a href="mailto:ashley@palmers-plumbing.co.uk">ashley@palmers-plumbing.co.uk</a></p>
+    <p style="margin-top:10px"><a href="https://www.facebook.com/people/Palmers-Plumbing-East-Anglia-Ltd/61558506058047/" target="_blank" rel="noopener">Find us on Facebook</a></p>
+    <p class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>
