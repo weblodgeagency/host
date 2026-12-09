@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plastering &amp; Specialist Rendering — Plymouth, Devon | APEX Render Specialists</title>
+<meta name="description" content="Devon based: Internal plastering, specialist render, metal fabrication & drylining. APEX Render Specialists, Plymouth, UK.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --clr-bg-alt:#f8f8f8; --clr-black:#000000; --clr-charcoal:#222222;
+  --clr-mid:#555555; --clr-muted:#888888; --clr-off-black:#111111;
+  --clr-off-white:#f5f5f5; --clr-rule:#e0e0e0; --clr-white:#ffffff;
+  --clr-apex-blue:#2f7de1;
+  --font-body:'Inter',system-ui,sans-serif;
+  --font-display:'Playfair Display',Georgia,serif;
+  --max-width:1200px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);color:var(--clr-black);background:var(--clr-white);line-height:1.6;font-size:1rem}
+h1,h2,h3,h4{font-family:var(--font-display);font-weight:700;line-height:1.1;color:var(--clr-black)}
+a{color:inherit;text-decoration:none}
+img,svg{display:block}
+.wrap{max-width:var(--max-width);margin:0 auto;padding:0 2rem}
+.eyebrow{font-size:.6875rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--clr-muted);margin-bottom:.625rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.75rem 1.75rem;font-family:var(--font-body);font-size:.6875rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;border:1.5px solid transparent;cursor:pointer;transition:background .32s cubic-bezier(.25,.1,.25,1),color .32s}
+.btn--primary{background:var(--clr-black);color:var(--clr-white);border-color:var(--clr-black)}
+.btn--primary:hover{background:var(--clr-charcoal);border-color:var(--clr-charcoal)}
+.btn--outline{background:transparent;color:var(--clr-black);border-color:var(--clr-black)}
+.btn--outline:hover{background:var(--clr-black);color:var(--clr-white)}
+.btn--white{background:var(--clr-white);color:var(--clr-black);border-color:var(--clr-white)}
+.btn--white:hover{background:var(--clr-bg-alt)}
+.btn--outline-white{background:transparent;color:var(--clr-white);border-color:rgba(255,255,255,.65)}
+.btn--outline-white:hover{background:var(--clr-white);color:var(--clr-black);border-color:var(--clr-white)}
+
+/* Header — fixed, white, hairline rule */
+.site-header{position:fixed;top:0;left:0;right:0;z-index:1000;height:60px;background:var(--clr-white);border-bottom:1px solid var(--clr-rule)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;max-width:var(--max-width);margin:0 auto}
+.brand{display:flex;align-items:center;gap:.75rem}
+.brand-name{font-family:var(--font-display);font-weight:900;font-size:1.25rem;letter-spacing:.04em;line-height:1}
+.brand-sub{display:block;font-family:var(--font-body);font-size:.5625rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--clr-muted);margin-top:.2rem}
+.nav-menu{display:flex;align-items:center;gap:2rem;list-style:none}
+.nav-link{font-size:.8125rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--clr-charcoal)}
+.nav-link:hover{color:var(--clr-black)}
+.nav-cta{padding:.6rem 1.25rem}
+@media(max-width:760px){.nav-menu{display:none}}
+
+/* Hero — dark panel standing in for the photo hero, white Playfair type over a dark gradient */
+.hero{position:relative;margin-top:60px;min-height:440px;height:65vh;overflow:hidden;background:var(--clr-off-black)}
+.hero::before{content:"";position:absolute;inset:0;background:
+  repeating-linear-gradient(115deg,rgba(255,255,255,.035) 0 2px,transparent 2px 26px),
+  linear-gradient(160deg,#1a1a1a 0%,#000 70%)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.65) 0%,transparent 55%)}
+.hero-inner{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:4rem}
+.hero .eyebrow{color:rgba(255,255,255,.65)}
+.hero-title{font-family:var(--font-display);font-size:clamp(1.75rem,4vw,3rem);font-weight:900;line-height:1.05;color:var(--clr-white);max-width:22ch;margin-bottom:.875rem}
+.hero-intro{font-size:1.0625rem;color:rgba(255,255,255,.82);max-width:52ch;line-height:1.7;margin-bottom:1.75rem}
+.hero-actions{display:flex;gap:.875rem;flex-wrap:wrap}
+
+/* Trust strip */
+.trust{border-bottom:1px solid var(--clr-rule);background:var(--clr-white)}
+.trust-inner{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
+.trust-cell{padding:1.75rem 1rem;border-right:1px solid var(--clr-rule)}
+.trust-cell:last-child{border-right:none}
+.trust-num{font-family:var(--font-display);font-size:clamp(1.5rem,3vw,2.25rem);font-weight:700;color:var(--clr-black);line-height:1.1}
+.trust-label{font-size:.6875rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--clr-muted);margin-top:.35rem}
+@media(max-width:600px){.trust-inner{grid-template-columns:1fr}.trust-cell{border-right:none;border-bottom:1px solid var(--clr-rule)}.trust-cell:last-child{border-bottom:none}}
+
+/* Sections */
+.section{padding:6rem 0}
+.section--alt{background:var(--clr-bg-alt)}
+.section-title{font-family:var(--font-display);font-size:clamp(1.5rem,3vw,2.25rem);font-weight:700;color:var(--clr-black);margin-bottom:.75rem}
+.section-intro{font-size:1.0625rem;color:var(--clr-mid);max-width:52ch;line-height:1.7;margin-bottom:2.5rem}
+
+/* Services — numbered cards with hairline rules, alternating off-white */
+.services-grid{display:grid;grid-template-columns:repeat(2,1fr)}
+.service-card{padding:28px 24px;border-right:1px solid var(--clr-rule);border-bottom:1px solid var(--clr-rule);background:var(--clr-white);display:flex;flex-direction:column;gap:.75rem}
+.service-card:nth-child(even){background:var(--clr-bg-alt)}
+.service-num{font-size:.625rem;font-weight:500;letter-spacing:.16em;color:var(--clr-muted)}
+.service-card h3{font-size:1.375rem}
+.service-card p{font-size:.9375rem;color:var(--clr-mid);line-height:1.7}
+@media(max-width:700px){.services-grid{grid-template-columns:1fr}.service-card{border-right:none}}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.about-grid p{color:var(--clr-mid);line-height:1.7;margin-bottom:1.25rem}
+.check-list{list-style:none}
+.check-list li{padding:.55rem 0 .55rem 1.75rem;position:relative;color:var(--clr-charcoal);font-size:.9375rem;border-bottom:1px solid var(--clr-rule)}
+.check-list li::before{content:"\2713";position:absolute;left:0;color:var(--clr-black);font-weight:600}
+@media(max-width:760px){.about-grid{grid-template-columns:1fr;gap:2rem}}
+
+/* Recent work — styled panels, no photos */
+.work-panels{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.work-panel{aspect-ratio:4/3;border:1px solid var(--clr-rule);display:flex;align-items:flex-end;padding:1.25rem;position:relative;overflow:hidden}
+.work-panel::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(0,0,0,.04) 0 2px,transparent 2px 22px)}
+.work-panel span{position:relative;font-family:var(--font-display);font-weight:700;font-size:1.125rem;color:var(--clr-charcoal)}
+.work-panel small{display:block;font-family:var(--font-body);font-size:.6875rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--clr-muted);margin-top:.25rem}
+.wp-1{background:linear-gradient(150deg,#f5f5f5,#e8e8e8)}
+.wp-2{background:linear-gradient(150deg,#efefef,#dcdcdc)}
+.wp-3{background:linear-gradient(150deg,#f8f8f8,#e2e2e2)}
+@media(max-width:700px){.work-panels{grid-template-columns:1fr}}
+
+/* Contact — black band */
+.contact-band{background:var(--clr-black);color:var(--clr-white);padding:6rem 0}
+.contact-band .eyebrow{color:rgba(255,255,255,.6)}
+.contact-band h2{font-family:var(--font-display);font-size:clamp(1.5rem,3vw,2.25rem);font-weight:700;color:var(--clr-white);margin-bottom:.75rem}
+.contact-band p{color:rgba(255,255,255,.75);max-width:52ch;line-height:1.7;margin-bottom:2rem}
+.contact-rows{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-bottom:2.5rem}
+.contact-row{border-top:1px solid rgba(255,255,255,.25);padding-top:1rem}
+.contact-row .label{font-size:.625rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-bottom:.35rem}
+.contact-row a{font-size:1rem;color:var(--clr-white);word-break:break-word}
+.contact-row a:hover{text-decoration:underline}
+@media(max-width:700px){.contact-rows{grid-template-columns:1fr}}
+
+/* Footer */
+.site-footer{background:var(--clr-white);border-top:1px solid var(--clr-rule);padding:2.5rem 0 2rem}
+.footer-inner{display:flex;justify-content:space-between;align-items:flex-start;gap:2rem;flex-wrap:wrap}
+.footer-inner p{font-size:.8125rem;color:var(--clr-muted);line-height:1.7}
+.footer-inner .demo-note{font-size:.8125rem;color:var(--clr-muted);line-height:1.7}
+.footer-inner a{color:var(--clr-black);text-decoration:underline}
+.copyright{margin-top:2rem;padding-top:1.5rem;border-top:1px solid var(--clr-rule);font-size:.75rem;color:var(--clr-muted)}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="APEX Render Specialists — home">
+      <!-- Recreated logo: black circular badge, stylised house/roof forming an "A" in blue and white -->
+      <svg width="40" height="40" viewBox="0 0 48 48" role="img" aria-label="APEX Render Specialists logo">
+        <circle cx="24" cy="24" r="23" fill="#000000"/>
+        <circle cx="24" cy="24" r="23" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.35"/>
+        <path d="M24 10 L38 34 H32.5 L24 19.5 L15.5 34 H10 Z" fill="#2f7de1"/>
+        <path d="M20.5 27.5 H27.5 L29.5 34 H26.5 L24 29.5 L21.5 34 H18.5 Z" fill="#ffffff"/>
+      </svg>
+      <span>
+        <span class="brand-name">APEX</span>
+        <span class="brand-sub">Render Specialists</span>
+      </span>
+    </a>
+    <nav aria-label="Main navigation">
+      <ul class="nav-menu">
+        <li><a class="nav-link" href="#services">Services</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#work">Recent Work</a></li>
+        <li><a class="btn btn--primary nav-cta" href="#contact">Get a Quote</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Plastering &amp; Rendering — Plymouth, Devon</p>
+      <h1 class="hero-title">Plastering &amp; specialist rendering across Plymouth &amp; Devon</h1>
+      <p class="hero-intro">Devon based: Internal plastering, specialist render, metal fabrication &amp; drylining.</p>
+      <div class="hero-actions">
+        <a class="btn btn--white" href="tel:+447599353480">Call 07599 353480</a>
+        <a class="btn btn--outline-white" href="#services">Our Services &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust strip — figures from the APEX Facebook page -->
+  <section class="trust" aria-label="About APEX on Facebook">
+    <div class="wrap trust-inner">
+      <div class="trust-cell">
+        <div class="trust-num">4.6K</div>
+        <div class="trust-label">Followers on Facebook</div>
+      </div>
+      <div class="trust-cell">
+        <div class="trust-num">100%</div>
+        <div class="trust-label">Recommend APEX</div>
+      </div>
+      <div class="trust-cell">
+        <div class="trust-num">12</div>
+        <div class="trust-label">Facebook Reviews</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <p class="eyebrow">What We Do</p>
+      <h2 class="section-title">Specialist plastering &amp; rendering</h2>
+      <p class="section-intro">Four core services, carried out by APEX Render Specialists for homes and businesses in Plymouth and across Devon.</p>
+      <div class="services-grid">
+        <article class="service-card">
+          <span class="service-num">01</span>
+          <h3>Internal Plastering</h3>
+          <p>Smooth, clean internal plastering for homes and commercial spaces — finished to a high standard, ready for decorating.</p>
+        </article>
+        <article class="service-card">
+          <span class="service-num">02</span>
+          <h3>Specialist Render</h3>
+          <p>Specialist external render systems that protect and transform the outside of a property, applied with care and attention to detail.</p>
+        </article>
+        <article class="service-card">
+          <span class="service-num">03</span>
+          <h3>Metal Fabrication</h3>
+          <p>Metal fabrication work carried out alongside our plastering and rendering services, for projects that need a bespoke metal element.</p>
+        </article>
+        <article class="service-card">
+          <span class="service-num">04</span>
+          <h3>Drylining</h3>
+          <p>Drylining for new walls and refurbishments — a fast, clean way to create smooth internal surfaces, ready for plastering.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section section--alt" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <p class="eyebrow">About APEX</p>
+        <h2 class="section-title">Devon based, specialist led</h2>
+        <p>APEX Render Specialists are based in Plymouth, Devon, carrying out internal plastering, specialist render, metal fabrication and drylining.</p>
+        <p>Every project is approached with the same care — proper preparation, the right materials for the job, and a finish we are proud to put our name to.</p>
+      </div>
+      <ul class="check-list">
+        <li>Internal plastering</li>
+        <li>Specialist render</li>
+        <li>Metal fabrication</li>
+        <li>Drylining</li>
+        <li>Based in Plymouth, Devon</li>
+        <li>Recommended by 100% of reviewers on Facebook</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Recent work -->
+  <section class="section" id="work">
+    <div class="wrap">
+      <p class="eyebrow">Recent Work</p>
+      <h2 class="section-title">External render — latest project</h2>
+      <p class="section-intro">Our most recent project album, External render, with new photos added in December 2026. See the full album and more of our work on our Facebook page.</p>
+      <div class="work-panels">
+        <div class="work-panel wp-1"><span>External Render<small>Latest Project &middot; Dec 2026</small></span></div>
+        <div class="work-panel wp-2"><span>Specialist Render<small>Plymouth &middot; Devon</small></span></div>
+        <div class="work-panel wp-3"><span>Internal Plastering<small>Plymouth &middot; Devon</small></span></div>
+      </div>
+      <p style="margin-top:2rem"><a class="btn btn--outline" href="https://www.facebook.com/p/APEX-Render-specialists-61572984444036" target="_blank" rel="noopener">See Our Work on Facebook &rarr;</a></p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact-band" id="contact">
+    <div class="wrap">
+      <p class="eyebrow">Get in Touch</p>
+      <h2>Talk to us about your project</h2>
+      <p>Call, email or message us on Facebook — tell us about your property and what you need, and we will take it from there.</p>
+      <div class="contact-rows">
+        <div class="contact-row">
+          <div class="label">Phone</div>
+          <a href="tel:+447599353480">07599 353480</a>
+        </div>
+        <div class="contact-row">
+          <div class="label">Email</div>
+          <a href="mailto:Apexrenderspecialist@icloud.com">Apexrenderspecialist@icloud.com</a>
+        </div>
+        <div class="contact-row">
+          <div class="label">Facebook</div>
+          <a href="https://www.facebook.com/p/APEX-Render-specialists-61572984444036" target="_blank" rel="noopener">APEX Render Specialists</a>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn--white" href="tel:+447599353480">Call Now</a>
+        <a class="btn btn--outline-white" href="mailto:Apexrenderspecialist@icloud.com">Email Us</a>
+        <a class="btn btn--outline-white" href="https://www.facebook.com/p/APEX-Render-specialists-61572984444036" target="_blank" rel="noopener">Message on Facebook</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <p><strong style="color:#000">APEX Render Specialists</strong><br>
+      Plymouth, Devon, UK<br>
+      Internal plastering &middot; Specialist render &middot; Metal fabrication &middot; Drylining</p>
+    </div>
+    <p class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.<br>
+    Contact APEX Render Specialists directly on <a href="tel:+447599353480">07599 353480</a> or <a href="mailto:Apexrenderspecialist@icloud.com">Apexrenderspecialist@icloud.com</a>.</p>
+  </div>
+  <div class="wrap copyright">&copy; 2026 APEX Render Specialists — Plymouth, Devon, UK. Free preview demo by WebLodge.</div>
+</footer>
+
+</body>
+</html>
