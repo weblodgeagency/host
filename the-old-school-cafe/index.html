@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Old School Cafe | Cafe in Durham</title>
+<meta name="description" content="The Old School Cafe — a community cafe at St Margaret's Centre, Margery Lane, Durham. Breakfast, lunch and afternoon tea.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#ffffff;
+    --ink:#0c0c0b;
+    --gold:#f3c54b;
+    --band:#f2f2f2;
+    --band-ink:#595354;
+    --line:#e5e5e5;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:"Open Sans",sans-serif;font-weight:400;color:var(--ink);background:var(--bg);line-height:1.7;font-size:16px}
+  a{color:var(--ink);text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+
+  /* Header — centred wordmark, like Brio's centred logo header */
+  header{padding:34px 0 26px;text-align:center;border-bottom:1px solid var(--line)}
+  .wordmark{font-size:30px;letter-spacing:.14em;text-transform:uppercase;font-weight:400;line-height:1.25}
+  .wordmark span{display:block;font-size:13px;letter-spacing:.34em;color:var(--band-ink);margin-top:8px}
+  nav{margin-top:22px}
+  nav a{display:inline-block;margin:0 18px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--band-ink)}
+  nav a:hover{color:var(--ink)}
+
+  /* Hero — typographic banner in place of Brio's big photo hero */
+  .hero{background:var(--gold);text-align:center;padding:84px 24px 76px}
+  .hero h1{font-size:52px;font-weight:400;line-height:1.15;letter-spacing:.02em;color:#fff;text-transform:uppercase}
+  .hero .rule{width:64px;height:2px;background:#fff;margin:26px auto}
+  .hero p{font-size:19px;color:#fff;max-width:640px;margin:0 auto}
+  .hero .btn{margin-top:34px}
+
+  .btn{display:inline-block;background:var(--gold);color:#fff;font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:15px 34px;border:2px solid var(--gold);transition:background .2s,border-color .2s}
+  .btn:hover{background:#e0ac2e;border-color:#e0ac2e}
+  .btn.ghost{background:#fff;color:var(--gold);border-color:var(--gold)}
+  .btn.ghost:hover{background:var(--gold);color:#fff}
+
+  /* Sections — Brio's centred headings with thin divider */
+  section{padding:72px 0;text-align:center}
+  .kicker{font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--band-ink)}
+  h2{font-size:30px;font-weight:400;letter-spacing:.06em;text-transform:uppercase;margin:12px 0 0}
+  .divider{width:64px;height:1px;background:var(--ink);margin:22px auto 0}
+  .lede{max-width:680px;margin:26px auto 0;font-size:17px;color:#333}
+  .lede strong{font-weight:700}
+
+  /* Cards — Brio's Collections row */
+  .cards{display:flex;flex-wrap:wrap;gap:28px;justify-content:center;margin-top:48px}
+  .card{flex:1 1 260px;max-width:320px;border:1px solid var(--line);padding:38px 28px 34px;text-align:center}
+  .card .icon{font-size:34px;line-height:1;margin-bottom:18px}
+  .card h3{font-size:17px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
+  .card p{font-size:15px;color:var(--band-ink)}
+
+  /* Popular now — gold-tinted feature panel */
+  .feature{background:#fdf6e3;border:1px solid #f0dc9a;max-width:760px;margin:48px auto 0;padding:44px 36px}
+  .feature .tag{display:inline-block;background:var(--gold);color:#fff;font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;padding:7px 16px;margin-bottom:20px}
+  .feature h3{font-size:26px;font-weight:400;text-transform:uppercase;letter-spacing:.05em}
+  .feature p{margin-top:14px;font-size:16px;color:#333}
+  .feature .ingredients{margin-top:16px;font-size:15px;color:var(--band-ink);letter-spacing:.02em}
+  .feature .date{margin-top:18px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--band-ink)}
+
+  /* Visit band — Brio's grey scheme-2 band */
+  .visit{background:var(--band);color:var(--band-ink)}
+  .visit h2{color:var(--ink)}
+  .visit .divider{background:var(--band-ink)}
+  .visit-grid{display:flex;flex-wrap:wrap;gap:28px;justify-content:center;margin-top:44px;text-align:left}
+  .visit-box{flex:1 1 240px;max-width:320px}
+  .visit-box h3{font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--ink);margin-bottom:10px}
+  .visit-box p,.visit-box a{font-size:15px;color:var(--band-ink)}
+  .visit-box a{border-bottom:1px solid var(--gold)}
+  .visit-box a:hover{color:var(--ink)}
+  .visit .cta{margin-top:44px}
+
+  footer{background:var(--ink);color:#fff;text-align:center;padding:44px 24px}
+  footer .fname{font-size:20px;letter-spacing:.14em;text-transform:uppercase}
+  footer p{font-size:14px;color:#bbb;margin-top:10px}
+  footer a{color:var(--gold);border-bottom:1px solid var(--gold)}
+  footer .demo{margin-top:22px;font-size:13px;color:#999}
+  footer .demo a{color:#ccc;border-bottom-color:#666}
+
+  @media (max-width:640px){
+    .hero h1{font-size:34px}
+    .wordmark{font-size:22px}
+    section{padding:52px 0}
+    nav a{margin:0 10px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="wordmark">The Old School Cafe<span>St Margaret&rsquo;s Centre &middot; Durham &middot; Est. 2019</span></div>
+    <nav>
+      <a href="#cafe">Our Caf&eacute;</a>
+      <a href="#popular">Popular Now</a>
+      <a href="#visit">Find Us</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>Breakfast, Lunch<br>&amp; Afternoon Tea</h1>
+    <div class="rule"></div>
+    <p>A friendly community caf&eacute; at St Margaret&rsquo;s Centre, Margery Lane, Durham.</p>
+    <a class="btn" href="#visit" style="background:#fff;color:#b98f1d;border-color:#fff">Pop In &amp; See Us</a>
+  </div>
+</div>
+
+<section id="cafe">
+  <div class="wrap">
+    <p class="kicker">Choose Your Caf&eacute; Adventure</p>
+    <h2>Our Caf&eacute;</h2>
+    <div class="divider"></div>
+    <p class="lede">A warm welcome is always on the menu. The Old School Cafe is a community caf&eacute; in the heart of Durham, serving breakfast and lunch, afternoon tea, and a friendly space where everyone is welcome.</p>
+
+    <div class="cards">
+      <div class="card">
+        <div class="icon">&#9749;</div>
+        <h3>Breakfast &amp; Lunch</h3>
+        <p>Start the day with us or pop in for lunch &mdash; good food, served with a smile, in a relaxed community space.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#127856;</div>
+        <h3>Afternoon Tea</h3>
+        <p>Afternoon tea at The Old School Cafe &mdash; the perfect excuse to slow down, catch up and enjoy something special.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#9829;</div>
+        <h3>Community Space</h3>
+        <p>More than a caf&eacute; &mdash; a community space at St Margaret&rsquo;s Centre where neighbours meet and everyone is welcome.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="popular" style="padding-top:0">
+  <div class="wrap">
+    <p class="kicker">Popular Now!</p>
+    <h2>Fresh From The Kitchen</h2>
+    <div class="divider"></div>
+    <div class="feature">
+      <span class="tag">Christmas Special</span>
+      <h3>Christmas in a Bun</h3>
+      <p>Our festive special &mdash; Christmas dinner, tucked into a soft brioche bun.</p>
+      <p class="ingredients">Brioche bun &middot; pigs in blankets &middot; stuffing &middot; cranberry sauce &middot; gravy</p>
+      <p class="date">On the menu now &mdash; shared 4 December 2026</p>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <p class="kicker">Pop In &amp; See Us</p>
+    <h2>Find Us</h2>
+    <div class="divider"></div>
+    <p class="lede" style="color:var(--band-ink)">We can&rsquo;t wait to see you! You&rsquo;ll find us at St Margaret&rsquo;s Centre on Margery Lane, Durham.</p>
+    <div class="visit-grid">
+      <div class="visit-box">
+        <h3>Visit</h3>
+        <p>St Margarets Centre<br>Margery Lane<br>Durham DH1 5TU</p>
+      </div>
+      <div class="visit-box">
+        <h3>Call Us</h3>
+        <p><a href="tel:+441913848100">+44 191 384 8100</a></p>
+        <p style="margin-top:8px">Call us for today&rsquo;s opening times.</p>
+      </div>
+      <div class="visit-box">
+        <h3>Follow Us</h3>
+        <p><a href="https://www.facebook.com/oldschoolcafedurham">Facebook &mdash; The Old School Cafe</a></p>
+        <p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=The+Old+School+Cafe+St+Margarets+Centre+Margery+Lane+Durham">Find us on Google Maps</a></p>
+      </div>
+    </div>
+    <div class="cta">
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=The+Old+School+Cafe+St+Margarets+Centre+Margery+Lane+Durham">Get Directions</a>
+      &nbsp;
+      <a class="btn ghost" href="tel:+441913848100">Call +44 191 384 8100</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fname">The Old School Cafe</div>
+    <p>St Margarets Centre, Margery Lane, Durham DH1 5TU &middot; <a href="tel:+441913848100">+44 191 384 8100</a></p>
+    <p class="demo">This is a free preview demo website made by <a href="https://weblodge.agency">WebLodge</a> for The Old School Cafe.</p>
+  </div>
+</footer>
+
+</body>
+</html>
