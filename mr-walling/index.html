@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plastering &amp; Building in Plymouth | M.R.Walling</title>
+<meta name="description" content="M.R.Walling — 25+ years of experience in bricklaying & rendering. Plastering, partition walls, concrete and screed flooring, hard landscaping, decking, patios and fencing in Plymouth.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,700;0,900;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --clr-black:#000000; --clr-charcoal:#222222; --clr-off-black:#111111;
+  --clr-off-white:#f5f5f5; --clr-bg-alt:#f8f8f8; --clr-mid:#555555;
+  --clr-muted:#888888; --clr-rule:#e0e0e0; --clr-white:#ffffff;
+  --clr-gold:#c9a227;
+  --font-body:'Inter',system-ui,sans-serif;
+  --font-display:'Playfair Display',Georgia,serif;
+  --header-height:60px; --max-width:1200px;
+  --sp-xs:0.5rem; --sp-sm:1rem; --sp-md:2rem; --sp-lg:4rem; --sp-xl:6rem;
+  --dur-fast:180ms; --ease:cubic-bezier(0.25,0.1,0.25,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);font-size:15px;color:var(--clr-charcoal);background:var(--clr-white);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--font-display);font-weight:700;line-height:1.1;color:var(--clr-black)}
+a{color:inherit;text-decoration:none}
+.container{width:100%;max-width:var(--max-width);margin:0 auto;padding:0 var(--sp-md)}
+.section{padding:var(--sp-xl) 0}
+.section--sm{padding:var(--sp-lg) 0}
+.section-eyebrow{font-size:0.6875rem;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:var(--clr-muted);margin-bottom:0.75rem}
+.section-title{font-size:clamp(1.75rem,4vw,2.5rem);margin-bottom:1rem}
+.section-intro{font-size:0.9375rem;color:var(--clr-mid);line-height:1.75;max-width:760px}
+.btn{display:inline-flex;align-items:center;gap:0.5rem;padding:0.75rem 1.75rem;font-family:var(--font-body);font-size:0.6875rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;border:1.5px solid transparent;cursor:pointer;transition:background var(--dur-fast) var(--ease),color var(--dur-fast) var(--ease),border-color var(--dur-fast) var(--ease);white-space:nowrap}
+.btn--primary{background:var(--clr-black);color:var(--clr-white);border-color:var(--clr-black)}
+.btn--primary:hover{background:var(--clr-charcoal);border-color:var(--clr-charcoal)}
+.btn--outline{background:transparent;color:var(--clr-black);border-color:var(--clr-black)}
+.btn--outline:hover{background:var(--clr-black);color:var(--clr-white)}
+.btn--outline-white{background:transparent;color:var(--clr-white);border-color:rgba(255,255,255,.65)}
+.btn--outline-white:hover{background:var(--clr-white);color:var(--clr-black);border-color:var(--clr-white)}
+
+/* ---- HEADER ---- */
+.site-header{position:fixed;top:0;left:0;right:0;z-index:1000;height:var(--header-height);background:var(--clr-white);border-bottom:1px solid var(--clr-rule)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 var(--sp-md);max-width:var(--max-width);margin:0 auto}
+.brand{display:flex;align-items:center;gap:0.75rem}
+.brand-badge{width:40px;height:40px;flex-shrink:0;border-radius:50%;background:var(--clr-black);border:2px solid var(--clr-gold);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:900;font-size:0.7rem;letter-spacing:0.04em;color:var(--clr-gold)}
+.brand-name{font-family:var(--font-display);font-size:1.0625rem;font-weight:700;letter-spacing:0.06em;color:var(--clr-black)}
+.brand-sub{display:block;font-family:var(--font-body);font-size:0.5625rem;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--clr-muted)}
+.site-nav{display:flex;align-items:center;gap:2rem}
+.site-nav a{font-size:0.6875rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--clr-charcoal);transition:color var(--dur-fast) var(--ease)}
+.site-nav a:hover{color:var(--clr-black)}
+.header-phone{font-size:0.8125rem;font-weight:600;color:var(--clr-black)}
+@media (max-width:768px){.site-nav{display:none}}
+
+/* ---- WORDMARK HERO ---- */
+.wordmark-hero{padding:calc(var(--header-height) + 1.5rem) var(--sp-md) 2rem;background:var(--clr-white);border-bottom:1px solid var(--clr-rule);text-align:center}
+.wordmark-display{font-family:var(--font-display);font-size:clamp(3.25rem,11vw,7.5rem);font-weight:900;color:var(--clr-black);letter-spacing:-0.01em;line-height:1;margin-bottom:0.25rem}
+.wordmark-display .gold{color:var(--clr-gold)}
+.wordmark-sub{font-family:var(--font-body);font-size:0.6875rem;font-weight:500;letter-spacing:0.28em;text-transform:uppercase;color:var(--clr-charcoal);margin-bottom:1.25rem}
+.wordmark-tagline{font-family:var(--font-display);font-size:1rem;font-style:italic;color:var(--clr-mid);margin-bottom:1.25rem}
+.wordmark-intro{font-size:0.9375rem;color:var(--clr-mid);max-width:540px;margin:0 auto 2rem;line-height:1.75}
+.wordmark-actions{display:flex;justify-content:center;align-items:center;gap:1rem;flex-wrap:wrap}
+
+/* ---- PLASTER TEXTURE BAND (photo-less decorative band, pure CSS) ---- */
+.texture-band{height:120px;background:
+  repeating-linear-gradient(115deg,rgba(0,0,0,0.025) 0 2px,transparent 2px 9px),
+  repeating-linear-gradient(25deg,rgba(0,0,0,0.02) 0 1px,transparent 1px 7px),
+  linear-gradient(180deg,var(--clr-off-white),var(--clr-bg-alt));
+  border-bottom:1px solid var(--clr-rule)}
+
+/* ---- TRUST BAR ---- */
+.trust-bar{background:var(--clr-bg-alt);border-bottom:1px solid var(--clr-rule);padding:1.25rem 0}
+.trust-bar-inner{display:flex;align-items:stretch;justify-content:space-around}
+.trust-item{display:flex;flex-direction:column;align-items:center;gap:0.25rem;text-align:center;flex:1;padding:0 1rem;border-right:1px solid var(--clr-rule)}
+.trust-item:last-child{border-right:none}
+.trust-item-number{font-family:var(--font-display);font-size:1.5rem;font-weight:900;color:var(--clr-black);line-height:1}
+.trust-item-label{font-size:0.625rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--clr-muted)}
+@media (max-width:640px){.trust-bar-inner{flex-wrap:wrap;gap:1rem}.trust-item{flex:1 1 40%;border-right:none}}
+
+/* ---- SERVICES GRID ---- */
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--clr-rule);margin-top:var(--sp-lg)}
+.service-card{padding:28px 24px;border-right:1px solid var(--clr-rule);border-bottom:1px solid var(--clr-rule);background:var(--clr-white);display:flex;flex-direction:column;min-height:180px}
+.service-card:nth-child(3n){border-right:none}
+.service-card:nth-last-child(-n+3){border-bottom:none}
+.service-card:nth-child(even){background:var(--clr-bg-alt)}
+.service-card-num{font-family:var(--font-body);font-size:0.6875rem;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:var(--clr-muted);margin-bottom:0.75rem}
+.service-card-title{font-family:var(--font-display);font-size:1rem;font-weight:700;color:var(--clr-black);line-height:1.2;margin-bottom:0.5rem}
+.service-card-text{font-size:0.8125rem;color:var(--clr-mid);line-height:1.65;flex-grow:1}
+@media (max-width:768px){.services-grid{grid-template-columns:1fr}.service-card{border-right:none}.service-card:nth-last-child(-n+3){border-bottom:1px solid var(--clr-rule)}.service-card:last-child{border-bottom:none}}
+
+/* ---- ABOUT / INTRO ---- */
+.service-intro{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-xl);align-items:start}
+.service-intro-content p{color:var(--clr-mid);line-height:1.75;margin-bottom:1rem;font-size:0.9375rem}
+.service-intro-content h3{font-size:1.0625rem;margin-top:1.5rem;margin-bottom:0.625rem}
+.check-list{list-style:none;margin-top:0.5rem}
+.check-list li{font-size:0.9375rem;color:var(--clr-mid);line-height:1.75;padding-left:1.5rem;position:relative;margin-bottom:0.5rem}
+.check-list li::before{content:"\2713";position:absolute;left:0;color:var(--clr-black);font-weight:600}
+.post-card{background:var(--clr-bg-alt);border-left:3px solid var(--clr-black);padding:1.5rem 1.25rem;position:sticky;top:calc(var(--header-height) + var(--sp-md))}
+.post-card-label{font-size:0.625rem;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:var(--clr-muted);margin-bottom:0.75rem}
+.post-card blockquote{font-family:var(--font-display);font-style:italic;font-size:1.0625rem;line-height:1.6;color:var(--clr-charcoal);margin-bottom:0.75rem}
+.post-card-date{font-size:0.75rem;color:var(--clr-muted)}
+@media (max-width:768px){.service-intro{grid-template-columns:1fr}.post-card{position:static}}
+
+/* ---- CONTACT BAND ---- */
+.contact-band{background:var(--clr-off-black);color:var(--clr-white)}
+.contact-band h2{color:var(--clr-white)}
+.contact-band .section-intro{color:rgba(255,255,255,0.72)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-xl);margin-top:var(--sp-lg)}
+.contact-item{display:flex;gap:0.75rem;margin-bottom:1.25rem}
+.contact-label{font-size:0.625rem;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.35);width:64px;flex-shrink:0;padding-top:2px}
+.contact-value{font-size:0.9375rem;color:rgba(255,255,255,0.85);line-height:1.65}
+.contact-value a{color:var(--clr-white);border-bottom:1px solid rgba(255,255,255,0.4)}
+.contact-value a:hover{border-bottom-color:var(--clr-white)}
+.hours-table{width:100%;border-collapse:collapse;font-size:0.9375rem}
+.hours-table td{padding:0.5rem 0;border-bottom:1px solid rgba(255,255,255,0.08);color:rgba(255,255,255,0.85)}
+.hours-table td:last-child{text-align:right;color:rgba(255,255,255,0.6)}
+.hours-table tr:last-child td{border-bottom:none}
+.contact-actions{display:flex;gap:1rem;flex-wrap:wrap;margin-top:var(--sp-md)}
+@media (max-width:768px){.contact-grid{grid-template-columns:1fr}}
+
+/* ---- FOOTER ---- */
+.site-footer{background:var(--clr-off-black);padding:var(--sp-xl) 0 var(--sp-md);border-top:1px solid rgba(255,255,255,0.08)}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:var(--sp-lg);padding-bottom:var(--sp-lg);border-bottom:1px solid rgba(255,255,255,0.08);margin-bottom:var(--sp-md)}
+.footer-wordmark{font-family:var(--font-display);font-size:1.25rem;font-weight:700;letter-spacing:0.06em;color:var(--clr-white);margin-bottom:0.75rem}
+.footer-brand-text{font-size:0.9375rem;line-height:1.65;color:rgba(255,255,255,0.7);margin-bottom:1.25rem;max-width:240px}
+.footer-col-title{font-family:var(--font-body);font-size:0.625rem;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:var(--clr-white);margin-bottom:0.875rem}
+.footer-links{display:flex;flex-direction:column;gap:0.55rem}
+.footer-link{font-size:0.9375rem;color:rgba(255,255,255,0.72);transition:color var(--dur-fast) var(--ease)}
+.footer-link:hover{color:var(--clr-white)}
+.footer-areas{font-size:0.875rem;color:rgba(255,255,255,0.6);line-height:1.8}
+.footer-bottom{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.footer-bottom p{font-size:0.8125rem;color:rgba(255,255,255,0.55)}
+.footer-bottom a{color:rgba(255,255,255,0.75)}
+.footer-bottom a:hover{color:var(--clr-white)}
+@media (max-width:768px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="M.R.Walling — home">
+      <span class="brand-badge" aria-hidden="true">MR</span>
+      <span>
+        <span class="brand-name">M.R.WALLING</span>
+        <span class="brand-sub">Plastering &amp; Building</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="header-phone" href="tel:+447955911082">07955 911082</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="wordmark-hero">
+    <h1 class="wordmark-display">M.R.<span class="gold">WALLING</span></h1>
+    <p class="wordmark-sub">Plastering &amp; Building &middot; Plymouth</p>
+    <p class="wordmark-tagline">25+ years of experience in bricklaying &amp; rendering.</p>
+    <p class="wordmark-intro">Experienced in plastering, partition walls, concrete and screed flooring, hard landscaping, decking, patios and fencing.</p>
+    <div class="wordmark-actions">
+      <a class="btn btn--primary" href="tel:+447955911082">Call 07955 911082</a>
+      <a class="btn btn--outline" href="mailto:Mrwalling46@gmail.com">Email Us</a>
+    </div>
+  </section>
+
+  <div class="texture-band" aria-hidden="true"></div>
+
+  <!-- TRUST BAR -->
+  <div class="trust-bar">
+    <div class="container trust-bar-inner">
+      <div class="trust-item">
+        <span class="trust-item-number">25+</span>
+        <span class="trust-item-label">Years of Experience</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-item-number">5.0</span>
+        <span class="trust-item-label">Stars on Google</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-item-number">5</span>
+        <span class="trust-item-label">Google Reviews</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-item-number">Plymouth</span>
+        <span class="trust-item-label">Based in Plymouth, UK</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="container">
+      <p class="section-eyebrow">What We Do</p>
+      <h2 class="section-title">Plastering, building &amp; outdoor work</h2>
+      <p class="section-intro">M.R.Walling is run by Michael Rambridge, with 25+ years of experience in bricklaying &amp; rendering. Every job is handled by an experienced plasterer and builder — inside the home and out in the garden.</p>
+      <div class="services-grid">
+        <article class="service-card">
+          <p class="service-card-num">01</p>
+          <h3 class="service-card-title">Plastering</h3>
+          <p class="service-card-text">Experienced plastering for homes and renovations, finished to a smooth, clean standard.</p>
+        </article>
+        <article class="service-card">
+          <p class="service-card-num">02</p>
+          <h3 class="service-card-title">Rendering</h3>
+          <p class="service-card-text">Rendering work built on 25+ years of bricklaying and rendering experience.</p>
+        </article>
+        <article class="service-card">
+          <p class="service-card-num">03</p>
+          <h3 class="service-card-title">Bricklaying</h3>
+          <p class="service-card-text">Bricklaying for extensions, repairs and garden walls, carried out by an experienced bricklayer.</p>
+        </article>
+        <article class="service-card">
+          <p class="service-card-num">04</p>
+          <h3 class="service-card-title">Partition Walls</h3>
+          <p class="service-card-text">Partition walls to reshape rooms and make better use of the space in your home.</p>
+        </article>
+        <article class="service-card">
+          <p class="service-card-num">05</p>
+          <h3 class="service-card-title">Concrete &amp; Screed Flooring</h3>
+          <p class="service-card-text">Concrete and screed flooring, laid level and ready for the finish of your choice.</p>
+        </article>
+        <article class="service-card">
+          <p class="service-card-num">06</p>
+          <h3 class="service-card-title">Hard Landscaping</h3>
+          <p class="service-card-text">Hard landscaping that gives your garden structure — built to last, whatever the weather.</p>
+        </article>
+        <article class="service-card">
+          <p class="service-card-num">07</p>
+          <h3 class="service-card-title">Decking</h3>
+          <p class="service-card-text">Decking built for outdoor living, from small garden decks to larger raised areas.</p>
+        </article>
+        <article class="service-card">
+          <p class="service-card-num">08</p>
+          <h3 class="service-card-title">Patios</h3>
+          <p class="service-card-text">Patios laid for everyday use — a solid, level surface for dining and relaxing outside.</p>
+        </article>
+        <article class="service-card">
+          <p class="service-card-num">09</p>
+          <h3 class="service-card-title">Fencing</h3>
+          <p class="service-card-text">Fencing to mark out your garden and keep it secure, installed to a neat finish.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section section--sm" id="about" style="background:var(--clr-bg-alt);border-top:1px solid var(--clr-rule);border-bottom:1px solid var(--clr-rule)">
+    <div class="container">
+      <div class="service-intro">
+        <div class="service-intro-content">
+          <p class="section-eyebrow">About M.R.Walling</p>
+          <h2 class="section-title">Built on experience</h2>
+          <p>M.R.Walling is a plastering and building firm based in Plymouth, run by Michael Rambridge. With 25+ years of experience in bricklaying &amp; rendering, the work covers everything from plastering and partition walls to concrete and screed flooring — and outside, hard landscaping, decking, patios and fencing.</p>
+          <h3>Why choose M.R.Walling</h3>
+          <ul class="check-list">
+            <li>25+ years of experience in bricklaying &amp; rendering</li>
+            <li>Plastering, building and outdoor work from one experienced tradesman</li>
+            <li>Rated 5.0 stars on Google (5 reviews)</li>
+            <li>Based in Plymouth, United Kingdom</li>
+          </ul>
+        </div>
+        <aside class="post-card" aria-label="Latest post from Facebook">
+          <p class="post-card-label">Latest from Facebook</p>
+          <blockquote>&ldquo;After a well deserved break, we have been so busy since mid October. Even doing weekends for one of our regular customers. So I am a little behind on posting pictures. Photos of all the work done will be put up soon.&rdquo;</blockquote>
+          <p class="post-card-date">Posted 9 November 2026 &middot; <a href="https://www.facebook.com/people/MR-Walling/61561134886282/" target="_blank" rel="noopener">M.R.Walling on Facebook</a></p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-band" id="contact">
+    <div class="container">
+      <p class="section-eyebrow" style="color:rgba(255,255,255,0.5)">Get in Touch</p>
+      <h2 class="section-title">Get a quote for your project</h2>
+      <p class="section-intro">Call or email M.R.Walling to talk through your plastering, building or garden project. Based in Plymouth, United Kingdom.</p>
+      <div class="contact-grid">
+        <div>
+          <div class="contact-item">
+            <span class="contact-label">Phone</span>
+            <span class="contact-value"><a href="tel:+447955911082">+44 7955 911082</a></span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">Email</span>
+            <span class="contact-value"><a href="mailto:Mrwalling46@gmail.com">Mrwalling46@gmail.com</a></span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">Location</span>
+            <span class="contact-value">Plymouth, United Kingdom</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">Facebook</span>
+            <span class="contact-value"><a href="https://www.facebook.com/people/MR-Walling/61561134886282/" target="_blank" rel="noopener">M.R.Walling on Facebook</a> &middot; 102 followers</span>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn--primary" style="background:var(--clr-white);color:var(--clr-black);border-color:var(--clr-white)" href="tel:+447955911082">Call 07955 911082</a>
+            <a class="btn btn--outline-white" href="mailto:Mrwalling46@gmail.com">Email Us</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer-col-title" style="margin-bottom:1rem">Opening Hours</p>
+          <table class="hours-table">
+            <tr><td>Monday</td><td>8:00 AM &ndash; 8:00 PM</td></tr>
+            <tr><td>Tuesday</td><td>8:00 AM &ndash; 8:30 PM</td></tr>
+            <tr><td>Wednesday</td><td>8:00 AM &ndash; 8:00 PM</td></tr>
+            <tr><td>Thursday</td><td>8:00 AM &ndash; 8:00 PM</td></tr>
+            <tr><td>Friday</td><td>8:00 AM &ndash; 8:00 PM</td></tr>
+            <tr><td>Saturday</td><td>11:00 AM &ndash; 4:00 PM</td></tr>
+            <tr><td>Sunday</td><td>Closed</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-wordmark">M.R.WALLING</p>
+        <p class="footer-brand-text">Plastering &amp; building in Plymouth. 25+ years of experience in bricklaying &amp; rendering.</p>
+        <div class="contact-item">
+          <span class="contact-label">Phone</span>
+          <span class="contact-value"><a href="tel:+447955911082">+44 7955 911082</a></span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Email</span>
+          <span class="contact-value"><a href="mailto:Mrwalling46@gmail.com">Mrwalling46@gmail.com</a></span>
+        </div>
+      </div>
+      <div>
+        <p class="footer-col-title">Services</p>
+        <div class="footer-links">
+          <a class="footer-link" href="#services">Plastering</a>
+          <a class="footer-link" href="#services">Rendering</a>
+          <a class="footer-link" href="#services">Bricklaying</a>
+          <a class="footer-link" href="#services">Partition Walls</a>
+          <a class="footer-link" href="#services">Concrete &amp; Screed Flooring</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-col-title">Outdoor Work</p>
+        <div class="footer-links">
+          <a class="footer-link" href="#services">Hard Landscaping</a>
+          <a class="footer-link" href="#services">Decking</a>
+          <a class="footer-link" href="#services">Patios</a>
+          <a class="footer-link" href="#services">Fencing</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-col-title">Areas Served</p>
+        <p class="footer-areas">Plymouth, United Kingdom</p>
+        <p class="footer-col-title" style="margin-top:1.5rem">Find Us</p>
+        <div class="footer-links">
+          <a class="footer-link" href="https://www.facebook.com/people/MR-Walling/61561134886282/" target="_blank" rel="noopener">Facebook &mdash; M.R.Walling</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 M.R.Walling &middot; Plymouth, United Kingdom</p>
+      <p>Free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a></p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
