@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Driving Lessons Scarborough - Drive With Jen</title>
+<meta name="description" content="Manual driving lessons in Scarborough with Drive With Jen. Spaces available — book your first lesson today.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Montserrat',Arial,sans-serif;font-size:16px;line-height:1.7;color:#161616;background:#fff}
+a{color:#019cdc;text-decoration:none}
+a:hover{color:#0181b7}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+/* Header — A&M style: solid bright-blue bar, name left, nav + phone right */
+header{background:#019cdc;color:#fff;position:sticky;top:0;z-index:100;box-shadow:0 2px 12px rgba(0,0,0,.18)}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 24px;max-width:1140px;margin:0 auto}
+.brand{font-family:'Archivo Black',Arial,sans-serif;font-size:26px;line-height:1.1;color:#fff;letter-spacing:.5px;text-transform:uppercase}
+.brand span{display:block;font-family:'Montserrat',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:4px;color:#bfe9ff;text-transform:uppercase;margin-top:2px}
+nav ul{display:flex;list-style:none;gap:26px;align-items:center}
+nav a{color:#fff;font-weight:600;font-size:14px;text-transform:uppercase;letter-spacing:.5px}
+nav a:hover{color:#e6f7ff}
+.header-phone{font-weight:800;font-size:15px;color:#fff;white-space:nowrap}
+.header-phone:hover{color:#e6f7ff}
+@media(max-width:860px){nav{display:none}.brand{font-size:21px}}
+/* Hero — A&M style: big Archivo Black heading over a blue field with dark overlay feel */
+.hero{background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,.45)),linear-gradient(135deg,#019cdc 0%,#0181b7 55%,#016a96 100%);color:#fff;text-align:center;padding:96px 24px 90px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;background:repeating-linear-gradient(90deg,#fff 0 60px,transparent 60px 120px);opacity:.55}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:38px;height:6px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.35) 0 40px,transparent 40px 90px)}
+.hero h1{font-family:'Archivo Black',Arial,sans-serif;font-size:52px;line-height:1.08;text-transform:uppercase;max-width:900px;margin:0 auto 18px;text-shadow:0 2px 10px rgba(0,0,0,.35)}
+.hero p{font-size:19px;max-width:680px;margin:0 auto 30px;color:#eaf7ff}
+.btn{display:inline-block;background:#fff;color:#0181b7;font-weight:800;font-size:16px;text-transform:uppercase;letter-spacing:.5px;padding:16px 34px;border-radius:4px;border:2px solid #fff}
+.btn:hover{background:transparent;color:#fff}
+.btn-blue{display:inline-block;background:#019cdc;color:#fff;font-weight:800;font-size:16px;text-transform:uppercase;letter-spacing:.5px;padding:16px 34px;border-radius:4px;border:2px solid #019cdc}
+.btn-blue:hover{background:#0181b7;border-color:#0181b7;color:#fff}
+.btn-outline{display:inline-block;background:transparent;color:#019cdc;font-weight:800;font-size:15px;text-transform:uppercase;letter-spacing:.5px;padding:14px 30px;border-radius:4px;border:2px solid #019cdc}
+.btn-outline:hover{background:#019cdc;color:#fff}
+@media(max-width:640px){.hero h1{font-size:34px}.hero{padding:64px 20px 70px}}
+/* Section headings — Archivo Black, uppercase, like A&M */
+section{padding:64px 0}
+h2{font-family:'Archivo Black',Arial,sans-serif;font-size:34px;line-height:1.15;text-transform:uppercase;color:#000;margin-bottom:8px}
+.eyebrow{color:#019cdc;font-weight:800;font-size:13px;letter-spacing:3px;text-transform:uppercase;margin-bottom:10px}
+.lead{font-size:17px;color:#404040;max-width:760px}
+.center{text-align:center}.center .lead{margin:0 auto}
+/* Why choose — checklist like A&M's WHY CHOOSE section */
+.why{background:#f7f7f7}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;margin-top:36px}
+@media(max-width:760px){.why-grid{grid-template-columns:1fr}}
+.check{list-style:none}
+.check li{position:relative;padding:10px 0 10px 42px;font-size:17px;font-weight:600;color:#161616;border-bottom:1px solid #e3e3e3}
+.check li:last-child{border-bottom:0}
+.check li::before{content:"\2713";position:absolute;left:0;top:10px;width:28px;height:28px;line-height:28px;text-align:center;background:#019cdc;color:#fff;border-radius:50%;font-size:15px;font-weight:800}
+.stars-card{background:#019cdc;color:#fff;border-radius:6px;padding:32px 30px}
+.stars-card .big{font-family:'Archivo Black',Arial,sans-serif;font-size:56px;line-height:1}
+.stars-card .stars{font-size:26px;letter-spacing:4px;margin:6px 0 10px}
+.stars-card p{color:#eaf7ff;font-size:16px}
+/* CTA band — A&M's "ARE YOU READY?" */
+.cta{background:#019cdc;color:#fff;text-align:center;padding:56px 24px}
+.cta h2{color:#fff;font-size:36px;margin-bottom:10px}
+.cta p{color:#eaf7ff;font-size:18px;max-width:640px;margin:0 auto 26px}
+/* Content sections — A&M's stacked text sections */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:8px}
+@media(max-width:760px){.split{grid-template-columns:1fr}}
+.split h3{font-family:'Archivo Black',Arial,sans-serif;font-size:21px;text-transform:uppercase;color:#000;margin-bottom:10px;line-height:1.3}
+.split p{color:#404040;margin-bottom:16px}
+.avail{background:#019cdc;color:#fff;border-radius:6px;padding:30px 28px}
+.avail h3{color:#fff}
+.avail p{color:#eaf7ff}
+/* Contact */
+.contact{background:#f7f7f7}
+.contact-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;margin-top:36px}
+@media(max-width:760px){.contact-grid{grid-template-columns:1fr}}
+.contact-card{background:#fff;border:1px solid #e3e3e3;border-radius:6px;padding:30px}
+.contact-card h3{font-family:'Archivo Black',Arial,sans-serif;font-size:19px;text-transform:uppercase;color:#000;margin-bottom:18px}
+.contact-card p{margin-bottom:12px;color:#404040}
+.contact-card strong{color:#000}
+.contact-card a{font-weight:700}
+/* Footer — black like A&M */
+footer{background:#000;color:#dbdbdb;padding:48px 0 28px}
+.foot-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}
+@media(max-width:760px){.foot-grid{grid-template-columns:1fr}}
+footer h4{font-family:'Archivo Black',Arial,sans-serif;color:#fff;font-size:15px;text-transform:uppercase;margin-bottom:14px;letter-spacing:.5px}
+footer p,footer li{font-size:14px;line-height:1.8;color:#b9b9b9}
+footer ul{list-style:none}
+footer a{color:#7cc6ff}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid #222;margin-top:36px;padding-top:20px;font-size:13px;color:#8f8f8f;text-align:center}
+.demo-note{margin-top:14px;font-size:13px;color:#8f8f8f;text-align:center}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a class="brand" href="#">Drive With Jen<span>Driving School &middot; Scarborough</span></a>
+    <nav>
+      <ul>
+        <li><a href="#why">Why Choose Us</a></li>
+        <li><a href="#lessons">Lessons</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </nav>
+    <a class="header-phone" href="tel:+447927352688">&#9742; 07927 352688</a>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>Welcome to Drive With Jen &mdash; Driving School Scarborough</h1>
+  <p>Looking for manual driving lessons in Scarborough? Drive With Jen is here to help you pass your driving test.</p>
+  <a class="btn" href="#contact">Request a call back</a>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="center">
+      <p class="eyebrow">Why Choose Drive With Jen</p>
+      <h2>Learn to Drive in Scarborough</h2>
+      <p class="lead">Manual driving lessons in Scarborough, taught by Jen &mdash; with spaces available now.</p>
+    </div>
+    <div class="why-grid">
+      <ul class="check">
+        <li>Manual driving lessons</li>
+        <li>Based on Falsgrave Road, Scarborough</li>
+        <li>Spaces available &mdash; book your first lesson today</li>
+        <li>Lessons in and around Scarborough</li>
+        <li>Contact Jen directly by phone or email</li>
+      </ul>
+      <div class="stars-card">
+        <div class="big">5.0 &#9733;</div>
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p><strong>Rated 5.0 out of 5</strong><br>from 15 reviews on Google. Learners in Scarborough rate Drive With Jen five stars.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Are You Ready? Book Your 1st Driving Lesson Today!</h2>
+  <p>Spaces are available for manual lessons in Scarborough. Get in touch with Jen and get on the road.</p>
+  <a class="btn" href="tel:+447927352688">Call 07927 352688</a>
+</section>
+
+<section id="lessons">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <h3>Manual Driving Lessons in Scarborough</h3>
+        <p>Drive With Jen offers manual driving lessons in Scarborough. Learn in a manual car with Jen, building your skills step by step towards your driving test.</p>
+        <h3>Your First Driving Lesson in Scarborough</h3>
+        <p>If you are a new driver, your first driving lessons will cover the controls, moving off and stopping. If you already have experience, Jen will assess your skill level and explain the next steps, and your lessons will be tailored to your abilities.</p>
+      </div>
+      <div class="avail">
+        <h3>Spaces Available</h3>
+        <p>Drive With Jen posted on 5 December 2026 that spaces are available for manual lessons. If you have been thinking about learning to drive, now is a good time to book.</p>
+        <p>Get in touch today to check availability and book your first lesson.</p>
+        <br>
+        <a class="btn" href="#contact">Book Your Lesson</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="center">
+      <p class="eyebrow">Get In Touch</p>
+      <h2>Contact Drive With Jen</h2>
+      <p class="lead">Call, email or message Jen on Facebook to book your manual driving lessons in Scarborough.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Contact Details</h3>
+        <p><strong>Phone:</strong> <a href="tel:+447927352688">07927 352688</a></p>
+        <p><strong>Email:</strong> <a href="mailto:drivewithjen@hotmail.com">drivewithjen@hotmail.com</a></p>
+        <p><strong>Address:</strong> Falsgrave Road, Scarborough YO11 1JW</p>
+        <p><strong>Hours:</strong> Opens 9 AM</p>
+        <p><strong>Facebook:</strong> <a href="https://www.facebook.com/profile.php?id=100078333972077" target="_blank" rel="noopener">Drive With Jen on Facebook</a></p>
+      </div>
+      <div class="contact-card">
+        <h3>Book Your First Lesson</h3>
+        <p>Spaces are available for manual driving lessons in Scarborough. Call or email Jen today and take the first step towards passing your driving test.</p>
+        <p><a class="btn-blue" href="tel:+447927352688">Call 07927 352688</a></p>
+        <p><a class="btn-outline" href="mailto:drivewithjen@hotmail.com">Email Jen</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Drive With Jen</h4>
+        <p>Manual driving lessons in Scarborough.<br>Falsgrave Road, Scarborough YO11 1JW</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+447927352688">07927 352688</a></li>
+          <li><a href="mailto:drivewithjen@hotmail.com">drivewithjen@hotmail.com</a></li>
+          <li><a href="https://www.facebook.com/profile.php?id=100078333972077" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Lessons</h4>
+        <ul>
+          <li>Manual Driving Lessons</li>
+          <li>Scarborough</li>
+          <li>Spaces Available</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">Drive With Jen &mdash; Driving School Scarborough</div>
+    <p class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>

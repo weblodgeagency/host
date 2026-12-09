@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Window Cleaning &amp; Exterior Cleaning Maryport | Duane Stoddart Window and Gutter Cleaning Services</title>
+<meta name="description" content="Duane Stoddart Window and Gutter Cleaning Services · Maryport. Window cleaning, gutter cleaning and exterior cleaning for homes in Maryport. Always open. Call 07907 230880 for a free quote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0e2645; --navy-2:#17304a; --navy-3:#082d3f;
+  --sky:#22b8ea; --sky-dark:#0f93c2; --sky-deep:#0c5876;
+  --sky-pale:#eafbff; --sky-mist:#d3f5ff; --cloud:#f4f7fa;
+  --ink:#3a5a76; --ink-soft:#517693; --ink-faint:#7994ac;
+  --line:#e6ecf2; --white:#ffffff; --wa:#25d366;
+  --radius-lg:20px; --radius-md:14px; --radius-pill:999px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);background:var(--white);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'DM Serif Display',Georgia,serif;color:var(--navy);font-weight:400;line-height:1.12;letter-spacing:-.01em}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+.container{max-width:80rem;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sky-dark)}
+.eyebrow.center{text-align:center}
+.section{padding:84px 0}
+.section-head{max-width:48rem;margin:0 auto 48px;text-align:center}
+.section-head h2{font-size:2.6rem;margin:12px 0 14px}
+.section-head p{font-size:1.08rem;color:var(--ink-soft)}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.98rem;padding:14px 26px;border-radius:var(--radius-pill);border:2px solid transparent;cursor:pointer;transition:.2s}
+.btn-sky{background:var(--sky);color:#fff}
+.btn-sky:hover{background:var(--sky-dark)}
+.btn-outline{background:#fff;border-color:var(--navy);color:var(--navy)}
+.btn-outline:hover{background:var(--navy);color:#fff}
+.btn-white{background:#fff;color:var(--navy)}
+.btn-white:hover{background:var(--sky-mist)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{filter:brightness(.94)}
+
+/* ---------- Header (Grant's: white bar, logo left, nav, pill CTA) ---------- */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;gap:28px;height:76px}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.brand-name{font-family:'DM Serif Display',Georgia,serif;font-size:1.28rem;color:var(--navy);line-height:1.05}
+.brand-name small{display:block;font-family:'Inter',sans-serif;font-size:.66rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--sky-dark)}
+.main-nav{display:flex;gap:26px;margin-left:auto}
+.main-nav a{font-size:.95rem;font-weight:600;color:var(--ink)}
+.main-nav a:hover{color:var(--sky-dark)}
+.header-cta{display:flex;align-items:center;gap:16px}
+.header-phone{font-weight:800;color:var(--navy);font-size:.98rem;white-space:nowrap}
+.header-phone:hover{color:var(--sky-dark)}
+.btn-sm{padding:11px 20px;font-size:.92rem}
+@media(max-width:900px){.main-nav{display:none}.header-phone{display:none}}
+
+/* ---------- Hero (Grant's: pale-sky band, serif headline, trust badges) ---------- */
+.hero{background:linear-gradient(180deg,var(--sky-pale) 0%,#f2fbff 62%,#fff 100%);padding:72px 0 84px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:3.6rem;margin:16px 0 20px}
+.hero h1 em{font-style:normal;color:var(--sky-dark)}
+.hero p.lede{font-size:1.14rem;color:var(--ink-soft);max-width:34rem}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 34px}
+.trust-badges{display:flex;flex-wrap:wrap;gap:10px 22px;list-style:none}
+.trust-badges li{display:flex;align-items:center;gap:8px;font-size:.92rem;font-weight:600;color:var(--navy-2)}
+.trust-badges li svg{flex-shrink:0}
+.hero-art{position:relative}
+.hero-art .art-card{background:linear-gradient(150deg,var(--navy) 0%,var(--navy-2) 55%,var(--sky-deep) 100%);border-radius:var(--radius-lg);padding:34px 30px 0;overflow:hidden;box-shadow:0 24px 60px -18px rgba(14,38,69,.45)}
+.hero-art .art-tag{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:#cfeeff;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:7px 14px;border-radius:var(--radius-pill);margin-bottom:18px}
+.hero-art h3{color:#fff;font-size:1.7rem;line-height:1.25;max-width:22rem}
+.hero-art h3 span{color:var(--sky)}
+.hero-art p{color:#b8d2e4;font-size:.95rem;margin-top:10px;max-width:24rem}
+.hero-art .art-cta{display:inline-flex;align-items:center;gap:8px;margin-top:20px;background:var(--sky);color:#fff;font-weight:700;font-size:.92rem;padding:11px 20px;border-radius:var(--radius-pill)}
+.hero-art .art-cta:hover{background:var(--sky-dark)}
+.hero-art .house{margin-top:8px}
+.hero-strip{display:flex;gap:10px;margin-top:22px}
+.hero-strip div{flex:1;background:#fff;border:1px solid var(--line);border-radius:var(--radius-md);padding:14px 16px;text-align:center}
+.hero-strip strong{display:block;font-family:'DM Serif Display',serif;font-size:1.15rem;color:var(--navy);font-weight:400}
+.hero-strip span{font-size:.8rem;font-weight:600;color:var(--ink-faint);letter-spacing:.04em;text-transform:uppercase}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero h1{font-size:2.6rem}}
+
+/* ---------- Services (Grant's: "Everything exterior, one trusted local business") ---------- */
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.service-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius-lg);overflow:hidden;transition:.2s}
+.service-card:hover{border-color:#bfe9f7;box-shadow:0 14px 34px -16px rgba(14,38,69,.22)}
+.service-visual{height:170px;display:flex;align-items:center;justify-content:center;background:linear-gradient(140deg,var(--sky-pale),var(--sky-mist))}
+.service-visual.alt{background:linear-gradient(140deg,#eef6fb,var(--cloud))}
+.service-body{padding:26px 26px 28px}
+.service-body h3{font-size:1.45rem;margin-bottom:10px}
+.service-body p{font-size:.98rem;color:var(--ink-soft)}
+.service-body .svc-link{display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-weight:700;font-size:.93rem;color:var(--sky-dark)}
+.service-body .svc-link:hover{color:var(--navy)}
+@media(max-width:900px){.services-grid{grid-template-columns:1fr}}
+
+/* ---------- Why us (Grant's: "Care, reach and reliability") ---------- */
+.why{background:var(--cloud)}
+.why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:64rem;margin:0 auto}
+.why-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius-lg);padding:30px}
+.why-card .why-ico{width:52px;height:52px;border-radius:14px;background:var(--sky-pale);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.why-card h3{font-size:1.35rem;margin-bottom:8px}
+.why-card p{font-size:.97rem;color:var(--ink-soft)}
+@media(max-width:700px){.why-grid{grid-template-columns:1fr}}
+
+/* ---------- Areas (Grant's: town chips) ---------- */
+.areas-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.areas-grid h2{font-size:2.6rem;margin:12px 0 14px}
+.areas-grid p{color:var(--ink-soft);font-size:1.05rem}
+.area-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;list-style:none}
+.area-chips li{background:var(--sky-pale);color:var(--navy-2);font-weight:600;font-size:.95rem;padding:10px 18px;border-radius:var(--radius-pill)}
+.areas-note{margin-top:22px;font-size:.95rem;color:var(--ink-faint)}
+.areas-card{background:linear-gradient(150deg,var(--navy),var(--sky-deep));border-radius:var(--radius-lg);padding:36px;color:#fff}
+.areas-card h3{color:#fff;font-size:1.6rem;margin-bottom:8px}
+.areas-card p{color:#b8d2e4;font-size:.97rem}
+.areas-card ul{list-style:none;margin-top:20px}
+.areas-card li{display:flex;gap:10px;align-items:flex-start;padding:11px 0;border-top:1px solid rgba(255,255,255,.14);font-size:.97rem;color:#e6f3fa}
+.areas-card li svg{flex-shrink:0;margin-top:3px}
+@media(max-width:900px){.areas-grid{grid-template-columns:1fr}}
+
+/* ---------- Quote / contact (Grant's: dark navy CTA panel) ---------- */
+.quote{background:var(--navy);color:#fff}
+.quote-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:start}
+.quote h2{color:#fff;font-size:2.7rem;margin:12px 0 14px}
+.quote .lede{color:#b8d2e4;font-size:1.08rem;max-width:30rem}
+.quote-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.contact-card{background:#fff;color:var(--ink);border-radius:var(--radius-lg);padding:32px}
+.contact-card h3{font-size:1.5rem;margin-bottom:6px}
+.contact-card>p{font-size:.95rem;color:var(--ink-soft);margin-bottom:20px}
+.contact-row{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-top:1px solid var(--line)}
+.contact-row:first-of-type{border-top:none}
+.contact-row .c-ico{width:42px;height:42px;flex-shrink:0;border-radius:12px;background:var(--sky-pale);display:flex;align-items:center;justify-content:center}
+.contact-row strong{display:block;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint)}
+.contact-row a,.contact-row span.val{font-weight:700;color:var(--navy);font-size:1rem}
+.contact-row a:hover{color:var(--sky-dark)}
+.contact-row small{display:block;font-weight:400;color:var(--ink-soft);font-size:.9rem}
+@media(max-width:900px){.quote-grid{grid-template-columns:1fr}}
+
+/* ---------- Footer (Grant's: dark navy, columns) ---------- */
+.site-footer{background:#081a30;color:#9db4c9;padding:64px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding-bottom:48px}
+.site-footer h4{color:#fff;font-family:'Inter',sans-serif;font-size:.85rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:18px}
+.site-footer ul{list-style:none}
+.site-footer li{margin-bottom:10px}
+.site-footer a{font-size:.95rem}
+.site-footer a:hover{color:#fff}
+.footer-brand p{font-size:.95rem;margin-top:16px;max-width:22rem}
+.footer-brand .brand-name{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding:22px 0;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.86rem;color:#7d96ad}
+.footer-bottom a{color:#a8eaff}
+@media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.footer-grid{grid-template-columns:1fr}.section{padding:64px 0}.section-head h2{font-size:2.1rem}}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="container header-in">
+    <a class="brand" href="#top" aria-label="Duane Stoddart Window and Gutter Cleaning Services — home">
+      <!-- Recreated logo: dark shield badge (profile picture is a designed shield logo) -->
+      <svg width="46" height="52" viewBox="0 0 46 52" role="img" aria-label="Duane Stoddart shield logo">
+        <path d="M23 1 L43 8 V26 C43 39 34 48 23 51 C12 48 3 39 3 26 V8 Z" fill="#0e2645"/>
+        <path d="M23 4.5 L40 10.5 V26 C40 36.8 32.4 44.6 23 47.6 C13.6 44.6 6 36.8 6 26 V10.5 Z" fill="none" stroke="#22b8ea" stroke-width="1.6"/>
+        <path d="M23 12 L33 15.5 V25 C33 31 29 35.4 23 37.4 C17 35.4 13 31 13 25 V15.5 Z" fill="#22b8ea" opacity=".22"/>
+        <text x="23" y="30" text-anchor="middle" font-family="Georgia, 'DM Serif Display', serif" font-size="15" font-weight="700" fill="#ffffff">DS</text>
+        <path d="M17 33.5 h12" stroke="#22b8ea" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-name">Duane Stoddart<small>Window &amp; Gutter Cleaning</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#areas">Areas</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-cta">
+      <a class="header-phone" href="tel:+447907230880">07907 230880</a>
+      <a class="btn btn-sky btn-sm" href="#contact">Get a Free Quote</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Window &amp; Exterior Cleaning · Maryport</span>
+      <h1>Window &amp; exterior cleaning <em>Maryport homes trust</em></h1>
+      <p class="lede">Duane Stoddart Window and Gutter Cleaning Services — window cleaning, gutter cleaning and exterior cleaning for homes in Maryport, from Main Street, Ellenborough. Always open, and easy to reach.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-sky" href="#contact">Get a Free Quote</a>
+        <a class="btn btn-outline" href="tel:+447907230880">Call 07907 230880</a>
+      </div>
+      <ul class="trust-badges">
+        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#0f93c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Always Open</li>
+        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#0f93c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Local Maryport Business</li>
+        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#0f93c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Free Quotes</li>
+        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#0f93c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Windows, Gutters &amp; Exteriors</li>
+      </ul>
+    </div>
+    <div class="hero-art">
+      <div class="art-card">
+        <span class="art-tag">Maryport · Ellenborough</span>
+        <h3>Clean glass, clear gutters, <span>a home that looks cared for.</span></h3>
+        <p>One local call covers your windows, your gutters and your exterior — no fuss, no waiting around.</p>
+        <a class="art-cta" href="#contact">Book a free quote →</a>
+        <!-- Stylised house scene (photo-less hero artwork) -->
+        <svg class="house" viewBox="0 0 560 260" width="100%" height="auto" role="img" aria-label="Illustration of a house with sparkling clean windows">
+          <rect x="0" y="0" width="560" height="260" fill="none"/>
+          <circle cx="470" cy="42" r="26" fill="#22b8ea" opacity=".85"/>
+          <circle cx="470" cy="42" r="38" fill="#22b8ea" opacity=".18"/>
+          <g>
+            <rect x="120" y="120" width="320" height="120" rx="6" fill="#ffffff"/>
+            <path d="M100 126 L280 44 L460 126 Z" fill="#0c5876"/>
+            <rect x="150" y="150" width="70" height="62" rx="4" fill="#a8eaff"/>
+            <rect x="150" y="150" width="70" height="62" rx="4" fill="none" stroke="#0e2645" stroke-width="4"/>
+            <line x1="185" y1="150" x2="185" y2="212" stroke="#0e2645" stroke-width="4"/>
+            <line x1="150" y1="181" x2="220" y2="181" stroke="#0e2645" stroke-width="4"/>
+            <rect x="245" y="150" width="70" height="62" rx="4" fill="#a8eaff"/>
+            <rect x="245" y="150" width="70" height="62" rx="4" fill="none" stroke="#0e2645" stroke-width="4"/>
+            <line x1="280" y1="150" x2="280" y2="212" stroke="#0e2645" stroke-width="4"/>
+            <line x1="245" y1="181" x2="315" y2="181" stroke="#0e2645" stroke-width="4"/>
+            <rect x="340" y="150" width="70" height="62" rx="4" fill="#a8eaff"/>
+            <rect x="340" y="150" width="70" height="62" rx="4" fill="none" stroke="#0e2645" stroke-width="4"/>
+            <line x1="375" y1="150" x2="375" y2="212" stroke="#0e2645" stroke-width="4"/>
+            <line x1="340" y1="181" x2="410" y2="181" stroke="#0e2645" stroke-width="4"/>
+            <rect x="262" y="168" width="36" height="72" rx="4" fill="#0e2645"/>
+            <circle cx="290" cy="206" r="3" fill="#22b8ea"/>
+            <path d="M168 168 l14 -14 M196 160 l10 -10" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+            <path d="M262 168 l14 -14 M290 160 l10 -10" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+            <path d="M356 168 l14 -14 M384 160 l10 -10" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+          </g>
+          <g stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity=".9">
+            <path d="M90 60 l0 -14 M90 46 l0 -4"/>
+          </g>
+          <g fill="#ffffff">
+            <path d="M96 66 l3.5 8 8 3.5 -8 3.5 -3.5 8 -3.5 -8 -8 -3.5 8 -3.5 Z"/>
+            <path d="M440 130 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3 Z"/>
+            <path d="M70 150 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 6 -2.5 Z"/>
+          </g>
+          <g>
+            <circle cx="500" cy="180" r="5" fill="#53d5fd"/>
+            <circle cx="516" cy="205" r="4" fill="#71dcfe"/>
+            <circle cx="492" cy="214" r="3.5" fill="#a8eaff"/>
+            <circle cx="44" cy="196" r="5" fill="#53d5fd"/>
+            <circle cx="60" cy="222" r="4" fill="#71dcfe"/>
+          </g>
+          <rect x="60" y="240" width="440" height="6" rx="3" fill="#22b8ea" opacity=".5"/>
+        </svg>
+      </div>
+      <div class="hero-strip">
+        <div><strong>3</strong><span>Services</span></div>
+        <div><strong>CA15</strong><span>Maryport</span></div>
+        <div><strong>Always</strong><span>Open</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow center">Services</span>
+      <h2>Everything exterior, one trusted local business</h2>
+      <p>From sparkling glass to clear gutters, every service is delivered with the same care and attention.</p>
+    </div>
+    <div class="services-grid">
+      <article class="service-card">
+        <div class="service-visual" aria-hidden="true">
+          <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
+            <rect x="18" y="14" width="84" height="92" rx="8" fill="#ffffff" stroke="#0e2645" stroke-width="5"/>
+            <line x1="60" y1="14" x2="60" y2="106" stroke="#0e2645" stroke-width="5"/>
+            <line x1="18" y1="60" x2="102" y2="60" stroke="#0e2645" stroke-width="5"/>
+            <path d="M30 32 l12 -12 M44 28 l8 -8" stroke="#22b8ea" stroke-width="5" stroke-linecap="round"/>
+            <path d="M72 78 l12 -12 M86 74 l8 -8" stroke="#22b8ea" stroke-width="5" stroke-linecap="round"/>
+            <path d="M30 88 l8 -8" stroke="#53d5fd" stroke-width="5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="service-body">
+          <h3>Window Cleaning</h3>
+          <p>Clean, streak-free windows for your home — glass and frames left looking their best, inside and out.</p>
+          <a class="svc-link" href="#contact">Get a window cleaning quote →</a>
+        </div>
+      </article>
+      <article class="service-card">
+        <div class="service-visual alt" aria-hidden="true">
+          <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
+            <path d="M14 30 h92 v14 a10 10 0 0 1 -10 10 h-72 a10 10 0 0 1 -10 -10 Z" fill="#0e2645"/>
+            <path d="M22 54 h76" stroke="#22b8ea" stroke-width="5" stroke-linecap="round"/>
+            <path d="M30 70 h60" stroke="#22b8ea" stroke-width="5" stroke-linecap="round" opacity=".65"/>
+            <path d="M38 86 h44" stroke="#22b8ea" stroke-width="5" stroke-linecap="round" opacity=".4"/>
+            <circle cx="96" cy="86" r="9" fill="#53d5fd"/>
+            <circle cx="82" cy="100" r="6" fill="#a8eaff"/>
+            <circle cx="104" cy="102" r="5" fill="#71dcfe"/>
+          </svg>
+        </div>
+        <div class="service-body">
+          <h3>Gutter Cleaning</h3>
+          <p>Blocked gutters cleared out so rainwater drains away properly — protecting your walls and roof from damp.</p>
+          <a class="svc-link" href="#contact">Get a gutter cleaning quote →</a>
+        </div>
+      </article>
+      <article class="service-card">
+        <div class="service-visual" aria-hidden="true">
+          <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
+            <path d="M20 100 L60 26 L100 100 Z" fill="#0e2645"/>
+            <path d="M34 100 L60 52 L86 100 Z" fill="#22b8ea"/>
+            <path d="M46 100 L60 70 L74 100 Z" fill="#a8eaff"/>
+            <circle cx="94" cy="28" r="10" fill="#22b8ea"/>
+            <path d="M20 108 h80" stroke="#0e2645" stroke-width="5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="service-body">
+          <h3>Exterior Cleaning</h3>
+          <p>Exterior cleaning for the outside of your home — keeping the whole place looking fresh and well cared for.</p>
+          <a class="svc-link" href="#contact">Get an exterior cleaning quote →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY US ============ -->
+<section class="section why" id="why">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow center">Why Duane Stoddart</span>
+      <h2>Care, reach and reliability</h2>
+      <p>The difference is in the detail: the same careful, professional finish on every visit.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0f93c2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-9.5-9C.8 8.9 2.5 5 6 5c2 0 3.5 1 4.5 2.5L12 9l1.5-1.5C14.5 6 16 5 18 5c3.5 0 5.2 3.9 3.5 7-2.5 4.5-9.5 9-9.5 9z" transform="scale(.92) translate(1,1)"/></svg></div>
+        <h3>A local business that shows up</h3>
+        <p>Based on Main Street, Ellenborough, in Maryport. Reliable, professional, and easy to reach on 07907 230880.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0f93c2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>Always open</h3>
+        <p>No restricted hours — get in touch whenever suits you, by phone, email or Facebook, and arrange a visit that fits your day.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0f93c2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div>
+        <h3>Windows, gutters &amp; exteriors in one visit</h3>
+        <p>One local call covers the whole outside of your home — windows, gutters and exterior cleaning, done together.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0f93c2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+        <h3>Easy to reach, free quotes</h3>
+        <p>Call, email or message on Facebook — tell us what you need and get a free, no-obligation quote for your home.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AREAS ============ -->
+<section class="section" id="areas">
+  <div class="container areas-grid">
+    <div>
+      <span class="eyebrow">Areas Covered</span>
+      <h2>Across Maryport</h2>
+      <p>Duane Stoddart Window and Gutter Cleaning Services is based in Ellenborough, Maryport — serving homes across the town and the surrounding area.</p>
+      <ul class="area-chips">
+        <li>Maryport</li>
+        <li>Ellenborough</li>
+        <li>Main Street</li>
+        <li>CA15</li>
+      </ul>
+      <p class="areas-note">Not sure if we cover your street? Call 07907 230880 and ask — we are always open.</p>
+    </div>
+    <div class="areas-card">
+      <h3>What to expect</h3>
+      <p>Every job starts the same way — a quick chat, a free quote, and a visit arranged around you.</p>
+      <ul>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#22b8ea" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>1. Get in touch</strong> — call, email or message on Facebook.</span></li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#22b8ea" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>2. Free quote</strong> — tell us what needs cleaning and get a price.</span></li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#22b8ea" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>3. We visit</strong> — windows, gutters and exteriors cleaned with care.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUOTE / CONTACT ============ -->
+<section class="section quote" id="contact">
+  <div class="container quote-grid">
+    <div>
+      <span class="eyebrow" style="color:#71dcfe">Free Quote</span>
+      <h2>Get your free quote</h2>
+      <p class="lede">Three quick details, no obligation and no pressure. Or skip the form and call or WhatsApp 07907 230880.</p>
+      <div class="quote-ctas">
+        <a class="btn btn-white" href="tel:+447907230880">Call 07907 230880</a>
+        <a class="btn btn-wa" href="https://wa.me/447907230880">Message on WhatsApp</a>
+      </div>
+    </div>
+    <div class="contact-card">
+      <h3>Contact Duane Stoddart</h3>
+      <p>Window and Gutter Cleaning Services — Maryport, Cumbria.</p>
+      <div class="contact-row">
+        <div class="c-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0f93c2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+        <div><strong>Phone</strong><a href="tel:+447907230880">07907 230880</a><small>Call or WhatsApp — <a href="https://wa.me/447907230880">wa.me/447907230880</a></small></div>
+      </div>
+      <div class="contact-row">
+        <div class="c-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0f93c2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></div>
+        <div><strong>Email</strong><a href="mailto:Destod1@aol.com">Destod1@aol.com</a></div>
+      </div>
+      <div class="contact-row">
+        <div class="c-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0f93c2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div><strong>Address</strong><span class="val">Main Street, Ellenborough, Maryport CA15 7DX</span></div>
+      </div>
+      <div class="contact-row">
+        <div class="c-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0f93c2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <div><strong>Hours</strong><span class="val">Always open</span></div>
+      </div>
+      <div class="contact-row">
+        <div class="c-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="#0f93c2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></div>
+        <div><strong>Facebook</strong><a href="https://www.facebook.com/p/Duane-stoddart-window-gutter-cleaning-services-100052177073363/">Duane Stoddart Window and Gutter Cleaning Services</a><small>See our latest posts and message us there.</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <svg width="40" height="45" viewBox="0 0 46 52" role="img" aria-label="Duane Stoddart shield logo">
+            <path d="M23 1 L43 8 V26 C43 39 34 48 23 51 C12 48 3 39 3 26 V8 Z" fill="#ffffff"/>
+            <path d="M23 4.5 L40 10.5 V26 C40 36.8 32.4 44.6 23 47.6 C13.6 44.6 6 36.8 6 26 V10.5 Z" fill="none" stroke="#22b8ea" stroke-width="1.6"/>
+            <text x="23" y="30" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#0e2645">DS</text>
+            <path d="M17 33.5 h12" stroke="#22b8ea" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-name">Duane Stoddart<small style="color:#71dcfe">Window &amp; Gutter Cleaning</small></span>
+        </a>
+        <p>Window cleaning, gutter cleaning and exterior cleaning for homes in Maryport — from Main Street, Ellenborough. Always open.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why">Why Us</a></li>
+          <li><a href="#areas">Areas</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Window Cleaning</a></li>
+          <li><a href="#services">Gutter Cleaning</a></li>
+          <li><a href="#services">Exterior Cleaning</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+447907230880">07907 230880</a></li>
+          <li><a href="mailto:Destod1@aol.com">Destod1@aol.com</a></li>
+          <li><a href="https://www.facebook.com/p/Duane-stoddart-window-gutter-cleaning-services-100052177073363/">Facebook</a></li>
+          <li>Main Street, Ellenborough,<br>Maryport CA15 7DX</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Duane Stoddart Window and Gutter Cleaning Services · Maryport</span>
+      <span>Free preview demo made by <a href="https://weblodge.agency">WebLodge</a></span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
