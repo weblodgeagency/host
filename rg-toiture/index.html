@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RG Toiture | Entrepreneur en toiture à Montréal</title>
+<meta name="description" content="RG Toiture — entrepreneur en toiture à Montréal. Entretien général de la toiture, nettoyage des drains et des gouttières, scellant au besoin. Soumission gratuite. Toujours ouvert.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --primary:#FFFFFF;
+    --secondary:#1F4D7A;
+    --accent:#136B9E;
+    --text:#44474D;
+    --heading:#1A1C1C;
+    --dark:#0B0F19;
+    --light:#F0F0F0;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:"Inter",Arial,sans-serif;color:var(--text);font-size:16px;line-height:1.6;background:var(--primary)}
+  a{text-decoration:none;color:inherit}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:"Inter",sans-serif;font-weight:600;color:var(--heading);letter-spacing:-0.03em;line-height:1.1}
+  .eyebrow{font-size:14px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent)}
+  .btn{display:inline-block;background:var(--accent);color:#fff;font-weight:600;font-size:16px;border-radius:40px;padding:16px 30px;line-height:1.2;transition:background .2s}
+  .btn:hover{background:var(--secondary)}
+  .btn.navy{background:var(--secondary)}
+  .btn.navy:hover{background:var(--accent)}
+  .btn.white{background:#fff;color:var(--secondary)}
+  .btn.white:hover{background:var(--light)}
+  .btn.ghost{background:transparent;color:var(--secondary);border:2px solid var(--secondary)}
+  .btn.ghost:hover{background:var(--secondary);color:#fff}
+
+  /* Header */
+  header{background:#fff;border-bottom:1px solid #E8E8E8;position:sticky;top:0;z-index:50}
+  .header-in{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:1200px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand-name{font-weight:800;font-size:24px;letter-spacing:-0.03em;color:var(--heading);line-height:1}
+  .brand-name span{color:var(--secondary)}
+  .brand-sub{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:600}
+  nav{display:flex;gap:28px;font-weight:500;font-size:15px;color:var(--heading)}
+  nav a:hover{color:var(--accent)}
+  .header-phone{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--secondary);font-size:16px}
+  .header-phone .phone-ic{width:40px;height:40px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  @media(max-width:900px){nav{display:none}.header-phone span{display:none}}
+
+  /* Hero */
+  .hero{padding:90px 0 80px;background:#fff}
+  .hero h1{font-size:70px;line-height:1.02;margin:18px 0 24px;max-width:800px}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero p.lead{font-size:20px;line-height:1.5;max-width:640px;margin-bottom:36px}
+  .hero-cta{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:56px}
+  .badges{display:flex;gap:16px;flex-wrap:wrap}
+  .badge{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #E4E4E4;border-radius:16px;padding:16px 20px;font-weight:600;color:var(--heading);font-size:15px;box-shadow:0 2px 10px rgba(11,15,25,.05)}
+  .badge .ic{width:40px;height:40px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  @media(max-width:700px){.hero{padding:56px 0}.hero h1{font-size:44px}}
+
+  /* Estimate band */
+  .estimate{background:var(--secondary);color:#fff;padding:64px 0}
+  .estimate .wrap{display:flex;align-items:center;justify-content:space-between;gap:40px;flex-wrap:wrap}
+  .estimate h2{color:#fff;font-size:44px;margin-bottom:12px}
+  .estimate p{color:rgba(255,255,255,.85);font-size:18px;max-width:560px}
+  @media(max-width:700px){.estimate h2{font-size:34px}}
+
+  /* About */
+  .about{padding:90px 0}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+  .about h2{font-size:48px;margin:14px 0 24px}
+  .about p{font-size:18px;margin-bottom:18px}
+  .about-list{list-style:none;margin-top:28px}
+  .about-list li{display:flex;gap:14px;align-items:flex-start;margin-bottom:16px;font-weight:500;color:var(--heading);font-size:17px}
+  .about-list .tick{width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0;margin-top:2px}
+  .winter-card{background:var(--dark);color:#fff;border-radius:24px;padding:44px 40px}
+  .winter-card h3{color:#fff;font-size:30px;margin-bottom:16px;line-height:1.2}
+  .winter-card p{color:rgba(255,255,255,.85);font-size:17px;margin-bottom:14px}
+  .winter-card p strong{color:#fff}
+  @media(max-width:900px){.about-grid{grid-template-columns:1fr}}
+
+  /* Services */
+  .services{background:var(--light);padding:90px 0}
+  .services h2{font-size:48px;margin:14px 0 16px}
+  .services .intro{font-size:18px;max-width:640px;margin-bottom:48px}
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+  .card{background:#fff;border-radius:20px;padding:36px 32px;box-shadow:0 2px 12px rgba(11,15,25,.05)}
+  .card .tile{width:70px;height:70px;border-radius:16px;background:var(--secondary);display:flex;align-items:center;justify-content:center;margin-bottom:24px}
+  .card h3{font-size:24px;margin-bottom:10px}
+  .card p{font-size:16px}
+  .card .tag{display:inline-block;margin-top:18px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+  @media(max-width:700px){.cards{grid-template-columns:1fr}.services h2,.about h2{font-size:36px}}
+
+  /* Steps */
+  .steps{padding:90px 0}
+  .steps h2{font-size:48px;margin:14px 0 48px}
+  .step-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .step{border-top:3px solid var(--accent);padding-top:24px}
+  .step .num{font-size:15px;font-weight:700;color:var(--accent);letter-spacing:.1em;text-transform:uppercase}
+  .step h3{font-size:22px;margin:10px 0}
+  @media(max-width:700px){.step-grid{grid-template-columns:1fr}}
+
+  /* Contact */
+  .contact{padding:90px 0;background:#fff}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+  .contact h2{font-size:48px;margin:14px 0 20px}
+  .contact p{font-size:18px;margin-bottom:28px}
+  .contact-cards{display:flex;flex-direction:column;gap:16px}
+  .c-card{display:flex;gap:18px;align-items:flex-start;background:var(--light);border-radius:16px;padding:24px}
+  .c-card .ic{width:48px;height:48px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .c-card h3{font-size:18px;margin-bottom:4px}
+  .c-card p{font-size:16px;margin:0}
+  .c-card a{color:var(--secondary);font-weight:600}
+  .c-card a:hover{color:var(--accent)}
+  @media(max-width:900px){.contact-grid{grid-template-columns:1fr}}
+
+  /* Footer */
+  footer{background:var(--dark);color:rgba(255,255,255,.75);padding:56px 0 32px}
+  .foot-grid{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;margin-bottom:40px}
+  .foot-brand .brand-name{color:#fff}
+  .foot-brand p{margin-top:14px;font-size:15px;max-width:320px}
+  .foot-col h4{color:#fff;font-size:15px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:16px}
+  .foot-col p,.foot-col a{display:block;font-size:15px;margin-bottom:8px}
+  .foot-col a:hover{color:#fff}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:24px;font-size:14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .foot-bottom a{color:#fff;text-decoration:underline}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a class="brand" href="#">
+      <!-- Logo recréé d'après la photo de profil Facebook : insigne circulaire noir, « RG » blanc, accent de toit rouge -->
+      <svg width="52" height="52" viewBox="0 0 52 52" role="img" aria-label="RG Toiture">
+        <circle cx="26" cy="26" r="25" fill="#0B0F19"/>
+        <circle cx="26" cy="26" r="25" fill="none" stroke="#FFFFFF" stroke-opacity=".25" stroke-width="1"/>
+        <path d="M13 21 L26 11 L39 21" fill="none" stroke="#E03131" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="26" y="36" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" letter-spacing="1">RG</text>
+      </svg>
+      <span>
+        <span class="brand-name">RG <span>TOITURE</span></span><br>
+        <span class="brand-sub">Montréal · Toiture</span>
+      </span>
+    </a>
+    <nav>
+      <a href="#apropos">À propos</a>
+      <a href="#services">Nos services</a>
+      <a href="#hiver">Préparation hivernale</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="header-phone" href="tel:+15146085578">
+      <span class="phone-ic">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6.6 2.5c.8-.3 1.7.1 2.1.9l1.7 3.4c.4.8.2 1.7-.4 2.3l-1.5 1.4c1 2.3 2.7 4.4 5 5.6l1.3-1.5c.6-.6 1.5-.8 2.3-.4l3.4 1.7c.8.4 1.2 1.3.9 2.1l-.7 2c-.3.8-1.1 1.3-1.9 1.2C11.6 20.4 3.6 12.4 2.8 4.4c-.1-.8.4-1.6 1.2-1.9l2.6-1z" fill="#fff"/></svg>
+      </span>
+      <span>(514) 608-5578</span>
+    </a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Entrepreneur en toiture · Montréal</span>
+    <h1>Une toiture bien faite, <em>bien protégée.</em></h1>
+    <p class="lead">RG Toiture s'occupe de votre toiture à Montréal : entretien général, nettoyage des drains et des gouttières, et scellant au besoin — pour une toiture prête à affronter l'hiver québécois.</p>
+    <div class="hero-cta">
+      <a class="btn" href="tel:+15146085578">Obtenir une soumission gratuite</a>
+      <a class="btn ghost" href="mailto:info@rgtoiture.com">Écrivez-nous</a>
+    </div>
+    <div class="badges">
+      <div class="badge">
+        <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        Soumission gratuite
+      </div>
+      <div class="badge">
+        <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#fff" stroke-width="2"/><path d="M12 7v5l3 3" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span>
+        Toujours ouvert
+      </div>
+      <div class="badge">
+        <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-5.5-7-11a7 7 0 1114 0c0 5.5-7 11-7 11z" stroke="#fff" stroke-width="2"/><circle cx="12" cy="10" r="2.5" fill="#fff"/></svg></span>
+        Service à Montréal
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="estimate">
+  <div class="wrap">
+    <div>
+      <h2>Obtenez une soumission <em style="font-style:normal;color:#fff">gratuite</em></h2>
+      <p>Appelez-nous ou écrivez-nous — dites-nous ce dont votre toiture a besoin et nous vous remettrons une soumission sans frais.</p>
+    </div>
+    <a class="btn white" href="tel:+15146085578">Appeler le (514) 608-5578</a>
+  </div>
+</section>
+
+<section class="about" id="apropos">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <span class="eyebrow">À propos</span>
+        <h2>Bâti sur le travail, l'intégrité et la qualité</h2>
+        <p>RG Toiture est une entreprise de toiture à Montréal. Nous offrons l'entretien général des toitures, le nettoyage des drains et des gouttières, ainsi que l'application de scellant au besoin.</p>
+        <p>Chaque projet reçoit la même attention : se présenter quand on le dit, communiquer clairement, faire le travail comme il faut du premier coup — et le garantir une fois terminé.</p>
+        <ul class="about-list">
+          <li><span class="tick">✓</span> Entretien général de la toiture</li>
+          <li><span class="tick">✓</span> Nettoyage des drains et des gouttières</li>
+          <li><span class="tick">✓</span> Scellant appliqué au besoin</li>
+          <li><span class="tick">✓</span> Soumission gratuite, sans obligation</li>
+        </ul>
+      </div>
+      <div class="winter-card" id="hiver">
+        <span class="eyebrow" style="color:#8FC3E8">Préparation hivernale</span>
+        <h3>Préparez votre toiture pour l'hiver</h3>
+        <p>À l'automne, les feuilles bloquent les drains et les gouttières. L'eau s'accumule, puis elle gèle et s'infiltre dans votre toiture.</p>
+        <p>Un entretien avant l'hiver — nettoyage des drains et des gouttières, vérification générale et scellant au besoin — c'est la meilleure protection contre les infiltrations et les dégâts du gel.</p>
+        <p><strong>Ne laissez pas l'hiver décider pour vous.</strong> Appelez-nous dès aujourd'hui pour une soumission gratuite.</p>
+        <a class="btn" href="tel:+15146085578" style="margin-top:12px">Appeler maintenant</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <span class="eyebrow">Nos services</span>
+    <h2>Des services de toiture pour le climat du Québec</h2>
+    <p class="intro">Des services simples et essentiels pour garder votre toiture en bon état, saison après saison.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="tile">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><path d="M3 11L12 4l9 7" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 10v10h14V10" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Entretien général de la toiture</h3>
+        <p>L'entretien général de votre toiture pour la garder en bon état et prolonger sa durée de vie.</p>
+        <span class="tag">Entretien</span>
+      </div>
+      <div class="card">
+        <div class="tile">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><path d="M12 3v10" stroke="#fff" stroke-width="2" stroke-linecap="round"/><path d="M12 13c-3 0-5 2-5 5a5 5 0 0010 0c0-3-2-5-5-5z" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M4 21h16" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Nettoyage des drains et des gouttières</h3>
+        <p>Le nettoyage des drains et des gouttières pour que l'eau s'écoule librement, loin de votre toiture.</p>
+        <span class="tag">Nettoyage</span>
+      </div>
+      <div class="card">
+        <div class="tile">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><path d="M12 2.7S6 9 6 13.5a6 6 0 0012 0C18 9 12 2.7 12 2.7z" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M9.5 14a2.5 2.5 0 002.5 2.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Scellant au besoin</h3>
+        <p>L'application de scellant là où c'est nécessaire, pour prévenir les infiltrations d'eau.</p>
+        <span class="tag">Protection</span>
+      </div>
+      <div class="card">
+        <div class="tile">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9l-6-6z" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M14 3v6h6" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M9 13h6M9 17h4" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Soumission gratuite</h3>
+        <p>Une soumission gratuite et sans obligation pour tous nos services de toiture à Montréal.</p>
+        <span class="tag">Sans frais</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="steps">
+  <div class="wrap">
+    <span class="eyebrow">Comment ça fonctionne</span>
+    <h2>Simple, du premier appel à la toiture protégée</h2>
+    <div class="step-grid">
+      <div class="step">
+        <div class="num">Étape 01</div>
+        <h3>Appelez-nous ou écrivez-nous</h3>
+        <p>Dites-nous ce dont votre toiture a besoin. Nous sommes toujours ouverts.</p>
+      </div>
+      <div class="step">
+        <div class="num">Étape 02</div>
+        <h3>Recevez votre soumission gratuite</h3>
+        <p>Nous vous remettons une soumission sans frais et sans obligation.</p>
+      </div>
+      <div class="step">
+        <div class="num">Étape 03</div>
+        <h3>On s'occupe du reste</h3>
+        <p>Entretien, nettoyage ou scellant — votre toiture est prête pour l'hiver.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div>
+        <span class="eyebrow">Contactez-nous</span>
+        <h2>Parlons de votre toiture</h2>
+        <p>Vos experts en toiture à Montréal, dédiés à un travail de qualité et à une protection durable.</p>
+        <a class="btn" href="tel:+15146085578">Appeler le (514) 608-5578</a>
+      </div>
+      <div class="contact-cards">
+        <div class="c-card">
+          <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6.6 2.5c.8-.3 1.7.1 2.1.9l1.7 3.4c.4.8.2 1.7-.4 2.3l-1.5 1.4c1 2.3 2.7 4.4 5 5.6l1.3-1.5c.6-.6 1.5-.8 2.3-.4l3.4 1.7c.8.4 1.2 1.3.9 2.1l-.7 2c-.3.8-1.1 1.3-1.9 1.2C11.6 20.4 3.6 12.4 2.8 4.4c-.1-.8.4-1.6 1.2-1.9l2.6-1z" fill="#fff"/></svg></span>
+          <div>
+            <h3>Appelez-nous</h3>
+            <p><a href="tel:+15146085578">(514) 608-5578</a></p>
+          </div>
+        </div>
+        <div class="c-card">
+          <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="#fff" stroke-width="2"/><path d="M3 7l9 6 9-6" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div>
+            <h3>Courriel</h3>
+            <p><a href="mailto:info@rgtoiture.com">info@rgtoiture.com</a></p>
+          </div>
+        </div>
+        <div class="c-card">
+          <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-5.5-7-11a7 7 0 1114 0c0 5.5-7 11-7 11z" stroke="#fff" stroke-width="2"/><circle cx="12" cy="10" r="2.5" fill="#fff"/></svg></span>
+          <div>
+            <h3>Notre région</h3>
+            <p>Montréal, QC, Canada</p>
+          </div>
+        </div>
+        <div class="c-card">
+          <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#fff" stroke-width="2"/><path d="M12 7v5l3 3" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span>
+          <div>
+            <h3>Heures d'ouverture</h3>
+            <p>Toujours ouvert</p>
+          </div>
+        </div>
+        <div class="c-card">
+          <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M13 3L4 14h6l-1 7 9-11h-6l1-7z" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg></span>
+          <div>
+            <h3>Facebook</h3>
+            <p><a href="https://www.facebook.com/p/RG-Toiture-61550535280781/" target="_blank" rel="noopener">RG Toiture sur Facebook</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="brand-name">RG <span style="color:#8FC3E8">TOITURE</span></span>
+        <p>Entrepreneur en toiture à Montréal — entretien, nettoyage des drains et des gouttières, et scellant au besoin.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <a href="tel:+15146085578">(514) 608-5578</a>
+        <a href="mailto:info@rgtoiture.com">info@rgtoiture.com</a>
+        <p>Montréal, QC, Canada</p>
+      </div>
+      <div class="foot-col">
+        <h4>Heures</h4>
+        <p>Toujours ouvert</p>
+      </div>
+      <div class="foot-col">
+        <h4>Suivez-nous</h4>
+        <a href="https://www.facebook.com/p/RG-Toiture-61550535280781/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 RG Toiture — Montréal, QC</span>
+      <span>This is a free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
