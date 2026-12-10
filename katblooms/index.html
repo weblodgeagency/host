@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Katblooms — Rose Boutique Florist in Cranston, RI | Custom Bouquets, Balloons &amp; Gifts</title>
+<meta name="description" content="Rose Boutique Katblooms — custom floral arrangements and bouquets, balloons, breakfast & gifts with same-day delivery in Providence, RI and Boston, MA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ovo&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#EEE4DB;        /* Wildflower primary background */
+    --taupe:#C8BCA8;        /* Wildflower alt background 1 */
+    --khaki:#D6CCB2;        /* Wildflower primary button */
+    --green:#094029;        /* Wildflower deep green */
+    --terra:#984B2C;        /* Wildflower sale / accent */
+    --ink:#000000;
+    --olive:#5B5641;        /* Wildflower secondary text */
+    --white:#FFFFFF;
+    --blush:#E8C9C0;
+    --rose:#C96F5B;
+    --rose-deep:#A84A3C;
+    --sage:#7A8B6F;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--cream);color:var(--ink);font-family:"EB Garamond",Georgia,serif;font-size:19px;line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1220px;margin:0 auto;padding:0 24px}
+  h1,h2,h3,.serif{font-family:Ovo,"EB Garamond",serif;font-weight:400}
+  .eyebrow{font-family:Ovo,serif;font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:var(--terra)}
+  .btn{display:inline-block;font-family:Ovo,serif;font-size:14px;letter-spacing:.22em;text-transform:uppercase;background:var(--khaki);color:var(--ink);padding:16px 34px;border:1px solid var(--khaki);cursor:pointer;transition:background .25s,color .25s}
+  .btn:hover{background:var(--green);color:var(--white);border-color:var(--green)}
+  .btn-dark{background:var(--green);color:var(--white);border-color:var(--green)}
+  .btn-dark:hover{background:var(--terra);border-color:var(--terra)}
+  .btn-outline{background:transparent;border:1px solid var(--ink);color:var(--ink)}
+  .btn-outline:hover{background:var(--ink);color:var(--white)}
+
+  /* Announcement bar — Wildflower: black bar, white text */
+  .announce{background:var(--ink);color:var(--white);text-align:center;font-family:Ovo,serif;font-size:13px;letter-spacing:.24em;text-transform:uppercase;padding:11px 16px}
+  .announce a{color:var(--white);text-decoration:underline;text-underline-offset:3px}
+  .announce span{color:var(--khaki)}
+
+  /* Header */
+  header.site{background:var(--cream);border-bottom:1px solid rgba(0,0,0,.12);position:sticky;top:0;z-index:50}
+  .header-inner{display:flex;align-items:center;justify-content:space-between;padding:18px 0;gap:20px}
+  .wordmark{font-family:Ovo,serif;font-size:34px;letter-spacing:.14em;text-transform:uppercase;line-height:1}
+  .wordmark em{font-style:normal;color:var(--terra)}
+  .wordmark small{display:block;font-family:"EB Garamond",serif;font-size:12px;letter-spacing:.42em;text-transform:uppercase;color:var(--olive);margin-top:4px}
+  nav.main ul{display:flex;list-style:none;gap:34px;flex-wrap:wrap;justify-content:center}
+  nav.main a{font-family:Ovo,serif;font-size:14px;letter-spacing:.16em;text-transform:uppercase;padding:6px 0;border-bottom:1px solid transparent}
+  nav.main a:hover{color:var(--terra);border-bottom-color:var(--terra)}
+  .header-actions{display:flex;align-items:center;gap:18px;font-family:Ovo,serif;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+  .header-actions a:hover{color:var(--terra)}
+  .header-phone{color:var(--green);font-weight:400;white-space:nowrap}
+
+  /* Hero */
+  .hero{padding:84px 0 70px;text-align:center}
+  .hero h1{font-size:clamp(44px,6.4vw,84px);line-height:1.06;letter-spacing:.01em;margin:18px auto 22px;max-width:900px}
+  .hero h1 em{font-style:italic;color:var(--terra)}
+  .hero p.lede{font-size:22px;color:var(--olive);max-width:640px;margin:0 auto 34px;font-style:italic}
+  .hero-cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:56px}
+  .hero-art{max-width:980px;margin:0 auto;border:1px solid rgba(0,0,0,.14);background:var(--white)}
+  .hero-art svg{display:block;width:100%;height:auto}
+  .hero-caption{font-family:Ovo,serif;font-size:13px;letter-spacing:.26em;text-transform:uppercase;color:var(--olive);padding:16px 10px 18px;background:var(--white);border-top:1px solid rgba(0,0,0,.1)}
+
+  /* Section base */
+  section{padding:78px 0}
+  .section-head{text-align:center;margin-bottom:52px}
+  .section-head h2{font-size:clamp(34px,4.4vw,52px);line-height:1.12;margin:14px 0 12px}
+  .section-head p{color:var(--olive);font-size:20px;font-style:italic;max-width:620px;margin:0 auto}
+
+  /* Arrangement cards */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .card{background:var(--white);border:1px solid rgba(0,0,0,.1);text-align:center;display:flex;flex-direction:column}
+  .card .art{height:300px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .card .art svg{width:100%;height:100%}
+  .card-body{padding:26px 24px 30px;flex:1;display:flex;flex-direction:column}
+  .card-body h3{font-size:26px;line-height:1.25;margin-bottom:8px}
+  .card-body p{color:var(--olive);font-size:18px;flex:1}
+  .card-body .order{margin-top:20px;font-family:Ovo,serif;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--terra)}
+  .card-body .order a{border-bottom:1px solid var(--terra);padding-bottom:2px}
+  .card-body .order a:hover{color:var(--green);border-bottom-color:var(--green)}
+  .art-cream{background:var(--cream)} .art-taupe{background:var(--taupe)} .art-khaki{background:var(--khaki)}
+  .art-blush{background:var(--blush)} .art-green{background:var(--green)}
+
+  /* Category tiles — Wildflower: WHAT'S IN BLOOM / FLOWER CARE / ... row */
+  .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .tile{position:relative;height:220px;display:flex;align-items:flex-end;padding:22px;overflow:hidden;border:1px solid rgba(0,0,0,.1)}
+  .tile svg.bg{position:absolute;inset:0;width:100%;height:100%}
+  .tile h3{position:relative;font-size:24px;letter-spacing:.06em;text-transform:uppercase;color:var(--white);text-shadow:0 1px 8px rgba(0,0,0,.35);line-height:1.2}
+  .tile p{position:relative;color:rgba(255,255,255,.92);font-size:16px;font-style:italic}
+
+  /* How to order */
+  .steps{background:var(--taupe)}
+  .steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;text-align:center}
+  .step-num{font-family:Ovo,serif;font-size:15px;letter-spacing:.3em;text-transform:uppercase;color:var(--terra)}
+  .step h3{font-size:28px;margin:12px 0 10px}
+  .step p{color:#3d3a2e;font-size:19px;max-width:320px;margin:0 auto}
+  .steps .cta{text-align:center;margin-top:48px}
+
+  /* Instagram strip */
+  .insta{text-align:center}
+  .insta .handle{font-family:Ovo,serif;font-size:26px;letter-spacing:.08em;margin:10px 0 6px}
+  .insta .handle a{color:var(--terra);border-bottom:1px solid var(--terra)}
+  .insta p{color:var(--olive);font-size:19px;font-style:italic}
+  .insta-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:40px}
+  .insta-cell{aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;border:1px solid rgba(0,0,0,.1)}
+  .insta-cell svg{width:78%;height:78%}
+
+  /* Need help / FAQ — Wildflower style */
+  .help{background:var(--white);border-top:1px solid rgba(0,0,0,.1);border-bottom:1px solid rgba(0,0,0,.1)}
+  .help-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:60px;align-items:start}
+  .help-contact h2{font-size:40px;line-height:1.15;margin:12px 0 18px}
+  .help-contact .phone-big{font-family:Ovo,serif;font-size:30px;color:var(--green)}
+  .help-contact .phone-big a:hover{color:var(--terra)}
+  .help-contact p{color:var(--olive);font-size:19px;margin-top:10px}
+  .faq details{border-bottom:1px solid rgba(0,0,0,.14);padding:20px 4px}
+  .faq details:first-child{border-top:1px solid rgba(0,0,0,.14)}
+  .faq summary{font-family:Ovo,serif;font-size:22px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";font-size:28px;color:var(--terra);line-height:1}
+  .faq details[open ] summary::after{content:"–"}
+  .faq p{color:var(--olive);font-size:19px;margin-top:12px;max-width:640px}
+
+  /* Visit us */
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .visit h2{font-size:clamp(34px,4vw,48px);margin:14px 0 20px}
+  .visit address{font-style:normal;font-size:21px;line-height:1.7}
+  .visit .hours{margin-top:26px}
+  .visit .hours h3{font-size:22px;margin-bottom:10px}
+  .visit .hours table{border-collapse:collapse;font-size:19px}
+  .visit .hours td{padding:5px 26px 5px 0;color:var(--olive)}
+  .visit .hours td:first-child{color:var(--ink);font-family:Ovo,serif;font-size:16px;letter-spacing:.1em;text-transform:uppercase}
+  .visit .cta-row{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap}
+  .feature-list{list-style:none;display:grid;gap:0;border-top:1px solid rgba(0,0,0,.14)}
+  .feature-list li{display:flex;gap:20px;padding:26px 4px;border-bottom:1px solid rgba(0,0,0,.14);align-items:flex-start}
+  .feature-list .f-ico{flex:0 0 46px;height:46px;border-radius:50%;background:var(--khaki);display:flex;align-items:center;justify-content:center}
+  .feature-list h3{font-size:23px;margin-bottom:4px}
+  .feature-list p{color:var(--olive);font-size:18px}
+
+  /* Newsletter — Wildflower style */
+  .newsletter{background:var(--green);color:var(--white);text-align:center}
+  .newsletter h2{font-size:clamp(30px,3.6vw,44px);margin:12px 0 10px}
+  .newsletter .eyebrow{color:var(--khaki)}
+  .newsletter p{color:rgba(255,255,255,.82);font-size:19px;font-style:italic;max-width:560px;margin:0 auto 30px}
+  .newsletter form{display:flex;max-width:520px;margin:0 auto;gap:0}
+  .newsletter input{flex:1;font-family:"EB Garamond",serif;font-size:18px;padding:15px 18px;border:1px solid var(--white);background:transparent;color:var(--white);outline:none;min-width:0}
+  .newsletter input::placeholder{color:rgba(255,255,255,.65)}
+  .newsletter button{font-family:Ovo,serif;font-size:13px;letter-spacing:.22em;text-transform:uppercase;background:var(--khaki);color:var(--ink);border:1px solid var(--khaki);padding:0 28px;cursor:pointer}
+  .newsletter button:hover{background:var(--terra);border-color:var(--terra);color:var(--white)}
+  .newsletter small{display:block;margin-top:16px;color:rgba(255,255,255,.6);font-size:15px;font-style:italic}
+
+  /* Footer — Wildflower style */
+  footer.site{background:var(--ink);color:var(--white);padding:64px 0 0}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px;padding-bottom:52px}
+  .foot-grid h3{font-size:19px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:18px;color:var(--khaki)}
+  .foot-grid ul{list-style:none}
+  .foot-grid li{margin-bottom:10px}
+  .foot-grid a{color:rgba(255,255,255,.85);font-size:18px}
+  .foot-grid a:hover{color:var(--khaki)}
+  .foot-brand .wordmark{color:var(--white);font-size:30px}
+  .foot-brand p{color:rgba(255,255,255,.75);font-size:18px;font-style:italic;margin-top:14px;max-width:340px}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.18);padding:20px 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:15px;color:rgba(255,255,255,.6)}
+  .foot-bottom a{color:rgba(255,255,255,.85);text-decoration:underline;text-underline-offset:3px}
+  .demo-note{background:var(--terra);color:var(--white);text-align:center;padding:14px 18px;font-size:16px}
+  .demo-note a{color:var(--white);text-decoration:underline;text-underline-offset:3px;font-family:Ovo,serif;letter-spacing:.08em}
+
+  @media (max-width:900px){
+    .cards{grid-template-columns:1fr 1fr}
+    .tiles{grid-template-columns:1fr 1fr}
+    .steps-grid{grid-template-columns:1fr}
+    .help-grid,.visit-grid{grid-template-columns:1fr;gap:40px}
+    .insta-grid{grid-template-columns:repeat(3,1fr)}
+    .foot-grid{grid-template-columns:1fr}
+    nav.main{display:none}
+    .header-inner{justify-content:center;flex-wrap:wrap}
+  }
+  @media (max-width:560px){
+    .cards{grid-template-columns:1fr}
+    .tiles{grid-template-columns:1fr}
+    .hero{padding:56px 0 48px}
+    section{padding:56px 0}
+    .newsletter form{flex-direction:column;gap:12px}
+    .newsletter button{padding:15px}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ SVG DEFS: reusable rose motifs (no photos) ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- Single stylised rose: layered petals -->
+    <g id="rose">
+      <circle cx="60" cy="58" r="34" fill="#C96F5B"/>
+      <circle cx="60" cy="58" r="25" fill="#A84A3C"/>
+      <circle cx="60" cy="58" r="17" fill="#984B2C"/>
+      <path d="M60 45 C 66 50, 70 55, 68 62 C 66 68, 60 70, 55 66 C 50 62, 50 54, 55 49 C 57 47, 59 45, 60 45 Z" fill="#E8C9C0"/>
+      <path d="M52 58 C 56 56, 64 56, 68 60" stroke="#E8C9C0" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      <path d="M54 64 C 58 62, 64 63, 66 66" stroke="#E8C9C0" stroke-width="2" fill="none" stroke-linecap="round" opacity=".8"/>
+    </g>
+    <g id="rose-blush">
+      <circle cx="60" cy="58" r="34" fill="#E8C9C0"/>
+      <circle cx="60" cy="58" r="25" fill="#D9A99B"/>
+      <circle cx="60" cy="58" r="17" fill="#C96F5B"/>
+      <path d="M60 45 C 66 50, 70 55, 68 62 C 66 68, 60 70, 55 66 C 50 62, 50 54, 55 49 C 57 47, 59 45, 60 45 Z" fill="#F4E3DC"/>
+      <path d="M52 58 C 56 56, 64 56, 68 60" stroke="#F4E3DC" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="rose-white">
+      <circle cx="60" cy="58" r="34" fill="#F4EDE4"/>
+      <circle cx="60" cy="58" r="25" fill="#E3D5C2"/>
+      <circle cx="60" cy="58" r="17" fill="#C8BCA8"/>
+      <path d="M60 45 C 66 50, 70 55, 68 62 C 66 68, 60 70, 55 66 C 50 62, 50 54, 55 49 C 57 47, 59 45, 60 45 Z" fill="#FFFDF8"/>
+      <path d="M52 58 C 56 56, 64 56, 68 60" stroke="#FFFDF8" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    </g>
+    <!-- Leaf pair -->
+    <g id="leaves">
+      <path d="M60 92 C 44 96, 30 108, 26 124 C 44 124, 56 112, 60 92 Z" fill="#094029"/>
+      <path d="M60 92 C 76 96, 90 108, 94 124 C 76 124, 64 112, 60 92 Z" fill="#2E5D43"/>
+    </g>
+  </defs>
+</svg>
+
+<!-- Announcement bar -->
+<div class="announce">Same-day delivery &nbsp;·&nbsp; <span>Providence &amp; Boston</span> &nbsp;·&nbsp; Call us: <a href="tel:+14016887357">401-688-7357</a></div>
+
+<!-- Header -->
+<header class="site">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="#">Kat<em>blooms</em><small>Rose Boutique · Cranston, RI</small></a>
+    <nav class="main" aria-label="Main navigation">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#arrangements">Shop Flowers</a></li>
+        <li><a href="#arrangements">Balloons</a></li>
+        <li><a href="#arrangements">Breakfast &amp; Gifts</a></li>
+        <li><a href="#visit">About Us</a></li>
+        <li><a href="#help">Contact Us</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a class="header-phone" href="tel:+14016887357">401-688-7357</a>
+      <a href="https://www.instagram.com/katballoons" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" style="padding-top:84px">
+  <div class="wrap">
+    <p class="eyebrow">Rose Boutique Katblooms</p>
+    <h1>Floral design <em>reimagined</em>,<br>made to be remembered.</h1>
+    <p class="lede">Custom floral arrangements, balloons, breakfast &amp; gifts — designed with love and delivered the same day across Providence and Boston.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#arrangements">Shop flowers</a>
+      <a class="btn btn-outline" href="tel:+14016887357">Call the shop</a>
+    </div>
+
+    <!-- Hero artwork: hand-drawn SVG rose bouquet (no photos) -->
+    <div class="hero-art">
+      <svg viewBox="0 0 980 460" role="img" aria-label="Illustration of a Katblooms rose bouquet">
+        <rect width="980" height="460" fill="#EEE4DB"/>
+        <circle cx="490" cy="210" r="180" fill="#D6CCB2" opacity=".55"/>
+        <circle cx="490" cy="210" r="132" fill="#C8BCA8" opacity=".5"/>
+        <!-- stems -->
+        <g stroke="#094029" stroke-width="5" stroke-linecap="round">
+          <line x1="490" y1="300" x2="470" y2="430"/><line x1="490" y1="300" x2="492" y2="435"/>
+          <line x1="490" y1="300" x2="512" y2="428"/><line x1="470" y1="300" x2="448" y2="420"/>
+          <line x1="512" y1="298" x2="536" y2="418"/>
+        </g>
+        <!-- leaves -->
+        <g fill="#094029">
+          <path d="M470 330 C 440 340, 424 360, 420 384 C 444 380, 462 360, 470 330 Z"/>
+          <path d="M512 330 C 542 340, 558 360, 562 384 C 538 380, 520 360, 512 330 Z"/>
+          <path d="M490 356 C 472 368, 462 386, 462 404 C 480 398, 490 380, 490 356 Z"/>
+        </g>
+        <g fill="#2E5D43">
+          <path d="M452 380 C 430 392, 420 410, 420 428 C 440 422, 452 404, 452 380 Z"/>
+          <path d="M530 380 C 552 392, 562 410, 562 428 C 542 422, 530 404, 530 380 Z"/>
+        </g>
+        <!-- bouquet wrap -->
+        <path d="M420 300 L 560 300 L 528 448 L 452 448 Z" fill="#C8BCA8"/>
+        <path d="M420 300 L 560 300 L 548 372 L 432 372 Z" fill="#D6CCB2"/>
+        <path d="M452 448 L 528 448 L 516 470 L 464 470 Z" fill="#984B2C"/>
+        <!-- roses -->
+        <use href="#rose" x="330" y="60" width="120" height="120"/>
+        <use href="#rose-blush" x="420" y="30" width="120" height="120"/>
+        <use href="#rose" x="512" y="58" width="120" height="120"/>
+        <use href="#rose-white" x="392" y="120" width="120" height="120"/>
+        <use href="#rose-blush" x="480" y="126" width="120" height="120"/>
+        <use href="#rose" x="438" y="180" width="120" height="120"/>
+        <!-- scattered petals -->
+        <g fill="#C96F5B"><ellipse cx="330" cy="360" rx="14" ry="8" transform="rotate(-24 330 360)"/><ellipse cx="650" cy="350" rx="14" ry="8" transform="rotate(18 650 350)"/></g>
+        <g fill="#E8C9C0"><ellipse cx="300" cy="300" rx="12" ry="7" transform="rotate(30 300 300)"/><ellipse cx="680" cy="300" rx="12" ry="7" transform="rotate(-18 680 300)"/></g>
+      </svg>
+      <p class="hero-caption">Designed for meaningful moments · Same-day delivery</p>
+    </div>
+  </div>
+</section>
+
+<!-- Arrangements -->
+<section id="arrangements" style="padding-top:20px">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Our most loved designs</p>
+      <h2>Luxury. Intention. Impact.</h2>
+      <p>Signature rose bouquets, designed fresh in our Cranston shop — call us to order yours today.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="art art-cream">
+          <svg viewBox="0 0 120 150" aria-label="Illustration of a 75-roses bouquet"><use href="#rose" x="0" y="0" width="120" height="120"/><use href="#leaves" x="0" y="18" width="120" height="120"/></svg>
+        </div>
+        <div class="card-body">
+          <h3>75 Roses Bouquet</h3>
+          <p>Our signature statement — seventy-five fresh roses, hand-arranged into a full, romantic bouquet.</p>
+          <p class="order"><a href="tel:+14016887357">Call to order · 401-688-7357</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="art art-blush">
+          <svg viewBox="0 0 120 150" aria-label="Illustration of a 50-roses bouquet"><use href="#rose-blush" x="0" y="0" width="120" height="120"/><use href="#leaves" x="0" y="18" width="120" height="120"/></svg>
+        </div>
+        <div class="card-body">
+          <h3>50 Roses Bouquet</h3>
+          <p>Fifty beautiful roses in a classic, generous hand-tied bouquet — perfect for birthdays and anniversaries.</p>
+          <p class="order"><a href="tel:+14016887357">Call to order · 401-688-7357</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="art art-taupe">
+          <svg viewBox="0 0 120 150" aria-label="Illustration of a 100-roses bouquet"><use href="#rose" x="0" y="0" width="120" height="120"/><use href="#rose-blush" x="0" y="18" width="120" height="120" opacity=".9"/><use href="#leaves" x="0" y="18" width="120" height="120"/></svg>
+        </div>
+        <div class="card-body">
+          <h3>100 Roses Bouquet</h3>
+          <p>The grand gesture — one hundred roses for the moments that deserve nothing less than unforgettable.</p>
+          <p class="order"><a href="tel:+14016887357">Call to order · 401-688-7357</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="art art-green">
+          <svg viewBox="0 0 120 150" aria-label="Illustration of a heart-shaped rose arrangement"><g transform="translate(0,6)"><path d="M60 118 C 20 88, 8 58, 26 38 C 40 24, 56 30, 60 44 C 64 30, 80 24, 94 38 C 112 58, 100 88, 60 118 Z" fill="#984B2C"/><circle cx="42" cy="58" r="13" fill="#C96F5B"/><circle cx="78" cy="58" r="13" fill="#C96F5B"/><circle cx="60" cy="80" r="14" fill="#E8C9C0"/><circle cx="46" cy="86" r="10" fill="#C96F5B"/><circle cx="74" cy="86" r="10" fill="#C96F5B"/></g></svg>
+        </div>
+        <div class="card-body">
+          <h3>Heart-Shaped Rose Arrangement</h3>
+          <p>Roses arranged in the shape of a heart — a romantic centrepiece for someone truly special.</p>
+          <p class="order"><a href="tel:+14016887357">Call to order · 401-688-7357</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="art art-khaki">
+          <svg viewBox="0 0 120 150" aria-label="Illustration of a colourful bouquet"><use href="#rose" x="0" y="0" width="120" height="120"/><use href="#rose-blush" x="0" y="10" width="120" height="120" opacity=".85"/><use href="#rose-white" x="0" y="20" width="120" height="120" opacity=".9"/><use href="#leaves" x="0" y="18" width="120" height="120"/></svg>
+        </div>
+        <div class="card-body">
+          <h3>Colourful Bouquets</h3>
+          <p>Bright, joyful mixes of seasonal blooms — a burst of colour for any celebration, big or small.</p>
+          <p class="order"><a href="tel:+14016887357">Call to order · 401-688-7357</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="art art-cream">
+          <svg viewBox="0 0 120 150" aria-label="Illustration of balloons and gifts"><g><circle cx="42" cy="52" r="26" fill="#984B2C"/><circle cx="78" cy="46" r="24" fill="#C96F5B"/><circle cx="60" cy="78" r="22" fill="#094029"/><path d="M42 78 C 46 96, 56 108, 60 122 M78 70 C 74 90, 66 106, 60 122 M60 100 L 60 122" stroke="#094029" stroke-width="2.5" fill="none"/><path d="M52 122 L 68 122 L 64 140 L 56 140 Z" fill="#D6CCB2"/></g></svg>
+        </div>
+        <div class="card-body">
+          <h3>Balloons, Breakfast &amp; Gifts</h3>
+          <p>Complete the surprise — balloons, breakfast and thoughtful gifts to go with your bouquet.</p>
+          <p class="order"><a href="tel:+14016887357">Call to order · 401-688-7357</a></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Category tiles -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="tiles">
+      <a class="tile" href="#arrangements">
+        <svg class="bg" viewBox="0 0 300 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="220" fill="#984B2C"/><use href="#rose-blush" x="90" y="10" width="120" height="120"/><circle cx="60" cy="180" r="26" fill="#C96F5B" opacity=".7"/><circle cx="250" cy="170" r="30" fill="#E8C9C0" opacity=".55"/></svg>
+        <div><h3>Rose Bouquets</h3><p>50, 75 &amp; 100 roses</p></div>
+      </a>
+      <a class="tile" href="#arrangements">
+        <svg class="bg" viewBox="0 0 300 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="220" fill="#094029"/><circle cx="110" cy="80" r="42" fill="#C96F5B"/><circle cx="190" cy="70" r="36" fill="#E8C9C0"/><circle cx="150" cy="120" r="34" fill="#984B2C"/><path d="M110 122 C 120 150, 140 165, 150 180 M190 106 C 180 140, 165 160, 150 180 M150 154 L 150 180" stroke="#D6CCB2" stroke-width="3" fill="none"/></svg>
+        <div><h3>Balloons</h3><p>For every celebration</p></div>
+      </a>
+      <a class="tile" href="#arrangements">
+        <svg class="bg" viewBox="0 0 300 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="220" fill="#C8BCA8"/><rect x="95" y="80" width="110" height="70" rx="6" fill="#EEE4DB"/><rect x="95" y="80" width="110" height="18" rx="6" fill="#984B2C"/><path d="M150 80 L 150 62 M150 62 C 132 62, 128 44, 142 44 C 150 44, 150 54, 150 62 M150 62 C 168 62, 172 44, 158 44 C 150 44, 150 54, 150 62" stroke="#094029" stroke-width="4" fill="none"/><circle cx="70" cy="170" r="14" fill="#C96F5B"/><circle cx="232" cy="168" r="14" fill="#E8C9C0"/></svg>
+        <div><h3>Breakfast &amp; Gifts</h3><p>Thoughtful extras</p></div>
+      </a>
+      <a class="tile" href="#visit">
+        <svg class="bg" viewBox="0 0 300 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="220" fill="#D6CCB2"/><g stroke="#094029" stroke-width="4" fill="none" stroke-linecap="round"><path d="M60 170 L 90 90 M150 170 L 150 80 M240 170 L 210 90"/></g><circle cx="90" cy="76" r="26" fill="#984B2C"/><circle cx="150" cy="66" r="26" fill="#C96F5B"/><circle cx="210" cy="76" r="26" fill="#E8C9C0"/></svg>
+        <div><h3>Same-Day Delivery</h3><p>Providence &amp; Boston</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- How to order -->
+<section class="steps">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Ordering is easy</p>
+      <h2>How to order your bouquet</h2>
+      <p>Three simple steps — and your flowers are on their way.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step">
+        <p class="step-num">Step 01</p>
+        <h3>Call the shop</h3>
+        <p>Give us a call at 401-688-7357 and tell us the occasion — we will help you choose the perfect design.</p>
+      </div>
+      <div class="step">
+        <p class="step-num">Step 02</p>
+        <h3>Choose your bouquet</h3>
+        <p>Pick a signature rose bouquet, a colourful mix, balloons, breakfast or gifts — or ask for a custom design.</p>
+      </div>
+      <div class="step">
+        <p class="step-num">Step 03</p>
+        <h3>Same-day delivery</h3>
+        <p>We deliver the same day across Providence, RI and Boston, MA. We take credit and debit cards.</p>
+      </div>
+    </div>
+    <div class="cta"><a class="btn btn-dark" href="tel:+14016887357">Call 401-688-7357 to order</a></div>
+  </div>
+</section>
+
+<!-- Instagram -->
+<section class="insta">
+  <div class="wrap">
+    <p class="eyebrow">Follow along</p>
+    <p class="handle"><a href="https://www.instagram.com/katballoons" target="_blank" rel="noopener">@katballoons</a> on Instagram</p>
+    <p>12K followers · 1,466 posts — see our newest bouquets, including the 75-roses bouquet from 2 December 2026.</p>
+    <div class="insta-grid" aria-label="Recent work from our Instagram">
+      <div class="insta-cell art-cream"><svg viewBox="0 0 120 120"><use href="#rose" x="0" y="0" width="120" height="120"/></svg></div>
+      <div class="insta-cell art-blush"><svg viewBox="0 0 120 120"><use href="#rose-blush" x="0" y="0" width="120" height="120"/></svg></div>
+      <div class="insta-cell art-taupe"><svg viewBox="0 0 120 120"><use href="#rose-white" x="0" y="0" width="120" height="120"/></svg></div>
+      <div class="insta-cell art-khaki"><svg viewBox="0 0 120 120"><use href="#rose" x="0" y="0" width="120" height="120"/><use href="#rose-blush" x="0" y="14" width="120" height="120" opacity=".85"/></svg></div>
+      <div class="insta-cell art-green"><svg viewBox="0 0 120 120"><path d="M60 104 C 26 78, 16 52, 32 36 C 44 24, 56 30, 60 42 C 64 30, 76 24, 88 36 C 104 52, 94 78, 60 104 Z" fill="#E8C9C0"/><circle cx="44" cy="56" r="11" fill="#C96F5B"/><circle cx="76" cy="56" r="11" fill="#C96F5B"/><circle cx="60" cy="74" r="12" fill="#984B2C"/></svg></div>
+    </div>
+    <p style="margin-top:28px"><a class="btn" href="https://www.instagram.com/katballoons" target="_blank" rel="noopener">Follow @katballoons</a></p>
+  </div>
+</section>
+
+<!-- Need help / FAQ -->
+<section class="help" id="help">
+  <div class="wrap help-grid">
+    <div class="help-contact">
+      <p class="eyebrow">Need help?</p>
+      <h2>Talk to a designer</h2>
+      <p class="phone-big"><a href="tel:+14016887357">401-688-7357</a></p>
+      <p>Call the shop and speak directly with our team — we will help you design the perfect bouquet.</p>
+      <p style="margin-top:22px"><a class="btn" href="https://www.instagram.com/katballoons" target="_blank" rel="noopener">Message us on Instagram</a></p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Where do you deliver to?</summary>
+        <p>We deliver across Providence, RI and Boston, MA — including same-day delivery from our shop at 512 Reservoir Ave, Cranston, RI 02910.</p>
+      </details>
+      <details>
+        <summary>Do you offer same-day delivery?</summary>
+        <p>Yes — same-day delivery is available. Call us at 401-688-7357 to place your order and we will get your bouquet on its way.</p>
+      </details>
+      <details>
+        <summary>What payment methods do you take?</summary>
+        <p>We take credit and debit cards.</p>
+      </details>
+      <details>
+        <summary>Can I order a custom arrangement?</summary>
+        <p>Yes — custom floral arrangements and bouquets are what we do. Call the shop, tell us the occasion, and we will design something just for you.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- Visit us -->
+<section class="visit" id="visit">
+  <div class="wrap visit-grid">
+    <div>
+      <p class="eyebrow">Visit us</p>
+      <h2>Our shop in Cranston</h2>
+      <address>
+        Katblooms — Rose Boutique<br>
+        512 Reservoir Ave<br>
+        Cranston, RI 02910, USA<br>
+        <a href="tel:+14016887357" style="color:var(--green)">401-688-7357</a>
+      </address>
+      <div class="hours">
+        <h3>Store hours</h3>
+        <table>
+          <tr><td>Monday – Friday</td><td>9 AM – 6 PM</td></tr>
+          <tr><td>Saturday</td><td>10 AM – 4 PM</td></tr>
+          <tr><td>Sunday</td><td>10 AM – 2 PM</td></tr>
+        </table>
+      </div>
+      <div class="cta-row">
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=512+Reservoir+Ave%2C+Cranston%2C+RI+02910" target="_blank" rel="noopener">Get directions</a>
+        <a class="btn btn-outline" href="https://www.instagram.com/katballoons" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <ul class="feature-list">
+      <li>
+        <span class="f-ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#094029" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7z"/><circle cx="7" cy="17" r="1.8"/><circle cx="17" cy="17" r="1.8"/></svg></span>
+        <div><h3>Same-Day Delivery</h3><p>Order today and your bouquet arrives today — across Providence, RI and Boston, MA.</p></div>
+      </li>
+      <li>
+        <span class="f-ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#094029" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4-3.5-8-6.5-8-11a8 8 0 0 1 16 0c0 4.5-4 7.5-8 11z"/><circle cx="12" cy="10" r="3"/></svg></span>
+        <div><h3>Fresh Roses, Daily</h3><p>Signature 50, 75 and 100-rose bouquets, plus heart-shaped rose arrangements, designed fresh in our shop.</p></div>
+      </li>
+      <li>
+        <span class="f-ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#094029" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span>
+        <div><h3>Credit &amp; Debit Cards</h3><p>We take credit and debit cards — paying for your bouquet is simple and secure.</p></div>
+      </li>
+      <li>
+        <span class="f-ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#094029" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-7M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg></span>
+        <div><h3>Balloons, Breakfast &amp; Gifts</h3><p>More than flowers — add balloons, breakfast and gifts to make the moment complete.</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- Newsletter -->
+<section class="newsletter">
+  <div class="wrap">
+    <p class="eyebrow">Stay in bloom</p>
+    <h2>Sign up for our mailing list</h2>
+    <p>Be the first to know about new arrivals, seasonal bouquets and special offers — delivered straight to your inbox.</p>
+    <form action="#" method="get" onsubmit="return false;">
+      <input type="email" name="email" placeholder="Your email address" aria-label="Email address" required>
+      <button type="submit">Sign up</button>
+    </form>
+    <small>We will never share your email address.</small>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="wordmark" href="#">Kat<em>blooms</em></a>
+      <p>Rose Boutique Katblooms — custom floral arrangements, balloons, breakfast &amp; gifts, with same-day delivery in Providence and Boston.</p>
+      <p style="margin-top:18px"><a href="https://www.instagram.com/katballoons" target="_blank" rel="noopener">Instagram — @katballoons</a></p>
+    </div>
+    <div>
+      <h3>Navigate</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#arrangements">Shop Flowers</a></li>
+        <li><a href="#arrangements">Balloons</a></li>
+        <li><a href="#arrangements">Breakfast &amp; Gifts</a></li>
+        <li><a href="#visit">About Us</a></li>
+        <li><a href="#help">Contact Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Need help?</h3>
+      <ul>
+        <li><a href="tel:+14016887357">+1 (401) 688-7357</a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=512+Reservoir+Ave%2C+Cranston%2C+RI+02910" target="_blank" rel="noopener">512 Reservoir Ave, Cranston, RI 02910</a></li>
+        <li><a href="https://www.instagram.com/katballoons" target="_blank" rel="noopener">Instagram — @katballoons</a></li>
+        <li style="color:rgba(255,255,255,.75);font-size:18px">Mon–Fri 9 AM–6 PM<br>Sat 10 AM–4 PM · Sun 10 AM–2 PM</li>
+      </ul>
+    </div>
+  </div>
+  <div class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a> — see what your business could look like online.</div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 Katblooms — Rose Boutique, Cranston, RI</span>
+    <span>Free preview demo by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
