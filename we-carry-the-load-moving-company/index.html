@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>We Carry The Load Moving Company | Affordable Moving, Hauling &amp; Junk Removal in Nashville, TN</title>
+<meta name="description" content="We Carry The Load Moving Company — affordable moving, hauling & junk removal in Nashville, Tennessee. No job too BIG or small. Call (615) 664-9992.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Montserrat',Arial,sans-serif;color:#333;background:#fff;line-height:1.6}
+  h1,h2,h3,.oswald{font-family:'Oswald',Arial,sans-serif;text-transform:uppercase;letter-spacing:.02em;color:#070e1a}
+  a{text-decoration:none}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+  /* Top strip — dark navy, like Cal's utility bar */
+  .topbar{background:#070e1a;color:#fff;font-size:.85rem}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar a{color:#ecae17;font-weight:600}
+  .topbar .loc{color:#cfcfcf}
+  /* Header — white, Cal's style */
+  header{background:#fff;border-bottom:3px solid #ecae17;position:sticky;top:0;z-index:50}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+  .brand{font-family:'Oswald',Arial,sans-serif;font-weight:700;font-size:1.5rem;line-height:1.1;text-transform:uppercase;color:#005281}
+  .brand span{display:block;color:#070e1a;font-size:.95rem;letter-spacing:.14em}
+  nav{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+  nav a{font-family:'Oswald',Arial,sans-serif;text-transform:uppercase;font-size:.95rem;letter-spacing:.05em;color:#070e1a;font-weight:500}
+  nav a:hover{color:#005281}
+  /* Buttons — Cal's .btn-primary / .btn-secondary, exact colours */
+  .btn-primary{display:inline-block;font-family:'Oswald',Arial,sans-serif;text-transform:uppercase;font-size:1.05rem;font-weight:600;letter-spacing:.04em;background:#ecae17;color:#333;padding:.75rem 2.3rem;border:none;cursor:pointer;transition:all .3s}
+  .btn-primary:hover{background:#005281;color:#fff}
+  .btn-secondary{display:inline-block;font-family:'Oswald',Arial,sans-serif;text-transform:uppercase;font-size:1.05rem;font-weight:600;letter-spacing:.04em;background:transparent;color:#fff;padding:.7rem 2.2rem;border:2px solid #fff;cursor:pointer;transition:all .3s}
+  .btn-secondary:hover{background:#ecae17;border-color:#ecae17;color:#333}
+  .btn-nav{font-size:.95rem;padding:.6rem 1.6rem}
+  /* Hero — dark navy, big Oswald headline, yellow accent */
+  .hero{background:#070e1a;color:#fff;padding:72px 0 80px}
+  .hero .wrap{display:flex;gap:48px;align-items:center;flex-wrap:wrap}
+  .hero-copy{flex:1 1 480px}
+  .hero-kicker{font-family:'Oswald',Arial,sans-serif;text-transform:uppercase;letter-spacing:.18em;color:#ecae17;font-size:1rem;font-weight:600;margin-bottom:14px}
+  .hero h1{color:#fff;font-size:4rem;line-height:1.02;font-weight:700}
+  .hero h1 em{font-style:normal;color:#ecae17}
+  .hero p.lead{color:#cfcfcf;font-size:1.15rem;margin:20px 0 8px;max-width:560px}
+  .hero p.tag{font-family:'Oswald',Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#fff;font-size:1.25rem;margin-bottom:28px}
+  .hero p.tag span{color:#ecae17}
+  .hero-cta{display:flex;gap:16px;flex-wrap:wrap}
+  .hero-art{flex:1 1 380px;text-align:center}
+  .hero-art svg{max-width:100%;height:auto}
+  .hero-note{margin-top:22px;color:#94a3b8;font-size:.9rem}
+  /* Services — light section, Cal's #f8fafc */
+  .services{background:#f8fafc;padding:72px 0}
+  .sec-head{text-align:center;max-width:720px;margin:0 auto 44px}
+  .sec-head .eyebrow{font-family:'Oswald',Arial,sans-serif;text-transform:uppercase;letter-spacing:.18em;color:#005281;font-weight:600;font-size:.95rem}
+  .sec-head h2{font-size:2.6rem;margin:8px 0 10px}
+  .sec-head p{color:#555}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:24px}
+  .card{background:#fff;border-top:4px solid #ecae17;padding:32px 26px;box-shadow:0 4px 18px rgba(7,14,26,.07)}
+  .card .icon{width:56px;height:56px;border-radius:50%;background:#005281;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+  .card h3{font-size:1.35rem;margin-bottom:10px}
+  .card p{font-size:.95rem;color:#555}
+  /* Why us — white, Cal's "Why Families Choose Cal's" checklist style */
+  .why{background:#fff;padding:72px 0}
+  .why .wrap{display:flex;gap:56px;align-items:flex-start;flex-wrap:wrap}
+  .why-copy{flex:1 1 480px}
+  .why-copy h2{font-size:2.6rem;margin:8px 0 16px}
+  .why-copy>p{color:#555;margin-bottom:24px}
+  .checklist{list-style:none}
+  .checklist li{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid #f4f4f4;font-weight:500;color:#070e1a}
+  .checklist li:last-child{border-bottom:none}
+  .checklist .tick{flex:0 0 26px;width:26px;height:26px;border-radius:50%;background:#ecae17;color:#333;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.85rem;margin-top:2px}
+  .why-side{flex:1 1 340px;background:#005281;color:#fff;padding:40px 36px}
+  .why-side h3{color:#fff;font-size:1.7rem;margin-bottom:6px}
+  .why-side .big{font-family:'Oswald',Arial,sans-serif;font-size:2.6rem;line-height:1.05;color:#ecae17;text-transform:uppercase;margin:14px 0}
+  .why-side p{color:#dbeafe;font-size:.98rem;margin-bottom:24px}
+  /* CTA band — yellow, Cal's "Talk to a Pro" band */
+  .cta-band{background:#ecae17;padding:56px 0;text-align:center}
+  .cta-band h2{font-size:2.4rem;margin-bottom:8px}
+  .cta-band p{font-size:1.1rem;margin-bottom:26px;color:#333}
+  .cta-band .btn-primary{background:#070e1a;color:#fff}
+  .cta-band .btn-primary:hover{background:#005281;color:#fff}
+  /* Contact — navy */
+  .contact{background:#005281;color:#fff;padding:64px 0}
+  .contact .wrap{display:flex;gap:48px;flex-wrap:wrap;justify-content:space-between}
+  .contact h2{color:#fff;font-size:2.2rem;margin-bottom:14px}
+  .contact p{color:#dbeafe;max-width:520px}
+  .contact .methods{display:flex;flex-direction:column;gap:14px;min-width:280px}
+  .method{display:flex;gap:14px;align-items:center}
+  .method .micon{flex:0 0 44px;width:44px;height:44px;border-radius:50%;background:#ecae17;display:flex;align-items:center;justify-content:center}
+  .method a{color:#fff;font-weight:600}
+  .method small{display:block;color:#bfdbfe;font-weight:400}
+  /* Footer — near-black, Cal's footer */
+  footer{background:#070e1a;color:#94a3b8;padding:40px 0 28px;font-size:.9rem}
+  footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  footer .fname{font-family:'Oswald',Arial,sans-serif;text-transform:uppercase;color:#fff;font-size:1.15rem;letter-spacing:.04em}
+  footer a{color:#ecae17}
+  footer .demo-note{margin-top:18px;padding-top:18px;border-top:1px solid #1e293b;width:100%;text-align:center}
+  @media(max-width:640px){
+    .hero h1{font-size:2.7rem}
+    .sec-head h2,.why-copy h2{font-size:2rem}
+    nav{gap:16px}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="loc">Serving Nashville, Tennessee</span>
+    <span>Call now: <a href="tel:+16156649992">+1 (615) 664-9992</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#">We Carry The Load<span>Moving Company</span></a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#contact">Contact</a>
+      <a class="btn-primary btn-nav" href="tel:+16156649992">Call Now</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <div class="hero-kicker">Affordable Moving &bull; Nashville, TN</div>
+      <h1>We Carry<br>The <em>Load.</em></h1>
+      <p class="lead">Affordable moving, hauling &amp; junk removal in Nashville, Tennessee &mdash; residential and commercial, handled with care.</p>
+      <p class="tag">No job too <span>BIG</span> or small.</p>
+      <div class="hero-cta">
+        <a class="btn-primary" href="tel:+16156649992">Call (615) 664-9992</a>
+        <a class="btn-secondary" href="https://wa.me/16156649992" target="_blank" rel="noopener">Message on WhatsApp</a>
+      </div>
+      <p class="hero-note">Call or message us today for your move &mdash; we&rsquo;ll carry the load.</p>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <!-- Moving truck illustration in Cal's yellow/navy palette -->
+      <svg viewBox="0 0 520 340" width="520" height="340" role="img" aria-label="Moving truck illustration">
+        <rect x="30" y="150" width="330" height="130" rx="10" fill="#ecae17"/>
+        <rect x="30" y="150" width="330" height="130" rx="10" fill="none" stroke="#070e1a" stroke-width="4"/>
+        <line x1="95" y1="150" x2="95" y2="280" stroke="#070e1a" stroke-width="4"/>
+        <line x1="160" y1="150" x2="160" y2="280" stroke="#070e1a" stroke-width="4"/>
+        <line x1="225" y1="150" x2="225" y2="280" stroke="#070e1a" stroke-width="4"/>
+        <line x1="290" y1="150" x2="290" y2="280" stroke="#070e1a" stroke-width="4"/>
+        <text x="195" y="222" text-anchor="middle" font-family="Oswald, Arial, sans-serif" font-size="30" font-weight="700" fill="#070e1a" letter-spacing="2">WE CARRY</text>
+        <text x="195" y="256" text-anchor="middle" font-family="Oswald, Arial, sans-serif" font-size="30" font-weight="700" fill="#070e1a" letter-spacing="2">THE LOAD</text>
+        <path d="M360 190 h70 l45 45 v45 h-115 z" fill="#005281"/>
+        <rect x="375" y="200" width="42" height="32" rx="4" fill="#dbeafe"/>
+        <circle cx="110" cy="290" r="26" fill="#070e1a"/>
+        <circle cx="110" cy="290" r="11" fill="#94a3b8"/>
+        <circle cx="300" cy="290" r="26" fill="#070e1a"/>
+        <circle cx="300" cy="290" r="11" fill="#94a3b8"/>
+        <circle cx="430" cy="290" r="26" fill="#070e1a"/>
+        <circle cx="430" cy="290" r="11" fill="#94a3b8"/>
+        <rect x="20" y="316" width="470" height="6" rx="3" fill="#1e293b"/>
+        <circle cx="470" cy="90" r="34" fill="#ecae17" opacity="0.9"/>
+        <path d="M40 90 q20 -28 40 0 q20 28 40 0" fill="none" stroke="#005281" stroke-width="5" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">What We Do</div>
+      <h2>Moving, Hauling &amp; More</h2>
+      <p>One crew for your whole move &mdash; from the heavy lifting to the finishing touches.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ecae17" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-6h6v6"/></svg></div>
+        <h3>Residential Moving</h3>
+        <p>Home moves in Nashville &mdash; we load, haul and unload, so you don&rsquo;t have to lift a thing.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ecae17" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 12h18"/></svg></div>
+        <h3>Commercial Moving</h3>
+        <p>Business and office moves &mdash; equipment, furniture and everything in between, moved with care.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ecae17" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 8h13v9H1z"/><path d="M14 11h4l3 3v3h-7z"/><circle cx="6" cy="19" r="1.8"/><circle cx="17" cy="19" r="1.8"/></svg></div>
+        <h3>Hauling</h3>
+        <p>Hauling when you need it &mdash; big loads, small loads, we carry them all.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ecae17" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/><path d="M6 7l1 13a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1l1-13"/><path d="M10 11v6M14 11v6"/></svg></div>
+        <h3>Junk Removal</h3>
+        <p>Clearing out the old to make room for the new &mdash; junk removal at affordable rates.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ecae17" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+        <h3>TV Mounting</h3>
+        <p>TV mounting done right &mdash; your screen up on the wall, secure and looking sharp.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="why-copy">
+      <div class="eyebrow" style="font-family:'Oswald',Arial,sans-serif;text-transform:uppercase;letter-spacing:.18em;color:#005281;font-weight:600;font-size:.95rem">Why Nashville Chooses Us</div>
+      <h2>We Carry The Load &mdash; You Relax</h2>
+      <p>Affordable moving, hauling &amp; junk removal from a local Nashville crew. No job too BIG or small.</p>
+      <ul class="checklist">
+        <li><span class="tick">&#10003;</span>Affordable rates &mdash; moving, hauling &amp; junk removal</li>
+        <li><span class="tick">&#10003;</span>No job too BIG or small</li>
+        <li><span class="tick">&#10003;</span>Residential &amp; commercial moves</li>
+        <li><span class="tick">&#10003;</span>Hauling &amp; junk removal in one call</li>
+        <li><span class="tick">&#10003;</span>TV mounting included in your move</li>
+        <li><span class="tick">&#10003;</span>Local Nashville company &mdash; call and talk to a real person</li>
+      </ul>
+    </div>
+    <div class="why-side">
+      <h3>Get Moving Today</h3>
+      <div class="big">No job too<br>BIG or small.</div>
+      <p>Call now and tell us what you need moved &mdash; we&rsquo;ll carry the load, whatever the size.</p>
+      <a class="btn-primary" href="tel:+16156649992">Call (615) 664-9992</a>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2>Ready To Move?</h2>
+    <p>Affordable moving, hauling &amp; junk removal &mdash; call now and let&rsquo;s get you moving.</p>
+    <a class="btn-primary" href="tel:+16156649992">Call (615) 664-9992</a>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Contact Us</h2>
+      <p>We Carry The Load Moving Company serves Nashville, Tennessee. Call or message us on WhatsApp &mdash; or find us on Facebook &mdash; and tell us about your move.</p>
+      <p style="margin-top:12px">Owner: Darrin Crockett</p>
+    </div>
+    <div class="methods">
+      <div class="method">
+        <span class="micon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#070e1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></span>
+        <span><a href="tel:+16156649992">+1 (615) 664-9992</a><small>Call us</small></span>
+      </div>
+      <div class="method">
+        <span class="micon"><svg width="22" height="22" viewBox="0 0 24 24" fill="#070e1a"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 1 1 8.38 4.63M12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41A11.82 11.82 0 0 0 12.05 0"/></svg></span>
+        <span><a href="https://wa.me/16156649992" target="_blank" rel="noopener">WhatsApp: +1 (615) 664-9992</a><small>Message us on WhatsApp</small></span>
+      </div>
+      <div class="method">
+        <span class="micon"><svg width="22" height="22" viewBox="0 0 24 24" fill="#070e1a"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.09 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.7 4.53-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.09 24 18.1 24 12.07z"/></svg></span>
+        <span><a href="https://www.facebook.com/mpr.jizzle" target="_blank" rel="noopener">facebook.com/mpr.jizzle</a><small>Find us on Facebook</small></span>
+      </div>
+      <div class="method">
+        <span class="micon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#070e1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+        <span>Nashville, Tennessee<small>Serving the Nashville area</small></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="fname">We Carry The Load Moving Company</div>
+      <div>Affordable moving, hauling &amp; junk removal &mdash; Nashville, TN &bull; +1 (615) 664-9992</div>
+    </div>
+    <div>
+      <a href="https://www.facebook.com/mpr.jizzle" target="_blank" rel="noopener">Facebook</a> &nbsp;&middot;&nbsp;
+      <a href="https://wa.me/16156649992" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <p class="demo-note">This is a free preview demo website made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>
