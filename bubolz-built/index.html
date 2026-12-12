@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bubolz Built LLC | Home Remodeling in the Appleton, WI Area</title>
+<meta name="description" content="Bubolz Built LLC — home remodeling and interior remodeling in the Appleton, Wisconsin area. Call +1 920-264-6383.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:#1e293b;background:#f7f9fc;line-height:1.65}
+a{text-decoration:none;color:inherit}.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);box-shadow:0 1px 0 #e2e8f0;z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 24px;max-width:1160px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:12px}
+.mark{width:48px;height:48px;border-radius:12px;background:#0f172a;color:#fff;display:grid;place-items:center;font-weight:900;font-size:20px;position:relative}
+.mark:after{content:"";position:absolute;right:-4px;top:-4px;width:13px;height:13px;border-radius:50%;background:#dc2626;border:2.5px solid #fff}
+.logo strong{display:block;color:#0f172a;font-size:20px;line-height:1.1;letter-spacing:-.02em}
+.logo span{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#5b667a;font-weight:700}
+nav.links{display:flex;gap:28px;font-weight:600;color:#334155}nav.links a:hover{color:#dc2626}
+.btn{display:inline-block;background:#dc2626;color:#fff;font-weight:700;padding:15px 30px;border-radius:10px;transition:.2s;box-shadow:0 10px 24px rgba(220,38,38,.28)}
+.btn:hover{background:#b91c1c;transform:translateY(-2px)}
+.btn.dark{background:#0f172a;box-shadow:0 10px 24px rgba(15,23,42,.25)}.btn.dark:hover{background:#1e293b}
+.btn.light{background:#fff;color:#0f172a;box-shadow:none}.btn.small{padding:11px 22px}
+.hero{background:linear-gradient(125deg,#020617 0%,#0f172a 55%,#1e293b 100%);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center;padding:76px 24px 84px}
+.eyebrow{color:#fca5a5;letter-spacing:.18em;text-transform:uppercase;font-size:12.5px;font-weight:800}
+h1{font-size:clamp(38px,5.2vw,62px);line-height:1.05;letter-spacing:-.03em;margin:16px 0 18px}
+h1 span{color:#f87171}
+.hero p{color:#cbd5e1;font-size:18.5px;max-width:530px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.hero-art{background:#fff;border-radius:20px;padding:16px;box-shadow:0 30px 60px rgba(0,0,0,.35);transform:rotate(1.2deg)}
+.hero-art svg{width:100%;height:auto;display:block;border-radius:12px}
+.hero-art figcaption{color:#5b667a;font-size:13.5px;padding:12px 6px 2px;font-weight:600}
+.sec{padding:82px 0}.sec.white{background:#fff}
+.kicker{letter-spacing:.18em;text-transform:uppercase;font-size:12.5px;font-weight:800;color:#dc2626;margin-bottom:10px}
+h2{font-size:clamp(29px,3.8vw,44px);color:#0f172a;letter-spacing:-.025em;line-height:1.12}
+.lead{color:#475569;font-size:17.5px;max-width:720px;margin-top:15px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.checks{list-style:none;margin-top:24px;display:grid;gap:13px}
+.checks li{display:flex;gap:12px;font-weight:600;color:#1e293b}
+.checks li:before{content:"✓";flex:0 0 26px;height:26px;border-radius:50%;background:#dc2626;color:#fff;display:grid;place-items:center;font-size:14px;font-weight:800}
+.special{background:linear-gradient(120deg,#7f1d1d,#dc2626);color:#fff;border-radius:22px;padding:46px;display:grid;grid-template-columns:1.2fr .8fr;gap:34px;align-items:center;box-shadow:0 24px 50px rgba(220,38,38,.3)}
+.special .tag{display:inline-block;background:#fff;color:#dc2626;font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:12px;padding:7px 14px;border-radius:999px}
+.special h2{color:#fff;margin:16px 0 12px}.special p{color:#fecaca;font-size:17px}
+.special .flake{font-size:120px;text-align:center;line-height:1;opacity:.9}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:42px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:32px 28px;transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(15,23,42,.12);border-color:#fca5a5}
+.card .ic{width:56px;height:56px;border-radius:14px;background:#eef2f7;display:grid;place-items:center;font-size:27px;margin-bottom:17px}
+.card h3{color:#0f172a;font-size:20.5px;margin-bottom:9px}.card p{color:#475569;font-size:15.5px}
+.quote{background:#0f172a;color:#fff;padding:76px 0}
+.quote h2{color:#fff}.quote .lead{color:#94a3b8}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:40px 0}
+.step{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:28px}
+.step b{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#dc2626;font-size:18px;margin-bottom:15px}
+.step h3{margin-bottom:8px}.step p{color:#94a3b8;font-size:15.5px}
+footer{background:#020617;color:#94a3b8;padding:30px 0;font-size:14.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}footer a{color:#fff;font-weight:700}
+@media(max-width:900px){nav.links{display:none}.hero .wrap,.split,.special{grid-template-columns:1fr}.grid,.steps{grid-template-columns:1fr}.special .flake{display:none}.hero-art{transform:none}}
+</style></head><body>
+<header><div class="nav">
+<a class="logo" href="#"><span class="mark">B</span><span><strong>Bubolz Built</strong><span>LLC · Appleton, WI Area</span></span></a>
+<nav class="links"><a href="#services">Services</a><a href="#special">Christmas Special</a><a href="#quote">Get a Quote</a><a href="#contact">Contact</a></nav>
+<a class="btn small" href="tel:+19202646383">Call Us Today</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+<div>
+<div class="eyebrow">Home Remodeling · Appleton Area, Wisconsin</div>
+<h1>Transforming homes, <span>one room at a time.</span></h1>
+<p>Bubolz Built LLC helps homeowners across the Appleton area reimagine the inside of their home — thoughtful interior remodeling, built with care.</p>
+<div class="cta-row"><a class="btn" href="tel:+19202646383">Contact Us Today</a><a class="btn light" href="https://www.facebook.com/profile.php?id=61590573246328" target="_blank" rel="noopener">See us on Facebook</a></div>
+</div>
+<figure class="hero-art" aria-hidden="true">
+<svg viewBox="0 0 560 380" xmlns="http://www.w3.org/2000/svg">
+<rect width="560" height="380" fill="#eef2f7"/>
+<rect x="0" y="290" width="560" height="90" fill="#d8b48f"/>
+<g stroke="#b98d5f" stroke-width="3"><line x1="0" y1="318" x2="560" y2="318"/><line x1="0" y1="348" x2="560" y2="348"/></g>
+<rect x="60" y="60" width="150" height="170" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="4"/>
+<line x1="135" y1="60" x2="135" y2="230" stroke="#cbd5e1" stroke-width="4"/><line x1="60" y1="145" x2="210" y2="145" stroke="#cbd5e1" stroke-width="4"/>
+<circle cx="105" cy="105" r="20" fill="#fbbf24"/>
+<rect x="270" y="70" width="230" height="16" rx="8" fill="#0f172a"/>
+<rect x="285" y="86" width="14" height="120" fill="#4e5d7c"/><rect x="471" y="86" width="14" height="120" fill="#4e5d7c"/>
+<rect x="255" y="205" width="260" height="26" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="3"/>
+<g fill="#334155"><rect x="280" y="231" width="52" height="62" rx="6"/><rect x="348" y="231" width="52" height="62" rx="6"/><rect x="416" y="231" width="52" height="62" rx="6"/></g>
+<g fill="#dc2626"><circle cx="306" cy="250" r="5"/><circle cx="374" cy="250" r="5"/><circle cx="442" cy="250" r="5"/></g>
+<rect x="70" y="248" width="120" height="14" rx="7" fill="#4e5d7c"/><rect x="82" y="262" width="12" height="34" fill="#334155"/><rect x="166" y="262" width="12" height="34" fill="#334155"/>
+<circle cx="130" cy="228" r="17" fill="#16a34a"/><rect x="118" y="240" width="24" height="18" rx="3" fill="#dc2626"/>
+</svg>
+<figcaption>Interior remodeling in the Appleton, WI area — Bubolz Built LLC</figcaption>
+</figure>
+</div></section>
+
+<section class="sec white" id="services"><div class="wrap split">
+<div><div class="kicker">Professional Home Remodeling</div><h2>Interiors that feel brand new again</h2>
+<p class="lead">From a single tired room to a bigger interior refresh, Bubolz Built LLC brings a builder's eye to home remodeling across the Appleton area.</p>
+<ul class="checks">
+<li>Interior remodeling for Appleton-area homes</li>
+<li>A local LLC you can call directly: +1 920-264-6383</li>
+<li>Follow current projects and specials on Facebook</li>
+</ul>
+<div class="cta-row"><a class="btn dark" href="#quote">Discuss Your Project</a></div></div>
+<div class="grid" style="grid-template-columns:1fr;margin-top:0">
+<div class="card"><div class="ic">🛋️</div><h3>Interior Remodeling</h3><p>Refresh the rooms you live in every day — the focus of Bubolz Built's current Christmas Special.</p></div>
+<div class="card"><div class="ic">🏠</div><h3>Home Remodeling</h3><p>Bigger home improvement projects planned and built for Appleton-area homeowners.</p></div>
+<div class="card"><div class="ic">✏️</div><h3>Start With a Conversation</h3><p>Call +1 920-264-6383, talk through your ideas, and plan the right next step for your home.</p></div>
+</div>
+</div></section>
+
+<section class="sec" id="special"><div class="wrap">
+<div class="special">
+<div><span class="tag">🎄 Christmas Special</span>
+<h2>Interior remodeling, in time for the holidays</h2>
+<p>As shared on Facebook on 5 December, Bubolz Built LLC is running a Christmas Special on interior remodeling. Thinking about freshening up your home? Now's the moment to ask.</p>
+<div class="cta-row"><a class="btn light" href="tel:+19202646383">Call +1 920-264-6383</a><a class="btn dark" href="https://www.facebook.com/profile.php?id=61590573246328" target="_blank" rel="noopener">See the post on Facebook</a></div></div>
+<div class="flake" aria-hidden="true">❄️</div>
+</div></div></section>
+
+<section class="quote" id="quote"><div class="wrap">
+<div class="kicker">Get Started</div><h2>Have a project in mind?</h2>
+<p class="lead">Getting started with Bubolz Built LLC is simple — no forms, no fuss. Just call or message the team on Facebook.</p>
+<div class="steps">
+<div class="step"><b>1</b><h3>Call or message</h3><p>Ring +1 920-264-6383 or reach out through the Bubolz Built Facebook page.</p></div>
+<div class="step"><b>2</b><h3>Talk through your home</h3><p>Describe the rooms and the look you're hoping for in your Appleton-area home.</p></div>
+<div class="step"><b>3</b><h3>Plan the build</h3><p>Agree the scope together and get your remodeling project moving.</p></div>
+</div>
+<a class="btn" href="tel:+19202646383">Call Us Today — +1 920-264-6383</a>
+</div></section>
+
+<footer id="contact"><div class="wrap"><span>© Bubolz Built LLC · Appleton area, WI, USA · <a href="tel:+19202646383">+1 920-264-6383</a> · <a href="https://www.facebook.com/profile.php?id=61590573246328" target="_blank" rel="noopener">Facebook</a></span><span>Free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a></span></div></footer>
+</body></html>

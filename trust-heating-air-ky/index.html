@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trust Heating &amp; Air KY | Lexington &amp; Central Kentucky HVAC</title>
+<meta name="description" content="Trust Heating & Air KY — heating and air conditioning in Lexington and Central Kentucky. Founded 2024 by Patrick & Matthew. Call 859-308-3182.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@500;600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Source Sans 3',sans-serif;color:#222;background:#fff;line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Roboto Slab',serif;color:#023c24;line-height:1.15}
+a{text-decoration:none;color:inherit}.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.strip{background:#f44500;color:#fff;text-align:center;font-weight:700;padding:9px 16px;font-size:15px}
+.strip a{text-decoration:underline}
+header{position:sticky;top:0;background:#fff;box-shadow:0 2px 16px rgba(2,60,36,.12);z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:15px 24px;max-width:1140px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:12px}
+.mark{width:50px;height:50px;border-radius:50%;background:#023c24;color:#fff;display:grid;place-items:center;font-family:'Roboto Slab',serif;font-weight:800;font-size:24px;border:3px solid #f44500}
+.logo strong{display:block;font-family:'Roboto Slab',serif;color:#023c24;font-size:20px;line-height:1.1}
+.logo span{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#f44500;font-weight:700}
+nav.links{display:flex;gap:26px;font-weight:700;color:#023c24}nav.links a:hover{color:#f44500}
+.btn{display:inline-block;background:#f44500;color:#fff;font-weight:700;padding:15px 30px;border-radius:6px;transition:.2s;box-shadow:0 8px 20px rgba(244,69,0,.3)}
+.btn:hover{background:#d13a00;transform:translateY(-2px)}
+.btn.green{background:#023c24;box-shadow:0 8px 20px rgba(2,60,36,.3)}.btn.green:hover{background:#003d23}
+.btn.small{padding:11px 22px}
+.hero{background:linear-gradient(120deg,#023c24 0%,#003d23 55%,#0a5c38 100%);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:70px 24px 78px}
+.eyebrow{display:inline-block;background:rgba(244,69,0,.18);border:1px solid #f44500;color:#ffb59b;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:12.5px;padding:7px 14px;border-radius:999px}
+h1{color:#fff;font-size:clamp(36px,5vw,58px);margin:18px 0 16px}h1 span{color:#ff8a5c}
+.hero p{color:#d9ece1;font-size:18.5px;max-width:530px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.hero-art svg{width:100%;height:auto;display:block}
+.badges{background:#fff;margin-top:-34px;position:relative;z-index:2}
+.badges .row{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:#fff;border-radius:14px;box-shadow:0 18px 42px rgba(2,60,36,.16);overflow:hidden}
+.badge{padding:24px 18px;text-align:center;border-right:1px solid #e3efe8}.badge:last-child{border:0}
+.badge .ic{font-size:30px}.badge b{display:block;font-family:'Roboto Slab',serif;color:#023c24;margin-top:6px;font-size:16.5px}
+.badge span{color:#5c6f64;font-size:14px}
+.sec{padding:80px 0}.sec.alt{background:#f2f8f4}
+.kicker{letter-spacing:.18em;text-transform:uppercase;font-size:12.5px;font-weight:800;color:#f44500;margin-bottom:10px}
+h2{font-size:clamp(28px,3.6vw,42px)}
+.lead{color:#44564c;max-width:720px;margin-top:14px;font-size:17.5px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:42px}
+.card{background:#fff;border-radius:14px;padding:32px 28px;border-top:5px solid #023c24;box-shadow:0 10px 28px rgba(2,60,36,.09);transition:.2s}
+.card:hover{transform:translateY(-4px);border-top-color:#f44500}
+.card .ic{font-size:38px;margin-bottom:14px}.card h3{font-size:21px;margin-bottom:9px}.card p{color:#44564c;font-size:16px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+.founders{background:#023c24;color:#fff;border-radius:18px;padding:40px}
+.founders h3{color:#fff;font-size:26px;margin-bottom:12px}.founders p{color:#d9ece1}
+.people{display:flex;gap:16px;margin-top:24px}
+.person{flex:1;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:20px;text-align:center}
+.person .av{width:58px;height:58px;border-radius:50%;background:#f44500;color:#fff;font-family:'Roboto Slab',serif;font-weight:800;font-size:24px;display:grid;place-items:center;margin:0 auto 10px}
+.person b{display:block;font-size:18px}.person span{color:#bcd8c7;font-size:14px}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:42px}
+.why .w{text-align:center;padding:28px 18px;background:#fff;border-radius:14px;box-shadow:0 8px 24px rgba(2,60,36,.08)}
+.why .ic{width:62px;height:62px;border-radius:50%;background:#fff0e9;display:grid;place-items:center;font-size:28px;margin:0 auto 14px}
+.why h3{font-size:18px;margin-bottom:7px}.why p{color:#44564c;font-size:15px}
+.callband{background:#f44500;color:#fff;padding:64px 0;text-align:center}
+.callband h2{color:#fff}.callband p{color:#ffe2d6;margin:12px auto 26px;max-width:600px}
+.callband .btn{background:#fff;color:#f44500;box-shadow:none}.callband .btn:hover{background:#023c24;color:#fff}
+footer{background:#012a19;color:#a9c6b4;padding:30px 0;font-size:14.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}footer a{color:#fff;font-weight:700}
+@media(max-width:900px){nav.links{display:none}.hero .wrap,.split{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.badges .row,.why{grid-template-columns:1fr 1fr}.badge{border-bottom:1px solid #e3efe8}}
+</style></head><body>
+<div class="strip">Heating or cooling trouble in Central Kentucky? Call Trust Heating &amp; Air KY — <a href="tel:+18593083182">859-308-3182</a></div>
+<header><div class="nav">
+<a class="logo" href="#"><span class="mark">T</span><span><strong>Trust Heating &amp; Air</strong><span>Lexington · Kentucky</span></span></a>
+<nav class="links"><a href="#about">About Us</a><a href="#services">Services</a><a href="#why">Why Trust</a><a href="#contact">Contact</a></nav>
+<a class="btn small" href="tel:+18593083182">859-308-3182</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+<div>
+<span class="eyebrow">Lexington &amp; Central Kentucky</span>
+<h1>Heating &amp; air conditioning you can <span>trust.</span></h1>
+<p>Trust Heating &amp; Air KY keeps Central Kentucky homes comfortable through Kentucky summers and winters — a local company founded in 2024 by Patrick &amp; Matthew.</p>
+<div class="cta-row"><a class="btn" href="tel:+18593083182">📞 Call 859-308-3182</a><a class="btn green" href="https://facebook.com/people/Trust-Heating-Air-KY/61568759801131/" target="_blank" rel="noopener">Message us on Facebook</a></div>
+</div>
+<div class="hero-art" aria-hidden="true">
+<svg viewBox="0 0 560 400" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9ece1"/></linearGradient></defs>
+<rect x="120" y="60" width="320" height="250" rx="22" fill="url(#g)"/>
+<rect x="120" y="60" width="320" height="52" rx="22" fill="#023c24"/>
+<circle cx="165" cy="86" r="9" fill="#f44500"/><rect x="190" y="79" width="120" height="14" rx="7" fill="#ffffff" opacity=".85"/>
+<g stroke="#023c24" stroke-width="7" stroke-linecap="round" opacity=".8">
+<line x1="155" y1="150" x2="405" y2="150"/><line x1="155" y1="182" x2="405" y2="182"/><line x1="155" y1="214" x2="405" y2="214"/></g>
+<g fill="none" stroke="#2ea3f2" stroke-width="6" stroke-linecap="round">
+<path d="M185 255 q14 22 0 44"/><path d="M280 255 q14 22 0 44"/><path d="M375 255 q14 22 0 44"/></g>
+<g fill="#f44500"><circle cx="86" cy="120" r="30"/><circle cx="482" cy="300" r="22"/></g>
+<g stroke="#ffffff" stroke-width="5" stroke-linecap="round"><line x1="86" y1="102" x2="86" y2="138"/><line x1="68" y1="120" x2="104" y2="120"/><line x1="73" y1="107" x2="99" y2="133"/><line x1="99" y1="107" x2="73" y2="133"/></g>
+<text x="482" y="308" text-anchor="middle" font-family="Roboto Slab,serif" font-weight="800" font-size="20" fill="#fff">°</text>
+<rect x="60" y="345" width="440" height="10" rx="5" fill="rgba(255,255,255,.35)"/>
+</svg></div>
+</div></section>
+
+<div class="badges"><div class="wrap"><div class="row">
+<div class="badge"><div class="ic">❄️</div><b>Cooling</b><span>Air conditioning help</span></div>
+<div class="badge"><div class="ic">🔥</div><b>Heating</b><span>Warmth when you need it</span></div>
+<div class="badge"><div class="ic">📍</div><b>Local</b><span>Lexington &amp; Central KY</span></div>
+<div class="badge"><div class="ic">🤝</div><b>Founded 2024</b><span>By Patrick &amp; Matthew</span></div>
+</div></div></div>
+
+<section class="sec" id="about"><div class="wrap split">
+<div><div class="kicker">About Us</div><h2>A Central Kentucky company built on trust</h2>
+<p class="lead">Trust Heating &amp; Air KY started in 2024, founded by Patrick and Matthew to serve Lexington and the wider Central Kentucky area with honest heating and air conditioning work.</p>
+<p class="lead">When your system isn't keeping up — hot summer or cold snap — call <a href="tel:+18593083182" style="color:#f44500;font-weight:700">859-308-3182</a> and talk to the local team directly.</p>
+<div class="cta-row"><a class="btn" href="tel:+18593083182">Request a Service</a></div></div>
+<div class="founders"><h3>Meet the founders</h3><p>Trust Heating &amp; Air KY was started in 2024 by two founders who put their name — and their word — on every job.</p>
+<div class="people">
+<div class="person"><div class="av">P</div><b>Patrick</b><span>Co-founder</span></div>
+<div class="person"><div class="av">M</div><b>Matthew</b><span>Co-founder</span></div>
+</div></div>
+</div></section>
+
+<section class="sec alt" id="services"><div class="wrap">
+<div class="kicker" style="text-align:center">How Can We Help You?</div>
+<h2 style="text-align:center">Heating &amp; cooling services</h2>
+<div class="grid">
+<div class="card"><div class="ic">❄️</div><h3>Air Conditioning</h3><p>Help with the cooling side of your home comfort system, so Kentucky summers stay outside where they belong.</p></div>
+<div class="card"><div class="ic">🔥</div><h3>Heating</h3><p>Heating service for Central Kentucky homes, keeping your family warm through the coldest months.</p></div>
+<div class="card"><div class="ic">🛠️</div><h3>Repair &amp; Maintenance</h3><p>Something not running right? Call 859-308-3182 and describe what's happening — the team will talk you through the next step.</p></div>
+</div></div></section>
+
+<section class="sec" id="why"><div class="wrap">
+<div class="kicker" style="text-align:center">Why Choose Trust</div>
+<h2 style="text-align:center">Why Central Kentucky calls Trust</h2>
+<div class="why">
+<div class="w"><div class="ic">🏠</div><h3>Local Team</h3><p>Based right here, serving Lexington and Central Kentucky.</p></div>
+<div class="w"><div class="ic">🤝</div><h3>Founder-Led</h3><p>Started in 2024 by Patrick &amp; Matthew — owners who care about every job.</p></div>
+<div class="w"><div class="ic">📞</div><h3>Easy to Reach</h3><p>One call to 859-308-3182, or message the team on Facebook.</p></div>
+<div class="w"><div class="ic">🌡️</div><h3>Year-Round Comfort</h3><p>Heating and air conditioning help in every Kentucky season.</p></div>
+</div></div></section>
+
+<section class="callband" id="contact"><div class="wrap">
+<h2>Call Us Now</h2>
+<p>Trust Heating &amp; Air KY — Lexington &amp; Central Kentucky. Follow along and message the team on Facebook, or pick up the phone.</p>
+<div class="cta-row" style="justify-content:center"><a class="btn" href="tel:+18593083182">📞 859-308-3182</a><a class="btn" href="https://facebook.com/people/Trust-Heating-Air-KY/61568759801131/" target="_blank" rel="noopener">Trust Heating &amp; Air KY on Facebook</a></div>
+</div></section>
+
+<footer><div class="wrap"><span>© Trust Heating &amp; Air KY · Lexington &amp; Central Kentucky · 859-308-3182</span><span>Free preview demo made by <a href="https://weblodge.agency" target="_blank" rel="noopener">WebLodge</a></span></div></footer>
+</body></html>
