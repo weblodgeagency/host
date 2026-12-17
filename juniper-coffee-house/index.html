@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Juniper Coffee House | Boulder, CO</title>
+<meta name="description" content="Juniper Coffee House in Boulder, CO. A sunlit corner on Pearl Street serving small-lot espresso, house-baked pastries, and plenty of room to linger — laptops welcome, refills friendly.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--brand:#2f5d50;--brand2:#23473c;--dark:#17352c;--soft:#e9f2ec;--ink:#2b2b2b;--muted:#6b6b6b;--line:rgba(0,0,0,.09);--radius:20px;--shadow:0 14px 34px rgba(0,0,0,.10)}
+  *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+  body{font-family:'Work Sans',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:'Fraunces',serif;line-height:1.18;color:var(--dark)}
+  a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}.section{padding:88px 0}
+  .eyebrow{display:inline-block;background:var(--soft);color:var(--brand2);padding:7px 16px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
+  .section-head{max-width:640px;margin-bottom:48px}.section-head h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:12px}.section-head p{color:var(--muted);font-size:17.5px}
+  .btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:700;font-size:16px;transition:.2s;border:2px solid transparent;text-align:center}
+  .btn-brand{background:var(--brand);color:#fff}.btn-brand:hover{background:var(--brand2);transform:translateY(-1px)}
+  .btn-dark{background:var(--dark);color:#fff}.btn-outline{background:#fff;color:var(--dark);border-color:var(--brand)}.btn-outline:hover{background:var(--soft)}
+  .nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav-inner{max-width:1120px;margin:0 auto;padding:0 24px;height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+  .logo{display:inline-flex;align-items:center;gap:11px;font-family:'Fraunces',serif;font-size:22px;font-weight:700;color:var(--dark)}
+  .logo-mark{width:38px;height:38px;border-radius:50%;background:var(--brand);display:grid;place-items:center;flex-shrink:0}
+  .nav-links{display:flex;gap:30px;list-style:none;font-weight:700;font-size:15px}.nav-links a:hover{color:var(--brand)}
+  .nav-cta{padding:11px 22px;font-size:15px}
+  .hero{background:linear-gradient(135deg,var(--soft),#fff 130%);border-radius:0 0 48px 48px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:80px 0 96px}
+  .hero h1{font-size:clamp(38px,5.4vw,56px);margin-bottom:18px}.hero h1 em{font-style:normal;color:var(--brand)}
+  .hero p{font-size:18.5px;color:var(--muted);max-width:520px;margin-bottom:30px}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap}.hero-note{margin-top:22px;font-size:14.5px;color:var(--muted);font-weight:600}.hero-note strong{color:var(--brand2)}
+  .hero-img{position:relative}.hero-img img{width:100%;height:480px;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}
+  .hero-card{position:absolute;left:-14px;bottom:28px;background:#fff;border-radius:16px;padding:16px 20px;box-shadow:var(--shadow)}
+  .hero-card b{font-family:'Fraunces',serif;color:var(--dark);display:block;font-size:15.5px}.hero-card span{font-size:13px;color:var(--muted)}
+  .stars{color:#e8a33d;font-size:15px;letter-spacing:2px}
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .service{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:var(--soft);transition:.2s}
+  .service:hover{transform:translateY(-4px);box-shadow:var(--shadow);background:#fff}
+  .service h3{font-size:20px;margin-bottom:8px}.service p{color:var(--muted);font-size:15.5px;margin-bottom:16px}
+  .service-foot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding-top:14px}
+  .price{font-family:'Fraunces',serif;font-weight:700;font-size:20px;color:var(--brand2)}.price small{font-size:12px;color:var(--muted);font-weight:600}
+  .service-foot a{font-weight:700;font-size:14.5px;color:var(--dark)}.service-foot a:hover{color:var(--brand)}
+  .about{background:var(--soft)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .about-imgs{display:grid;grid-template-columns:1fr 1fr;gap:16px}.about-imgs img{width:100%;height:320px;object-fit:cover;border-radius:22px}
+  .about-imgs img:last-child{margin-top:36px}
+  .about h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:16px}.about p{color:var(--muted);font-size:17px;margin-bottom:16px}
+  .about ul{list-style:none;margin-top:8px}.about li{padding:8px 0 8px 30px;position:relative;font-weight:600;color:var(--dark)}
+  .about li:before{content:"✓";position:absolute;left:0;color:var(--brand);font-weight:800}
+  .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .review{border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;background:#fff}
+  .review .stars{font-size:17px;margin-bottom:14px}.review p{font-size:16px;margin-bottom:18px}
+  .review cite{font-style:normal;font-weight:700;color:var(--dark)}.review cite span{display:block;font-weight:500;font-size:14px;color:var(--muted)}
+  .visit{background:var(--soft)}.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .visit-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 30px}
+  .visit-card h3{font-size:22px;margin-bottom:18px}.hours{width:100%;border-collapse:collapse}
+  .hours td{padding:9px 0;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right;font-weight:700;color:var(--dark)}
+  .hours tr:last-child td{border-bottom:none}
+  .contact-line{margin-bottom:16px;color:var(--muted)}.contact-line strong{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--brand);margin-bottom:3px}
+  .contact-line a{color:var(--dark);font-weight:700}.contact-line a:hover{color:var(--brand)}
+  .cta{text-align:center}.cta h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:14px}
+  .cta p{color:var(--muted);font-size:18px;max-width:580px;margin:0 auto 30px}
+  .cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}.cta small{display:block;margin-top:20px;color:var(--muted)}
+  footer{background:var(--dark);color:rgba(255,255,255,.72);padding:48px 0 30px;font-size:14.5px}
+  .footer-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.14)}
+  .footer-brand{max-width:340px}.footer-brand .logo{color:#fff}.footer-brand p{margin-top:10px}
+  .footer-col h4{color:#fff;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+  .footer-col a{display:block;margin-bottom:8px;color:rgba(255,255,255,.82)}.footer-col a:hover{color:#fff}
+  .footer-bottom{padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  .footer-bottom a{color:#fff;font-weight:700}.footer-bottom a:hover{text-decoration:underline}
+  @media (max-width:900px){.hero-grid,.visit-grid,.about-grid{grid-template-columns:1fr;gap:36px}.services-grid,.reviews-grid{grid-template-columns:repeat(2,1fr)}.hero-img img{height:340px}.section{padding:64px 0}.hero{border-radius:0 0 32px 32px}}
+  @media (max-width:620px){.nav-links{display:none}.services-grid,.reviews-grid{grid-template-columns:1fr}.hero-card{left:12px;right:12px;bottom:12px}.about-imgs img{height:220px}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="nav-inner">
+  <a href="#" class="logo"><span class="logo-mark"><svg width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3v18M16 9c-4 0-7-2.5-7-6 4 0 7 2.5 7 6Zm0 4c4 0 7-2.5 7-6-4 0-7 2.5-7 6Z" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M9 25h14" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span>Juniper Coffee House</a>
+  <nav aria-label="Main navigation"><ul class="nav-links">
+    <li><a href="#services">Services</a></li><li><a href="#about">About</a></li>
+    <li><a href="#reviews">Reviews</a></li><li><a href="#visit">Visit</a></li>
+  </ul></nav>
+  <a href="tel:+13035550301" class="btn btn-brand nav-cta">Order Ahead (303) 555-0301</a>
+</div></header>
+<section class="hero"><div class="wrap"><div class="hero-grid">
+  <div>
+    <p class="eyebrow">Coffee House · Boulder, CO</p>
+    <h1>Slow mornings, <em>seriously good coffee.</em></h1>
+    <p>A sunlit corner on Pearl Street serving small-lot espresso, house-baked pastries, and plenty of room to linger — laptops welcome, refills friendly.</p>
+    <div class="hero-actions">
+      <a href="tel:+13035550301" class="btn btn-brand">Call (303) 555-0301</a>
+      <a href="#services" class="btn btn-outline">See Services &amp; Prices</a>
+    </div>
+    <p class="hero-note"><strong>Roasted in-house</strong> every Tuesday · <strong>Free Wi-Fi</strong> &amp; plenty of outlets</p>
+  </div>
+  <div class="hero-img">
+    <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1200&q=80" alt="Warm interior of Juniper Coffee House with wooden tables" loading="lazy">
+    <div class="hero-card"><div class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+    <b>4.9 out of 5</b><span>from 1,240+ customer reviews</span></div>
+  </div>
+</div></div></section>
+<section id="services" class="section"><div class="wrap">
+  <div class="section-head"><p class="eyebrow">Services &amp; Pricing</p>
+  <h2>What we do best.</h2><p>Clear prices, no surprises — and a warm welcome whether it is your first visit or your fiftieth.</p></div>
+  <div class="services-grid">
+      <article class="service"><h3>Espresso &amp; Cortado</h3><p>Our signature Juniper blend — chocolatey, balanced, never bitter. Oat, almond, or whole milk.</p><div class="service-foot"><span class="price">$4.25 <small></small></span><a href="tel:+13035550301">Book now &rarr;</a></div></article>
+      <article class="service"><h3>Pour Over Bar</h3><p>Single-origin beans from Ethiopia, Colombia, and Guatemala, brewed to order by the cup.</p><div class="service-foot"><span class="price">$5.50 <small></small></span><a href="tel:+13035550301">Book now &rarr;</a></div></article>
+      <article class="service"><h3>House Cold Brew</h3><p>18-hour steep, served over ice with a touch of orange. Smooth enough to drink black.</p><div class="service-foot"><span class="price">$5.00 <small></small></span><a href="tel:+13035550301">Book now &rarr;</a></div></article>
+      <article class="service"><h3>Breakfast Sandwich</h3><p>Farm egg, aged cheddar, and greens on a house-baked brioche bun. Add bacon or avocado.</p><div class="service-foot"><span class="price">$9.75 <small></small></span><a href="tel:+13035550301">Book now &rarr;</a></div></article>
+      <article class="service"><h3>Pastries &amp; Scones</h3><p>Baked every morning — cardamom knots, blueberry scones, and our famous brown-butter banana bread.</p><div class="service-foot"><span class="price">$4.50 <small>from</small></span><a href="tel:+13035550301">Book now &rarr;</a></div></article>
+      <article class="service"><h3>Beans To Go</h3><p>12oz bags of everything we serve, roasted in-house weekly. We grind to your brewer.</p><div class="service-foot"><span class="price">$18 <small>per bag</small></span><a href="tel:+13035550301">Book now &rarr;</a></div></article>
+  </div>
+</div></section>
+<section id="about" class="section about"><div class="wrap"><div class="about-grid">
+  <div class="about-imgs">
+    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" alt="A freshly poured cup of coffee" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=800&q=80" alt="Barista pouring steamed milk into espresso" loading="lazy">
+  </div>
+  <div>
+    <p class="eyebrow">About Us</p><h2>Roasted here, poured with care.</h2>
+    <p>We opened Juniper in 2016 with one idea: Boulder deserved a coffee house that felt like a living room and brewed like a lab. Every bean is roasted in small batches in our back room, and every barista trains for six weeks before touching the bar solo.</p><p>Whether you are cramming for finals, meeting a client, or just watching Pearl Street wake up, there is a seat with your name on it.</p>
+    <ul>
+          <li>Beans roasted in-house weekly</li>
+          <li>Pastries baked fresh every morning</li>
+          <li>Dog-friendly patio on Pearl Street</li>
+    </ul>
+  </div>
+</div></div></section>
+<section id="reviews" class="section"><div class="wrap">
+  <div class="section-head"><p class="eyebrow">Customer Reviews</p>
+  <h2>Loved by locals.</h2><p>Rated 4.9 out of 5 from more than 1,240+ reviews.</p></div>
+  <div class="reviews-grid">
+      <article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;The cortado here ruined all other coffee for me. Cozy, bright, and the staff remember your order by week two.&rdquo;</p><cite>Maya R. <span>Downtown Boulder</span></cite></article>
+      <article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;My office away from home for three years. Fast Wi-Fi, great light, and the cardamom knot is dangerously good.&rdquo;</p><cite>Daniel K. <span>Regular since 2021</span></cite></article>
+      <article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Stopped in on a road trip and ended up staying two hours. Best pour over I have had outside of Portland.&rdquo;</p><cite>Priya S. <span>Visiting from Denver</span></cite></article>
+  </div>
+</div></section>
+<section id="visit" class="section visit"><div class="wrap">
+  <div class="section-head"><p class="eyebrow">Visit &amp; Contact</p>
+  <h2>Come and see us.</h2><p>Two blocks from the Pearl Street Mall. Bike racks out front; street parking on 15th.</p></div>
+  <div class="visit-grid">
+    <div class="visit-card"><h3>Opening Hours</h3><table class="hours">
+          <tr><td>Monday – Friday</td><td>6:30 AM – 6:00 PM</td></tr>
+          <tr><td>Saturday</td><td>7:00 AM – 6:00 PM</td></tr>
+          <tr><td>Sunday</td><td>7:00 AM – 4:00 PM</td></tr>
+    </table></div>
+    <div class="visit-card"><h3>Location &amp; Contact</h3>
+      <p class="contact-line"><strong>Address</strong>1428 Pearl Street<br>Boulder, CO 80302</p>
+      <p class="contact-line"><strong>Phone</strong><a href="tel:+13035550301">(303) 555-0301</a></p>
+      <p class="contact-line" style="margin-bottom:0"><strong>Email</strong><a href="mailto:hello@junipercoffeehouse.com">hello@junipercoffeehouse.com</a></p>
+    </div>
+  </div>
+</div></section>
+<section class="section cta"><div class="wrap">
+  <p class="eyebrow">Visit Us</p><h2>Come say hello on Pearl Street.</h2><p>Order ahead by phone and we will have it on the counter when you arrive — or just wander in and stay awhile.</p>
+  <div class="cta-actions">
+    <a href="tel:+13035550301" class="btn btn-brand">Call (303) 555-0301</a>
+    <a href="mailto:hello@junipercoffeehouse.com" class="btn btn-dark">Email Us</a>
+  </div>
+  <small>1428 Pearl Street, Boulder, CO 80302</small>
+</div></section>
+<footer><div class="wrap">
+  <div class="footer-grid">
+    <div class="footer-brand"><a href="#" class="logo"><span class="logo-mark"><svg width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3v18M16 9c-4 0-7-2.5-7-6 4 0 7 2.5 7 6Zm0 4c4 0 7-2.5 7-6-4 0-7 2.5-7 6Z" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M9 25h14" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span>Juniper Coffee House</a>
+    <p>A sunlit corner on Pearl Street serving small-lot espresso, house-baked pastries, and plenty of room to linger — laptops welcome, refills friendly.</p></div>
+    <div class="footer-col"><h4>Explore</h4>
+      <a href="#services">Services &amp; Prices</a><a href="#about">About Us</a>
+      <a href="#reviews">Reviews</a><a href="#visit">Visit &amp; Hours</a></div>
+    <div class="footer-col"><h4>Contact</h4>
+      <a href="tel:+13035550301">(303) 555-0301</a>
+      <a href="mailto:hello@junipercoffeehouse.com">hello@junipercoffeehouse.com</a>
+      <a href="#visit">1428 Pearl Street, Boulder, CO 80302</a></div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 Juniper Coffee House, Boulder, CO. All rights reserved.</span>
+    <span>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></span>
+  </div>
+</div></footer>
+</body>
+</html>

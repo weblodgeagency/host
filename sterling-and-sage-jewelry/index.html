@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sterling & Sage Jewelry | Santa Fe, NM</title>
+<meta name="description" content="Sterling & Sage Jewelry in Santa Fe, NM. On Canyon Road since 1998, Sterling & Sage designs and hand-finishes sterling silver and turquoise jewelry in our own studio — pieces rooted in New Me">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--p:#7d8c5c;--dark:#33402a;--accent:#b08d57;--soft:#f3f1e7;--ink:#2c2a24;--muted:#6d6a5e;--line:#e2ddcb;--radius:20px;--shadow:0 14px 34px rgba(0,0,0,.12)}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Jost',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:'Cormorant Garamond',serif;line-height:1.18;color:var(--dark)}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  .section{padding:88px 0}
+  .eyebrow{display:inline-block;background:var(--soft);color:var(--p);padding:7px 16px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
+  .section-head{max-width:660px;margin-bottom:48px}
+  .section-head h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:12px}
+  .section-head p{color:var(--muted);font-size:17.5px}
+  .btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:700;font-size:16px;transition:.2s;border:2px solid transparent;text-align:center}
+  .btn-p{background:var(--p);color:#fff}
+  .btn-p:hover{background:var(--dark);transform:translateY(-1px)}
+  .btn-dark{background:var(--dark);color:#fff}
+  .btn-outline{background:#fff;color:var(--dark);border-color:var(--p)}
+  .btn-outline:hover{background:var(--soft)}
+  .nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav-inner{max-width:1120px;margin:0 auto;padding:0 24px;height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+  .logo{display:inline-flex;align-items:center;gap:11px;font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:700;color:var(--dark)}
+  .logo span{color:var(--p)}
+  .nav-links{display:flex;gap:30px;list-style:none;font-weight:700;font-size:15px}
+  .nav-links a:hover{color:var(--p)}
+  .nav-cta{padding:11px 22px;font-size:15px}
+  .hero{background:linear-gradient(135deg,var(--soft),#fff 130%);border-radius:0 0 48px 48px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:80px 0 96px}
+  .hero h1{font-size:clamp(38px,5.4vw,56px);margin-bottom:18px}
+  .hero h1 em{font-style:normal;color:var(--p)}
+  .hero p.lead{font-size:18.5px;color:var(--muted);max-width:540px;margin-bottom:30px}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-note{margin-top:22px;font-size:14.5px;color:var(--muted);font-weight:600}
+  .hero-note strong{color:var(--p)}
+  .hero-img{position:relative}
+  .hero-img img{width:100%;height:480px;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}
+  .hero-card{position:absolute;left:-14px;bottom:28px;background:#fff;border-radius:16px;padding:16px 20px;box-shadow:var(--shadow)}
+  .hero-card b{font-family:'Cormorant Garamond',serif;color:var(--dark);display:block;font-size:15.5px}
+  .hero-card span{font-size:13px;color:var(--muted)}
+  .stars{color:#e8a020;font-size:15px;letter-spacing:2px}
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .service{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:var(--soft);transition:.2s}
+  .service:hover{transform:translateY(-4px);box-shadow:var(--shadow);background:#fff}
+  .service h3{font-size:20px;margin-bottom:8px}
+  .service p{color:var(--muted);font-size:15.5px;margin-bottom:16px}
+  .service-foot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding-top:14px}
+  .price{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:20px;color:var(--p)}
+  .price small{font-family:'Jost',sans-serif;font-size:12px;color:var(--muted);font-weight:600}
+  .service-foot a{font-weight:700;font-size:14.5px;color:var(--dark)}
+  .about{background:var(--soft)}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .about h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:16px}
+  .about p{color:var(--muted);font-size:17px;margin-bottom:16px}
+  .about-imgs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .about-imgs img{width:100%;height:300px;object-fit:cover;border-radius:20px}
+  .about-imgs img:first-child{margin-top:32px}
+  .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .review{border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;background:#fff}
+  .review .stars{font-size:17px;margin-bottom:14px}
+  .review p{font-size:16px;margin-bottom:18px}
+  .review cite{font-style:normal;font-weight:700;color:var(--dark)}
+  .review cite span{display:block;font-weight:500;font-size:14px;color:var(--muted)}
+  .visit{background:var(--soft)}
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .visit-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 30px}
+  .visit-card h3{font-size:22px;margin-bottom:18px}
+  .hours{width:100%;border-collapse:collapse}
+  .hours td{padding:9px 0;border-bottom:1px solid var(--line)}
+  .hours td:last-child{text-align:right;font-weight:700;color:var(--dark)}
+  .hours tr:last-child td{border-bottom:none}
+  .contact-line{margin-bottom:16px;color:var(--muted)}
+  .contact-line strong{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--p);margin-bottom:3px}
+  .contact-line a{color:var(--dark);font-weight:700}
+  .cta{text-align:center}
+  .cta h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:14px}
+  .cta p{color:var(--muted);font-size:18px;max-width:600px;margin:0 auto 30px}
+  .cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  footer{background:var(--dark);color:#cfc8bd;padding:48px 0 30px;font-size:14.5px}
+  .footer-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.16)}
+  .footer-brand{max-width:360px}
+  .footer-brand .logo{color:#fff}
+  .footer-brand p{margin-top:10px}
+  .footer-col h4{color:#fff;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+  .footer-col a{display:block;margin-bottom:8px;color:#e6ded2}
+  .footer-col a:hover{color:#fff}
+  .footer-bottom{padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  .footer-bottom a{color:#fff;font-weight:700}
+  .footer-bottom a:hover{text-decoration:underline}
+  @media (max-width:900px){
+    .hero-grid,.visit-grid,.about-grid{grid-template-columns:1fr;gap:36px}
+    .services-grid,.reviews-grid{grid-template-columns:repeat(2,1fr)}
+    .hero-img img{height:340px}
+    .section{padding:64px 0}
+    .hero{border-radius:0 0 32px 32px}
+  }
+  @media (max-width:620px){
+    .nav-links{display:none}
+    .services-grid,.reviews-grid{grid-template-columns:1fr}
+    .hero-card{left:12px;right:12px;bottom:12px}
+    .btn{width:100%}
+    .hero-actions .btn{width:auto;flex:1 1 auto}
+    .logo{font-size:18px}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#" class="logo"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3 27 11 16 29 5 11Z" fill="#7d8c5c"/><path d="M5 11h22M16 3l-5 8 5 18 5-18-5-8" stroke="#fff" stroke-width="1.6" fill="none"/></svg>Sterling <span>&amp; Sage</span></a>
+    <nav aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+    <a href="tel:+15055550337" class="btn btn-p nav-cta">Call (505) 555-0337</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Handcrafted Jewelry · Santa Fe, NM</p>
+        <h1>Southwestern silver, made slowly <em>and worn for a lifetime.</em></h1>
+        <p class="lead">On Canyon Road since 1998, Sterling &amp; Sage designs and hand-finishes sterling silver and turquoise jewelry in our own studio — pieces rooted in New Mexico light, land and craft.</p>
+        <div class="hero-actions">
+          <a href="tel:+15055550337" class="btn btn-p">Call (505) 555-0337</a>
+          <a href="#services" class="btn btn-outline">See Services &amp; Prices</a>
+        </div>
+        <p class="hero-note"><strong>Free</strong> ring sizing checks · <strong>Custom commissions</strong> in 4–6 weeks</p>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1400&q=80" alt="Handcrafted sterling silver ring with a deep blue stone" loading="lazy">
+        <div class="hero-card">
+          <div class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <b>4.9 out of 5</b>
+          <span>from 420+ customer reviews</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Services &amp; Pricing</p>
+      <h2>What we offer, with honest prices.</h2>
+      <p>Clear pricing before you commit, and friendly advice on what is right for you — including what can wait. No pressure, no surprises.</p>
+    </div>
+    <div class="services-grid">
+      <article class="service">
+        <h3>Turquoise &amp; Silver Collection</h3>
+        <p>Kingman and Sleeping Beauty turquoise set in hand-stamped sterling silver, made in our Canyon Road studio.</p>
+        <div class="service-foot"><span class="price">$145 <small>from</small></span><a href="tel:+15055550337">Enquire &rarr;</a></div>
+      </article>
+      <article class="service">
+        <h3>Custom Engagement Rings</h3>
+        <p>Work one-to-one with our goldsmiths to design a ring around your stone, your story and your budget.</p>
+        <div class="service-foot"><span class="price">$1,850 <small>from</small></span><a href="tel:+15055550337">Enquire &rarr;</a></div>
+      </article>
+      <article class="service">
+        <h3>Wedding Bands</h3>
+        <p>Matching bands in silver, gold and mixed metals, hand-textured and engraved to order.</p>
+        <div class="service-foot"><span class="price">$390 <small>from</small></span><a href="tel:+15055550337">Enquire &rarr;</a></div>
+      </article>
+      <article class="service">
+        <h3>Repairs &amp; Restoration</h3>
+        <p>Ring resizing, stone resetting, clasp replacement and careful restoration of heirloom pieces.</p>
+        <div class="service-foot"><span class="price">$45 <small>from</small></span><a href="tel:+15055550337">Enquire &rarr;</a></div>
+      </article>
+      <article class="service">
+        <h3>Native Artist Showcase</h3>
+        <p>A rotating gallery of work by New Mexico Native artists, with every artist paid fairly and named.</p>
+        <div class="service-foot"><span class="price">In store <small>gallery</small></span><a href="tel:+15055550337">Enquire &rarr;</a></div>
+      </article>
+      <article class="service">
+        <h3>Gift Cards &amp; Layaway</h3>
+        <p>Gift cards in any amount and interest-free layaway over three months on pieces over $300.</p>
+        <div class="service-foot"><span class="price">$50 <small>from</small></span><a href="tel:+15055550337">Enquire &rarr;</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <p class="eyebrow">Our Studio</p>
+        <h2>Made here, by hand, in Santa Fe.</h2>
+        <p>Every Sterling &amp; Sage piece begins as sheet silver and rough stone on a bench in our back studio. Our three goldsmiths cut, stamp, solder and polish by hand, so no two pieces are ever quite alike — the small marks of the maker are part of the design.</p>
+        <p>We source turquoise from long-standing family mines in Arizona and Nevada, recycle our silver offcuts, and stand behind every piece with free cleaning and inspection for life.</p>
+      </div>
+      <div class="about-imgs">
+        <img src="https://images.unsplash.com/photo-1610694955371-d4a3e0ce4b52?auto=format&fit=crop&w=800&q=80" alt="Goldsmith shaping a ring at the workbench" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=800&q=80" alt="Hand-finished silver and turquoise jewelry collection" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Customer Reviews</p>
+      <h2>Loved by the people we serve.</h2>
+      <p>Rated 4.9 out of 5 from 420+ customer reviews.</p>
+    </div>
+    <div class="reviews-grid">
+      <article class="review">
+        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>&ldquo;My turquoise cuff gets compliments everywhere I go. You can feel the handwork in it — it is nothing like the mass-produced pieces downtown.&rdquo;</p>
+        <cite>Marisol T. <span>Santa Fe · Turquoise cuff</span></cite>
+      </article>
+      <article class="review">
+        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>&ldquo;They rebuilt my grandmother's ring around her original stone and treated it like their own family heirloom. I cried when I opened the box.&rdquo;</p>
+        <cite>Ellen R. <span>Albuquerque · Restoration</span></cite>
+      </article>
+      <article class="review">
+        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>&ldquo;Designed my fiancée's ring with them over three visits. Patient, honest about pricing, and the finished ring is beyond what we imagined.&rdquo;</p>
+        <cite>Daniel K. <span>Santa Fe · Custom ring</span></cite>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="visit" class="section visit">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Visit &amp; Contact</p>
+      <h2>Find us in Santa Fe.</h2>
+      <p>Free parking behind the gallery on Canyon Road. Custom design appointments are best booked a few days ahead.</p>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-card">
+        <h3>Opening Hours</h3>
+        <table class="hours">
+          <tr><td>Monday – Saturday</td><td>10:00 AM – 6:00 PM</td></tr>
+          <tr><td>Sunday</td><td>11:00 AM – 5:00 PM</td></tr>
+          <tr><td>Studio tours</td><td>Saturdays at noon</td></tr>
+        </table>
+      </div>
+      <div class="visit-card">
+        <h3>Location &amp; Contact</h3>
+        <p class="contact-line"><strong>Address</strong>217 Canyon Road<br>Santa Fe, NM 87501</p>
+        <p class="contact-line"><strong>Phone</strong><a href="tel:+15055550337">(505) 555-0337</a></p>
+        <p class="contact-line" style="margin-bottom:0"><strong>Email</strong><a href="mailto:hello@sterlingandsage.com">hello@sterlingandsage.com</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section cta">
+  <div class="wrap">
+    <p class="eyebrow">Get in touch</p>
+    <h2>Come and see the workbench.</h2>
+    <p>Visit the gallery, watch a piece being made, and try on the collection. Custom commissions start with a free, unhurried conversation.</p>
+    <div class="cta-actions">
+      <a href="tel:+15055550337" class="btn btn-p">Call (505) 555-0337</a>
+      <a href="mailto:hello@sterlingandsage.com" class="btn btn-dark">Email Us</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3 27 11 16 29 5 11Z" fill="#7d8c5c"/><path d="M5 11h22M16 3l-5 8 5 18 5-18-5-8" stroke="#fff" stroke-width="1.6" fill="none"/></svg>Sterling <span>&amp; Sage</span></a>
+        <p>Sterling & Sage Jewelry — serving Santa Fe, NM with care, craft and honest pricing.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="#services">Services &amp; Pricing</a>
+        <a href="#about">About Us</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Visit Us</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:+15055550337">(505) 555-0337</a>
+        <a href="mailto:hello@sterlingandsage.com">hello@sterlingandsage.com</a>
+        <a href="#visit">217 Canyon Road, Santa Fe, NM 87501</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Sterling & Sage Jewelry, Santa Fe, NM. All rights reserved.</span>
+      <span><a href="https://weblodge.agency" target="_blank" rel="noopener">Website designed &amp; built by Weblodge Agency</a></span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

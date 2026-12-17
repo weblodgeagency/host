@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Juniper & Rye | Nashville, TN</title>
+<meta name="description" content="Juniper & Rye in Nashville, TN. An East Nashville cocktail bar pouring Tennessee bourbon and gin botanicals in equal measure — with local songwriters on the small stage every night of the week.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rye&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--primary:#92400e;--dark:#451a03;--accent:#365314;--soft:#fffbeb;--ink:#22252a;--muted:#5f6b76;--line:#e7e2d9;--radius:20px;--shadow:0 16px 38px rgba(0,0,0,.13)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Work Sans',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Rye',serif;line-height:1.16;color:var(--dark)}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}.section{padding:88px 0}
+.eyebrow{display:inline-block;background:var(--soft);color:var(--primary);padding:7px 16px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
+.section-head{max-width:660px;margin-bottom:48px}.section-head h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:12px}.section-head p{color:var(--muted);font-size:17.5px}
+.btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:700;font-size:16px;transition:.2s;border:2px solid transparent;text-align:center}
+.btn-main{background:var(--primary);color:#fff}.btn-main:hover{background:var(--dark);transform:translateY(-1px)}
+.btn-dark{background:var(--dark);color:#fff}.btn-dark:hover{opacity:.88}
+.btn-outline{background:#fff;color:var(--dark);border-color:var(--primary)}.btn-outline:hover{background:var(--soft)}
+.nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-inner{max-width:1120px;margin:0 auto;padding:0 24px;min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:inline-flex;align-items:center;gap:11px;font-family:'Rye',serif;font-size:22px;font-weight:700;color:var(--dark)}
+.logo svg{flex-shrink:0}.nav-links{display:flex;gap:30px;list-style:none;font-weight:700;font-size:15px}
+.nav-links a{color:#3d454e}.nav-links a:hover{color:var(--primary)}.nav-cta{padding:11px 22px;font-size:15px;white-space:nowrap}
+.hero{background:linear-gradient(135deg,var(--soft) 0%,#fff 78%);border-radius:0 0 48px 48px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:80px 0 96px}
+.hero h1{font-size:clamp(38px,5.4vw,56px);margin-bottom:18px}.hero h1 em{font-style:normal;color:var(--primary)}
+.hero p.lead{font-size:18.5px;color:var(--muted);max-width:530px;margin-bottom:30px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}.hero-note{margin-top:22px;font-size:14.5px;color:var(--muted);font-weight:600}
+.hero-note strong{color:var(--primary)}
+.hero-img{position:relative}.hero-img img{width:100%;height:480px;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}
+.hero-card{position:absolute;left:-14px;bottom:28px;background:#fff;border-radius:16px;padding:16px 20px;box-shadow:var(--shadow)}
+.hero-card b{font-family:'Rye',serif;color:var(--dark);display:block;font-size:16px;line-height:1.3}
+.hero-card span{font-size:13px;color:var(--muted)}.stars{color:var(--accent);font-size:16px;letter-spacing:2px;margin-bottom:6px}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.service{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:var(--soft);transition:.2s}
+.service:hover{transform:translateY(-4px);box-shadow:var(--shadow);background:#fff}
+.service-num{width:46px;height:46px;border-radius:14px;background:var(--primary);color:#fff;display:grid;place-items:center;font-family:'Rye',serif;font-weight:700;font-size:18px;margin-bottom:18px}
+.service h3{font-size:20px;margin-bottom:8px}.service p{color:var(--muted);font-size:15.5px;margin-bottom:16px}
+.service-foot{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:14px}
+.price{font-family:'Rye',serif;font-weight:700;font-size:20px;color:var(--primary)}.price small{font-family:'Work Sans',sans-serif;font-size:12px;color:var(--muted);font-weight:600}
+.service-foot a{font-weight:700;font-size:14.5px;color:var(--dark);white-space:nowrap}.service-foot a:hover{color:var(--primary)}
+.about{background:var(--soft)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.about-img img{width:100%;height:460px;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}
+.about h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:16px}.about p.body{color:var(--muted);font-size:17px;margin-bottom:22px}
+.checks{list-style:none;margin-bottom:30px}.checks li{padding:8px 0 8px 32px;position:relative;font-weight:600}
+.checks li::before{content:"✓";position:absolute;left:0;top:7px;width:22px;height:22px;border-radius:50%;background:var(--primary);color:#fff;font-size:13px;display:grid;place-items:center}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.stat{background:#fff;border-radius:16px;padding:18px;text-align:center}
+.stat b{font-family:'Rye',serif;font-size:24px;color:var(--primary);display:block}.stat span{font-size:13px;color:var(--muted);font-weight:600}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.review{border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;background:#fff}
+.review p{font-size:16px;margin-bottom:18px}.review cite{font-style:normal;font-weight:700;color:var(--dark)}
+.review cite span{display:block;font-weight:500;font-size:14px;color:var(--muted)}
+.visit{background:var(--soft)}.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.visit-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 30px}
+.visit-card h3{font-size:22px;margin-bottom:18px}.hours{width:100%;border-collapse:collapse}
+.hours td{padding:9px 0;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right;font-weight:700;color:var(--dark)}
+.hours tr:last-child td{border-bottom:none}.visit-note{margin-top:18px;color:var(--muted);font-size:15px}
+.contact-line{margin-bottom:16px;color:var(--muted)}.contact-line strong{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--primary);margin-bottom:3px}
+.contact-line a{color:var(--dark);font-weight:700}.contact-line a:hover{color:var(--primary)}
+.cta{text-align:center}.cta h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:14px}
+.cta p{color:var(--muted);font-size:18px;max-width:580px;margin:0 auto 30px}
+.cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+footer{background:var(--dark);color:#cfd6cf;padding:48px 0 30px;font-size:14.5px}
+.footer-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.16)}
+.footer-brand{max-width:350px}.footer-brand .logo{color:#fff}.footer-brand p{margin-top:10px}
+.footer-col h4{color:#fff;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+.footer-col a{display:block;margin-bottom:8px;color:#e3e8e3}.footer-col a:hover{color:#fff}
+.footer-bottom{padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.footer-bottom a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:900px){.hero-grid,.about-grid,.visit-grid{grid-template-columns:1fr;gap:36px}.services-grid,.reviews-grid{grid-template-columns:repeat(2,1fr)}.hero-img img,.about-img img{height:340px}.section{padding:64px 0}.hero{border-radius:0 0 32px 32px}}
+@media(max-width:620px){.nav-links{display:none}.services-grid,.reviews-grid{grid-template-columns:1fr}.stats{gap:10px}.stat{padding:14px 8px}.hero-card{left:12px;right:12px;bottom:12px}.btn{width:100%}.hero-actions .btn{width:auto;flex:1 1 auto}.nav-cta{width:auto}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="nav-inner">
+<a href="#" class="logo"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#92400e"/><path d="M16 26V12M16 16c-3.4 0-6-2.2-6.8-5.4C12.6 10.4 15.4 12.4 16 16Zm0-2.5c3.4 0 6-2.2 6.8-5.4C19.4 7.9 16.6 9.9 16 13.5Z" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="11" cy="21" r="1.8" fill="#fff"/><circle cx="21" cy="21" r="1.8" fill="#fff"/></svg>Juniper & Rye</a>
+<nav aria-label="Main navigation"><ul class="nav-links">
+<li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#visit">Visit</a></li>
+</ul></nav>
+<a href="tel:+16155550323" class="btn btn-main nav-cta">(615) 555-0323</a>
+</div></header>
+<section class="hero"><div class="wrap"><div class="hero-grid">
+<div>
+<p class="eyebrow">Cocktail Bar · East Nashville</p>
+<h1>Bourbon, botanicals and <em>live music nightly.</em></h1>
+<p class="lead">An East Nashville cocktail bar pouring Tennessee bourbon and gin botanicals in equal measure — with local songwriters on the small stage every night of the week.</p>
+<div class="hero-actions"><a href="tel:+16155550323" class="btn btn-main">Call (615) 555-0323</a><a href="#services" class="btn btn-outline">See Services &amp; Prices</a></div>
+<p class="hero-note"><strong>Live music nightly</strong> · No cover before 8 PM · Vinyl Sundays</p>
+</div>
+<div class="hero-img"><img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=1600&q=80" alt="Craft cocktails being prepared at the bar">
+<div class="hero-card"><div class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div><b>4.9 out of 5</b><span>from 980+ guest reviews</span></div></div>
+</div></div></section>
+<section id="services" class="section"><div class="wrap">
+<div class="section-head"><p class="eyebrow">Services &amp; Pricing</p><h2>Clear prices, no surprises.</h2><p>Everything below is priced up front. If your needs are different, call us and we will give you an honest quote before you commit to anything.</p></div>
+<div class="services-grid"><article class="service"><div class="service-num">1</div><h3>Smoked Old Fashioned</h3><p>Tennessee bourbon, demerara and applewood smoke under glass.</p><div class="service-foot"><span class="price">$16 <small>house signature</small></span><a href="tel:+16155550323">Book now &rarr;</a></div></article><article class="service"><div class="service-num">2</div><h3>Juniper Martini</h3><p>Botanical gin, dry vermouth and a juniper berry garnish.</p><div class="service-foot"><span class="price">$15 <small>stirred down</small></span><a href="tel:+16155550323">Book now &rarr;</a></div></article><article class="service"><div class="service-num">3</div><h3>Bourbon Flight</h3><p>Three Tennessee pours, from small-batch to barrel-proof.</p><div class="service-foot"><span class="price">$28 <small>three pours</small></span><a href="tel:+16155550323">Book now &rarr;</a></div></article><article class="service"><div class="service-num">4</div><h3>Hot Chicken Sliders</h3><p>Nashville hot chicken, pickles and comeback sauce, two per order.</p><div class="service-foot"><span class="price">$17 <small>two sliders</small></span><a href="tel:+16155550323">Book now &rarr;</a></div></article><article class="service"><div class="service-num">5</div><h3>Vinyl Sunday</h3><p>Bring a record, we play a side. $10 classic cocktails all evening.</p><div class="service-foot"><span class="price">$10 <small>Sundays</small></span><a href="tel:+16155550323">Book now &rarr;</a></div></article><article class="service"><div class="service-num">6</div><h3>Songwriter Round</h3><p>Four writers in the round, nightly from 8 PM. No cover before 8.</p><div class="service-foot"><span class="price">Free <small>before 8 PM</small></span><a href="tel:+16155550323">Book now &rarr;</a></div></article></div>
+</div></section>
+<section id="about" class="section about"><div class="wrap"><div class="about-grid">
+<div class="about-img"><img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1200&q=80" alt="Friends raising cocktail glasses in a toast" loading="lazy"></div>
+<div><p class="eyebrow">About Us</p><h2>Where East Nashville comes to listen.</h2><p class="body">Juniper &amp; Rye opened in a former Gallatin Avenue grocery in 2018. Half the back bar is bourbon, half is gin, and the stage has hosted everyone from first-time songwriters to Grammy winners dropping by unannounced.</p>
+<ul class="checks"><li>200+ bourbons and gins</li><li>Songwriter rounds nightly</li><li>Heated back patio</li></ul><div class="stats"><div class="stat"><b>200+</b><span>Bottles on the back bar</span></div><div class="stat"><b>7 nights</b><span>Live music weekly</span></div><div class="stat"><b>2018</b><span>On Gallatin Avenue</span></div></div></div>
+</div></div></section>
+<section id="reviews" class="section"><div class="wrap">
+<div class="section-head"><p class="eyebrow">Reviews</p><h2>What our customers say.</h2><p>Rated 4.9 out of 5 from 980+ guest reviews.</p></div>
+<div class="reviews-grid"><article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Heard a songwriter here who is now on the radio. The old fashioned is not bad either.&rdquo;</p><cite>Grace T. <span>East Nashville · Regular</span></cite></article><article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Intimate room, serious cocktails, zero Broadway chaos. Our favourite bar in the city.&rdquo;</p><cite>Ben &amp; Laura <span>Germantown · Date night</span></cite></article><article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;The bourbon flight with the bartender’s stories was a masterclass. We will be back.&rdquo;</p><cite>Marcus J. <span>Chicago · Visiting</span></cite></article></div>
+</div></section>
+<section id="visit" class="section visit"><div class="wrap">
+<div class="section-head"><p class="eyebrow">Visit &amp; Contact</p><h2>Find us in Nashville.</h2><p>On Gallatin Avenue in East Nashville with free parking behind the building and a heated patio out back.</p></div>
+<div class="visit-grid">
+<div class="visit-card"><h3>Opening Hours</h3><table class="hours"><tr><td>Monday – Thursday</td><td>4:00 PM – 12:00 AM</td></tr><tr><td>Friday – Saturday</td><td>4:00 PM – 1:00 AM</td></tr><tr><td>Sunday</td><td>2:00 PM – 11:00 PM</td></tr></table><p class="visit-note">Holiday hours may vary — please call ahead on public holidays.</p></div>
+<div class="visit-card"><h3>Location &amp; Contact</h3>
+<p class="contact-line"><strong>Address</strong>615 Gallatin Avenue<br>Nashville, TN 37206</p>
+<p class="contact-line"><strong>Phone</strong><a href="tel:+16155550323">(615) 555-0323</a></p>
+<p class="contact-line" style="margin-bottom:0"><strong>Email</strong><a href="mailto:hello@juniperandrye.com">hello@juniperandrye.com</a></p>
+</div></div>
+</div></section>
+<section class="section cta"><div class="wrap">
+<p class="eyebrow">Juniper & Rye · Nashville, TN</p><h2>Come for a drink. Stay for the songs.</h2><p>Walk-ins welcome. For the songwriter rounds on Fridays, arrive before 8 PM for the best seats and no cover.</p>
+<div class="cta-actions"><a href="tel:+16155550323" class="btn btn-main">Call (615) 555-0323</a><a href="mailto:hello@juniperandrye.com" class="btn btn-dark">Email Us</a></div>
+</div></section>
+<footer><div class="wrap">
+<div class="footer-grid">
+<div class="footer-brand"><a href="#" class="logo"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#92400e"/><path d="M16 26V12M16 16c-3.4 0-6-2.2-6.8-5.4C12.6 10.4 15.4 12.4 16 16Zm0-2.5c3.4 0 6-2.2 6.8-5.4C19.4 7.9 16.6 9.9 16 13.5Z" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="11" cy="21" r="1.8" fill="#fff"/><circle cx="21" cy="21" r="1.8" fill="#fff"/></svg>Juniper & Rye</a><p>An East Nashville cocktail bar pouring Tennessee bourbon and gin botanicals in equal measure — with local songwriters on the small stage every night of the week.</p></div>
+<div class="footer-col"><h4>Explore</h4><a href="#services">Services &amp; Pricing</a><a href="#about">About Us</a><a href="#reviews">Reviews</a><a href="#visit">Visit &amp; Contact</a></div>
+<div class="footer-col"><h4>Contact</h4><a href="tel:+16155550323">(615) 555-0323</a><a href="mailto:hello@juniperandrye.com">hello@juniperandrye.com</a><a href="#visit">615 Gallatin Avenue, Nashville, TN 37206</a></div>
+</div>
+<div class="footer-bottom"><span>&copy; 2026 Juniper & Rye, Nashville, TN. All rights reserved.</span>
+<span>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></span></div>
+</div></footer>
+</body>
+</html>

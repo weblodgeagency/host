@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marble &amp; Oak Design | Interior Design in New York, NY</title>
+<meta name="description" content="Marble &amp; Oak Design — Marble &amp; Oak Design creates tailored apartments, brownstones and lofts across New York City — classic materials, architectural detail and rooms built to last.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--prim:#b45309;--dark:#1c1917;--acc:#78716c;--bg:#faf8f5;--line:#e7e0d4;--ink:#26221f;--muted:#6b6560;--radius:20px;--shadow:0 14px 34px rgba(0,0,0,.12)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.18;color:var(--dark)}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}.section{padding:88px 0}
+.eyebrow{display:inline-block;background:var(--bg);color:var(--prim);padding:7px 16px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
+.section-head{max-width:640px;margin-bottom:48px}.section-head h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:12px}.section-head p{color:var(--muted);font-size:17.5px}
+.btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:700;font-size:16px;transition:.2s;border:2px solid transparent;text-align:center}
+.btn-prim{background:var(--prim);color:#fff}.btn-prim:hover{background:var(--dark);transform:translateY(-1px)}
+.btn-dark{background:var(--dark);color:#fff}.btn-outline{background:#fff;color:var(--dark);border-color:var(--prim)}.btn-outline:hover{background:var(--bg)}
+.nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-inner{max-width:1120px;margin:0 auto;padding:0 24px;min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:inline-flex;align-items:center;gap:11px;font-family:'Playfair Display',serif;font-size:21px;font-weight:700;color:var(--dark)}
+.nav-links{display:flex;gap:30px;list-style:none;font-weight:700;font-size:15px}.nav-links a:hover{color:var(--prim)}
+.nav-cta{padding:11px 22px;font-size:15px;white-space:nowrap}
+.hero{background:linear-gradient(135deg,var(--bg) 0%,#fff 100%);border-radius:0 0 48px 48px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:80px 0 96px}
+.hero h1{font-size:clamp(38px,5.4vw,56px);margin-bottom:18px}.hero h1 em{font-style:normal;color:var(--prim)}
+.hero p{font-size:18.5px;color:var(--muted);max-width:520px;margin-bottom:30px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}.hero-note{margin-top:22px;font-size:14.5px;color:var(--muted);font-weight:600}.hero-note strong{color:var(--prim)}
+.hero-img{position:relative}.hero-img img{width:100%;height:480px;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}
+.hero-card{position:absolute;left:-14px;bottom:28px;background:#fff;border-radius:16px;padding:16px 20px;box-shadow:var(--shadow)}
+.hero-card b{color:var(--dark);display:block;font-size:15.5px}.hero-card span{font-size:13px;color:var(--muted)}.stars{color:#f59e0b;letter-spacing:2px}
+.services-grid,.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.service{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:var(--bg);transition:.2s}
+.service:hover{transform:translateY(-4px);box-shadow:var(--shadow);background:#fff}
+.service-icon{width:52px;height:52px;border-radius:16px;background:var(--prim);display:grid;place-items:center;margin-bottom:18px}
+.service h3{font-size:20px;margin-bottom:8px}.service p{color:var(--muted);font-size:15.5px;margin-bottom:16px}
+.service-foot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding-top:14px}
+.price{font-weight:800;font-size:20px;color:var(--prim)}.price small{font-size:12px;color:var(--muted);font-weight:600}
+.service-foot a{font-weight:700;font-size:14.5px;color:var(--dark)}
+.about{background:var(--bg)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.about img{width:100%;height:420px;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}
+.about h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:16px}.about p{color:var(--muted);font-size:17px;margin-bottom:16px}
+.about ul{list-style:none;margin-top:8px}.about li{padding:8px 0 8px 30px;position:relative;font-weight:600}
+.about li::before{content:"✓";position:absolute;left:0;color:var(--prim);font-weight:800}
+.review{border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;background:#fff}
+.review .stars{font-size:17px;margin-bottom:14px}.review p{font-size:16px;margin-bottom:18px}
+.review cite{font-style:normal;font-weight:700;color:var(--dark)}.review cite span{display:block;font-weight:500;font-size:14px;color:var(--muted)}
+.visit{background:var(--bg)}.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.visit-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 30px}
+.visit-card h3{font-size:22px;margin-bottom:18px}.visit-card img{width:100%;height:190px;object-fit:cover;border-radius:16px;margin-bottom:20px}
+.hours{width:100%;border-collapse:collapse}.hours td{padding:9px 0;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right;font-weight:700;color:var(--dark)}.hours tr:last-child td{border-bottom:none}
+.contact-line{margin-bottom:16px;color:var(--muted)}.contact-line strong{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--prim);margin-bottom:3px}
+.contact-line a{color:var(--dark);font-weight:700}
+.cta{text-align:center}.cta h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:14px}.cta p{color:var(--muted);font-size:18px;max-width:580px;margin:0 auto 30px}
+.cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}.cta small{display:block;margin-top:20px;color:var(--muted)}
+footer{background:var(--dark);color:#cfc9c2;padding:48px 0 30px;font-size:14.5px}
+.footer-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.14)}
+.footer-brand{max-width:340px}.footer-brand .logo{color:#fff}.footer-brand p{margin-top:10px}
+.footer-col h4{color:#fff;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+.footer-col a{display:block;margin-bottom:8px;color:#e8e2d9}.footer-col a:hover{color:#fff}
+.footer-bottom{padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.footer-bottom a{color:var(--acc);font-weight:700}.footer-bottom a:hover{text-decoration:underline}
+@media(max-width:900px){.hero-grid,.visit-grid,.about-grid{grid-template-columns:1fr;gap:36px}.services-grid,.reviews-grid{grid-template-columns:repeat(2,1fr)}.hero-img img{height:340px}.section{padding:64px 0}.hero{border-radius:0 0 32px 32px}}
+@media(max-width:620px){.nav-links{display:none}.services-grid,.reviews-grid{grid-template-columns:1fr}.hero-card{left:12px;right:12px;bottom:12px}.btn{width:100%}.hero-actions .btn{width:auto;flex:1 1 auto}.logo{font-size:17px}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="nav-inner">
+<a href="#" class="logo"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="#b45309"/><path d="M9 25V15a7 7 0 0 1 14 0v10M13 25V16a3 3 0 0 1 6 0v9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>Marble &amp; Oak Design</a>
+<nav aria-label="Main navigation"><ul class="nav-links"><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#visit">Visit</a></li></ul></nav>
+<a href="tel:+16465550359" class="btn btn-prim nav-cta">Call (646) 555-0359</a>
+</div></header>
+
+<section class="hero"><div class="wrap"><div class="hero-grid">
+<div><p class="eyebrow">Interior Design · New York, NY</p><h1>New York interiors with <em>timeless bones.</em></h1><p>Marble &amp; Oak Design creates tailored apartments, brownstones and lofts across New York City — classic materials, architectural detail and rooms built to last.</p>
+<div class="hero-actions"><a href="tel:+16465550359" class="btn btn-prim">Call (646) 555-0359</a><a href="#services" class="btn btn-outline">See Services &amp; Prices</a></div>
+<p class="hero-note"><strong>Free estimates</strong> &middot; Mon–Fri · 9 AM – 6 PM &middot; <strong>Licensed &amp; insured</strong></p></div>
+<div class="hero-img"><img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=1600&q=80" alt="Marble &amp; Oak Design at work in New York, NY" loading="lazy">
+<div class="hero-card"><div class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div><b>4.9 out of 5</b><span>from 175+ customer reviews</span></div></div>
+</div></div></section>
+
+<section id="services" class="section"><div class="wrap">
+<div class="section-head"><p class="eyebrow">Services &amp; Pricing</p><h2>Clear prices, agreed before we start.</h2><p>Every job begins with a free, no-obligation estimate. The price we quote is the price you pay — no surprises on the invoice.</p></div>
+<div class="services-grid"><article class="service"><div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Full Apartment Design</h3><p>Complete design and project management for NYC residences.</p><div class="service-foot"><span class="price">$225 <small>per hour</small></span><a href="tel:+16465550359">Book now &rarr;</a></div></article><article class="service"><div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Renovation Design</h3><p>Kitchens, baths and gut renovations with board-ready packages.</p><div class="service-foot"><span class="price">$7,500 <small>from</small></span><a href="tel:+16465550359">Book now &rarr;</a></div></article><article class="service"><div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Furniture &amp; Decor</h3><p>Custom and trade furniture plans for living spaces and bedrooms.</p><div class="service-foot"><span class="price">$3,800 <small>from</small></span><a href="tel:+16465550359">Book now &rarr;</a></div></article><article class="service"><div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Design Consultation</h3><p>A working session on layout, palette and priorities.</p><div class="service-foot"><span class="price">$450 <small>flat</small></span><a href="tel:+16465550359">Book now &rarr;</a></div></article><article class="service"><div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Window Treatments</h3><p>Custom drapery and shades measured, made and installed.</p><div class="service-foot"><span class="price">$1,200 <small>from</small></span><a href="tel:+16465550359">Book now &rarr;</a></div></article><article class="service"><div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Move-In Styling</h3><p>Art, lighting and finishing touches in the first two weeks.</p><div class="service-foot"><span class="price">$1,800 <small>from</small></span><a href="tel:+16465550359">Book now &rarr;</a></div></article></div></div></section>
+
+<section id="about" class="section about"><div class="wrap"><div class="about-grid">
+<img src="https://images.unsplash.com/photo-1617104678098-de229db51175?auto=format&fit=crop&w=1200&q=80" alt="The Marble &amp; Oak Design team serving New York, NY" loading="lazy">
+<div><p class="eyebrow">About Us</p><h2>Classic design, managed like a construction project.</h2><p>Co-op boards, building rules, freight elevators — we handle the New York logistics so you do not have to. Detailed drawings, vetted contractors and weekly updates until the last picture is hung.</p>
+<ul><li>Licensed, insured and background-checked team</li><li>Upfront pricing confirmed before work begins</li><li>Workmanship guaranteed in writing</li><li>Local team — we live where we work</li></ul></div>
+</div></div></section>
+
+<section id="reviews" class="section"><div class="wrap">
+<div class="section-head"><p class="eyebrow">Customer Reviews</p><h2>New York customers rate us 4.9 out of 5.</h2><p>Based on 175+ verified reviews from local customers.</p></div>
+<div class="reviews-grid"><article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;They navigated our co-op board, the contractor and a two-month delay without losing the design vision.&rdquo;</p><cite>Elizabeth M. <span>Upper West Side</span></cite></article><article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Our brownstone kitchen finally matches the rest of the house. Marble, oak, and zero regrets.&rdquo;</p><cite>Andrew T. <span>Park Slope</span></cite></article><article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Small apartment, big ideas. Every square foot now works twice as hard.&rdquo;</p><cite>Rachel G. <span>East Village</span></cite></article></div></div></section>
+
+<section id="visit" class="section visit"><div class="wrap">
+<div class="section-head"><p class="eyebrow">Visit &amp; Contact</p><h2>Talk to a real person, today.</h2><p>Call or email and we will get back to you the same business day — usually much faster.</p></div>
+<div class="visit-grid">
+<div class="visit-card"><img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=1200&q=80" alt="Marble &amp; Oak Design serving customers in New York, NY" loading="lazy"><h3>Opening Hours</h3>
+<table class="hours"><tr><td>Monday – Friday</td><td>9 AM – 6 PM</td></tr><tr><td>Saturday</td><td>By appointment</td></tr><tr><td>Sunday</td><td>Closed</td></tr></table>
+<p style="margin-top:18px;color:var(--muted);font-size:15px">Mon–Fri · 9 AM – 6 PM — emergency and after-hours service available on request.</p></div>
+<div class="visit-card"><h3>Location &amp; Contact</h3>
+<p class="contact-line"><strong>Address</strong>228 W 23rd Street, Suite 5<br>New York, NY 10011</p>
+<p class="contact-line"><strong>Phone</strong><a href="tel:+16465550359">(646) 555-0359</a></p>
+<p class="contact-line"><strong>Email</strong><a href="mailto:hello@marbleandoakdesign.com">hello@marbleandoakdesign.com</a></p>
+<p class="contact-line" style="margin-bottom:0"><strong>Service Area</strong>New York, NY and surrounding neighbourhoods</p></div>
+</div></div></section>
+
+<section class="section cta"><div class="wrap">
+<p class="eyebrow">Free estimates</p><h2>Ready when you are.</h2>
+<p>Call Marble &amp; Oak Design today for a free estimate and honest advice — no pressure, no obligation.</p>
+<div class="cta-actions"><a href="tel:+16465550359" class="btn btn-prim">Call (646) 555-0359</a><a href="mailto:hello@marbleandoakdesign.com" class="btn btn-dark">Email Us</a></div>
+<small>Licensed &amp; insured &middot; Upfront pricing &middot; Guaranteed workmanship</small>
+</div></section>
+
+<footer><div class="wrap">
+<div class="footer-grid">
+<div class="footer-brand"><a href="#" class="logo"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="#b45309"/><path d="M9 25V15a7 7 0 0 1 14 0v10M13 25V16a3 3 0 0 1 6 0v9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>Marble &amp; Oak Design</a>
+<p>Marble &amp; Oak Design creates tailored apartments, brownstones and lofts across New York City — classic materials, architectural detail and rooms built to last.</p></div>
+<div class="footer-col"><h4>Services</h4><a href="#services">Full Apartment Design</a><a href="#services">Renovation Design</a><a href="#services">Furniture &amp; Decor</a><a href="#services">Design Consultation</a></div>
+<div class="footer-col"><h4>Contact</h4><a href="tel:+16465550359">(646) 555-0359</a><a href="mailto:hello@marbleandoakdesign.com">hello@marbleandoakdesign.com</a><a href="#visit">New York, NY</a></div>
+</div>
+<div class="footer-bottom"><span>&copy; 2026 Marble &amp; Oak Design, New York, NY. All rights reserved.</span>
+<span>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></span></div>
+</div></footer>
+</body>
+</html>

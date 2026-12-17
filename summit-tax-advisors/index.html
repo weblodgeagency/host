@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Summit Tax Advisors | Salt Lake City, UT</title>
+<meta name="description" content="Summit Tax Advisors in Salt Lake City, UT. Summit Tax Advisors helps Utah families, freelancers and small businesses file with confidence — proactive planning, honest pricing, and CPAs who expl">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--p:#2c5f8a;--dark:#16283a;--accent:#e08a3c;--soft:#edf3f8;--ink:#1e2a36;--muted:#63758a;--line:#d7e3ee;--radius:20px;--shadow:0 14px 34px rgba(0,0,0,.12)}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:'Sora',serif;line-height:1.18;color:var(--dark)}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  .section{padding:88px 0}
+  .eyebrow{display:inline-block;background:var(--soft);color:var(--p);padding:7px 16px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
+  .section-head{max-width:660px;margin-bottom:48px}
+  .section-head h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:12px}
+  .section-head p{color:var(--muted);font-size:17.5px}
+  .btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:700;font-size:16px;transition:.2s;border:2px solid transparent;text-align:center}
+  .btn-p{background:var(--p);color:#fff}
+  .btn-p:hover{background:var(--dark);transform:translateY(-1px)}
+  .btn-dark{background:var(--dark);color:#fff}
+  .btn-outline{background:#fff;color:var(--dark);border-color:var(--p)}
+  .btn-outline:hover{background:var(--soft)}
+  .nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav-inner{max-width:1120px;margin:0 auto;padding:0 24px;height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+  .logo{display:inline-flex;align-items:center;gap:11px;font-family:'Sora',serif;font-size:22px;font-weight:700;color:var(--dark)}
+  .logo span{color:var(--p)}
+  .nav-links{display:flex;gap:30px;list-style:none;font-weight:700;font-size:15px}
+  .nav-links a:hover{color:var(--p)}
+  .nav-cta{padding:11px 22px;font-size:15px}
+  .hero{background:linear-gradient(135deg,var(--soft),#fff 130%);border-radius:0 0 48px 48px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:80px 0 96px}
+  .hero h1{font-size:clamp(38px,5.4vw,56px);margin-bottom:18px}
+  .hero h1 em{font-style:normal;color:var(--p)}
+  .hero p.lead{font-size:18.5px;color:var(--muted);max-width:540px;margin-bottom:30px}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-note{margin-top:22px;font-size:14.5px;color:var(--muted);font-weight:600}
+  .hero-note strong{color:var(--p)}
+  .hero-img{position:relative}
+  .hero-img img{width:100%;height:480px;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}
+  .hero-card{position:absolute;left:-14px;bottom:28px;background:#fff;border-radius:16px;padding:16px 20px;box-shadow:var(--shadow)}
+  .hero-card b{font-family:'Sora',serif;color:var(--dark);display:block;font-size:15.5px}
+  .hero-card span{font-size:13px;color:var(--muted)}
+  .stars{color:#e8a020;font-size:15px;letter-spacing:2px}
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .service{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:var(--soft);transition:.2s}
+  .service:hover{transform:translateY(-4px);box-shadow:var(--shadow);background:#fff}
+  .service h3{font-size:20px;margin-bottom:8px}
+  .service p{color:var(--muted);font-size:15.5px;margin-bottom:16px}
+  .service-foot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding-top:14px}
+  .price{font-family:'Sora',serif;font-weight:700;font-size:20px;color:var(--p)}
+  .price small{font-family:'Inter',sans-serif;font-size:12px;color:var(--muted);font-weight:600}
+  .service-foot a{font-weight:700;font-size:14.5px;color:var(--dark)}
+  .about{background:var(--soft)}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .about h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:16px}
+  .about p{color:var(--muted);font-size:17px;margin-bottom:16px}
+  .about-imgs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .about-imgs img{width:100%;height:300px;object-fit:cover;border-radius:20px}
+  .about-imgs img:first-child{margin-top:32px}
+  .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .review{border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;background:#fff}
+  .review .stars{font-size:17px;margin-bottom:14px}
+  .review p{font-size:16px;margin-bottom:18px}
+  .review cite{font-style:normal;font-weight:700;color:var(--dark)}
+  .review cite span{display:block;font-weight:500;font-size:14px;color:var(--muted)}
+  .visit{background:var(--soft)}
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .visit-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 30px}
+  .visit-card h3{font-size:22px;margin-bottom:18px}
+  .hours{width:100%;border-collapse:collapse}
+  .hours td{padding:9px 0;border-bottom:1px solid var(--line)}
+  .hours td:last-child{text-align:right;font-weight:700;color:var(--dark)}
+  .hours tr:last-child td{border-bottom:none}
+  .contact-line{margin-bottom:16px;color:var(--muted)}
+  .contact-line strong{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--p);margin-bottom:3px}
+  .contact-line a{color:var(--dark);font-weight:700}
+  .cta{text-align:center}
+  .cta h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:14px}
+  .cta p{color:var(--muted);font-size:18px;max-width:600px;margin:0 auto 30px}
+  .cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  footer{background:var(--dark);color:#cfc8bd;padding:48px 0 30px;font-size:14.5px}
+  .footer-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.16)}
+  .footer-brand{max-width:360px}
+  .footer-brand .logo{color:#fff}
+  .footer-brand p{margin-top:10px}
+  .footer-col h4{color:#fff;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+  .footer-col a{display:block;margin-bottom:8px;color:#e6ded2}
+  .footer-col a:hover{color:#fff}
+  .footer-bottom{padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  .footer-bottom a{color:#fff;font-weight:700}
+  .footer-bottom a:hover{text-decoration:underline}
+  @media (max-width:900px){
+    .hero-grid,.visit-grid,.about-grid{grid-template-columns:1fr;gap:36px}
+    .services-grid,.reviews-grid{grid-template-columns:repeat(2,1fr)}
+    .hero-img img{height:340px}
+    .section{padding:64px 0}
+    .hero{border-radius:0 0 32px 32px}
+  }
+  @media (max-width:620px){
+    .nav-links{display:none}
+    .services-grid,.reviews-grid{grid-template-columns:1fr}
+    .hero-card{left:12px;right:12px;bottom:12px}
+    .btn{width:100%}
+    .hero-actions .btn{width:auto;flex:1 1 auto}
+    .logo{font-size:18px}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#" class="logo"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M2 27 12 8l6 9 4-6 8 16Z" fill="#2c5f8a"/><circle cx="24" cy="7" r="3.4" fill="#2c5f8a"/></svg>Summit <span>Tax Advisors</span></a>
+    <nav aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+    <a href="tel:+18015550344" class="btn btn-p nav-cta">Call (801) 555-0344</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Tax &amp; Accounting · Salt Lake City, UT</p>
+        <h1>Climb your taxes with <em>a guide who knows the route.</em></h1>
+        <p class="lead">Summit Tax Advisors helps Utah families, freelancers and small businesses file with confidence — proactive planning, honest pricing, and CPAs who explain every line before you sign.</p>
+        <div class="hero-actions">
+          <a href="tel:+18015550344" class="btn btn-p">Call (801) 555-0344</a>
+          <a href="#services" class="btn btn-outline">See Services &amp; Prices</a>
+        </div>
+        <p class="hero-note"><strong>Free</strong> tax-season checkup · <strong>Upfront</strong> flat-fee quotes</p>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1554224154-26032ffc0d07?auto=format&fit=crop&w=1400&q=80" alt="Tax advisor preparing a return with forms and calculator" loading="lazy">
+        <div class="hero-card">
+          <div class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <b>4.9 out of 5</b>
+          <span>from 720+ client reviews</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Services &amp; Pricing</p>
+      <h2>What we offer, with honest prices.</h2>
+      <p>Clear pricing before you commit, and friendly advice on what is right for you — including what can wait. No pressure, no surprises.</p>
+    </div>
+    <div class="services-grid">
+      <article class="service">
+        <h3>Personal Tax Returns</h3>
+        <p>W-2, freelance, rental and investment income prepared by a CPA or enrolled agent, never handed off.</p>
+        <div class="service-foot"><span class="price">$295 <small>from</small></span><a href="tel:+18015550344">Enquire &rarr;</a></div>
+      </article>
+      <article class="service">
+        <h3>Small Business Tax</h3>
+        <p>LLCs, S-corps and partnerships with year-round planning to legally lower your bill.</p>
+        <div class="service-foot"><span class="price">$950 <small>from</small></span><a href="tel:+18015550344">Enquire &rarr;</a></div>
+      </article>
+      <article class="service">
+        <h3>Bookkeeping</h3>
+        <p>Monthly bookkeeping and payroll for Utah businesses that would rather be building than reconciling.</p>
+        <div class="service-foot"><span class="price">$345 <small>per month</small></span><a href="tel:+18015550344">Enquire &rarr;</a></div>
+      </article>
+      <article class="service">
+        <h3>Tax Planning</h3>
+        <p>Entity structure, retirement contributions and timing strategies mapped before year-end, not after.</p>
+        <div class="service-foot"><span class="price">$450 <small>session</small></span><a href="tel:+18015550344">Enquire &rarr;</a></div>
+      </article>
+      <article class="service">
+        <h3>IRS Problem Resolution</h3>
+        <p>Notices, audits, payment plans and penalty relief handled directly with the IRS on your behalf.</p>
+        <div class="service-foot"><span class="price">$600 <small>from</small></span><a href="tel:+18015550344">Enquire &rarr;</a></div>
+      </article>
+      <article class="service">
+        <h3>New Business Setup</h3>
+        <p>LLC formation, EIN, sales-tax registration and accounting systems, ready in one week.</p>
+        <div class="service-foot"><span class="price">$650 <small>fixed fee</small></span><a href="tel:+18015550344">Enquire &rarr;</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <p class="eyebrow">Our Team</p>
+        <h2>Utah CPAs, plain English, no surprises.</h2>
+        <p>Summit was founded in 2011 by CPAs who believed tax advice should happen before decisions, not after deadlines. Today our twelve-person Salt Lake City team serves 900+ clients along the Wasatch Front.</p>
+        <p>Every return is reviewed by a second professional, every fee is quoted before we start, and every client gets a mid-year planning call — free.</p>
+      </div>
+      <div class="about-imgs">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Financial charts and planning on a laptop screen" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80" alt="Bright Summit Tax Advisors office in Salt Lake City" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Customer Reviews</p>
+      <h2>Loved by the people we serve.</h2>
+      <p>Rated 4.9 out of 5 from 720+ client reviews.</p>
+    </div>
+    <div class="reviews-grid">
+      <article class="review">
+        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>&ldquo;They restructured my contracting business as an S-corp and saved me more in one year than a decade of fees. Wish I had come sooner.&rdquo;</p>
+        <cite>Brett W. <span>Draper · Contractor</span></cite>
+      </article>
+      <article class="review">
+        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>&ldquo;An IRS notice had me panicking. Summit handled everything, penalties were waived, and I never had to call the IRS myself.&rdquo;</p>
+        <cite>Lindsey F. <span>Sugar House · IRS resolution</span></cite>
+      </article>
+      <article class="review">
+        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>&ldquo;Freelance income, stock sales and a new baby — they explained every credit and our refund covered our whole summer trip.&rdquo;</p>
+        <cite>Carlos &amp; Mia G. <span>Murray · Personal tax</span></cite>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="visit" class="section visit">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Visit &amp; Contact</p>
+      <h2>Find us in Salt Lake City.</h2>
+      <p>Suite 300 on State Street, with validated parking in the building garage. Secure virtual filing available statewide.</p>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-card">
+        <h3>Opening Hours</h3>
+        <table class="hours">
+          <tr><td>Monday – Friday</td><td>8:00 AM – 6:00 PM</td></tr>
+          <tr><td>Saturday (Jan – Apr)</td><td>9:00 AM – 2:00 PM</td></tr>
+          <tr><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="visit-card">
+        <h3>Location &amp; Contact</h3>
+        <p class="contact-line"><strong>Address</strong>215 S State Street, Suite 300<br>Salt Lake City, UT 84111</p>
+        <p class="contact-line"><strong>Phone</strong><a href="tel:+18015550344">(801) 555-0344</a></p>
+        <p class="contact-line" style="margin-bottom:0"><strong>Email</strong><a href="mailto:hello@summittaxutah.com">hello@summittaxutah.com</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section cta">
+  <div class="wrap">
+    <p class="eyebrow">Get in touch</p>
+    <h2>Get your free tax checkup.</h2>
+    <p>Upload last year's return through our secure portal and we will tell you, free, where money was left on the table.</p>
+    <div class="cta-actions">
+      <a href="tel:+18015550344" class="btn btn-p">Call (801) 555-0344</a>
+      <a href="mailto:hello@summittaxutah.com" class="btn btn-dark">Email Us</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M2 27 12 8l6 9 4-6 8 16Z" fill="#2c5f8a"/><circle cx="24" cy="7" r="3.4" fill="#2c5f8a"/></svg>Summit <span>Tax Advisors</span></a>
+        <p>Summit Tax Advisors — serving Salt Lake City, UT with care, craft and honest pricing.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="#services">Services &amp; Pricing</a>
+        <a href="#about">About Us</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Visit Us</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:+18015550344">(801) 555-0344</a>
+        <a href="mailto:hello@summittaxutah.com">hello@summittaxutah.com</a>
+        <a href="#visit">215 S State Street, Suite 300, Salt Lake City, UT 84111</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Summit Tax Advisors, Salt Lake City, UT. All rights reserved.</span>
+      <span><a href="https://weblodge.agency" target="_blank" rel="noopener">Website designed &amp; built by Weblodge Agency</a></span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
