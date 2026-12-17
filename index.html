@@ -52,26 +52,36 @@
   .brand a.site:hover{color:var(--ink);border-color:var(--accent)}
 
   /* Hero */
-  .hero{text-align:center;padding:64px 0 40px}
+  .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:56px 0 64px}
   .hero .eyebrow{
     display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
     color:var(--accent);margin-bottom:16px;
   }
   .hero h1{
     font-family:'Fraunces',serif;font-size:clamp(2.2rem,5vw,3.4rem);font-weight:700;
-    line-height:1.12;letter-spacing:-.02em;max-width:720px;margin:0 auto 18px;
+    line-height:1.12;letter-spacing:-.02em;margin:0 0 18px;
   }
   .hero h1 .hl{color:var(--royal)}
-  .hero p{font-size:1.1rem;color:var(--muted);max-width:640px;margin:0 auto}
+  .hero p{font-size:1.1rem;color:var(--muted);max-width:560px;margin:0 0 28px}
   .hero p strong{color:var(--ink)}
+  .hero-img{width:100%;height:100%;min-height:340px;object-fit:cover;border-radius:20px;border:1px solid var(--line);display:block;box-shadow:0 24px 60px rgba(38,198,249,.16)}
 
-  /* Category nav */
-  .cat-nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 auto 56px;max-width:900px}
-  .cat-nav a{
-    font-size:.85rem;font-weight:600;color:var(--muted);text-decoration:none;
-    border:1px solid var(--line);background:var(--card);padding:7px 14px;border-radius:999px;transition:.2s;
+  /* Category dropdown */
+  .cat-picker label{display:block;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+  .cat-select-wrap{position:relative;max-width:420px}
+  .cat-select{
+    width:100%;appearance:none;-webkit-appearance:none;cursor:pointer;
+    font:inherit;font-size:1rem;font-weight:600;color:var(--ink);
+    background:var(--card);border:2px solid var(--accent);border-radius:999px;
+    padding:14px 52px 14px 22px;transition:.2s;
   }
-  .cat-nav a:hover{color:var(--ink);border-color:var(--accent)}
+  .cat-select:hover,.cat-select:focus{border-color:var(--accent-dark);outline:none;box-shadow:0 0 0 4px rgba(38,198,249,.18)}
+  .cat-select option{background:var(--card);color:var(--ink);font-weight:500}
+  .cat-select-wrap::after{
+    content:"";position:absolute;right:22px;top:50%;width:10px;height:10px;pointer-events:none;
+    border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);
+    transform:translateY(-70%) rotate(45deg);
+  }
 
   /* Category sections */
   .cat-heading{
@@ -148,7 +158,10 @@
 
   @media (max-width:860px){
     .grid{grid-template-columns:1fr;max-width:520px;margin:0 auto}
-    .hero{padding:48px 0 36px}
+    .hero{grid-template-columns:1fr;gap:32px;padding:40px 0 48px;text-align:center}
+    .hero p{margin:0 auto 28px}
+    .cat-select-wrap{margin:0 auto}
+    .hero-img{min-height:240px}
     .stats{grid-template-columns:repeat(2,1fr)}
     .agency{padding:40px 24px}
     .pricing{padding:40px 24px}
@@ -170,53 +183,62 @@
 
 <main class="wrap">
   <section class="hero">
-    <span class="eyebrow">Selected work · Weblodge Agency</span>
-    <h1>Websites we've built for <span class="hl">local businesses.</span></h1>
-    <p>Every website below was <strong>designed and built by Weblodge Agency</strong> for a real local business — <strong>menus, prices, bookings, reviews, and contact details</strong>, all in one page.</p>
+    <div class="hero-text">
+      <span class="eyebrow">Selected work · Weblodge Agency</span>
+      <h1>Websites we've built for <span class="hl">local businesses.</span></h1>
+      <p>Every website below was <strong>designed and built by Weblodge Agency</strong> for a real local business — <strong>menus, prices, bookings, reviews, and contact details</strong>, all in one page.</p>
+      <div class="cat-picker">
+        <label for="cat-select">Find websites for your business</label>
+        <div class="cat-select-wrap">
+          <select class="cat-select" id="cat-select" aria-label="See your business category">
+          <option value="" selected>See your business category</option>
+          <option value="restaurants">Restaurants</option>
+          <option value="hair-salons-barbershops">Hair Salons &amp; Barbershops</option>
+          <option value="auto-repair">Auto Repair</option>
+          <option value="bakeries">Bakeries</option>
+          <option value="landscaping">Landscaping</option>
+          <option value="cleaning-services">Cleaning Services</option>
+          <option value="plumbers">Plumbers</option>
+          <option value="electricians">Electricians</option>
+          <option value="dental-clinics">Dental Clinics</option>
+          <option value="fitness-centers-gyms">Fitness Centers &amp; Gyms</option>
+          <option value="photographers">Photographers</option>
+          <option value="law-firms-attorneys">Law Firms &amp; Attorneys</option>
+          <option value="real-estate-agents">Real Estate Agents</option>
+          <option value="florists">Florists</option>
+          <option value="pet-grooming">Pet Grooming</option>
+          <option value="tutors-coaching">Tutors &amp; Coaching</option>
+          <option value="event-planners">Event Planners</option>
+          <option value="roofers">Roofers</option>
+          <option value="hvac-services">HVAC Services</option>
+          <option value="moving-companies">Moving Companies</option>
+          <option value="coffee-shops-cafes">Coffee Shops &amp; Cafés</option>
+          <option value="clothing-boutiques">Clothing Boutiques</option>
+          <option value="spas-massage-therapy">Spas &amp; Massage Therapy</option>
+          <option value="nail-salons">Nail Salons</option>
+          <option value="veterinary-clinics">Veterinary Clinics</option>
+          <option value="physiotherapy-clinics">Physiotherapy Clinics</option>
+          <option value="hotels-bed-breakfasts">Hotels &amp; Bed and Breakfasts</option>
+          <option value="bars-pubs">Bars &amp; Pubs</option>
+          <option value="general-contractors">General Contractors</option>
+          <option value="pressure-washing">Pressure Washing</option>
+          <option value="pest-control">Pest Control</option>
+          <option value="car-detailing">Car Detailing</option>
+          <option value="jewelry-stores">Jewelry Stores</option>
+          <option value="furniture-stores">Furniture Stores</option>
+          <option value="accountants-tax-advisors">Accountants &amp; Tax Advisors</option>
+          <option value="childcare-daycare">Childcare &amp; Daycare</option>
+          <option value="locksmiths">Locksmiths</option>
+          <option value="pool-services">Pool Services</option>
+          <option value="tree-services">Tree Services</option>
+          <option value="interior-designers">Interior Designers</option>
+          </select>
+        </div>
+      </div>
+    </div>
+    <img class="hero-img" src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=1600&auto=format&fit=crop" alt="A business owner shaking hands on a deal with Weblodge Agency">
   </section>
 
-  <nav class="cat-nav" aria-label="Browse by business type">
-    <a href="#restaurants">Restaurants</a>
-    <a href="#hair-salons-barbershops">Hair Salons &amp; Barbershops</a>
-    <a href="#auto-repair">Auto Repair</a>
-    <a href="#bakeries">Bakeries</a>
-    <a href="#landscaping">Landscaping</a>
-    <a href="#cleaning-services">Cleaning Services</a>
-    <a href="#plumbers">Plumbers</a>
-    <a href="#electricians">Electricians</a>
-    <a href="#dental-clinics">Dental Clinics</a>
-    <a href="#fitness-centers-gyms">Fitness Centers &amp; Gyms</a>
-    <a href="#photographers">Photographers</a>
-    <a href="#law-firms-attorneys">Law Firms &amp; Attorneys</a>
-    <a href="#real-estate-agents">Real Estate Agents</a>
-    <a href="#florists">Florists</a>
-    <a href="#pet-grooming">Pet Grooming</a>
-    <a href="#tutors-coaching">Tutors &amp; Coaching</a>
-    <a href="#event-planners">Event Planners</a>
-    <a href="#roofers">Roofers</a>
-    <a href="#hvac-services">HVAC Services</a>
-    <a href="#moving-companies">Moving Companies</a>
-    <a href="#coffee-shops-cafes">Coffee Shops &amp; Cafés</a>
-    <a href="#clothing-boutiques">Clothing Boutiques</a>
-    <a href="#spas-massage-therapy">Spas &amp; Massage Therapy</a>
-    <a href="#nail-salons">Nail Salons</a>
-    <a href="#veterinary-clinics">Veterinary Clinics</a>
-    <a href="#physiotherapy-clinics">Physiotherapy Clinics</a>
-    <a href="#hotels-bed-breakfasts">Hotels &amp; Bed and Breakfasts</a>
-    <a href="#bars-pubs">Bars &amp; Pubs</a>
-    <a href="#general-contractors">General Contractors</a>
-    <a href="#pressure-washing">Pressure Washing</a>
-    <a href="#pest-control">Pest Control</a>
-    <a href="#car-detailing">Car Detailing</a>
-    <a href="#jewelry-stores">Jewelry Stores</a>
-    <a href="#furniture-stores">Furniture Stores</a>
-    <a href="#accountants-tax-advisors">Accountants &amp; Tax Advisors</a>
-    <a href="#childcare-daycare">Childcare &amp; Daycare</a>
-    <a href="#locksmiths">Locksmiths</a>
-    <a href="#pool-services">Pool Services</a>
-    <a href="#tree-services">Tree Services</a>
-    <a href="#interior-designers">Interior Designers</a>
-  </nav>
 
   <section class="pricing" id="pricing">
     <span class="eyebrow">Pricing</span>
@@ -1575,5 +1597,15 @@
   </div>
 </footer>
 
+<script>
+  document.getElementById('cat-select').addEventListener('change', function () {
+    if (!this.value) return;
+    var target = document.getElementById(this.value);
+    if (target) {
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      history.replaceState(null, '', '#' + this.value);
+    }
+  });
+</script>
 </body>
 </html>
