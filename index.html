@@ -153,8 +153,20 @@
   .cta a.btn-wa:hover{background:var(--wa);color:#062d16}
   .cta a.btn-wa svg{width:20px;height:20px;flex-shrink:0}
 
-  footer{border-top:1px solid var(--line);padding:28px 0 40px;text-align:center;font-size:.9rem;color:var(--muted)}
-  footer a{color:var(--ink);font-weight:600}
+  footer{border-top:1px solid var(--line);padding:48px 0 36px}
+  .footer-anim{width:100%;display:block}
+  .footer-bar{
+    display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;
+    border:1px solid var(--line);border-radius:999px;padding:14px 28px;margin-top:8px;
+  }
+  .socials{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .socials a{position:relative;width:40px;height:40px;display:block;flex-shrink:0}
+  .socials dotlottie-player{position:absolute;inset:0;width:100%;height:100%;display:block;transition:opacity .25s}
+  .socials .ic-hover{opacity:0}
+  .socials a:hover .ic-hover{opacity:1}
+  .socials a:hover .ic-default{opacity:0}
+  .footer-powered{font-size:.95rem;color:var(--ink);text-align:center}
+  .footer-copy{font-size:.95rem;color:var(--accent);text-align:right}
 
   @media (max-width:860px){
     .grid{grid-template-columns:1fr;max-width:520px;margin:0 auto}
@@ -165,6 +177,9 @@
     .stats{grid-template-columns:repeat(2,1fr)}
     .agency{padding:40px 24px}
     .pricing{padding:40px 24px}
+    .footer-bar{flex-direction:column;border-radius:24px;text-align:center;padding:22px 18px}
+    .socials{justify-content:center}
+    .footer-copy{text-align:center}
   }
 </style>
 </head>
@@ -1593,7 +1608,23 @@
 
 <footer>
   <div class="wrap">
-    Websites designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a>.
+    <dotlottie-player class="footer-anim" src="https://cloud.weblodge.agency/wp-content/uploads/2026/10/Footer-animation-Weblodge-agency.lottie" background="transparent" speed="1" loop autoplay aria-label="Weblodge"></dotlottie-player>
+    <div class="footer-bar">
+      <div class="socials">
+        <a href="https://www.facebook.com/weblodge" target="_blank" rel="noopener" aria-label="Facebook"><dotlottie-player class="ic-default" src="https://cloud.weblodge.agency/wp-content/uploads/2026/10/Facebook-icon-animation.lottie" background="transparent" speed="1" loop autoplay aria-hidden="true"></dotlottie-player><dotlottie-player class="ic-hover" src="https://cloud.weblodge.agency/wp-content/uploads/2026/10/Facebook-icon-animation-hover.lottie" background="transparent" speed="1" loop autoplay aria-hidden="true"></dotlottie-player></a>
+        <a href="https://www.instagram.com/weblodge_agency" target="_blank" rel="noopener" aria-label="Instagram"><dotlottie-player class="ic-default" src="https://cloud.weblodge.agency/wp-content/uploads/2026/10/Instagram-icon-animation.lottie" background="transparent" speed="1" loop autoplay aria-hidden="true"></dotlottie-player><dotlottie-player class="ic-hover" src="https://cloud.weblodge.agency/wp-content/uploads/2026/10/Instagram-icon-animation-hover.lottie" background="transparent" speed="1" loop autoplay aria-hidden="true"></dotlottie-player></a>
+        <a href="https://x.com/weblodge_agency" target="_blank" rel="noopener" aria-label="X (Twitter)"><dotlottie-player class="ic-default" src="https://cloud.weblodge.agency/wp-content/uploads/2026/10/Twitter-icon-animation.lottie" background="transparent" speed="1" loop autoplay aria-hidden="true"></dotlottie-player><dotlottie-player class="ic-hover" src="https://cloud.weblodge.agency/wp-content/uploads/2026/10/Twitter-icon-animation-hover.lottie" background="transparent" speed="1" loop autoplay aria-hidden="true"></dotlottie-player></a>
+        <a href="https://lottiefiles.com/weblodge" target="_blank" rel="noopener" aria-label="LottieFiles"><dotlottie-player class="ic-default" src="https://cloud.weblodge.agency/wp-content/uploads/2026/10/Lottiefiles-icon-animation.lottie" background="transparent" speed="1" loop autoplay aria-hidden="true"></dotlottie-player><dotlottie-player class="ic-hover" src="https://cloud.weblodge.agency/wp-content/uploads/2026/10/Lottiefiles-icon-animation-hover.lottie" background="transparent" speed="1" loop autoplay aria-hidden="true"></dotlottie-player></a>
+        <a href="https://www.linkedin.com/company/weblodge" target="_blank" rel="noopener" aria-label="LinkedIn"><dotlottie-player class="ic-default" src="https://cloud.weblodge.agency/wp-content/uploads/2026/10/Linkedin-icon-animation.lottie" background="transparent" speed="1" loop autoplay aria-hidden="true"></dotlottie-player><dotlottie-player class="ic-hover" src="https://cloud.weblodge.agency/wp-content/uploads/2026/10/Linkedin-icon-animation-hover.lottie" background="transparent" speed="1" loop autoplay aria-hidden="true"></dotlottie-player></a>
+        <a href="https://dribbble.com/weblodge" target="_blank" rel="noopener" aria-label="Dribbble"><dotlottie-player class="ic-default" src="https://cloud.weblodge.agency/wp-content/uploads/2026/10/Dribbble-icon-animation.lottie" background="transparent" speed="1" loop autoplay aria-hidden="true"></dotlottie-player><dotlottie-player class="ic-hover" src="https://cloud.weblodge.agency/wp-content/uploads/2026/10/Dribbble-icon-animation-hover.lottie" background="transparent" speed="1" loop autoplay aria-hidden="true"></dotlottie-player></a>
+        <a href="https://www.behance.net/weblodge" target="_blank" rel="noopener" aria-label="Behance"><dotlottie-player class="ic-default" src="https://cloud.weblodge.agency/wp-content/uploads/2026/10/Behance-icon-animation.lottie" background="transparent" speed="1" loop autoplay aria-hidden="true"></dotlottie-player><dotlottie-player class="ic-hover" src="https://cloud.weblodge.agency/wp-content/uploads/2026/10/Behance-icon-animation-hover.lottie" background="transparent" speed="1" loop autoplay aria-hidden="true"></dotlottie-player></a>
+        <a href="https://github.com/weblodgeagency" target="_blank" rel="noopener" aria-label="GitHub"><dotlottie-player class="ic-default" src="https://cloud.weblodge.agency/wp-content/uploads/2026/10/Github-icon-animation.lottie" background="transparent" speed="1" loop autoplay aria-hidden="true"></dotlottie-player><dotlottie-player class="ic-hover" src="https://cloud.weblodge.agency/wp-content/uploads/2026/10/Github-icon-animation-hover.lottie" background="transparent" speed="1" loop autoplay aria-hidden="true"></dotlottie-player></a>
+        <a href="https://www.youtube.com/@weblodge_agency/videos" target="_blank" rel="noopener" aria-label="YouTube"><dotlottie-player class="ic-default" src="https://cloud.weblodge.agency/wp-content/uploads/2026/10/Youtube-icon-animation.lottie" background="transparent" speed="1" loop autoplay aria-hidden="true"></dotlottie-player><dotlottie-player class="ic-hover" src="https://cloud.weblodge.agency/wp-content/uploads/2026/10/Youtube-icon-animation-hover.lottie" background="transparent" speed="1" loop autoplay aria-hidden="true"></dotlottie-player></a>
+        <a href="https://www.pinterest.com/weblodge" target="_blank" rel="noopener" aria-label="Pinterest"><dotlottie-player class="ic-default" src="https://cloud.weblodge.agency/wp-content/uploads/2026/10/Pinterest-icon-animation.lottie" background="transparent" speed="1" loop autoplay aria-hidden="true"></dotlottie-player><dotlottie-player class="ic-hover" src="https://cloud.weblodge.agency/wp-content/uploads/2026/10/Pinterest-icon-animation-hover.lottie" background="transparent" speed="1" loop autoplay aria-hidden="true"></dotlottie-player></a>
+      </div>
+      <div class="footer-powered">Powered by Weblodge LLC</div>
+      <div class="footer-copy">© 2020–2026 Weblodge. All rights reserved.</div>
+    </div>
   </div>
 </footer>
 
