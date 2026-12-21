@@ -1,180 +1,170 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Blush & Buff Nail Studio | Chicago, IL</title>
-<meta name="description" content="Blush & Buff Nail Studio in Chicago, IL. A calm Wicker Park nail studio for clean manicures, structured gel, and understated art — book online, sip tea, leave polished.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<style>
-  :root{--brand:#b98a7a;--brand2:#9c6f5e;--dark:#54382c;--soft:#faf1ec;--ink:#2b2b2b;--muted:#6b6b6b;--line:rgba(0,0,0,.09);--radius:20px;--shadow:0 14px 34px rgba(0,0,0,.10)}
-  *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
-  body{font-family:'Work Sans',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
-  h1,h2,h3{font-family:'Montserrat',serif;line-height:1.18;color:var(--dark)}
-  a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
-  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}.section{padding:88px 0}
-  .eyebrow{display:inline-block;background:var(--soft);color:var(--brand2);padding:7px 16px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
-  .section-head{max-width:640px;margin-bottom:48px}.section-head h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:12px}.section-head p{color:var(--muted);font-size:17.5px}
-  .btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:700;font-size:16px;transition:.2s;border:2px solid transparent;text-align:center}
-  .btn-brand{background:var(--brand);color:#fff}.btn-brand:hover{background:var(--brand2);transform:translateY(-1px)}
-  .btn-dark{background:var(--dark);color:#fff}.btn-outline{background:#fff;color:var(--dark);border-color:var(--brand)}.btn-outline:hover{background:var(--soft)}
-  .nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-  .nav-inner{max-width:1120px;margin:0 auto;padding:0 24px;height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-  .logo{display:inline-flex;align-items:center;gap:11px;font-family:'Montserrat',serif;font-size:22px;font-weight:700;color:var(--dark)}
-  .logo-mark{width:38px;height:38px;border-radius:50%;background:var(--brand);display:grid;place-items:center;flex-shrink:0}
-  .nav-links{display:flex;gap:30px;list-style:none;font-weight:700;font-size:15px}.nav-links a:hover{color:var(--brand)}
-  .nav-cta{padding:11px 22px;font-size:15px}
-  .hero{background:linear-gradient(135deg,var(--soft),#fff 130%);border-radius:0 0 48px 48px}
-  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:80px 0 96px}
-  .hero h1{font-size:clamp(38px,5.4vw,56px);margin-bottom:18px}.hero h1 em{font-style:normal;color:var(--brand)}
-  .hero p{font-size:18.5px;color:var(--muted);max-width:520px;margin-bottom:30px}
-  .hero-actions{display:flex;gap:14px;flex-wrap:wrap}.hero-note{margin-top:22px;font-size:14.5px;color:var(--muted);font-weight:600}.hero-note strong{color:var(--brand2)}
-  .hero-img{position:relative}.hero-img img{width:100%;height:480px;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}
-  .hero-card{position:absolute;left:-14px;bottom:28px;background:#fff;border-radius:16px;padding:16px 20px;box-shadow:var(--shadow)}
-  .hero-card b{font-family:'Montserrat',serif;color:var(--dark);display:block;font-size:15.5px}.hero-card span{font-size:13px;color:var(--muted)}
-  .stars{color:#e8a33d;font-size:15px;letter-spacing:2px}
-  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .service{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:var(--soft);transition:.2s}
-  .service:hover{transform:translateY(-4px);box-shadow:var(--shadow);background:#fff}
-  .service h3{font-size:20px;margin-bottom:8px}.service p{color:var(--muted);font-size:15.5px;margin-bottom:16px}
-  .service-foot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding-top:14px}
-  .price{font-family:'Montserrat',serif;font-weight:700;font-size:20px;color:var(--brand2)}.price small{font-size:12px;color:var(--muted);font-weight:600}
-  .service-foot a{font-weight:700;font-size:14.5px;color:var(--dark)}.service-foot a:hover{color:var(--brand)}
-  .about{background:var(--soft)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-  .about-imgs{display:grid;grid-template-columns:1fr 1fr;gap:16px}.about-imgs img{width:100%;height:320px;object-fit:cover;border-radius:22px}
-  .about-imgs img:last-child{margin-top:36px}
-  .about h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:16px}.about p{color:var(--muted);font-size:17px;margin-bottom:16px}
-  .about ul{list-style:none;margin-top:8px}.about li{padding:8px 0 8px 30px;position:relative;font-weight:600;color:var(--dark)}
-  .about li:before{content:"✓";position:absolute;left:0;color:var(--brand);font-weight:800}
-  .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .review{border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;background:#fff}
-  .review .stars{font-size:17px;margin-bottom:14px}.review p{font-size:16px;margin-bottom:18px}
-  .review cite{font-style:normal;font-weight:700;color:var(--dark)}.review cite span{display:block;font-weight:500;font-size:14px;color:var(--muted)}
-  .visit{background:var(--soft)}.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-  .visit-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 30px}
-  .visit-card h3{font-size:22px;margin-bottom:18px}.hours{width:100%;border-collapse:collapse}
-  .hours td{padding:9px 0;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right;font-weight:700;color:var(--dark)}
-  .hours tr:last-child td{border-bottom:none}
-  .contact-line{margin-bottom:16px;color:var(--muted)}.contact-line strong{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--brand);margin-bottom:3px}
-  .contact-line a{color:var(--dark);font-weight:700}.contact-line a:hover{color:var(--brand)}
-  .cta{text-align:center}.cta h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:14px}
-  .cta p{color:var(--muted);font-size:18px;max-width:580px;margin:0 auto 30px}
-  .cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}.cta small{display:block;margin-top:20px;color:var(--muted)}
-  footer{background:var(--dark);color:rgba(255,255,255,.72);padding:48px 0 30px;font-size:14.5px}
-  .footer-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.14)}
-  .footer-brand{max-width:340px}.footer-brand .logo{color:#fff}.footer-brand p{margin-top:10px}
-  .footer-col h4{color:#fff;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
-  .footer-col a{display:block;margin-bottom:8px;color:rgba(255,255,255,.82)}.footer-col a:hover{color:#fff}
-  .footer-bottom{padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-  .footer-bottom a{color:#fff;font-weight:700}.footer-bottom a:hover{text-decoration:underline}
-  @media (max-width:900px){.hero-grid,.visit-grid,.about-grid{grid-template-columns:1fr;gap:36px}.services-grid,.reviews-grid{grid-template-columns:repeat(2,1fr)}.hero-img img{height:340px}.section{padding:64px 0}.hero{border-radius:0 0 32px 32px}}
-  @media (max-width:620px){.nav-links{display:none}.services-grid,.reviews-grid{grid-template-columns:1fr}.hero-card{left:12px;right:12px;bottom:12px}.about-imgs img{height:220px}}
-</style>
-</head>
-<body>
-<header class="nav"><div class="nav-inner">
-  <a href="#" class="logo"><span class="logo-mark"><svg width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"><path d="M13 27V14a3 3 0 0 1 6 0v13Z" fill="#fff"/><path d="M14.5 11h3V7h-3zM11 27h10" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg></span>Blush &amp; Buff Nail Studio</a>
-  <nav aria-label="Main navigation"><ul class="nav-links">
-    <li><a href="#services">Services</a></li><li><a href="#about">About</a></li>
-    <li><a href="#reviews">Reviews</a></li><li><a href="#visit">Visit</a></li>
-  </ul></nav>
-  <a href="tel:+13125550311" class="btn btn-brand nav-cta">Book Online (312) 555-0311</a>
-</div></header>
-<section class="hero"><div class="wrap"><div class="hero-grid">
-  <div>
-    <p class="eyebrow">Nail Studio · Chicago, IL</p>
-    <h1>Minimal nails, <em>maximum polish.</em></h1>
-    <p>A calm Wicker Park nail studio for clean manicures, structured gel, and understated art — book online, sip tea, leave polished.</p>
-    <div class="hero-actions">
-      <a href="tel:+13125550311" class="btn btn-brand">Call (312) 555-0311</a>
-      <a href="#services" class="btn btn-outline">See Services &amp; Prices</a>
-    </div>
-    <p class="hero-note"><strong>Online booking</strong> · <strong>Non-toxic</strong> polish lines only</p>
-  </div>
-  <div class="hero-img">
-    <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=1200&q=80" alt="Nail studio interior with manicure stations" loading="lazy">
-    <div class="hero-card"><div class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-    <b>4.9 out of 5</b><span>from 860+ customer reviews</span></div>
-  </div>
-</div></div></section>
-<section id="services" class="section"><div class="wrap">
-  <div class="section-head"><p class="eyebrow">Services &amp; Pricing</p>
-  <h2>What we do best.</h2><p>Clear prices, no surprises — and a warm welcome whether it is your first visit or your fiftieth.</p></div>
-  <div class="services-grid">
-      <article class="service"><h3>Clean Manicure</h3><p>Russian-style dry manicure for a flawless cuticle line and glassy finish.</p><div class="service-foot"><span class="price">$42 <small></small></span><a href="tel:+13125550311">Book now &rarr;</a></div></article>
-      <article class="service"><h3>Structured Gel Overlay</h3><p>Builder gel over natural nails for strength and a perfect apex. Grows out beautifully.</p><div class="service-foot"><span class="price">$68 <small></small></span><a href="tel:+13125550311">Book now &rarr;</a></div></article>
-      <article class="service"><h3>Gel-X Extensions</h3><p>Lightweight soft-gel extensions in any length or shape, soaked off gently.</p><div class="service-foot"><span class="price">$78 <small>from</small></span><a href="tel:+13125550311">Book now &rarr;</a></div></article>
-      <article class="service"><h3>Spa Pedicure</h3><p>Copper-bowl soak, exfoliation, massage, and polish in our quiet back room.</p><div class="service-foot"><span class="price">$62 <small></small></span><a href="tel:+13125550311">Book now &rarr;</a></div></article>
-      <article class="service"><h3>Minimal Nail Art</h3><p>Fine lines, chrome, French variations — subtle art that goes with everything.</p><div class="service-foot"><span class="price">$15 <small>set, from</small></span><a href="tel:+13125550311">Book now &rarr;</a></div></article>
-      <article class="service"><h3>Bridal Party Booking</h3><p>The whole studio, mimosas, and matching manis for up to eight. Book ahead.</p><div class="service-foot"><span class="price">$55 <small>per person</small></span><a href="tel:+13125550311">Book now &rarr;</a></div></article>
-  </div>
-</div></section>
-<section id="about" class="section about"><div class="wrap"><div class="about-grid">
-  <div class="about-imgs">
-    <img src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=800&q=80" alt="Gentle manicure treatment" loading="lazy">
-    <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=800&q=80" alt="Rows of nail polish bottles in soft colours" loading="lazy">
-  </div>
-  <div>
-    <p class="eyebrow">About Us</p><h2>Quiet luxury for your nails.</h2>
-    <p>Blush &amp; Buff is Wicker Park's answer to loud, rushed nail salons. We book one client per tech per hour, use only non-toxic polish lines, and specialise in the clean, structured manicure that looks expensive for weeks.</p><p>Tea is always brewing. Phones on silent. Shoulders down.</p>
-    <ul>
-          <li>One client per tech, per hour — never rushed</li>
-          <li>Non-toxic, cruelty-free polish lines</li>
-          <li>Structured gel specialists</li>
-    </ul>
-  </div>
-</div></div></section>
-<section id="reviews" class="section"><div class="wrap">
-  <div class="section-head"><p class="eyebrow">Customer Reviews</p>
-  <h2>Loved by locals.</h2><p>Rated 4.9 out of 5 from more than 860+ reviews.</p></div>
-  <div class="reviews-grid">
-      <article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;My structured gel lasted four weeks and my natural nails have never been stronger.&rdquo;</p><cite>Natalie B. <span>Wicker Park</span></cite></article>
-      <article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;It feels like a spa, not a salon. Quiet, beautiful, and the French tips are perfection.&rdquo;</p><cite>Erin S. <span>Logan Square</span></cite></article>
-      <article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Booked my bridal party here and it was the calmest morning of the whole wedding week.&rdquo;</p><cite>Julia M. <span>Bucktown</span></cite></article>
-  </div>
-</div></section>
-<section id="visit" class="section visit"><div class="wrap">
-  <div class="section-head"><p class="eyebrow">Visit &amp; Contact</p>
-  <h2>Come and see us.</h2><p>On Milwaukee Avenue near Damen. Blue Line to Damen, two-minute walk.</p></div>
-  <div class="visit-grid">
-    <div class="visit-card"><h3>Opening Hours</h3><table class="hours">
-          <tr><td>Tuesday – Friday</td><td>10:00 AM – 8:00 PM</td></tr>
-          <tr><td>Saturday</td><td>9:00 AM – 6:00 PM</td></tr>
-          <tr><td>Sunday – Monday</td><td>Closed</td></tr>
-    </table></div>
-    <div class="visit-card"><h3>Location &amp; Contact</h3>
-      <p class="contact-line"><strong>Address</strong>1462 North Milwaukee Avenue<br>Chicago, IL 60622</p>
-      <p class="contact-line"><strong>Phone</strong><a href="tel:+13125550311">(312) 555-0311</a></p>
-      <p class="contact-line" style="margin-bottom:0"><strong>Email</strong><a href="mailto:hello@blushandbuffnails.com">hello@blushandbuffnails.com</a></p>
-    </div>
-  </div>
-</div></section>
-<section class="section cta"><div class="wrap">
-  <p class="eyebrow">Visit Us</p><h2>Book your quiet hour.</h2><p>Reserve online or by phone — evening and Saturday appointments book a week out.</p>
-  <div class="cta-actions">
-    <a href="tel:+13125550311" class="btn btn-brand">Call (312) 555-0311</a>
-    <a href="mailto:hello@blushandbuffnails.com" class="btn btn-dark">Email Us</a>
-  </div>
-  <small>1462 North Milwaukee Avenue, Chicago, IL 60622</small>
-</div></section>
-<footer><div class="wrap">
-  <div class="footer-grid">
-    <div class="footer-brand"><a href="#" class="logo"><span class="logo-mark"><svg width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"><path d="M13 27V14a3 3 0 0 1 6 0v13Z" fill="#fff"/><path d="M14.5 11h3V7h-3zM11 27h10" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg></span>Blush &amp; Buff Nail Studio</a>
-    <p>A calm Wicker Park nail studio for clean manicures, structured gel, and understated art — book online, sip tea, leave polished.</p></div>
-    <div class="footer-col"><h4>Explore</h4>
-      <a href="#services">Services &amp; Prices</a><a href="#about">About Us</a>
-      <a href="#reviews">Reviews</a><a href="#visit">Visit &amp; Hours</a></div>
-    <div class="footer-col"><h4>Contact</h4>
-      <a href="tel:+13125550311">(312) 555-0311</a>
-      <a href="mailto:hello@blushandbuffnails.com">hello@blushandbuffnails.com</a>
-      <a href="#visit">1462 North Milwaukee Avenue, Chicago, IL 60622</a></div>
-  </div>
-  <div class="footer-bottom">
-    <span>&copy; 2026 Blush &amp; Buff Nail Studio, Chicago, IL. All rights reserved.</span>
-    <span>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></span>
-  </div>
-</div></footer>
-</body>
-</html>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blush & Buff Nail Studio | Chicago, IL</title><meta name="description" content="A calm Wicker Park nail studio for clean manicures, structured gel, and understated art — book online, sip tea, leave polished.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#fdf6f1;--card:#ffffff;--ink:#43302a;--deep:#3c2721;--accent:#b76e57;--accent2:#e8b4a0;--grad:linear-gradient(120deg,#cf8a6d,#b76e57);--shadow:rgba(183,110,87,.45);--headbg:rgba(253,246,241,.92);--head:"Cormorant Garamond",serif;--body:"Jost",sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block} a{color:inherit;text-decoration:none}
+.wrap{width:min(94%,1680px);margin:0 auto}
+h1,h2,h3{font-family:var(--head);line-height:1.12;font-weight:600}
+h1{font-size:clamp(2.6rem,5.2vw,4.6rem)} h2{font-size:clamp(2rem,3.6vw,3.1rem);margin-bottom:.5em}
+h3{font-size:1.35rem}.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:.78rem;font-weight:700;color:var(--accent);margin-bottom:1rem}
+section{padding:clamp(4rem,8vw,7.5rem) 0}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--grad);color:#fff;padding:1rem 2rem;border-radius:999px;font-weight:700;transition:.3s;box-shadow:0 12px 30px -10px var(--shadow)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 20px 38px -12px var(--shadow)}
+.btn-sm{padding:.7rem 1.4rem}.btn-light{background:#fff;color:var(--deep)}
+.btn-ghost{background:transparent;border:2px solid rgba(255,255,255,.7);box-shadow:none}
+.btnrow{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2rem}
+header{position:sticky;top:0;z-index:50;background:var(--headbg);backdrop-filter:blur(14px);transition:.3s}
+header.scrolled{box-shadow:0 10px 40px -18px rgba(0,0,0,.35)}
+.navrow{display:flex;align-items:center;gap:2rem;padding:1rem 0}
+.brand{margin-right:auto}.logo{display:flex;align-items:center;gap:.8rem}
+.logo svg{width:52px;height:52px;flex:none}
+.logo .word{font-family:var(--head);font-size:1.45rem;line-height:1.05;display:flex;flex-direction:column}
+.logo .word em{color:var(--accent);font-style:italic}
+.logo .word small{font-family:var(--body);font-size:.62rem;letter-spacing:.3em;font-weight:700;opacity:.65;margin-top:.25rem}
+.mainnav{display:flex;gap:2.2rem;font-weight:600}
+.mainnav a{position:relative;padding:.4rem 0}
+.mainnav a:after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--accent);transition:.3s}
+.mainnav a:hover:after,.mainnav a.active:after{width:100%}
+.mainnav a.active{color:var(--accent)}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:.5rem}
+.burger span{display:block;width:26px;height:3px;background:var(--ink);margin:5px 0;border-radius:2px;transition:.3s}
+.mnav{display:none;flex-direction:column;padding:0 3% 1.2rem;gap:.2rem;font-weight:600}
+.mnav a{padding:.8rem 0;border-top:1px solid rgba(0,0,0,.07)}
+.mnav.open{display:flex}
+.stars{color:#e9a13b;letter-spacing:.15em}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+.card{background:var(--card);border-radius:24px;padding:2.2rem;transition:.35s;border:1px solid rgba(0,0,0,.05)}
+.card:hover{transform:translateY(-8px);box-shadow:0 30px 50px -25px var(--shadow)}
+.card p{opacity:.78;margin:.7rem 0 1.4rem}
+.cardfoot{display:flex;justify-content:space-between;align-items:center}
+.price{font-family:var(--head);font-size:1.5rem;color:var(--accent)}
+.cardfoot a{font-weight:700;color:var(--accent)}
+.rcard{background:var(--card);border-radius:24px;padding:2.2rem;transition:.35s;border:1px solid rgba(0,0,0,.05)}
+.rcard:hover{transform:translateY(-6px);box-shadow:0 30px 50px -25px var(--shadow)}
+.rcard p{font-size:1.08rem;margin:1rem 0 1.6rem}
+.rwho{display:flex;gap:1rem;align-items:center}
+.avatar{width:50px;height:50px;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font-family:var(--head);font-size:1.3rem;flex:none}
+.rwho small{display:block;opacity:.65}
+.faq{border-bottom:1px solid rgba(0,0,0,.1)}
+.faq button{width:100%;background:none;border:0;font:inherit;font-weight:700;font-size:1.1rem;text-align:left;padding:1.4rem 0;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink)}
+.faq button span{color:var(--accent);font-size:1.4rem;transition:.3s}
+.faq.open button span{transform:rotate(45deg)}
+.faqbody{max-height:0;overflow:hidden;transition:max-height .45s ease}
+.faq.open .faqbody{max-height:220px}.faqbody p{padding-bottom:1.4rem;opacity:.8;max-width:75ch}
+.ctaband{background:var(--grad);color:#fff;text-align:center}
+.ctaband p{opacity:.92;font-size:1.15rem;max-width:60ch;margin:0 auto}
+.ctaband .btnrow{justify-content:center}
+footer{background:var(--deep);color:#f3e9e4;padding:5rem 0 0}
+.fgrid{display:grid;grid-template-columns:1.6fr 1fr 1.3fr 1.2fr;gap:3rem}
+footer h4{font-family:var(--head);font-size:1.15rem;margin-bottom:1.1rem;color:#fff}
+footer a{display:block;padding:.32rem 0;opacity:.85}footer a:hover{opacity:1;color:var(--accent2)}
+.fbrand p{opacity:.8;margin:1.1rem 0;max-width:42ch}
+footer .logo .word{color:#fff}
+.hours{list-style:none}.hours li{display:flex;justify-content:space-between;gap:1rem;padding:.4rem 0;border-bottom:1px solid rgba(255,255,255,.12);opacity:.9}
+.areas{opacity:.7;font-size:.92rem}
+.fbase{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.14);margin-top:3.5rem;padding:1.6rem 0 6rem;font-size:.92rem;opacity:.9}
+.fbase a{display:inline;color:var(--accent2);font-weight:700}
+.mobilebar{display:none}
+form.book{background:var(--card);border-radius:28px;padding:2.6rem;box-shadow:0 40px 70px -40px var(--shadow)}
+form.book label{display:block;font-weight:700;margin:1.2rem 0 .4rem}
+form.book input,form.book select,form.book textarea{width:100%;padding:1rem 1.1rem;border:1.5px solid rgba(0,0,0,.14);border-radius:14px;font:inherit;background:#fff;color:var(--ink)}
+form.book input:focus,form.book select:focus,form.book textarea:focus{outline:2px solid var(--accent);border-color:transparent}
+form.book .btn{margin-top:1.8rem;border:0;cursor:pointer;font:inherit;font-weight:700;width:100%;justify-content:center}
+.thanks{text-align:center;padding:2rem 0}.thanks a{color:var(--accent);font-weight:700}
+.pagehero{padding:clamp(3.5rem,7vw,6rem) 0 clamp(2.5rem,5vw,4rem)}
+.pagehero p.lead{font-size:1.25rem;opacity:.8;max-width:65ch;margin-top:1rem}
+@media(max-width:900px){.mainnav,.navrow .btn{display:none}.burger{display:block}
+.fgrid{grid-template-columns:1fr 1fr}
+.mobilebar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;box-shadow:0 -10px 30px rgba(0,0,0,.18)}
+.mobilebar a{text-align:center;padding:1.05rem .5rem;font-weight:800;color:#fff;background:var(--deep)}
+.mobilebar a:last-child{background:var(--grad)}}
+@media(max-width:560px){.fgrid{grid-template-columns:1fr}.logo .word{font-size:1.2rem}.logo svg{width:44px;height:44px}}
+
+h1,h2{font-weight:500;letter-spacing:.01em}
+.hero{position:relative;padding:0;color:#fff}
+.hero img.bg{width:100%;height:min(92vh,860px);object-fit:cover}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,22,16,.35),rgba(40,22,16,.72))}
+.hero .inner{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 3%}
+.hero h1{max-width:16ch}.hero p.lead{font-size:1.3rem;max-width:58ch;opacity:.95;margin-top:1.3rem}
+.hero .btnrow{justify-content:center}
+.hero .eyebrow{color:#f3cfbc}
+.ratingline{margin-top:2.2rem;font-weight:600}
+.statsband{background:var(--deep);color:#f3e2d8;padding:3.2rem 0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center}
+.stat b{font-family:var(--head);font-size:clamp(2.4rem,4vw,3.6rem);color:var(--accent2);display:block}
+.stat span{opacity:.75;font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem);align-items:center;margin-bottom:clamp(3rem,6vw,5.5rem)}
+.row:last-child{margin-bottom:0}
+.row img{border-radius:200px 200px 28px 28px;height:min(64vh,600px);width:100%;object-fit:cover}
+.row.flip img{order:2}.row p{opacity:.82;font-size:1.12rem;margin:1rem 0}
+.row .price{font-size:1.9rem}
+.trustgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+.titem{display:flex;gap:.9rem;align-items:center;font-weight:600}
+.tico{width:46px;height:46px;border-radius:50%;background:#f7e3d7;color:var(--accent);display:grid;place-items:center;font-size:1.2rem;flex:none}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem;margin-top:3rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.split img{border-radius:28px;height:100%;min-height:440px;width:100%;object-fit:cover}
+.checks{list-style:none;margin:1.6rem 0}
+.checks li{padding:.65rem 0 .65rem 2.4rem;position:relative;font-weight:600}
+.checks li:before{content:"✦";position:absolute;left:0;color:var(--accent);font-size:1.15rem}
+.alt{background:#f8e9df}
+.contactgrid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.contactgrid img{border-radius:28px;height:340px;width:100%;object-fit:cover;margin-bottom:2rem}
+.infoblock{background:#fff;border-radius:24px;padding:2rem;margin-bottom:1.4rem}
+.infoblock h3{margin-bottom:.8rem}.infoblock .hours li{border-color:rgba(0,0,0,.08)}
+@media(max-width:1000px){.row,.split,.contactgrid{grid-template-columns:1fr}.row.flip img{order:0}.grid3{grid-template-columns:1fr 1fr}.trustgrid,.stats{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.grid3{grid-template-columns:1fr}.hero img.bg{height:78vh}}
+</style></head><body><header><div class="wrap navrow">
+<a class="brand" href="./"><span class="logo"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8b4a0"/><stop offset="1" stop-color="#b76e57"/></linearGradient></defs><rect x="3" y="3" width="42" height="42" rx="14" fill="url(#lgB)"/><path d="M24 10c5 7 8 11.5 8 16a8 8 0 1 1-16 0c0-4.5 3-9 8-16z" fill="#fdf3ec"/><circle cx="24" cy="27" r="3.2" fill="#b76e57"/></svg><span class="word">Blush <em>&amp;</em> Buff<small>NAIL STUDIO · CHICAGO</small></span></span></a>
+<nav class="mainnav"><a href="./" class="active">Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a></nav>
+<a class="btn btn-sm" href="tel:+13125550311">Book · (312) 555-0311</a>
+<button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</div><nav class="mnav"><a href="./" class="active">Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a><a href="tel:+13125550311">Call (312) 555-0311</a></nav></header><section class="hero"><img class="bg" src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?q=80&w=2000&auto=format&fit=crop" alt="Blush & Buff Nail Studio nail studio in Chicago, IL">
+<div class="shade"></div><div class="inner"><p class="eyebrow rv">Nail Studio · Wicker Park, Chicago</p>
+<h1 class="rv">Minimal nails, maximum polish.</h1><p class="lead rv">A calm Wicker Park nail studio for clean manicures, structured gel, and understated art — book online, sip tea, leave polished.</p>
+<div class="btnrow rv"><a class="btn" href="contact/">Book Your Hour →</a><a class="btn btn-ghost" href="services/">Services &amp; Prices</a></div>
+<p class="ratingline rv"><span class="stars" aria-label="5 star rating">★★★★★</span> 4.9 out of 5 · 860+ reviews</p></div></section>
+<section class="statsband"><div class="wrap stats"><div class="stat rv"><b data-count="7" data-suffix="">0</b><span>Years in Wicker Park</span></div><div class="stat rv"><b data-count="860" data-suffix="+">0</b><span>Five-star reviews</span></div><div class="stat rv"><b data-count="4" data-suffix="">0</b><span>Weeks of wear, typical</span></div><div class="stat rv"><b data-count="8" data-suffix="">0</b><span>Guests per bridal party</span></div></div></section><section><div class="wrap"><p class="eyebrow rv" style="text-align:center">The Studio Menu</p>
+<h2 class="rv" style="text-align:center;margin-bottom:3.5rem">Quiet luxury, priced clearly.</h2><div class="row"><img class="rv" src="https://images.unsplash.com/photo-1587729927031-830c32f520da?q=80&w=1600&auto=format&fit=crop" alt="Clean Manicure at Blush & Buff Nail Studio">
+<div class="rv"><p class="eyebrow">Signature Service</p><h2>Clean Manicure</h2><p>Russian-style dry manicure for a flawless cuticle line and glassy finish.</p><p class="price">$42</p>
+<div class="btnrow"><a class="btn" href="contact/">Book This →</a><a class="btn" style="background:#fff;color:var(--deep)" href="services/">All Services</a></div></div></div><div class="row flip"><img class="rv" src="https://images.unsplash.com/photo-1523283245631-696bf7a521a9?q=80&w=1600&auto=format&fit=crop" alt="Structured Gel Overlay at Blush & Buff Nail Studio">
+<div class="rv"><p class="eyebrow">Signature Service</p><h2>Structured Gel Overlay</h2><p>Builder gel over natural nails for strength and a perfect apex. Grows out beautifully.</p><p class="price">$68</p>
+<div class="btnrow"><a class="btn" href="contact/">Book This →</a><a class="btn" style="background:#fff;color:var(--deep)" href="services/">All Services</a></div></div></div><div class="row"><img class="rv" src="https://images.unsplash.com/photo-1775500835259-d3b3f6d6e2f2?q=80&w=1600&auto=format&fit=crop" alt="Gel-X Extensions at Blush & Buff Nail Studio">
+<div class="rv"><p class="eyebrow">Signature Service</p><h2>Gel-X Extensions</h2><p>Lightweight soft-gel extensions in any length or shape, soaked off gently.</p><p class="price">from $78</p>
+<div class="btnrow"><a class="btn" href="contact/">Book This →</a><a class="btn" style="background:#fff;color:var(--deep)" href="services/">All Services</a></div></div></div></div></section>
+<section class="alt" style="padding-top:3rem;padding-bottom:3rem"><div class="wrap trustgrid"><div class="titem rv"><span class="tico">✦</span>Online booking</div><div class="titem rv"><span class="tico">❀</span>Non-toxic polish only</div><div class="titem rv"><span class="tico">✓</span>One client per tech, per hour</div><div class="titem rv"><span class="tico">♡</span>Structured gel specialists</div></div></section><section><div class="wrap split">
+<div class="rv"><p class="eyebrow">About the Studio</p><h2>Quiet luxury for your nails.</h2>
+<p style="opacity:.82;font-size:1.12rem">Blush & Buff is Wicker Park’s answer to loud, rushed nail salons. We book one client per tech per hour, use only non-toxic polish lines, and specialise in the clean, structured manicure that looks expensive for weeks.</p>
+<ul class="checks"><li>One client per tech, per hour — never rushed</li><li>Non-toxic, cruelty-free polish lines</li><li>Structured gel specialists</li><li>Quiet studio, tea always brewing</li></ul>
+<a class="btn" href="about/">Our Story →</a></div>
+<img class="rv" src="https://images.unsplash.com/photo-1617897903246-719242758050?q=80&w=1600&auto=format&fit=crop" alt="Calm details at Blush & Buff Nail Studio"></div></section><section><div class="wrap"><p class="eyebrow rv">Customer Reviews</p><h2 class="rv">Loved by locals.</h2>
+<p class="rv" style="opacity:.8">Rated 4.9 out of 5 from more than 860+ reviews across Wicker Park · Logan Square · Bucktown · Humboldt Park · Ukrainian Village · Lincoln Park.</p>
+<div class="grid3"><article class="rcard rv"><span class="stars" aria-label="5 star rating">★★★★★</span><p>“My structured gel lasted four weeks and my natural nails have never been stronger.”</p><div class="rwho"><span class="avatar">N</span><span><b>Natalie B.</b><small>Wicker Park · Structured Gel</small></span></div></article><article class="rcard rv"><span class="stars" aria-label="5 star rating">★★★★★</span><p>“It feels like a spa, not a salon. Quiet, beautiful, and the French tips are perfection.”</p><div class="rwho"><span class="avatar">E</span><span><b>Erin S.</b><small>Logan Square · Clean Manicure</small></span></div></article><article class="rcard rv"><span class="stars" aria-label="5 star rating">★★★★★</span><p>“Booked my bridal party here and it was the calmest morning of the whole wedding week.”</p><div class="rwho"><span class="avatar">J</span><span><b>Julia M.</b><small>Bucktown · Bridal Party</small></span></div></article></div>
+<div class="btnrow rv"><a class="btn" href="reviews/">Read All Reviews →</a></div></div></section><section class="alt"><div class="wrap" style="max-width:1100px"><p class="eyebrow rv">Good to Know</p>
+<h2 class="rv">Questions, answered.</h2><div class="faq rv"><button type="button">How long does structured gel last?<span>+</span></button><div class="faqbody"><p>Most clients get three to four weeks of flawless wear before a fill, with natural nails growing stronger underneath.</p></div></div><div class="faq rv"><button type="button">Are your polishes really non-toxic?<span>+</span></button><div class="faqbody"><p>Yes — every line we stock is at least 10-free and cruelty-free, without sacrificing shine or wear.</p></div></div><div class="faq rv"><button type="button">How far ahead should I book?<span>+</span></button><div class="faqbody"><p>Evenings and Saturdays book about a week out. Weekday mornings often have same-week openings.</p></div></div><div class="faq rv"><button type="button">Can I bring inspiration photos?<span>+</span></button><div class="faqbody"><p>Please do. Minimal art is our specialty, and a photo helps us match line weight and placement exactly.</p></div></div><div class="faq rv"><button type="button">Do you host private parties?<span>+</span></button><div class="faqbody"><p>Yes — the full studio for up to eight guests, with mimosas. Bridal parties book four to six weeks ahead.</p></div></div></div></section><section class="ctaband"><div class="wrap rv"><h2>Book your quiet hour.</h2><p>Reserve online or by phone — evening and Saturday appointments book a week out.</p>
+<div class="btnrow"><a class="btn btn-light" href="tel:+13125550311">Call (312) 555-0311</a><a class="btn btn-ghost" href="contact/">Book Online →</a></div></div></section><footer><div class="wrap fgrid">
+<div class="fbrand"><span class="logo"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8b4a0"/><stop offset="1" stop-color="#b76e57"/></linearGradient></defs><rect x="3" y="3" width="42" height="42" rx="14" fill="url(#lgB)"/><path d="M24 10c5 7 8 11.5 8 16a8 8 0 1 1-16 0c0-4.5 3-9 8-16z" fill="#fdf3ec"/><circle cx="24" cy="27" r="3.2" fill="#b76e57"/></svg><span class="word">Blush <em>&amp;</em> Buff<small>NAIL STUDIO · CHICAGO</small></span></span><p>A calm Wicker Park nail studio for clean manicures, structured gel, and understated art — book online, sip tea, leave polished.</p><p class="stars">★★★★★ <b>4.9</b> from 860+ reviews</p></div>
+<div><h4>Explore</h4><a href="./">Home</a><a href="about/">About</a><a href="services/">Services &amp; Prices</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a></div>
+<div><h4>Visit</h4><p>1462 North Milwaukee Avenue, Chicago, IL 60622</p><p><a href="tel:+13125550311">(312) 555-0311</a></p><p><a href="mailto:hello@blushandbuffnails.com">hello@blushandbuffnails.com</a></p><p class="areas">Wicker Park · Logan Square · Bucktown · Humboldt Park · Ukrainian Village · Lincoln Park</p></div>
+<div><h4>Opening Hours</h4><ul class="hours"><li><span>Tuesday – Friday</span><span>10:00 AM – 8:00 PM</span></li><li><span>Saturday</span><span>9:00 AM – 6:00 PM</span></li><li><span>Sunday – Monday</span><span>Closed</span></li></ul></div>
+</div><div class="wrap fbase"><span>© 2026 Blush & Buff Nail Studio, Chicago, IL. All rights reserved.</span><span><a href="https://weblodge.agency">Website designed &amp; built by Weblodge Agency</a></span></div></footer>
+<div class="mobilebar"><a href="tel:+13125550311">Call Now</a><a href="contact/">Book Appointment</a></div><script>
+var h=document.querySelector('header');addEventListener('scroll',function(){h.classList.toggle('scrolled',scrollY>10)},{passive:true});
+var t=document.querySelector('.burger'),m=document.querySelector('.mnav');
+if(t){t.addEventListener('click',function(){m.classList.toggle('open');t.classList.toggle('x')});}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+setTimeout(function(){document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')})},1600);
+var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);
+var end=+e.target.dataset.count,suf=e.target.dataset.suffix||'',t0=null;
+function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1400,1);e.target.textContent=Math.round(end*(1-Math.pow(1-p,3))).toLocaleString()+suf;if(p<1)requestAnimationFrame(step)}
+requestAnimationFrame(step)})},{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(function(el){cio.observe(el)});
+document.querySelectorAll('.faq button').forEach(function(btn){btn.addEventListener('click',function(){btn.parentElement.classList.toggle('open')})});
+var f=document.querySelector('form.book');if(f){f.addEventListener('submit',function(ev){ev.preventDefault();f.innerHTML='<div class="thanks"><h3>Thank you — request received.</h3><p>We will confirm your appointment shortly. Need us sooner? Call <a href="tel:'+f.dataset.tel+'">'+f.dataset.phone+'</a>.</p></div>'})}
+</script></body></html>

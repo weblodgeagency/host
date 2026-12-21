@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — The Blooming Branch, New Orleans, LA</title><meta name="description" content="A Garden District florist with a love for bold color and Southern abundance — hand-tied bouquets, wedding flowers, and same-day delivery across New Orleans.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block} a{color:inherit;text-decoration:none}
+.wrap{max-width:min(94%,1680px);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--head);line-height:1.12;font-weight:600}
+h1{font-size:clamp(2.4rem,5.4vw,4rem)} h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin-bottom:14px}
+h3{font-size:1.3rem} section{padding:88px 0}
+.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:.78rem;font-weight:700;color:var(--accent);margin-bottom:14px}
+.lead{font-size:1.13rem;color:var(--muted);max-width:620px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--grad);color:#fff;padding:15px 30px;border-radius:999px;font-weight:700;border:0;cursor:pointer;font-size:1rem;transition:.3s;box-shadow:0 10px 24px rgba(0,0,0,.16)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 32px rgba(0,0,0,.22)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line);box-shadow:none}
+.btn-sm{padding:11px 22px;font-size:.92rem}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+header{position:sticky;top:0;z-index:50;background:var(--header-bg);backdrop-filter:blur(10px);transition:.3s}
+header.scrolled{box-shadow:0 8px 30px rgba(0,0,0,.12)}
+.bar{display:flex;align-items:center;gap:28px;padding-top:14px;padding-bottom:14px}
+.logo{display:flex;align-items:center;gap:12px;margin-right:auto}
+.logo svg{width:48px;height:48px;flex:none;transition:.3s}.logo:hover svg{transform:rotate(-6deg) scale(1.06)}
+.wordmark{font-family:var(--head);font-size:1.32rem;font-weight:700;line-height:1.05;display:flex;flex-direction:column}
+.wordmark small{font-family:var(--body);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.menu{display:flex;gap:26px;font-weight:600}.menu a{padding:6px 2px;position:relative}
+.menu a::after{content:'';position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--accent);transition:.3s}
+.menu a:hover::after,.menu a.active::after{width:100%}.menu a.active{color:var(--accent)}
+.burger{display:none;background:none;border:0;cursor:pointer;flex-direction:column;gap:5px;padding:8px}
+.burger span{width:26px;height:3px;background:var(--ink);border-radius:2px}
+.trust{display:flex;flex-wrap:wrap;gap:14px 38px;justify-content:center;padding:26px 24px;background:var(--surface);border-block:1px solid var(--line);font-weight:600}
+.trust span{display:flex;align-items:center;gap:9px}.trust b{color:var(--accent)}
+.stars{color:#e9a13b;letter-spacing:2px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:44px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:32px;transition:.35s}
+.card:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(0,0,0,.13)}
+.card .price{font-family:var(--head);font-size:1.7rem;color:var(--accent);font-weight:700;margin:10px 0}
+.card p{color:var(--muted)} .tag{display:inline-block;margin-top:16px;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:44px}
+.step{padding:34px;border-radius:20px;background:var(--surface);border:1px solid var(--line)}
+.step .num{width:52px;height:52px;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font-family:var(--head);font-size:1.3rem;font-weight:700;margin-bottom:16px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.split img{border-radius:24px;height:100%;max-height:560px;width:100%;object-fit:cover;box-shadow:0 26px 54px rgba(0,0,0,.18)}
+.check{list-style:none;margin:22px 0;display:grid;gap:12px}
+.check li{padding-left:34px;position:relative;font-weight:500}
+.check li::before{content:'✓';position:absolute;left:0;top:0;width:23px;height:23px;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:800}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;text-align:center;margin-top:44px}
+.stat strong{font-family:var(--head);font-size:clamp(2.2rem,4.4vw,3.2rem);color:var(--accent);display:block}
+.stat span{color:var(--muted);font-weight:600}
+.review{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:30px;transition:.35s}
+.review:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(0,0,0,.12)}
+.review p{margin:12px 0;color:var(--ink)} .review small{display:block;color:var(--muted)}
+.avatar{width:52px;height:52px;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font-family:var(--head);font-size:1.4rem;font-weight:700;margin-bottom:14px}
+.cta{background:var(--grad);color:#fff;text-align:center;border-radius:28px;padding:64px 32px}
+.cta h2{color:#fff}.cta p{opacity:.92;max-width:560px;margin:0 auto 28px}
+.cta .btn{background:#fff;color:var(--ink)}
+.faq{border-bottom:1px solid var(--line)}
+.faq-q{width:100%;background:none;border:0;text-align:left;font:inherit;font-weight:700;font-size:1.08rem;padding:22px 4px;cursor:pointer;display:flex;justify-content:space-between;gap:16px;color:var(--ink)}
+.faq-q span{color:var(--accent);font-size:1.4rem;transition:.3s}.faq.open .faq-q span{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease}.faq.open .faq-a{max-height:220px}
+.faq-a p{padding:0 4px 22px;color:var(--muted)}
+footer{background:var(--footer-bg);color:var(--footer-ink);padding:72px 0 0;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1.2fr 1.2fr;gap:44px;padding-bottom:48px}
+footer h4{font-family:var(--head);font-size:1.12rem;margin-bottom:16px}
+footer a{display:block;padding:4px 0;opacity:.88}footer a:hover{opacity:1;color:var(--accent)}
+.foot-blurb{opacity:.85;margin:16px 0;max-width:340px}
+.foot-logo .wordmark small{color:var(--accent)}
+.hours{list-style:none}.hours li{display:flex;justify-content:space-between;gap:14px;padding:5px 0;opacity:.9}
+.credit{border-top:1px solid rgba(128,128,128,.3);padding-top:22px;padding-bottom:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.92rem;opacity:.92}
+.credit a{display:inline;font-weight:700}
+.mobile-bar{display:none}
+form.order{display:grid;gap:18px;background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:36px;box-shadow:0 22px 48px rgba(0,0,0,.1)}
+form.order label{font-weight:700;display:grid;gap:8px}
+form.order input,form.order select,form.order textarea{font:inherit;padding:14px 16px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);width:100%}
+form.order input:focus,form.order select:focus,form.order textarea:focus{outline:2px solid var(--accent);border-color:transparent}
+.form-note{color:var(--muted);font-size:.95rem}.form-note a{color:var(--accent);font-weight:700}
+.thanks{text-align:center;padding:30px 10px}.thanks h3{margin-bottom:10px}
+.page-hero{padding:76px 0 10px;text-align:center}.page-hero .lead{margin:0 auto}
+@media(max-width:900px){.grid3,.steps,.stats{grid-template-columns:1fr}.split{grid-template-columns:1fr;gap:36px}
+.foot-grid{grid-template-columns:1fr 1fr}section{padding:60px 0}
+.menu{position:absolute;top:100%;left:16px;right:16px;background:var(--surface);border:1px solid var(--line);border-radius:18px;flex-direction:column;padding:18px 22px;gap:6px;box-shadow:0 24px 48px rgba(0,0,0,.16);display:none}
+.menu.open{display:flex}.menu a{padding:12px 4px;font-size:1.05rem}
+.burger{display:flex}.bar .btn{display:none}
+.mobile-bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--surface);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));gap:10px}
+.mobile-bar a{text-align:center;padding:14px 8px;border-radius:999px;font-weight:700;border:2px solid var(--accent);color:var(--accent)}
+.mobile-bar a:last-child{background:var(--grad);color:#fff;border-color:transparent}
+body{padding-bottom:76px}}
+@media(max-width:560px){.foot-grid{grid-template-columns:1fr}.wordmark{font-size:1.12rem}}
+:root{--bg:#fbf7ef;--surface:#ffffff;--ink:#2c1e3d;--muted:#6d5f7e;--accent:#7c4a9e;--line:#e9dfd2;
+--grad:linear-gradient(120deg,#4b2566,#7c4a9e);--header-bg:rgba(251,247,239,.94);--footer-bg:#241536;--footer-ink:#efe6f7;
+--head:'Playfair Display',serif;--body:'Public Sans',sans-serif}
+.menu.pill{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 10px;gap:4px;box-shadow:0 8px 22px rgba(44,30,61,.08)}
+.menu.pill a{padding:8px 16px;border-radius:999px}.menu.pill a::after{display:none}
+.menu.pill a.active{background:var(--grad);color:#fff}.menu.pill a:hover{color:var(--accent)}.menu.pill a.active:hover{color:#fff}
+.hero{padding:70px 0 90px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.8rem,6vw,4.6rem)}.hero h1 em{color:var(--accent);font-style:italic}
+.hero p.lead{margin:20px 0 32px}.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.collage{position:relative;min-height:520px}
+.collage .main{position:absolute;right:0;top:0;width:78%;height:430px;object-fit:cover;border-radius:26px;box-shadow:0 30px 60px rgba(44,30,61,.3)}
+.collage .second{position:absolute;left:0;bottom:0;width:52%;height:280px;object-fit:cover;border-radius:22px;border:8px solid var(--bg);box-shadow:0 24px 48px rgba(44,30,61,.26)}
+.float-card{position:absolute;right:6px;bottom:52px;background:#fff;border-radius:18px;padding:16px 22px;box-shadow:0 18px 40px rgba(0,0,0,.18);font-weight:700}
+.float-card small{display:block;color:var(--muted);font-weight:600}
+.price-table{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:14px 36px;margin-top:44px}
+.price-row{display:flex;align-items:baseline;gap:16px;padding:24px 0;border-bottom:1px dashed var(--line)}
+.price-row:last-child{border-bottom:0}.price-row h3{flex:none}
+.price-row .dots{flex:1;border-bottom:2px dotted #cbb8dd;transform:translateY(-4px)}
+.price-row .price{font-family:var(--head);font-size:1.55rem;color:var(--accent);font-weight:700;flex:none}
+.price-row p{color:var(--muted);width:100%}
+.timeline{margin-top:44px;border-left:3px solid var(--line);padding-left:34px;display:grid;gap:38px}
+.timeline .year{font-family:var(--head);font-size:1.6rem;color:var(--accent);font-weight:700}
+.band{background:#f3ecfa}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.collage{min-height:440px}.collage .main{height:340px}
+.menu.pill{border-radius:18px}.price-table{padding:8px 22px}}</style></head><body>
+<header><div class="wrap bar"><a class="logo" href="../"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg-bb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4b2566"/><stop offset="1" stop-color="#7c4a9e"/></linearGradient></defs><rect x="3" y="3" width="42" height="42" rx="13" fill="url(#lg-bb)"/><path d="M13 37c8-2 14-8 17-17" stroke="#d9b45b" stroke-width="2.6" stroke-linecap="round" fill="none"/><circle cx="31" cy="17" r="5.2" fill="#f3e5c3"/><circle cx="31" cy="17" r="2.1" fill="#d9b45b"/><circle cx="22" cy="26" r="4" fill="#e9d5f5"/><circle cx="22" cy="26" r="1.6" fill="#7c4a9e"/><path d="M17 33c-3.4.2-6-1.4-7.4-4.4 3.4-.2 6 1.4 7.4 4.4Z" fill="#7fb069"/></svg><span class="wordmark">Blooming Branch<small>Florist · New Orleans, LA</small></span></a><nav class="menu pill"><a href="../">Home</a><a class="active" href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a></nav><a class="btn btn-sm" href="../contact/">Order Flowers</a><button class="burger" aria-label="Menu"><span></span><span></span><span></span></button></div></header>
+<main><section class="page-hero"><div class="wrap"><p class="eyebrow rv">About Us</p>
+<h1 class="rv">The story behind Blooming Branch</h1><p class="lead rv">A Garden District florist with a love for bold color and Southern abundance — hand-tied bouquets, wedding flowers, and same-day delivery across New Orleans.</p></div></section>
+<section><div class="wrap split"><img class="rv" src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?q=80&w=1600&auto=format&fit=crop" alt="The Blooming Branch florists at work">
+<div><div class="timeline">
+<div class="rv"><div class="year">2013</div><h3>A wheelbarrow of magnolias</h3><p>The Blooming Branch began in a tiny Magazine Street storefront with a wheelbarrow of magnolias and a big idea: New Orleans deserves flowers as bold and joyful as the city itself. Today we are one of the Garden District’s favorite florists — for Mardi Gras parties, French Quarter weddings, and everyday just-because bouquets.</p></div>
+<div class="rv"><div class="year">2018</div><h3>The Garden District favorite</h3><p>Weddings in French Quarter courtyards, Mardi Gras parties, and everyday just-because bouquets — word spread across the city.</p></div>
+<div class="rv"><div class="year">Today</div><h3>400+ weddings flowered</h3><p>We source from Louisiana growers first, arrange everything by hand, and deliver across the city the same day.</p></div></div>
+<ul class="check"><li>Local growers first, always</li><li>Arranged by hand the morning of delivery</li><li>Weddings, events, and everyday bouquets</li></ul></div></div></section>
+<section class="band"><div class="wrap split"><div class="rv"><p class="eyebrow">Meet the Owner</p>
+<h2>Odette Marchand</h2><p class="lead">Founder & master florist at The Blooming Branch. Every wedding consultation and every signature bouquet passes through Odette’s hands — that is the promise behind our 4.9-star rating.</p>
+<div class="stats" style="grid-template-columns:repeat(3,1fr)"><div class="stat"><strong data-count="13" data-suffix="">0</strong><span>Years on Magazine St</span></div><div class="stat"><strong data-count="400" data-suffix="+">0</strong><span>Weddings flowered</span></div><div class="stat"><strong data-count="49" data-suffix="/10">0</strong><span>Average customer rating</span></div></div></div>
+<img class="rv" src="https://images.unsplash.com/photo-1470509037663-253afd7f0f51?q=80&w=1600&auto=format&fit=crop" alt="Fresh seasonal blooms"></div></section><section><div class="wrap"><div class="cta rv"><p class="eyebrow" style="color:#ffe9b8">Send something beautiful</p>
+<h2>Order by 1 PM for same-day delivery.</h2><p>Call or send a request and we will arrange a bouquet today — or book a free consultation for weddings and events.</p>
+<a class="btn" href="tel:+15045550107">Call (504) 555-0107 →</a></div></div></section></main>
+<footer><div class="wrap foot-grid">
+<div><a class="logo foot-logo" href="../"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg-bb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4b2566"/><stop offset="1" stop-color="#7c4a9e"/></linearGradient></defs><rect x="3" y="3" width="42" height="42" rx="13" fill="url(#lg-bb)"/><path d="M13 37c8-2 14-8 17-17" stroke="#d9b45b" stroke-width="2.6" stroke-linecap="round" fill="none"/><circle cx="31" cy="17" r="5.2" fill="#f3e5c3"/><circle cx="31" cy="17" r="2.1" fill="#d9b45b"/><circle cx="22" cy="26" r="4" fill="#e9d5f5"/><circle cx="22" cy="26" r="1.6" fill="#7c4a9e"/><path d="M17 33c-3.4.2-6-1.4-7.4-4.4 3.4-.2 6 1.4 7.4 4.4Z" fill="#7fb069"/></svg><span class="wordmark">Blooming Branch<small>Florist · New Orleans, LA</small></span></a><p class="foot-blurb">A Garden District florist with a love for bold color and Southern abundance — hand-tied bouquets, wedding flowers, and same-day delivery across New Orleans.</p><p class="stars">★★★★★ <span>4.9 from 500+ reviews</span></p></div>
+<div><h4>Explore</h4><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a></div>
+<div><h4>Visit &amp; Order</h4><p>2718 Magazine Street, New Orleans, LA 70130</p><p><a href="tel:+15045550107">(504) 555-0107</a><br><a href="mailto:hello@bloomingbranch.com">hello@bloomingbranch.com</a></p><p>Same-day delivery: New Orleans, Metairie & Kenner.</p></div>
+<div><h4>Opening Hours</h4><ul class="hours"><li><span>Monday – Friday</span><span>9:00 AM – 6:00 PM</span></li><li><span>Saturday</span><span>9:00 AM – 5:00 PM</span></li><li><span>Sunday</span><span>11:00 AM – 3:00 PM</span></li></ul></div>
+</div><div class="wrap credit"><span>© 2026 The Blooming Branch, New Orleans, LA. All rights reserved.</span><span>Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a></span></div></footer>
+<div class="mobile-bar"><a href="tel:+15045550107">Call (504) 555-0107</a><a href="../contact/">Order Flowers</a></div>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const hdr=document.querySelector('header');addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>10),{passive:true});
+const burger=document.querySelector('.burger'),menu=document.querySelector('.menu');
+if(burger)burger.addEventListener('click',()=>menu.classList.toggle('open'));
+document.querySelectorAll('.faq-q').forEach(q=>q.addEventListener('click',()=>q.parentElement.classList.toggle('open')));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,end=+el.dataset.count,suf=el.dataset.suffix||'';let t0=null;
+const step=ts=>{if(!t0)t0=ts;const p=Math.min((ts-t0)/1400,1);let v=end*p;el.textContent=(end===49?(v/10).toFixed(1):Math.round(v))+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step);cio.unobserve(el)}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+const form=document.querySelector('form.order');
+if(form)form.addEventListener('submit',e=>{e.preventDefault();form.innerHTML='<div class="thanks"><h3>Thank you!</h3><p>Your message is on its way. We reply within one business day — for same-day flowers, call us and we will arrange it right away.</p></div>'});
+</script>
+</body></html>

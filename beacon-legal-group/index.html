@@ -1,429 +1,158 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Beacon Legal Group | Business &amp; Startup Attorneys in San Jose, CA</title>
-<meta name="description" content="Beacon Legal Group is a modern business law firm in San Jose, California. Startup law, contracts, intellectual property, and employment law — with flat-fee pricing and a free first call.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --slate:#101828;
-    --slate-2:#1d2939;
-    --amber:#f59e0b;
-    --amber-dark:#d97706;
-    --amber-light:#fef3e2;
-    --paper:#f8f7f5;
-    --text:#1d2939;
-    --muted:#667085;
-    --white:#fff;
-    --line:#e4e7ec;
-    --radius:14px;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--text);line-height:1.65;background:#fff;-webkit-font-smoothing:antialiased}
-  h1,h2,h3{font-family:'Space Grotesk',sans-serif;line-height:1.12;letter-spacing:-.02em}
-  a{color:inherit;text-decoration:none}
-  img{display:block;max-width:100%}
-  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-  .section{padding:88px 0}
-  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--amber-dark);margin-bottom:12px}
-  .eyebrow::before{content:"";width:24px;height:2px;background:var(--amber);display:inline-block}
-  .section-head{max-width:660px;margin-bottom:48px}
-  .section-head h2{font-size:clamp(30px,4.2vw,44px);margin-bottom:12px}
-  .section-head p{color:var(--muted);font-size:17px}
-  .btn{display:inline-block;padding:14px 28px;border-radius:10px;font-weight:700;font-size:15px;transition:.2s;border:2px solid transparent;cursor:pointer;text-align:center}
-  .btn-amber{background:var(--amber);color:#101828}
-  .btn-amber:hover{background:var(--amber-dark);color:#fff}
-  .btn-slate{background:var(--slate);color:#fff}
-  .btn-slate:hover{background:var(--slate-2)}
-  .btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
-  .btn-outline:hover{background:#fff;color:var(--slate)}
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beacon Legal Group | Attorneys in San Jose, CA</title><meta name="description" content="Beacon Legal Group — business and startup attorneys in San Jose, CA. Formation, contracts, IP and employment law with flat fees and fast turnarounds.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet"><style>:root{--bg:#ffffff;--alt:#eef2fb;--card:#fff;--ink:#0e1a33;--muted:#55627c;--deep:#0a1f4d;--accent:#2563eb;--grad:linear-gradient(135deg,#2563eb,#06b6d4);--shadow:rgba(37,99,235,.35);--line:#dbe4f5;--headerbg:rgba(255,255,255,.96);--footerbg:#081633;--footerink:#d7e2f7;--rad:20px;--head:'Sora',sans-serif;--body:'Inter',sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block;border-radius:var(--rad)}
+a{color:inherit;text-decoration:none}.wrap{max-width:min(94%,1680px);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--head);line-height:1.12;color:var(--ink)}
+h1{font-size:clamp(2.4rem,5.4vw,4rem);font-weight:700}
+h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin-bottom:16px}
+.lead{font-size:1.18rem;color:var(--muted);max-width:640px}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:700;color:var(--accent);margin-bottom:14px}
+.section{padding:96px 0}.section.alt{background:var(--alt)}
+.btn{display:inline-block;background:var(--grad);color:#fff;padding:16px 32px;border-radius:999px;font-weight:700;transition:.3s;box-shadow:0 10px 26px var(--shadow)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 34px var(--shadow)}
+.btn-sm{padding:11px 22px}.btn-light{background:#fff;color:var(--deep)}
+.btn-ghost{background:transparent;border:2px solid rgba(255,255,255,.7);box-shadow:none}
+.btnrow{display:flex;gap:16px;flex-wrap:wrap;margin-top:32px}
+header{position:sticky;top:0;z-index:50;background:var(--headerbg);backdrop-filter:blur(12px);transition:.3s}
+header.scrolled{box-shadow:0 8px 30px rgba(0,0,0,.12)}
+.navrow{display:flex;align-items:center;justify-content:space-between;padding-top:16px;padding-bottom:16px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px}.logo svg{width:48px;height:48px;flex:none}
+.wordmark{font-family:var(--head);font-size:1.28rem;font-weight:700;line-height:1.1}
+.wordmark small{display:block;font-family:var(--body);font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.menu{display:flex;align-items:center;gap:30px;font-weight:600}
+.menu a{position:relative;padding:6px 0}.menu a.active{color:var(--accent)}
+.menu a:not(.btn):after{content:'';position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--accent);transition:.3s}
+.menu a:not(.btn):hover:after,.menu a.active:after{width:100%}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:10px}
+.burger span{display:block;width:26px;height:3px;background:var(--ink);margin:5px 0;border-radius:2px;transition:.3s}
+.stars{color:#f5a623;letter-spacing:3px}
+.ratingbadge{display:inline-flex;gap:10px;align-items:center;background:var(--card);padding:10px 20px;border-radius:999px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.10);margin-top:26px}
+.trust{display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:center;padding:26px 24px;font-weight:700;color:var(--deep)}
+.trust span:before{content:'✓ ';color:var(--accent)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.stats b{font-family:var(--head);font-size:clamp(2rem,4vw,3rem);color:var(--deep);display:block}
+.stats small{color:var(--muted);font-weight:600}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:26px;margin-top:44px}
+.scard{background:var(--card);border-radius:var(--rad);padding:36px 30px;box-shadow:0 6px 24px rgba(0,0,0,.06);transition:.35s;border-top:4px solid var(--accent)}
+.scard:hover{transform:translateY(-8px);box-shadow:0 22px 44px rgba(0,0,0,.13)}
+.scard h3{font-size:1.35rem;margin-bottom:10px}.scard p{color:var(--muted)}
+.price{margin-top:18px;font-weight:800;color:var(--accent)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px;margin-top:44px}
+.step{background:var(--card);border-radius:var(--rad);padding:32px 28px;box-shadow:0 6px 24px rgba(0,0,0,.06);transition:.35s}
+.step:hover{transform:translateY(-6px)}.step b{font-family:var(--head);font-size:2.2rem;color:var(--accent)}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px;margin-top:44px}
+.rcard{background:var(--card);border-radius:var(--rad);padding:34px 30px;box-shadow:0 6px 24px rgba(0,0,0,.06);transition:.35s}
+.rcard:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(0,0,0,.12)}
+.rcard p{margin:14px 0 22px;color:var(--ink)}
+.rwho{display:flex;gap:14px;align-items:center}.rwho small{display:block;color:var(--muted)}
+.avatar{width:48px;height:48px;border-radius:50%;background:var(--grad);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.15rem;flex:none}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.pagehero{padding:84px 0 20px}
+.ctaband{background:var(--deep);color:#fff;padding:88px 0;text-align:center}
+.ctaband h2{color:#fff}.ctaband p{color:rgba(255,255,255,.85);max-width:620px;margin:0 auto}
+.ctaband .btnrow{justify-content:center}
+.faq{background:var(--card);border-radius:14px;margin-bottom:14px;box-shadow:0 4px 16px rgba(0,0,0,.05);overflow:hidden}
+.faq button{width:100%;text-align:left;background:none;border:0;padding:22px 26px;font:inherit;font-weight:700;cursor:pointer;display:flex;justify-content:space-between;gap:16px;color:var(--ink)}
+.faq button span{color:var(--accent);font-size:1.3rem;transition:.3s}
+.faq.open button span{transform:rotate(45deg)}
+.faq .fa{max-height:0;overflow:hidden;transition:.4s}.faq.open .fa{max-height:260px}
+.faq .fa p{padding:0 26px 24px;color:var(--muted)}
+.card{background:var(--card);border-radius:var(--rad);padding:38px 34px;box-shadow:0 10px 34px rgba(0,0,0,.08)}
+.csplit{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:start}
+form.ct label{display:block;font-weight:700;margin:20px 0 6px}
+form.ct input,form.ct select,form.ct textarea{width:100%;padding:15px 18px;border:2px solid var(--line);border-radius:12px;font:inherit;margin-top:6px;background:var(--bg);color:var(--ink)}
+form.ct input:focus,form.ct select:focus,form.ct textarea:focus{outline:none;border-color:var(--accent)}
+form.ct .btn{margin-top:26px;border:0;cursor:pointer;font:inherit}
+.fine{color:var(--muted);font-size:.9rem;margin-top:14px}
+.thanks{padding:30px 0;text-align:center}
+.cdetails img{margin-bottom:26px;height:280px;width:100%;object-fit:cover}
+.cdetails h3{margin:22px 0 6px;font-size:1.1rem}.cdetails h3:first-child{margin-top:0}
+.bigphone{font-family:var(--head);font-size:1.7rem;font-weight:800;color:var(--accent)}
+footer{background:var(--footerbg);color:var(--footerink);padding:76px 0 0;margin-top:0}
+.fgrid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:44px;padding-bottom:54px}
+footer h4{margin-bottom:16px;font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+footer a{display:block;padding:5px 0;opacity:.88}footer a:hover{opacity:1;color:var(--accent)}
+footer .logo{margin-bottom:16px}.fabout{opacity:.8;max-width:340px}
+.fbottom{border-top:1px solid rgba(128,128,128,.25);padding:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.9rem;opacity:.9}
+.credit a{display:inline;color:var(--accent);font-weight:700}
+.mobilebar{display:none}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media(max-width:900px){.split,.csplit{grid-template-columns:1fr;gap:40px}.fgrid{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}}
+@media(max-width:720px){
+.menu{position:absolute;top:100%;left:0;right:0;background:var(--headerbg);flex-direction:column;align-items:stretch;padding:10px 24px 26px;gap:6px;display:none;box-shadow:0 24px 40px rgba(0,0,0,.14)}
+.menu.open{display:flex}.menu a{padding:13px 0;border-bottom:1px solid var(--line)}.menu .btn{text-align:center;margin-top:14px}
+.burger{display:block}.section{padding:64px 0}.fgrid{grid-template-columns:1fr}
+.mobilebar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;box-shadow:0 -6px 24px rgba(0,0,0,.18)}
+.mobilebar a{flex:1;text-align:center;padding:17px 8px;font-weight:800;color:#fff;background:var(--deep)}
+.mobilebar a:last-child{background:var(--grad)}body{padding-bottom:56px}}
 
-  /* Nav */
-  .nav{position:sticky;top:0;z-index:50;background:var(--slate)}
-  .nav-inner{max-width:1120px;margin:0 auto;padding:0 24px;height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-  .logo{display:inline-flex;align-items:center;gap:11px;color:#fff;font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:700;letter-spacing:-.02em}
-  .logo em{font-style:normal;color:var(--amber)}
-  .nav-links{display:flex;gap:30px;list-style:none;font-weight:600;font-size:15px}
-  .nav-links a{color:#d0d5dd}
-  .nav-links a:hover{color:#fff}
-  .nav-cta{padding:10px 20px;font-size:14px}
-
-  /* Hero */
-  .hero{position:relative;min-height:84vh;display:flex;align-items:center;color:#fff;background:var(--slate) url('https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1800&auto=format&fit=crop') center/cover no-repeat}
-  .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,24,40,.93) 0%,rgba(16,24,40,.72) 55%,rgba(16,24,40,.3) 100%)}
-  .hero-inner{position:relative;max-width:1120px;margin:0 auto;padding:110px 24px;width:100%}
-  .hero-copy{max-width:640px}
-  .hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(245,158,11,.14);border:1px solid rgba(245,158,11,.4);color:#fcd34d;padding:8px 14px;border-radius:999px;font-size:13px;font-weight:600;margin-bottom:20px}
-  .hero-copy h1{font-size:clamp(40px,6vw,62px);margin-bottom:18px}
-  .hero-copy h1 em{font-style:normal;color:var(--amber)}
-  .hero-copy p{font-size:18px;color:#d0d5dd;margin-bottom:32px;max-width:560px}
-  .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
-  .hero-proof{display:flex;gap:32px;flex-wrap:wrap;margin-top:40px;padding-top:26px;border-top:1px solid rgba(255,255,255,.16)}
-  .hero-proof strong{display:block;font-family:'Space Grotesk',sans-serif;font-size:22px}
-  .hero-proof span{font-size:13px;color:#98a2b3}
-
-  /* About */
-  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-  .about-grid img{border-radius:var(--radius);width:100%;height:440px;object-fit:cover}
-  .about-copy p{color:var(--muted);font-size:17px;margin-bottom:14px}
-  .check-list{list-style:none;margin-top:22px;display:flex;flex-direction:column;gap:11px;font-weight:600;font-size:15px}
-  .check-list li::before{content:"✓";display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--amber-light);color:var(--amber-dark);font-weight:800;font-size:13px;margin-right:10px}
-
-  /* Services */
-  .services{background:var(--paper)}
-  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .service{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;transition:.2s}
-  .service:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(16,24,40,.08)}
-  .service-icon{width:48px;height:48px;border-radius:12px;background:var(--amber-light);display:grid;place-items:center;margin-bottom:18px}
-  .service h3{font-size:21px;margin-bottom:8px}
-  .service p{color:var(--muted);font-size:15px;margin-bottom:14px}
-  .service-price{font-weight:700;font-size:15px;color:var(--slate)}
-  .service-price span{font-weight:500;color:var(--muted);font-size:14px}
-
-  /* Pricing strip */
-  .flatfee{background:var(--slate);color:#fff}
-  .flatfee .section-head h2{color:#fff}
-  .flatfee .section-head p{color:#98a2b3}
-  .flatfee .eyebrow{color:#fcd34d}
-  .fee-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-  .fee-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:26px 22px}
-  .fee-card h3{font-size:18px;margin-bottom:6px}
-  .fee-card p{color:#98a2b3;font-size:14px;margin-bottom:14px}
-  .fee-price{font-family:'Space Grotesk',sans-serif;font-size:30px;font-weight:700;color:var(--amber)}
-
-  /* Team */
-  .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .member{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
-  .member img{width:100%;height:300px;object-fit:cover}
-  .member-body{padding:24px 22px 28px}
-  .member-body h3{font-size:21px;margin-bottom:4px}
-  .member-role{color:var(--amber-dark);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:10px}
-  .member-body p{color:var(--muted);font-size:15px}
-
-  /* Reviews */
-  .reviews{background:var(--paper)}
-  .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px}
-  .stars{color:var(--amber);letter-spacing:3px;font-size:17px;margin-bottom:14px}
-  .review blockquote{font-size:16px;margin-bottom:18px}
-  .review cite{font-style:normal;font-weight:700}
-  .review cite span{display:block;font-weight:500;font-size:14px;color:var(--muted)}
-
-  /* CTA */
-  .cta{text-align:center}
-  .cta h2{font-size:clamp(30px,4.2vw,44px);margin-bottom:12px}
-  .cta p{color:var(--muted);font-size:18px;max-width:580px;margin:0 auto 30px}
-
-  /* Visit */
-  .visit-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px}
-  .visit-card{border:1px solid var(--line);border-radius:var(--radius);padding:28px}
-  .visit-card h3{font-size:20px;margin-bottom:14px}
-  .visit-card p,.visit-card li{font-size:15px;color:var(--muted)}
-  .visit-card a{color:var(--amber-dark);font-weight:700}
-  .hours{list-style:none}
-  .hours li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #f0f1f3}
-  .hours li:last-child{border-bottom:none}
-  .hours li span:last-child{font-weight:700;color:var(--text)}
-
-  footer{background:var(--slate);color:#98a2b3;padding:52px 0 28px;font-size:15px}
-  .footer-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-bottom:30px;border-bottom:1px solid rgba(255,255,255,.12)}
-  .footer-brand{max-width:360px}
-  .footer-brand p{margin-top:10px}
-  .footer-col h4{color:#fff;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
-  .footer-col a{display:block;margin-bottom:8px;color:#d0d5dd}
-  .footer-col a:hover{color:var(--amber)}
-  .footer-bottom{padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:13.5px}
-  .footer-bottom a{color:#fcd34d;font-weight:600}
-
-  @media (max-width:900px){
-    .services-grid,.team-grid,.reviews-grid{grid-template-columns:1fr 1fr}
-    .fee-grid{grid-template-columns:1fr 1fr}
-    .about-grid,.visit-grid{grid-template-columns:1fr}
-    .about-grid img{height:320px}
-    .section{padding:64px 0}
-  }
-  @media (max-width:640px){
-    .nav-links{display:none}
-    .services-grid,.team-grid,.reviews-grid,.fee-grid{grid-template-columns:1fr}
-    .hero-inner{padding:84px 24px}
-  }
-</style>
-</head>
-<body>
-
-<header class="nav">
-  <div class="nav-inner">
-    <a href="#" class="logo"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 2l4 5H12l4-5z" fill="#f59e0b"/><rect x="13.5" y="7" width="5" height="18" rx="1" fill="#fff"/><path d="M8 28h16" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/><path d="M20 12h7M20 17h7" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" opacity=".7"/><path d="M12 12H5M12 17H5" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" opacity=".7"/></svg>Beacon <em>Legal Group</em></a>
-    <nav aria-label="Main navigation">
-      <ul class="nav-links">
-        <li><a href="#services">Services</a></li>
-        <li><a href="#pricing">Flat Fees</a></li>
-        <li><a href="#team">Attorneys</a></li>
-        <li><a href="#visit">Contact</a></li>
-      </ul>
-    </nav>
-    <a href="#consult" class="btn btn-amber nav-cta">Free First Call</a>
-  </div>
-</header>
-
-<section class="hero">
-  <div class="hero-inner">
-    <div class="hero-copy">
-      <span class="hero-badge">Now taking new clients for 2026</span>
-      <h1>Legal counsel that <em>moves at startup speed.</em></h1>
-      <p>Beacon Legal Group helps San Jose founders, startups, and growing companies handle the legal side — formation, contracts, IP, and employment — with flat fees, fast turnarounds, and plain English.</p>
-      <div class="hero-actions">
-        <a href="#consult" class="btn btn-amber">Book a Free First Call</a>
-        <a href="#services" class="btn btn-outline">What We Do</a>
-      </div>
-      <div class="hero-proof">
-        <div><strong>600+</strong><span>Companies advised</span></div>
-        <div><strong>$40M+</strong><span>In deals closed</span></div>
-        <div><strong>24 hrs</strong><span>Typical response time</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <div class="about-grid">
-      <div class="about-copy">
-        <p class="eyebrow">About Beacon</p>
-        <h2 style="font-size:clamp(30px,4vw,42px);margin-bottom:16px">A law firm built for the way modern companies actually work.</h2>
-        <p>Beacon Legal Group was founded in 2014 by three Silicon Valley attorneys who were tired of the old model: slow replies, surprise bills, and contracts nobody could read. We built a firm around the opposite — clear flat fees, same-week turnarounds, and lawyers who answer their own email.</p>
-        <p>Today we advise more than 600 companies across the Bay Area, from two-person startups to established firms with hundreds of employees.</p>
-        <ul class="check-list">
-          <li>Flat-fee pricing on most services — quoted up front</li>
-          <li>Same-week turnaround on standard contracts</li>
-          <li>Secure client portal for documents and messaging</li>
-          <li>Video calls available — no need to come downtown</li>
-        </ul>
-      </div>
-      <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=1200&auto=format&fit=crop" alt="Client signing documents at Beacon Legal Group" loading="lazy">
-    </div>
-  </div>
-</section>
-
-<section id="services" class="section services">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Services</p>
-      <h2>Legal help for every stage of your business</h2>
-      <p>From your first incorporation to your first funding round — and everything in between.</p>
-    </div>
-    <div class="services-grid">
-      <article class="service">
-        <span class="service-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l9 5-9 5-9-5 9-5z"/><path d="M3 12l9 5 9-5"/><path d="M3 17l9 5 9-5"/></svg></span>
-        <h3>Startup Formation</h3>
-        <p>LLC or C-corp, founder agreements, equity splits, and 83(b) elections — set up right from day one, so nothing comes back to bite you later.</p>
-        <p class="service-price">From $950 <span>flat fee</span></p>
-      </article>
-      <article class="service">
-        <span class="service-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg></span>
-        <h3>Contracts</h3>
-        <p>Customer agreements, vendor contracts, NDAs, and terms of service — drafted or reviewed in plain language, usually within a week.</p>
-        <p class="service-price">From $400 <span>per contract</span></p>
-      </article>
-      <article class="service">
-        <span class="service-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
-        <h3>Intellectual Property</h3>
-        <p>Trademark registration, copyright protection, and IP assignments — so the brand and the work you build stays yours.</p>
-        <p class="service-price">From $600 <span>per trademark</span></p>
-      </article>
-      <article class="service">
-        <span class="service-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.6c2.4.3 4.2 2 4.8 4.9"/></svg></span>
-        <h3>Employment Law</h3>
-        <p>Offer letters, employee handbooks, contractor agreements, and guidance on California's ever-changing employment rules.</p>
-        <p class="service-price">From $500 <span>per matter</span></p>
-      </article>
-      <article class="service">
-        <span class="service-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
-        <h3>Fundraising &amp; Deals</h3>
-        <p>SAFE notes, convertible notes, and seed rounds — we have helped founders close more than $40 million in funding.</p>
-        <p class="service-price">From $1,500 <span>per round</span></p>
-      </article>
-      <article class="service">
-        <span class="service-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg></span>
-        <h3>General Counsel Plan</h3>
-        <p>Ongoing legal support on a monthly plan — your own legal team, without hiring one. Priority response and a set monthly price.</p>
-        <p class="service-price">From $750 <span>/month</span></p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="pricing" class="section flatfee">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Flat-Fee Pricing</p>
-      <h2>No hourly billing. No surprises.</h2>
-      <p>Most of our work is flat-fee. You know the price before we start, and the price never changes.</p>
-    </div>
-    <div class="fee-grid">
-      <div class="fee-card">
-        <h3>LLC Formation</h3>
-        <p>Articles, operating agreement, EIN filing</p>
-        <p class="fee-price">$950</p>
-      </div>
-      <div class="fee-card">
-        <h3>Contract Review</h3>
-        <p>Full review with tracked changes and notes</p>
-        <p class="fee-price">$400</p>
-      </div>
-      <div class="fee-card">
-        <h3>Trademark Filing</h3>
-        <p>Search, application, and USPTO follow-up</p>
-        <p class="fee-price">$600</p>
-      </div>
-      <div class="fee-card">
-        <h3>Employee Handbook</h3>
-        <p>California-compliant, tailored to your company</p>
-        <p class="fee-price">$1,200</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="team" class="section">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">The Team</p>
-      <h2>Attorneys who speak founder, not legalese</h2>
-      <p>Every Beacon attorney has worked with startups and growing companies — and it shows in how we work.</p>
-    </div>
-    <div class="team-grid">
-      <article class="member">
-        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&auto=format&fit=crop" alt="Portrait of Andrew Reyes, managing partner" loading="lazy">
-        <div class="member-body">
-          <h3>Andrew Reyes</h3>
-          <p class="member-role">Managing Partner · Startups</p>
-          <p>Andrew has formed more than 400 companies and closed dozens of seed rounds. He previously practiced at a large Silicon Valley firm.</p>
-        </div>
-      </article>
-      <article class="member">
-        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?q=80&w=800&auto=format&fit=crop" alt="Portrait of Priya Nair, partner" loading="lazy">
-        <div class="member-body">
-          <h3>Priya Nair</h3>
-          <p class="member-role">Partner · Contracts &amp; IP</p>
-          <p>Priya handles contracts and intellectual property for tech and creative companies. She has filed over 300 trademarks.</p>
-        </div>
-      </article>
-      <article class="member">
-        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=800&auto=format&fit=crop" alt="Portrait of Daniel Kim, partner" loading="lazy">
-        <div class="member-body">
-          <h3>Daniel Kim</h3>
-          <p class="member-role">Partner · Employment Law</p>
-          <p>Daniel keeps growing companies compliant with California employment law — handbooks, hiring, and tricky terminations included.</p>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="section reviews">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Client Reviews</p>
-      <h2>Founders who recommend us</h2>
-      <p>Rated 4.9 out of 5 from more than 300 reviews on Google.</p>
-    </div>
-    <div class="reviews-grid">
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-        <blockquote>"Beacon handled our incorporation, founder agreements, and first SAFE round. Flat fees, fast replies, and they explained everything in words I actually understood."</blockquote>
-        <cite>Jessica <span>Founder, SaaS startup</span></cite>
-      </article>
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-        <blockquote>"We switched from a big firm to Beacon and cut our legal spend in half. Priya reviews our contracts within days, not weeks."</blockquote>
-        <cite>Marcus <span>COO, e-commerce company</span></cite>
-      </article>
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-        <blockquote>"Daniel rebuilt our employee handbook and caught three compliance issues our old lawyer had missed. Worth every penny."</blockquote>
-        <cite>Elena <span>HR director, 60-person firm</span></cite>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="consult" class="section cta">
-  <div class="wrap">
-    <h2>Start with a free 30-minute call.</h2>
-    <p>Tell us what you're working on. We'll give you honest advice on what you need — and what you don't — with no obligation.</p>
-    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
-      <a href="tel:+14085550204" class="btn btn-slate">Call (408) 555-0204</a>
-      <a href="mailto:hello@beaconlegalgroup.com" class="btn btn-amber">Email Us</a>
-    </div>
-  </div>
-</section>
-
-<section id="visit" class="section">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Visit Us</p>
-      <h2>Downtown San Jose</h2>
-      <p>Two blocks from San Pedro Square. Video consultations available for clients anywhere in California.</p>
-    </div>
-    <div class="visit-grid">
-      <div class="visit-card">
-        <h3>Office Hours</h3>
-        <ul class="hours">
-          <li><span>Monday – Friday</span><span>9:00 AM – 6:00 PM</span></li>
-          <li><span>Saturday</span><span>By appointment</span></li>
-          <li><span>Sunday</span><span>Closed</span></li>
-        </ul>
-      </div>
-      <div class="visit-card">
-        <h3>Location</h3>
-        <p><strong style="color:var(--text)">Beacon Legal Group</strong><br>
-        75 East Santa Clara Street, Suite 800<br>
-        San Jose, CA 95113<br><br>
-        Validated parking in the Market Street garage.</p>
-      </div>
-      <div class="visit-card">
-        <h3>Contact</h3>
-        <p><a href="tel:+14085550204">(408) 555-0204</a><br>
-        <a href="mailto:hello@beaconlegalgroup.com">hello@beaconlegalgroup.com</a></p>
-        <p style="margin-top:12px">We reply to every inquiry within one business day — usually much faster.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a href="#" class="logo"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 2l4 5H12l4-5z" fill="#f59e0b"/><rect x="13.5" y="7" width="5" height="18" rx="1" fill="#fff"/><path d="M8 28h16" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/><path d="M20 12h7M20 17h7" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" opacity=".7"/><path d="M12 12H5M12 17H5" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" opacity=".7"/></svg> Beacon <em>Legal Group</em></a>
-        <p>A modern business law firm in San Jose, CA. Startup law, contracts, intellectual property, and employment law — with flat fees and fast turnarounds.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Services</h4>
-        <a href="#services">Startup Formation</a>
-        <a href="#services">Contracts</a>
-        <a href="#services">Intellectual Property</a>
-        <a href="#services">Employment Law</a>
-      </div>
-      <div class="footer-col">
-        <h4>Contact</h4>
-        <a href="tel:+14085550204">(408) 555-0204</a>
-        <a href="mailto:hello@beaconlegalgroup.com">hello@beaconlegalgroup.com</a>
-        <a href="#visit">75 E Santa Clara St, Suite 800, San Jose, CA 95113</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>&copy; 2026 Beacon Legal Group. All rights reserved. Attorney advertising.</span>
-      <span>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></span>
-    </div>
-  </div>
-</footer>
-
-</body>
-</html>
+.bhero{position:relative;min-height:88vh;display:flex;align-items:center;text-align:center;color:#fff;padding:130px 0 110px}
+.bhero:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,18,46,.72),rgba(6,18,46,.55))}
+.bhero .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:0;z-index:0}
+.bhero .wrap{position:relative;z-index:1}.bhero h1{color:#fff;max-width:840px;margin:0 auto}
+.bhero .lead{color:rgba(255,255,255,.88);margin:24px auto 0}
+.bhero .btnrow{justify-content:center}.bhero .eyebrow{color:#7dd3fc}
+.bhero .ratingbadge{color:var(--ink)}
+.statsband{background:var(--deep);color:#fff;padding:54px 0}.statsband .stats b{color:#fff}
+.statsband .stats small{color:rgba(255,255,255,.75)}
+.altrow{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding:44px 0}
+.altrow img{height:380px;width:100%;object-fit:cover}
+.altrow.flip>*:first-child{order:2}
+@media(max-width:900px){.altrow{grid-template-columns:1fr;gap:30px}.altrow.flip>*:first-child{order:0}}
+.pill{display:inline-block;background:var(--alt);color:var(--accent);font-weight:800;padding:7px 16px;border-radius:999px;font-size:.85rem;margin-bottom:14px}
+</style></head>
+<body><header><div class="wrap navrow">
+<a class="logo" href=""><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lgb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#lgb)"/><path d="M32 12l5 10 11 1.6-8 7.8 1.9 11L32 37.2 22.1 42.4 24 31.4l-8-7.8L27 22z" fill="#fff"/><path d="M20 50h24" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg><span class="wordmark">Beacon<small>Legal Group · San Jose, CA</small></span></a>
+<nav class="menu"><a href="" class=active>Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a><a class="btn btn-sm" href="tel:+14085550204">Call (408) 555-0204</a></nav>
+<button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></header><main><section class="bhero"><img class="bgimg" src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2000&auto=format&fit=crop" alt="Beacon Legal Group office, San Jose"><div class="wrap rv">
+<p class="eyebrow">Now taking new clients for 2026 · San Jose, California</p>
+<h1>Legal counsel that moves at startup speed.</h1>
+<p class="lead">Beacon Legal Group helps San Jose founders, startups, and growing companies handle the legal side — formation, contracts, IP, and employment — with flat fees, fast turnarounds, and plain English.</p>
+<div class="btnrow"><a class="btn" href="contact/">Book a Free First Call →</a><a class="btn btn-ghost" href="services/">What We Do</a></div>
+<div><span class="ratingbadge"><span class="stars">★★★★★</span> 4.9 · 300+ founder reviews</span></div>
+</div></section>
+<section class="statsband"><div class="wrap"><div class="stats rv"><div><b data-count="600" data-prefix="" data-suffix="+">0+</b><small>Companies advised</small></div><div><b data-count="40" data-prefix="$" data-suffix="M+">$0M+</b><small>In deals closed</small></div><div><b data-count="24" data-prefix="" data-suffix=" hrs">0 hrs</b><small>Typical response time</small></div><div><b data-count="300" data-prefix="" data-suffix="+">0+</b><small>Five-star reviews</small></div></div></div></section>
+<div class="trust wrap"><span>Flat fees quoted up front</span><span>Same-week contract turnaround</span><span>Secure client portal</span><span>Video calls anywhere in California</span></div>
+<section class="section"><div class="wrap"><p class="eyebrow rv">Services</p><h2 class="rv">Legal help for every stage of your business</h2>
+<p class="lead rv">From your first incorporation to your first funding round — and everything in between.</p><div class="altrow rv"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1200&auto=format&fit=crop" alt="Startup Formation at Beacon Legal Group">
+<div><span class="pill">From $950 flat fee</span><h2>Startup Formation</h2><p class="lead">LLC or C-corp, founder agreements, equity splits, and 83(b) elections — set up right from day one, so nothing comes back to bite you later.</p>
+<div class="btnrow"><a class="btn" href="services/">See all services →</a></div></div></div><div class="altrow flip rv"><img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?q=80&w=1200&auto=format&fit=crop" alt="Contracts at Beacon Legal Group">
+<div><span class="pill">From $400 per contract</span><h2>Contracts</h2><p class="lead">Customer agreements, vendor contracts, NDAs, and terms of service — drafted or reviewed in plain language, usually within a week.</p>
+<div class="btnrow"><a class="btn" href="services/">See all services →</a></div></div></div><div class="altrow rv"><img src="https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?q=80&w=1200&auto=format&fit=crop" alt="Intellectual Property at Beacon Legal Group">
+<div><span class="pill">From $600 per trademark</span><h2>Intellectual Property</h2><p class="lead">Trademark registration, copyright protection, and IP assignments — so the brand and the work you build stays yours.</p>
+<div class="btnrow"><a class="btn" href="services/">See all services →</a></div></div></div></div></section>
+<section class="section alt"><div class="wrap"><p class="eyebrow rv">Client Reviews</p><h2 class="rv">Founders who recommend us</h2>
+<div class="rgrid"><article class="rcard rv"><div class="stars">★★★★★</div><p>“Beacon handled our incorporation, founder agreements, and first SAFE round. Flat fees, fast replies, and they explained everything in words I actually understood.”</p>
+<div class="rwho"><span class="avatar">J</span><div><strong>Jessica L.</strong><small>Founder, SaaS startup · San Jose</small></div></div></article><article class="rcard rv"><div class="stars">★★★★★</div><p>“We switched from a big firm to Beacon and cut our legal spend in half. Priya reviews our contracts within days, not weeks.”</p>
+<div class="rwho"><span class="avatar">M</span><div><strong>Marcus D.</strong><small>COO, e-commerce company · Sunnyvale</small></div></div></article><article class="rcard rv"><div class="stars">★★★★★</div><p>“Daniel rebuilt our employee handbook and caught three compliance issues our old lawyer had missed. Worth every penny.”</p>
+<div class="rwho"><span class="avatar">E</span><div><strong>Elena R.</strong><small>HR director, 60-person firm · Santa Clara</small></div></div></article></div>
+<p class="rv" style="margin-top:36px;font-weight:700">Serving San Jose, Santa Clara, Sunnyvale, Mountain View, Palo Alto and founders across California by video.</p></div></section>
+<section class="section"><div class="wrap" style="max-width:860px"><p class="eyebrow rv">FAQ</p><h2 class="rv">Questions, answered plainly</h2><div class="faq rv"><button>Are your fees really flat?<span>+</span></button><div class="fa"><p>Yes — most of our work is flat-fee, quoted up front before we start. The price we quote is the price you pay, with no hourly billing and no surprises.</p></div></div><div class="faq rv"><button>How fast can you turn a contract around?<span>+</span></button><div class="fa"><p>Standard contracts are usually drafted or reviewed within one week. General Counsel Plan clients get priority response, typically within one business day.</p></div></div><div class="faq rv"><button>Do I need to come to your office?<span>+</span></button><div class="fa"><p>No. Video calls are available for every service, and our secure client portal handles documents and messaging. Our downtown San Jose office is there when you want to meet in person.</p></div></div><div class="faq rv"><button>LLC or C-corp — which should I choose?<span>+</span></button><div class="fa"><p>It depends on your funding plans, taxes, and ownership structure. On your free first call we will walk through both and recommend the right fit for your stage.</p></div></div><div class="faq rv"><button>What does the free first call cover?<span>+</span></button><div class="fa"><p>Thirty minutes with an attorney about what you are working on. You will get honest advice on what you need — and what you don’t — with no obligation.</p></div></div></div></section>
+<section class="ctaband rv"><div class="wrap"><h2>Start with a free 30-minute call.</h2><p>Tell us what you are working on. We will give you honest advice on what you need — and what you don’t — with no obligation.</p>
+<div class="btnrow"><a class="btn btn-light" href="tel:+14085550204">Call (408) 555-0204 →</a>
+<a class="btn btn-ghost" href="contact/">Send a Message</a></div></div></section></main><footer><div class="wrap fgrid">
+<div><a class="logo" href=""><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lgb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#lgb)"/><path d="M32 12l5 10 11 1.6-8 7.8 1.9 11L32 37.2 22.1 42.4 24 31.4l-8-7.8L27 22z" fill="#fff"/><path d="M20 50h24" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg><span class="wordmark">Beacon<small>Legal Group · San Jose, CA</small></span></a>
+<p class="fabout">A modern business law firm in San Jose, CA. Startup law, contracts, intellectual property, and employment law — with flat fees and fast turnarounds.</p></div>
+<div><h4>Pages</h4><a href="">Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a></div>
+<div><h4>Practice Areas</h4><a href="services/">Startup Formation</a><a href="services/">Contracts</a><a href="services/">Intellectual Property</a><a href="services/">Employment Law</a></div>
+<div><h4>Contact</h4><a href="tel:+14085550204">(408) 555-0204</a><a href="mailto:hello@beaconlegalgroup.com">hello@beaconlegalgroup.com</a><p>75 East Santa Clara Street, Suite 800, San Jose, CA 95113</p><p>Mon–Fri 9:00 AM – 6:00 PM</p></div>
+</div><div class="wrap fbottom"><p>© 2026 Beacon Legal Group. All rights reserved. Attorney advertising. Prior results do not guarantee a similar outcome.</p><p class="credit">Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a></p></div></footer>
+<div class="mobilebar"><a href="tel:+14085550204">Call Now</a><a href="contact/">Free Consultation</a></div><script>
+var h=document.querySelector('header');addEventListener('scroll',function(){h.classList.toggle('scrolled',scrollY>10)},{passive:true});
+var b=document.querySelector('.burger'),m=document.querySelector('.menu');
+if(b)b.onclick=function(){m.classList.toggle('open');b.classList.toggle('x')};
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+document.querySelectorAll('[data-count]').forEach(function(el){var t=parseFloat(el.dataset.count),s=el.dataset.suffix||'',pre=el.dataset.prefix||'';
+var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){o.disconnect();var st=performance.now();
+(function tick(n){var p=Math.min((n-st)/1400,1);el.textContent=pre+Math.round(t*(1-Math.pow(1-p,3))).toLocaleString()+s;if(p<1)requestAnimationFrame(tick)})(st)}})});o.observe(el)});
+document.querySelectorAll('.faq button').forEach(function(btn){btn.onclick=function(){btn.parentElement.classList.toggle('open')}});
+var f=document.querySelector('form.ct');if(f)f.onsubmit=function(e){e.preventDefault();f.innerHTML='<div class="thanks"><h3>Thank you — message received.</h3><p>An attorney will get back to you within one business day. If your matter is urgent, please call us directly.</p></div>'};
+</script></body></html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — Atelier Nord Interiors, Montreal, QC</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:"DM Sans",system-ui,sans-serif;color:#33414c;background:#f4f1ea;line-height:1.7;overflow-x:hidden}
+.wrap{width:min(94%,1680px);margin:0 auto}h1,h2,h3{font-family:"DM Serif Display",serif;line-height:1.08;color:#22303c;font-weight:400}
+h1{font-size:clamp(2.9rem,6vw,5.4rem)}h2{font-size:clamp(2.1rem,3.8vw,3.3rem);margin-bottom:1rem}section{padding:clamp(4rem,7vw,7rem) 0}
+.eyebrow{text-transform:uppercase;letter-spacing:.26em;font-size:.78rem;font-weight:700;color:#a07c4f;margin-bottom:1rem}
+.btn{display:inline-block;background:#22303c;color:#fff;padding:1rem 2.2rem;border-radius:999px;font-weight:700;text-decoration:none;transition:.3s;border:0;cursor:pointer;font:inherit}
+.btn:hover{background:#a07c4f;transform:translateY(-3px);box-shadow:0 14px 30px rgba(34,48,60,.28)}.btn.ghost{background:#fff;color:#22303c;border:2px solid #22303c}
+header{position:sticky;top:14px;z-index:50}.nav{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-radius:999px;padding:.7rem .7rem .7rem 1.6rem;box-shadow:0 14px 40px rgba(34,48,60,.14)}
+header.scrolled .nav{box-shadow:0 18px 48px rgba(34,48,60,.22)}
+.logo{display:flex;align-items:center;gap:.8rem;text-decoration:none;color:#22303c}.logo svg{width:48px;height:48px}
+.logo b{font-family:"DM Serif Display",serif;font-size:1.4rem;display:block;line-height:1}.logo small{letter-spacing:.24em;text-transform:uppercase;font-size:.6rem;color:#a07c4f;font-weight:700}
+nav.main{display:flex;gap:.4rem;background:#eef0ea;border-radius:999px;padding:.35rem}nav.main a{color:#33414c;text-decoration:none;font-weight:600;padding:.55rem 1.15rem;border-radius:999px;transition:.25s}
+nav.main a:hover{background:#fff}nav.main a.active{background:#22303c;color:#fff}.burger{display:none;background:#eef0ea;border:0;width:48px;height:48px;border-radius:50%;font-size:1.4rem;cursor:pointer}
+.hero{padding:clamp(3.5rem,6vw,6rem) 0}.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.hero p.lead{font-size:1.28rem;color:#5a6a76;margin:1.5rem 0 2.2rem;max-width:35rem}.collage{position:relative;min-height:640px}
+.collage .main{width:82%;height:600px;object-fit:cover;border-radius:32px}.collage .small{position:absolute;right:0;bottom:0;width:52%;height:340px;object-fit:cover;border-radius:26px;border:10px solid #f4f1ea}
+.badge{position:absolute;left:-8px;bottom:56px;background:#fff;border-radius:18px;padding:1rem 1.4rem;box-shadow:0 22px 48px rgba(34,48,60,.22)}
+.stars{color:#e0a83e;letter-spacing:.16em}.badge b{font-family:"DM Serif Display",serif;font-size:1.3rem}
+.trust{background:#22303c;color:#dbe4ea;padding:2.4rem 0}.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center}
+.trust b{font-family:"DM Serif Display",serif;font-size:2.4rem;display:block;color:#e8c98a}
+.table{background:#fff;border-radius:28px;padding:1rem 2.4rem;box-shadow:0 16px 44px rgba(34,48,60,.1)}
+.trow{display:grid;grid-template-columns:1.2fr 2fr auto auto;gap:2rem;align-items:center;padding:1.7rem 0;border-bottom:1px dashed #d9d2c2;transition:.3s}
+.trow:last-child{border:0}.trow:hover{padding-left:.8rem}.trow h3{font-size:1.5rem}.trow .price{font-family:"DM Serif Display",serif;font-size:1.8rem;color:#a07c4f;white-space:nowrap}.trow .price small{font-size:.9rem;color:#5a6a76;font-family:"DM Sans"}
+.trow a{font-weight:700;color:#22303c;text-decoration:none;white-space:nowrap}.trow a:hover{color:#a07c4f}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}.split img{width:100%;height:560px;object-fit:cover;border-radius:28px}
+.check{list-style:none;margin:1.4rem 0}.check li{padding:.55rem 0 .55rem 2.2rem;position:relative}.check li:before{content:"✓";position:absolute;left:0;width:1.5rem;height:1.5rem;background:#7d94a6;color:#fff;border-radius:50%;text-align:center;line-height:1.5rem;font-size:.85rem}
+.timeline{border-left:3px solid #d9d2c2;padding-left:2.2rem;display:grid;gap:2.2rem}.timeline div{position:relative}.timeline div:before{content:"";position:absolute;left:-2.72rem;top:.4rem;width:1rem;height:1rem;border-radius:50%;background:#a07c4f;border:3px solid #f4f1ea}
+.timeline b{font-family:"DM Serif Display",serif;font-size:1.5rem;color:#22303c;display:block}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}.rev-card{background:#fff;border-radius:24px;padding:2.1rem;box-shadow:0 10px 32px rgba(34,48,60,.08);transition:.35s}
+.rev-card:hover{transform:translateY(-8px)}.rev-card p{font-size:1.08rem;margin:.8rem 0}.rev-card small{display:block;color:#7c8a94}
+.avatar{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#7d94a6,#41586b);color:#fff;display:flex;align-items:center;justify-content:center;font-family:"DM Serif Display",serif;font-size:1.4rem;margin-bottom:.8rem}
+.guarantee{background:#22303c;color:#e6edf2;border-radius:32px;padding:clamp(2.5rem,5vw,4.5rem);display:grid;grid-template-columns:1.4fr 1fr;gap:3rem;align-items:center}.guarantee h2{color:#fff}
+.faq-item{background:#fff;border-radius:18px;margin-bottom:1rem;overflow:hidden}.faq-q{width:100%;text-align:left;background:none;border:0;padding:1.4rem 1.8rem;font-size:1.12rem;font-weight:700;cursor:pointer;display:flex;justify-content:space-between;color:#22303c;font-family:"DM Sans"}
+.faq-a{max-height:0;overflow:hidden;transition:.4s}.faq-a p{padding:0 1.8rem 1.4rem;color:#5a6a76}.faq-item.open .faq-a{max-height:220px}
+.form{background:#fff;border-radius:26px;padding:2.5rem;box-shadow:0 18px 48px rgba(34,48,60,.13);display:grid;gap:1.2rem}.form label{font-weight:700;color:#22303c;display:grid;gap:.45rem}
+.form input,.form select,.form textarea{padding:.95rem 1.1rem;border:2px solid #e2ddd0;border-radius:14px;font:inherit;background:#fbfaf6}.form input:focus,.form select:focus,.form textarea:focus{outline:2px solid #7d94a6}
+.page-hero{padding:clamp(3.5rem,6vw,6rem) 0 2rem}.page-hero p{font-size:1.22rem;color:#5a6a76;max-width:46rem;margin-top:1.1rem}
+footer{background:#1a2733;color:#c3d0da;padding:4.5rem 0 2rem}footer .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:3rem}footer h4{color:#fff;font-family:"DM Serif Display",serif;font-size:1.25rem;margin-bottom:1rem}
+footer a{color:#c3d0da;text-decoration:none;display:block;padding:.3rem 0}footer a:hover{color:#e8c98a}.logo.light{color:#fff}
+.credit{border-top:1px solid rgba(255,255,255,.14);margin-top:3rem;padding-top:1.6rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}.credit a{display:inline;color:#e8c98a;font-weight:700}
+.mobile-bar{display:none}.rv{opacity:0;transform:translateY(28px);transition:.7s}.rv.in{opacity:1;transform:none}
+@media(max-width:1000px){.grid{grid-template-columns:1fr 1fr}.trust .wrap{grid-template-columns:1fr 1fr}footer .cols{grid-template-columns:1fr 1fr}.trow{grid-template-columns:1fr auto}.trow p{grid-column:1/-1;order:3}}
+@media(max-width:760px){nav.main{display:none;position:absolute;top:calc(100% + 10px);left:3%;right:3%;background:#fff;flex-direction:column;padding:1rem;border-radius:24px;box-shadow:0 24px 50px rgba(0,0,0,.2)}
+body.nav-open nav.main{display:flex}.burger{display:block}.nav .btn{display:none}.hero-grid,.split,.guarantee{grid-template-columns:1fr}.collage{min-height:460px}.collage .main{height:420px}.collage .small{height:230px}
+.split img{height:360px}.grid{grid-template-columns:1fr}.table{padding:.6rem 1.4rem}
+.mobile-bar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;background:#22303c;padding:.7rem;gap:.7rem}.mobile-bar a{flex:1;text-align:center;color:#fff;text-decoration:none;font-weight:700;padding:.85rem;border-radius:999px;background:#41586b}.mobile-bar a:last-child{background:#a07c4f}body{padding-bottom:72px}}
+</style></head><body>
+<header><div class="wrap"><div class="nav"><a class="logo" href=".././"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="ng" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7d94a6"/><stop offset="1" stop-color="#41586b"/></linearGradient></defs><rect width="48" height="48" rx="24" fill="url(#ng)"/><path d="M15 35V15l18 20V15" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="33" cy="13" r="3" fill="#e8c98a"/></svg><span><b>Atelier Nord</b><small>Interiors · Montreal</small></span></a>
+<nav class="main"><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/" class=active>Contact</a></nav><a class="btn" href="../contact/">Book consultation</a><button class="burger" aria-label="Menu">☰</button></div></div></header>
+
+<section class="page-hero"><div class="wrap"><p class="eyebrow rv">Visit &amp; contact</p><h1 class="rv">Talk to a real person, today.</h1>
+<p class="rv">Call or send the form — in English or French. We reply within one business day.</p></div></section>
+<section><div class="wrap split" style="align-items:start"><div><form class="form rv"><label>Your name<input required name="name" autocomplete="name"></label>
+<label>Phone or email<input required name="contact" autocomplete="email"></label>
+<label>Service you are interested in<select name="service"><option>Full-Service Design</option><option>Kitchen Design</option><option>Condo Packages</option><option>Design Consultation</option><option>Custom Furniture</option><option>Colour & Lighting Plan</option><option>Not sure yet</option></select></label>
+<label>Tell us about your project<textarea rows="5" name="message"></textarea></label>
+<button class="btn" type="submit">Send enquiry →</button></form>
+<p class="rv" style="margin-top:1.4rem"><strong>What happens next:</strong> a short call about your home and timeline, then a consultation visit with a clear written plan.</p></div>
+<div class="rv"><img src="https://images.unsplash.com/photo-1600607686527-6fb886090705?q=80&w=1600&auto=format&fit=crop" alt="Atelier Nord showroom in Old Montreal" style="height:340px;margin-bottom:2rem">
+<h2>Atelier details</h2><p><strong>Address</strong><br>486 Rue Saint-Paul Ouest, Montréal, QC H2Y 2A6</p><p style="margin-top:1rem"><strong>Phone</strong><br><a href="tel:+14385550360">(438) 555-0360</a></p>
+<p style="margin-top:1rem"><strong>Email</strong><br><a href="mailto:bonjour@ateliernordinteriors.ca">bonjour@ateliernordinteriors.ca</a></p>
+<p style="margin-top:1rem"><strong>Hours</strong><br>Monday – Friday · 10 AM – 5 PM<br>Saturday · By appointment<br>Sunday · Closed</p>
+<p style="margin-top:1rem"><strong>Service area</strong><br>Griffintown · Plateau-Mont-Royal · Westmount · Outremont · Le Sud-Ouest · Rosemont · Verdun · Old Montreal</p></div></div></section>
+<footer><div class="wrap"><div class="cols"><div><a class="logo light" href=".././"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="ng" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7d94a6"/><stop offset="1" stop-color="#41586b"/></linearGradient></defs><rect width="48" height="48" rx="24" fill="url(#ng)"/><path d="M15 35V15l18 20V15" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="33" cy="13" r="3" fill="#e8c98a"/></svg><span><b>Atelier Nord</b><small>Interiors · Montreal</small></span></a>
+<p style="margin-top:1.2rem">Atelier Nord Interiors designs light-filled Montreal homes and condos — pale oak, soft textiles and honest materials, planned in English or French.</p></div>
+<div><h4>Pages</h4><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a></div>
+<div><h4>Services</h4><a href="../services/">Full-Service Design</a><a href="../services/">Kitchen Design</a><a href="../services/">Condo Packages</a><a href="../services/">Design Consultation</a></div>
+<div><h4>Atelier</h4><p>486 Rue Saint-Paul Ouest, Montréal, QC H2Y 2A6<br>Tue–Sat · 10 AM – 5 PM<br><a href="tel:+14385550360">(438) 555-0360</a><a href="mailto:bonjour@ateliernordinteriors.ca">bonjour@ateliernordinteriors.ca</a></p><p style="margin-top:.8rem">Griffintown · Plateau-Mont-Royal · Westmount · Outremont · Le Sud-Ouest · Rosemont · Verdun · Old Montreal</p></div></div>
+<div class="credit"><span>© 2026 Atelier Nord Interiors, Montreal, QC. All rights reserved.</span><span><a href="https://weblodge.agency">Website designed &amp; built by Weblodge Agency</a></span></div></div></footer>
+<div class="mobile-bar"><a href="tel:+14385550360">Call now</a><a href="../contact/">Book consultation</a></div><script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,t=parseFloat(el.dataset.count),dec=el.dataset.dec?1:0,suf=el.dataset.suf||'';let s=null;const step=ts=>{if(!s)s=ts;const p=Math.min((ts-s)/1400,1);el.textContent=(t*p).toFixed(dec)+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step);cio.unobserve(el)}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+addEventListener('scroll',()=>document.querySelector('header').classList.toggle('scrolled',scrollY>10),{passive:true});
+document.querySelector('.burger').addEventListener('click',()=>document.body.classList.toggle('nav-open'));
+document.querySelectorAll('.faq-q').forEach(q=>q.addEventListener('click',()=>q.parentElement.classList.toggle('open')));
+const f=document.querySelector('form');if(f)f.addEventListener('submit',e=>{e.preventDefault();f.innerHTML='<div class="thanks"><h3>Thank you — message received.</h3><p>We reply within one business day to arrange your consultation.</p></div>'});
+</script></body></html>

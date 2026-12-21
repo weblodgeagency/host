@@ -1,135 +1,193 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Align Physiotherapy | Toronto, ON</title>
-<meta name="description" content="Align Physiotherapy in Toronto, ON. Downtown Toronto physiotherapy for busy professionals: private treatment rooms, early and late appointments, and evidence-based care for pain, injury and pelvic health.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Align Physiotherapy | Physiotherapy in Toronto, ON</title><meta name="description" content="Downtown Toronto physiotherapy for busy professionals: private treatment rooms, early and late appointments, and evidence-based care for pain, injury and pelvic health.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--primary:#4f46e5;--dark:#1e1b4b;--accent:#f43f5e;--soft:#eef2ff;--ink:#22252a;--muted:#5f6b76;--line:#e7e2d9;--radius:20px;--shadow:0 16px 38px rgba(0,0,0,.13)}
 *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
-body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:'Space Grotesk',serif;line-height:1.16;color:var(--dark)}
-a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}.section{padding:88px 0}
-.eyebrow{display:inline-block;background:var(--soft);color:var(--primary);padding:7px 16px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
-.section-head{max-width:660px;margin-bottom:48px}.section-head h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:12px}.section-head p{color:var(--muted);font-size:17.5px}
-.btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:700;font-size:16px;transition:.2s;border:2px solid transparent;text-align:center}
-.btn-main{background:var(--primary);color:#fff}.btn-main:hover{background:var(--dark);transform:translateY(-1px)}
-.btn-dark{background:var(--dark);color:#fff}.btn-dark:hover{opacity:.88}
-.btn-outline{background:#fff;color:var(--dark);border-color:var(--primary)}.btn-outline:hover{background:var(--soft)}
-.nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.nav-inner{max-width:1120px;margin:0 auto;padding:0 24px;min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{display:inline-flex;align-items:center;gap:11px;font-family:'Space Grotesk',serif;font-size:22px;font-weight:700;color:var(--dark)}
-.logo svg{flex-shrink:0}.nav-links{display:flex;gap:30px;list-style:none;font-weight:700;font-size:15px}
-.nav-links a{color:#3d454e}.nav-links a:hover{color:var(--primary)}.nav-cta{padding:11px 22px;font-size:15px;white-space:nowrap}
-.hero{background:linear-gradient(135deg,var(--soft) 0%,#fff 78%);border-radius:0 0 48px 48px}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:80px 0 96px}
-.hero h1{font-size:clamp(38px,5.4vw,56px);margin-bottom:18px}.hero h1 em{font-style:normal;color:var(--primary)}
-.hero p.lead{font-size:18.5px;color:var(--muted);max-width:530px;margin-bottom:30px}
-.hero-actions{display:flex;gap:14px;flex-wrap:wrap}.hero-note{margin-top:22px;font-size:14.5px;color:var(--muted);font-weight:600}
-.hero-note strong{color:var(--primary)}
-.hero-img{position:relative}.hero-img img{width:100%;height:480px;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}
-.hero-card{position:absolute;left:-14px;bottom:28px;background:#fff;border-radius:16px;padding:16px 20px;box-shadow:var(--shadow)}
-.hero-card b{font-family:'Space Grotesk',serif;color:var(--dark);display:block;font-size:16px;line-height:1.3}
-.hero-card span{font-size:13px;color:var(--muted)}.stars{color:var(--accent);font-size:16px;letter-spacing:2px;margin-bottom:6px}
-.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.service{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:var(--soft);transition:.2s}
-.service:hover{transform:translateY(-4px);box-shadow:var(--shadow);background:#fff}
-.service-num{width:46px;height:46px;border-radius:14px;background:var(--primary);color:#fff;display:grid;place-items:center;font-family:'Space Grotesk',serif;font-weight:700;font-size:18px;margin-bottom:18px}
-.service h3{font-size:20px;margin-bottom:8px}.service p{color:var(--muted);font-size:15.5px;margin-bottom:16px}
-.service-foot{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:14px}
-.price{font-family:'Space Grotesk',serif;font-weight:700;font-size:20px;color:var(--primary)}.price small{font-family:'Inter',sans-serif;font-size:12px;color:var(--muted);font-weight:600}
-.service-foot a{font-weight:700;font-size:14.5px;color:var(--dark);white-space:nowrap}.service-foot a:hover{color:var(--primary)}
-.about{background:var(--soft)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-.about-img img{width:100%;height:460px;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}
-.about h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:16px}.about p.body{color:var(--muted);font-size:17px;margin-bottom:22px}
-.checks{list-style:none;margin-bottom:30px}.checks li{padding:8px 0 8px 32px;position:relative;font-weight:600}
-.checks li::before{content:"✓";position:absolute;left:0;top:7px;width:22px;height:22px;border-radius:50%;background:var(--primary);color:#fff;font-size:13px;display:grid;place-items:center}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.stat{background:#fff;border-radius:16px;padding:18px;text-align:center}
-.stat b{font-family:'Space Grotesk',serif;font-size:24px;color:var(--primary);display:block}.stat span{font-size:13px;color:var(--muted);font-weight:600}
-.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.review{border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;background:#fff}
-.review p{font-size:16px;margin-bottom:18px}.review cite{font-style:normal;font-weight:700;color:var(--dark)}
-.review cite span{display:block;font-weight:500;font-size:14px;color:var(--muted)}
-.visit{background:var(--soft)}.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.visit-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 30px}
-.visit-card h3{font-size:22px;margin-bottom:18px}.hours{width:100%;border-collapse:collapse}
-.hours td{padding:9px 0;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right;font-weight:700;color:var(--dark)}
-.hours tr:last-child td{border-bottom:none}.visit-note{margin-top:18px;color:var(--muted);font-size:15px}
-.contact-line{margin-bottom:16px;color:var(--muted)}.contact-line strong{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--primary);margin-bottom:3px}
-.contact-line a{color:var(--dark);font-weight:700}.contact-line a:hover{color:var(--primary)}
-.cta{text-align:center}.cta h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:14px}
-.cta p{color:var(--muted);font-size:18px;max-width:580px;margin:0 auto 30px}
-.cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-footer{background:var(--dark);color:#cfd6cf;padding:48px 0 30px;font-size:14.5px}
-.footer-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.16)}
-.footer-brand{max-width:350px}.footer-brand .logo{color:#fff}.footer-brand p{margin-top:10px}
-.footer-col h4{color:#fff;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
-.footer-col a{display:block;margin-bottom:8px;color:#e3e8e3}.footer-col a:hover{color:#fff}
-.footer-bottom{padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-.footer-bottom a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
-@media(max-width:900px){.hero-grid,.about-grid,.visit-grid{grid-template-columns:1fr;gap:36px}.services-grid,.reviews-grid{grid-template-columns:repeat(2,1fr)}.hero-img img,.about-img img{height:340px}.section{padding:64px 0}.hero{border-radius:0 0 32px 32px}}
-@media(max-width:620px){.nav-links{display:none}.services-grid,.reviews-grid{grid-template-columns:1fr}.stats{gap:10px}.stat{padding:14px 8px}.hero-card{left:12px;right:12px;bottom:12px}.btn{width:100%}.hero-actions .btn{width:auto;flex:1 1 auto}.nav-cta{width:auto}}
-</style>
-</head>
-<body>
-<header class="nav"><div class="nav-inner">
-<a href="#" class="logo"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#4f46e5"/><path d="M10 24 16 8l6 16M12.2 18.5h7.6" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Align Physiotherapy</a>
-<nav aria-label="Main navigation"><ul class="nav-links">
-<li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#visit">Visit</a></li>
-</ul></nav>
-<a href="tel:+16475550317" class="btn btn-main nav-cta">(647) 555-0317</a>
+body{font-family:Jost,system-ui,sans-serif;color:#33413a;background:#faf7f1;line-height:1.7;overflow-x:hidden;font-size:1.05rem}
+.wrap{width:min(94%,1680px);margin-inline:auto}
+h1,h2,h3{font-family:"Cormorant Garamond",serif;line-height:1.05;color:#173b2e;font-weight:600}
+h1{font-size:clamp(3rem,6vw,5.4rem)}h1 em{color:#c9a45c}
+h2{font-size:clamp(2.4rem,4vw,3.6rem)}h3{font-size:1.55rem}
+p{color:#5a6a61}.eyebrow{text-transform:uppercase;letter-spacing:.3em;font-size:.78rem;font-weight:600;color:#a98a4e;margin-bottom:1.1rem}
+.eyebrow.light{color:#e3cd9c}.stars{color:#c9a45c;letter-spacing:.2em}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:1rem 2.2rem;border-radius:999px;font-weight:600;letter-spacing:.04em;text-decoration:none;transition:.25s;border:2px solid transparent;cursor:pointer;font-size:1rem;font-family:Jost}
+.btn-main{background:#1e4d3f;color:#fff;box-shadow:0 14px 30px rgba(30,77,63,.3)}
+.btn-main:hover{background:#2e7d64;transform:translateY(-3px)}
+.btn-alt{background:transparent;color:#173b2e;border-color:#b9c6bb}.btn-alt:hover{border-color:#c9a45c;color:#a98a4e;transform:translateY(-3px)}
+.btn-call{background:#c9a45c;color:#173b2e;padding:.75rem 1.6rem}.btn-call:hover{background:#e3cd9c;transform:translateY(-2px)}
+.btn-light{background:#faf7f1;color:#173b2e}.btn-light:hover{transform:translateY(-3px)}
+.btn-ghostlight{border-color:rgba(255,255,255,.65);color:#fff}.btn-ghostlight:hover{background:rgba(255,255,255,.15)}
+.btnrow{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2.2rem}
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:.3s}
+header.scrolled,header.solid{background:rgba(250,247,241,.97);box-shadow:0 10px 30px rgba(23,59,46,.12)}
+.navrow{display:flex;align-items:center;gap:2.4rem;padding:1.1rem 0}
+.logo{display:flex;align-items:center;gap:.85rem;text-decoration:none}
+.mark{width:54px;height:54px;flex:none}
+.wordmark{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:1.55rem;color:#173b2e;line-height:1;display:flex;flex-direction:column}
+.wordmark small{font-family:Jost;font-weight:600;font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:#a98a4e;margin-top:.25rem}
+header.over .wordmark,header.over .menu a{color:#fff}
+header.over.scrolled .wordmark,header.over.scrolled .menu a{color:#173b2e}
+.menu{display:flex;gap:2.2rem;margin-left:auto}
+.menu a{text-decoration:none;color:#173b2e;font-weight:500;letter-spacing:.06em;text-transform:uppercase;font-size:.92rem;padding:.4rem 0;border-bottom:2px solid transparent;transition:.2s}
+.menu a:hover,.menu a.active{color:#c9a45c;border-color:#c9a45c}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:.6rem;margin-left:auto}
+.burger span{display:block;width:26px;height:3px;background:#c9a45c;margin:5px 0;border-radius:2px}
+.hero{min-height:100vh;display:flex;align-items:center;text-align:center;color:#fff;position:relative;padding:9rem 0 7rem;background-size:cover;background-position:center}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,38,29,.62),rgba(15,38,29,.45) 55%,rgba(15,38,29,.72))}
+.hero .wrap{position:relative;max-width:62rem}
+.hero h1{color:#fff}.hero p.lead{color:#e9f0e8;font-size:1.3rem;margin-top:1.6rem}
+.hero .btnrow{justify-content:center}
+.hero .btn-alt{color:#fff;border-color:rgba(255,255,255,.7)}
+.herorate{margin-top:2.4rem;color:#e3cd9c;font-weight:600;letter-spacing:.05em}
+.statsband{background:#173b2e;color:#e9f0e8;padding:3.2rem 0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center}
+.stat strong{font-family:"Cormorant Garamond",serif;font-size:3rem;color:#e3cd9c;display:block;line-height:1}
+.stat span{text-transform:uppercase;letter-spacing:.18em;font-size:.8rem;color:#b9c6bb}
+.trust{padding:1.7rem 0;border-bottom:1px solid #e6ddcb}
+.trust .wrap{display:flex;gap:2.5rem;flex-wrap:wrap;justify-content:center;font-weight:600;color:#1e4d3f}
+.trust span::before{content:"✦ ";color:#c9a45c}
+section{padding:6.5rem 0}.sec-head{text-align:center;max-width:50rem;margin:0 auto 3.5rem}
+.sec-head p{margin-top:1.1rem;font-size:1.15rem}
+.altrow{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;padding:2.6rem 0}
+.altrow img{width:100%;height:520px;object-fit:cover;border-radius:8px 90px 8px 90px;box-shadow:0 28px 56px rgba(23,59,46,.2)}
+.altrow.flip img{order:2;border-radius:90px 8px 90px 8px}
+.altrow p{margin-top:1.1rem;font-size:1.12rem}
+.price{font-family:"Cormorant Garamond",serif;font-size:2rem;color:#a98a4e;margin-top:1.2rem}
+.price small{font-family:Jost;font-size:.95rem;color:#5a6a61}
+.checks{list-style:none;margin-top:1.5rem;display:grid;gap:.75rem;font-weight:600;color:#173b2e}
+.checks li::before{content:"✦";color:#c9a45c;margin-right:.7rem}
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem}
+.scard{background:#fff;border:1px solid #e9e0cd;border-radius:20px;padding:2.3rem;transition:.3s;position:relative}
+.scard:hover{transform:translateY(-8px);box-shadow:0 24px 46px rgba(23,59,46,.14)}
+.snum{font-family:"Cormorant Garamond",serif;font-size:2.2rem;color:#e3cd9c;position:absolute;top:1rem;right:1.5rem}
+.scard p{margin:.7rem 0 1.3rem}
+.smeta{display:flex;align-items:baseline;gap:.8rem;border-top:1px solid #efe7d5;padding-top:1.1rem}
+.smeta strong{font-family:"Cormorant Garamond",serif;font-size:1.9rem;color:#1e4d3f}.smeta span{color:#8a9a8e;font-weight:600}
+.slink{display:inline-block;margin-top:1rem;font-weight:600;color:#a98a4e;text-decoration:none;letter-spacing:.04em}
+.slink:hover{text-decoration:underline}
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem}
+.rcard{background:#fff;border-radius:20px;padding:2.3rem;border-top:5px solid #c9a45c;box-shadow:0 10px 32px rgba(23,59,46,.08);transition:.3s}
+.rcard:hover{transform:translateY(-6px)}
+.rtop{display:flex;gap:1rem;align-items:center;margin-bottom:1rem}
+.avatar{width:54px;height:54px;border-radius:50%;background:linear-gradient(150deg,#1e4d3f,#c9a45c);color:#fff;display:grid;place-items:center;font-family:"Cormorant Garamond",serif;font-weight:700;font-size:1.15rem;flex:none}
+.rtop strong{display:block;color:#173b2e}.rtop small{color:#8a9a8e}
+.rcard p{margin-top:.8rem;font-size:1.08rem}
+.ctaband{background:linear-gradient(130deg,#122e23,#1e4d3f);text-align:center;padding:7rem 0}
+.ctaband h2{color:#fff}.ctaband p{color:#cfe0d2;max-width:44rem;margin:1.3rem auto 0;font-size:1.18rem}
+.ctaband .btnrow{justify-content:center}
+.pagehero{padding:10rem 0 5rem;text-align:center;background:linear-gradient(180deg,#f1ead9,#faf7f1)}
+.pagehero p{margin:1.3rem auto 0;font-size:1.2rem;max-width:46rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.split img{width:100%;height:560px;object-fit:cover;border-radius:8px 90px 8px 90px}
+.split p{margin-top:1.1rem;font-size:1.12rem}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem}
+.tcard{background:#fff;border:1px solid #e9e0cd;border-radius:20px;padding:2.4rem;text-align:center}
+.tcard .avatar{width:76px;height:76px;font-size:1.5rem;margin:0 auto 1.2rem}
+.tcard small{color:#a98a4e;font-weight:600;text-transform:uppercase;letter-spacing:.14em;font-size:.78rem}
+.tcard p{margin-top:.8rem}
+.faq{max-width:62rem;margin-inline:auto}
+.faq .item{background:#fff;border:1px solid #e9e0cd;border-radius:16px;margin-bottom:1rem;overflow:hidden}
+.faq button{width:100%;text-align:left;background:none;border:0;padding:1.4rem 1.8rem;font-family:"Cormorant Garamond",serif;font-weight:700;font-size:1.35rem;color:#173b2e;cursor:pointer;display:flex;justify-content:space-between;gap:1rem}
+.faq button span{color:#c9a45c;font-size:1.5rem;transition:.25s}
+.faq .ans{max-height:0;overflow:hidden;transition:.35s}.faq .ans p{padding:0 1.8rem 1.5rem}
+.faq .item.open .ans{max-height:300px}.faq .item.open button span{transform:rotate(45deg)}
+.book{background:#fff;border:1px solid #e9e0cd;border-radius:24px;padding:2.7rem;box-shadow:0 20px 46px rgba(23,59,46,.1);display:grid;gap:1.2rem}
+.book label{font-weight:600;color:#173b2e;display:grid;gap:.45rem}
+.book input,.book select,.book textarea{font:inherit;padding:.95rem 1.1rem;border:2px solid #ddd2b8;border-radius:12px;background:#fdfbf7;width:100%}
+.book input:focus,.book select:focus,.book textarea:focus{outline:none;border-color:#c9a45c}
+.fnote{font-size:.95rem}.fnote a{color:#a98a4e;font-weight:700}
+.thanks{text-align:center;padding:2rem 0}.thanks h3{margin-bottom:.8rem}
+.cdetails{background:#173b2e;color:#d7e6da;border-radius:24px;padding:2.7rem}
+.cdetails h3{color:#fff;font-size:1.9rem}.cdetails h4{color:#e3cd9c;margin:1.7rem 0 .6rem;text-transform:uppercase;letter-spacing:.16em;font-size:.85rem}
+.cdetails p{color:#c2d6c6}.cdetails a{color:#e3cd9c;text-decoration:none;font-weight:600}
+.cphone a{font-family:"Cormorant Garamond",serif;font-size:2.3rem;color:#fff}
+.chours{list-style:none;display:grid;gap:.5rem}
+.chours li{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid rgba(255,255,255,.14);padding-bottom:.5rem}
+.contactgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:start}
+.contactphoto{width:100%;height:380px;object-fit:cover;border-radius:8px 70px 8px 70px;margin-top:2rem}
+footer{background:#0f2620;color:#aec6b4;padding:5.5rem 0 0}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:3rem;padding-bottom:3.5rem}
+footer .wordmark{color:#fff}footer p{color:#93b09c;margin-top:1.1rem}
+footer h4{color:#e3cd9c;text-transform:uppercase;letter-spacing:.2em;font-size:.85rem;margin-bottom:1.2rem}
+.flinks,.fhours{list-style:none;display:grid;gap:.7rem}
+.flinks a{color:#aec6b4;text-decoration:none}.flinks a:hover{color:#e3cd9c}
+.fhours li{display:flex;justify-content:space-between;gap:1rem}
+.fbase{border-top:1px solid rgba(255,255,255,.12);padding:1.6rem 0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.92rem}
+.fbase a{color:#e3cd9c;text-decoration:none;font-weight:700}
+.mobilebar{display:none}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media(max-width:1020px){.altrow,.split,.contactgrid{grid-template-columns:1fr}.altrow.flip img{order:0}.sgrid,.rgrid,.team{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}.fgrid{grid-template-columns:1fr 1fr}.altrow img,.split img{height:440px}}
+@media(max-width:760px){.menu{display:none;position:absolute;top:100%;left:0;right:0;background:#faf7f1;flex-direction:column;padding:1.4rem 3%;gap:1.1rem;box-shadow:0 24px 40px rgba(23,59,46,.18)}
+.menu.open{display:flex}.menu a{color:#173b2e}.burger{display:block}.btn-call{display:none}
+.sgrid,.rgrid,.team,.stats,.fgrid{grid-template-columns:1fr}
+section{padding:4.2rem 0}.hero{min-height:92vh;padding:8rem 0 5rem}.altrow img,.split img{height:340px}
+body{padding-bottom:64px}
+.mobilebar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60}
+.mobilebar a{text-align:center;padding:1.05rem .5rem;font-weight:700;text-decoration:none;color:#fff;background:#1e4d3f}
+.mobilebar a:last-child{background:#c9a45c;color:#173b2e}}
+</style></head><body><header class="over"><div class="wrap navrow">
+<a class="logo" href=""><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lgB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e7d64"/><stop offset="1" stop-color="#c9a45c"/></linearGradient></defs><circle cx="32" cy="32" r="29" fill="none" stroke="url(#lgB)" stroke-width="3.5"/><line x1="32" y1="12" x2="32" y2="52" stroke="url(#lgB)" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="17" r="4.5" fill="#2e7d64"/><circle cx="32" cy="27" r="4" fill="#4a9a7d"/><circle cx="32" cy="37" r="4" fill="#a98a4e"/><circle cx="32" cy="47" r="4.5" fill="#c9a45c"/></svg><span class="wordmark">Align<small>Toronto, ON</small></span></a>
+<nav class="menu" id="menu"><a href="" class="active">Home</a><a href="about/" class="">About</a><a href="services/" class="">Services</a><a href="reviews/" class="">Reviews</a><a href="contact/" class="">Contact</a></nav>
+<a class="btn btn-call" href="tel:+16475550317">Call (647) 555-0317</a>
+<button class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
 </div></header>
-<section class="hero"><div class="wrap"><div class="hero-grid">
-<div>
-<p class="eyebrow">Physiotherapy · Downtown Toronto</p>
-<h1>Find your alignment. <em>Keep it.</em></h1>
-<p class="lead">Downtown Toronto physiotherapy for busy professionals: private treatment rooms, early and late appointments, and evidence-based care for pain, injury and pelvic health.</p>
-<div class="hero-actions"><a href="tel:+16475550317" class="btn btn-main">Call (647) 555-0317</a><a href="#services" class="btn btn-outline">See Services &amp; Prices</a></div>
-<p class="hero-note"><strong>Private rooms</strong> · Direct billing · Early &amp; late appointments</p>
-</div>
-<div class="hero-img"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1600&q=80" alt="Calm treatment room at Align Physiotherapy">
-<div class="hero-card"><div class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div><b>4.9 out of 5</b><span>from 780+ patient reviews</span></div></div>
-</div></div></section>
-<section id="services" class="section"><div class="wrap">
-<div class="section-head"><p class="eyebrow">Services &amp; Pricing</p><h2>Clear prices, no surprises.</h2><p>Everything below is priced up front. If your needs are different, call us and we will give you an honest quote before you commit to anything.</p></div>
-<div class="services-grid"><article class="service"><div class="service-num">1</div><h3>Initial Assessment</h3><p>Detailed assessment, diagnosis and first treatment in one visit.</p><div class="service-foot"><span class="price">$135 <small>60 minutes</small></span><a href="tel:+16475550317">Book now &rarr;</a></div></article><article class="service"><div class="service-num">2</div><h3>Follow-Up Session</h3><p>Hands-on treatment and progressive exercise rehabilitation.</p><div class="service-foot"><span class="price">$105 <small>45 minutes</small></span><a href="tel:+16475550317">Book now &rarr;</a></div></article><article class="service"><div class="service-num">3</div><h3>Acupuncture</h3><p>Medical acupuncture for pain, tension and headaches.</p><div class="service-foot"><span class="price">$115 <small>45 minutes</small></span><a href="tel:+16475550317">Book now &rarr;</a></div></article><article class="service"><div class="service-num">4</div><h3>Pelvic Health</h3><p>Specialist pelvic floor assessment and treatment, in private rooms.</p><div class="service-foot"><span class="price">$150 <small>60 minutes</small></span><a href="tel:+16475550317">Book now &rarr;</a></div></article><article class="service"><div class="service-num">5</div><h3>TMJ &amp; Jaw Pain</h3><p>Assessment and treatment for jaw pain, clicking and headaches.</p><div class="service-foot"><span class="price">$120 <small>45 minutes</small></span><a href="tel:+16475550317">Book now &rarr;</a></div></article><article class="service"><div class="service-num">6</div><h3>Virtual Physiotherapy</h3><p>Guided rehab and progress reviews from home or office.</p><div class="service-foot"><span class="price">$90 <small>40 minutes</small></span><a href="tel:+16475550317">Book now &rarr;</a></div></article></div>
-</div></section>
-<section id="about" class="section about"><div class="wrap"><div class="about-grid">
-<div class="about-img"><img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1200&q=80" alt="Person stretching peacefully by the water at sunrise" loading="lazy"></div>
-<div><p class="eyebrow">About Us</p><h2>Care that respects your schedule and your goals.</h2><p class="body">Align was founded by two Toronto physiotherapists who believed downtown care should still feel personal. You will see the same therapist each visit, with progress measured — not guessed.</p>
-<ul class="checks"><li>Same therapist every visit</li><li>Direct billing to most insurers</li><li>Virtual follow-ups when you travel</li></ul><div class="stats"><div class="stat"><b>45 min</b><span>Standard sessions</span></div><div class="stat"><b>11</b><span>Therapists on team</span></div><div class="stat"><b>6 AM</b><span>Earliest appointments</span></div></div></div>
-</div></div></section>
-<section id="reviews" class="section"><div class="wrap">
-<div class="section-head"><p class="eyebrow">Reviews</p><h2>What our customers say.</h2><p>Rated 4.9 out of 5 from 780+ patient reviews.</p></div>
-<div class="reviews-grid"><article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Booked at 6:30 AM before work and my neck pain is finally under control. Brilliant team.&rdquo;</p><cite>Alicia R. <span>Financial District · Neck pain</span></cite></article><article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Private rooms and a therapist who actually listens. Pelvic health care with real dignity.&rdquo;</p><cite>Sarah L. <span>St. Lawrence · Pelvic health</span></cite></article><article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Direct billing made it effortless, and my knee rehab plan was clear from day one.&rdquo;</p><cite>Kevin O. <span>Corktown · Knee injury</span></cite></article></div>
-</div></section>
-<section id="visit" class="section visit"><div class="wrap">
-<div class="section-head"><p class="eyebrow">Visit &amp; Contact</p><h2>Find us in Toronto.</h2><p>Steps from Queen Station on the fourth floor, with step-free access and secure bike parking in the building.</p></div>
-<div class="visit-grid">
-<div class="visit-card"><h3>Opening Hours</h3><table class="hours"><tr><td>Monday – Thursday</td><td>6:00 AM – 8:00 PM</td></tr><tr><td>Friday</td><td>6:00 AM – 6:00 PM</td></tr><tr><td>Saturday</td><td>9:00 AM – 2:00 PM</td></tr></table><p class="visit-note">Holiday hours may vary — please call ahead on public holidays.</p></div>
-<div class="visit-card"><h3>Location &amp; Contact</h3>
-<p class="contact-line"><strong>Address</strong>88 Queen Street East, Suite 410<br>Toronto, ON M5C 1S6</p>
-<p class="contact-line"><strong>Phone</strong><a href="tel:+16475550317">(647) 555-0317</a></p>
-<p class="contact-line" style="margin-bottom:0"><strong>Email</strong><a href="mailto:hello@alignphysiotoronto.ca">hello@alignphysiotoronto.ca</a></p>
-</div></div>
-</div></section>
-<section class="section cta"><div class="wrap">
-<p class="eyebrow">Align Physiotherapy · Toronto, ON</p><h2>Book before work. Feel better by Friday.</h2><p>Same-week appointments are usually available. Call us or book online — direct billing means most patients pay nothing out of pocket.</p>
-<div class="cta-actions"><a href="tel:+16475550317" class="btn btn-main">Call (647) 555-0317</a><a href="mailto:hello@alignphysiotoronto.ca" class="btn btn-dark">Email Us</a></div>
-</div></section>
-<footer><div class="wrap">
-<div class="footer-grid">
-<div class="footer-brand"><a href="#" class="logo"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#4f46e5"/><path d="M10 24 16 8l6 16M12.2 18.5h7.6" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Align Physiotherapy</a><p>Downtown Toronto physiotherapy for busy professionals: private treatment rooms, early and late appointments, and evidence-based care for pain, injury and pelvic health.</p></div>
-<div class="footer-col"><h4>Explore</h4><a href="#services">Services &amp; Pricing</a><a href="#about">About Us</a><a href="#reviews">Reviews</a><a href="#visit">Visit &amp; Contact</a></div>
-<div class="footer-col"><h4>Contact</h4><a href="tel:+16475550317">(647) 555-0317</a><a href="mailto:hello@alignphysiotoronto.ca">hello@alignphysiotoronto.ca</a><a href="#visit">88 Queen Street East, Suite 410, Toronto, ON M5C 1S6</a></div>
-</div>
-<div class="footer-bottom"><span>&copy; 2026 Align Physiotherapy, Toronto, ON. All rights reserved.</span>
-<span>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></span></div>
-</div></footer>
-</body>
-</html>
+<section class="hero" style="background-image:url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=2000&auto=format&fit=crop')"><div class="wrap rv">
+<p class="eyebrow light">Physiotherapy · Downtown Toronto</p><h1>Find your alignment. <em>Keep it.</em></h1><p class="lead">Downtown Toronto physiotherapy for busy professionals: private treatment rooms, early and late appointments, and evidence-based care for pain, injury and pelvic health.</p>
+<div class="btnrow"><a class="btn btn-main" href="tel:+16475550317">Call (647) 555-0317</a>
+<a class="btn btn-alt" href="services/">See Services &amp; Prices</a></div>
+<p class="herorate"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span> 4.9 out of 5 from 780+ patient reviews</p></div></section>
+<div class="statsband"><div class="wrap stats"><div class="stat rv"><strong data-count="45" data-suffix=" min">0 min</strong><span>Standard sessions</span></div><div class="stat rv"><strong data-count="11" data-suffix="">0</strong><span>Therapists on team</span></div><div class="stat rv"><strong data-count="6" data-suffix=" AM">0 AM</strong><span>Earliest appointments</span></div><div class="stat rv"><strong data-count="780" data-suffix="+">0+</strong><span>Patient reviews</span></div></div></div><div class="trust"><div class="wrap"><span>Private treatment rooms</span><span>Direct billing</span><span>Early &amp; late appointments</span><span>Steps from Queen Station</span></div></div>
+<section><div class="wrap"><div class="sec-head rv"><p class="eyebrow">Signature Care</p>
+<h2>Calm rooms. Serious results.</h2><p>Clear prices, private treatment rooms and the same therapist at every visit.</p></div><div class="altrow "><img class="rv" src="https://images.unsplash.com/photo-1588286840104-8957b019727f?q=80&w=1600&auto=format&fit=crop" alt="Initial Assessment at Align Physiotherapy">
+<div class="rv"><p class="eyebrow">01 · 60 minutes</p><h2>Initial Assessment</h2><p>Detailed assessment, diagnosis and first treatment in one visit. Delivered one-to-one in private treatment rooms, with progress measured at every visit.</p>
+<p class="price">$135 <small>/ 60 minutes</small></p>
+<div class="btnrow"><a class="btn btn-main" href="contact/">Book Initial Assessment →</a></div></div></div><div class="altrow flip"><img class="rv" src="https://images.unsplash.com/photo-1620188467120-5042ed1eb5da?q=80&w=1600&auto=format&fit=crop" alt="Follow-Up Session at Align Physiotherapy">
+<div class="rv"><p class="eyebrow">02 · 45 minutes</p><h2>Follow-Up Session</h2><p>Hands-on treatment and progressive exercise rehabilitation. Delivered one-to-one in private treatment rooms, with progress measured at every visit.</p>
+<p class="price">$105 <small>/ 45 minutes</small></p>
+<div class="btnrow"><a class="btn btn-main" href="contact/">Book Follow-Up Session →</a></div></div></div><div class="altrow "><img class="rv" src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?q=80&w=1600&auto=format&fit=crop" alt="Acupuncture at Align Physiotherapy">
+<div class="rv"><p class="eyebrow">03 · 45 minutes</p><h2>Acupuncture</h2><p>Medical acupuncture for pain, tension and headaches. Delivered one-to-one in private treatment rooms, with progress measured at every visit.</p>
+<p class="price">$115 <small>/ 45 minutes</small></p>
+<div class="btnrow"><a class="btn btn-main" href="contact/">Book Acupuncture →</a></div></div></div>
+<div class="btnrow" style="justify-content:center"><a class="btn btn-alt" href="services/">View All Services &amp; Prices →</a></div></div></section>
+<section style="background:#f1ead9"><div class="wrap split"><div class="rv"><p class="eyebrow">Our Story</p>
+<h2>Care that respects your schedule and your goals.</h2><p>Align was founded by two Toronto physiotherapists who believed downtown care should still feel personal. You will see the same therapist each visit, with progress measured — not guessed.</p><ul class="checks"><li>Same therapist every visit</li><li>Direct billing to most insurers</li><li>Virtual follow-ups when you travel</li><li>Private rooms for every treatment</li></ul>
+<div class="btnrow"><a class="btn btn-main" href="about/">Meet the Team →</a></div></div>
+<img class="rv" src="https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?q=80&w=1600&auto=format&fit=crop" alt="Inside Align Physiotherapy in Toronto, ON"></div></section>
+<section><div class="wrap"><div class="sec-head rv"><p class="eyebrow">Patient Reviews</p>
+<h2>Toronto trusts Align.</h2><p>Rated 4.9 out of 5 from 780+ patient reviews.</p></div>
+<div class="rgrid"><article class="rcard rv"><div class="rtop"><span class="avatar">AR</span>
+<div><strong>Alicia R.</strong><small>Financial District · Neck pain</small></div></div><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><p>“Booked at 6:30 AM before work and my neck pain is finally under control. Brilliant team.”</p></article><article class="rcard rv"><div class="rtop"><span class="avatar">SL</span>
+<div><strong>Sarah L.</strong><small>St. Lawrence · Pelvic health</small></div></div><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><p>“Private rooms and a therapist who actually listens. Pelvic health care with real dignity.”</p></article><article class="rcard rv"><div class="rtop"><span class="avatar">KO</span>
+<div><strong>Kevin O.</strong><small>Corktown · Knee injury</small></div></div><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><p>“Direct billing made it effortless, and my knee rehab plan was clear from day one.”</p></article></div>
+<div class="btnrow" style="justify-content:center"><a class="btn btn-alt" href="reviews/">Read All Reviews →</a></div></div></section>
+<section style="background:#f1ead9"><div class="wrap"><div class="sec-head rv"><p class="eyebrow">Common Questions</p>
+<h2>Before you book.</h2></div><div class="faq"><div class="item"><button type="button">Do you offer direct billing?<span>+</span></button><div class="ans"><p>Yes — we bill most major insurers directly, so many patients pay nothing out of pocket. Bring your benefits card to your first visit and we will set it up.</p></div></div><div class="item"><button type="button">Do I need a doctor’s referral?<span>+</span></button><div class="ans"><p>Not to see us. Some insurance plans ask for one before reimbursing, so check your plan or ask us and we will help you confirm.</p></div></div><div class="item"><button type="button">Where exactly are you located?<span>+</span></button><div class="ans"><p>Suite 410 at 88 Queen Street East, steps from Queen Station, with step-free access and secure bike parking in the building.</p></div></div><div class="item"><button type="button">What happens at the first visit?<span>+</span></button><div class="ans"><p>A full assessment, a clear explanation of what is going on, hands-on treatment, and a plan with honest timelines — all in one 60-minute appointment.</p></div></div><div class="item"><button type="button">Can I switch to virtual sessions?<span>+</span></button><div class="ans"><p>Any time. Virtual follow-ups work well for exercise progression and reviews when you are travelling or working from home.</p></div></div></div></div></section>
+<section class="ctaband"><div class="wrap rv"><p class="eyebrow light">Align Physiotherapy · Toronto, ON</p>
+<h2>Book before work. Feel better by Friday.</h2><p>Same-week appointments are usually available. Call us or book online — direct billing means most patients pay nothing out of pocket.</p>
+<div class="btnrow"><a class="btn btn-light" href="tel:+16475550317">Call (647) 555-0317</a>
+<a class="btn btn-ghostlight" href="contact/">Book Online →</a></div></div></section><footer><div class="wrap fgrid">
+<div class="fbrand"><a class="logo" href=""><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lgB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e7d64"/><stop offset="1" stop-color="#c9a45c"/></linearGradient></defs><circle cx="32" cy="32" r="29" fill="none" stroke="url(#lgB)" stroke-width="3.5"/><line x1="32" y1="12" x2="32" y2="52" stroke="url(#lgB)" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="17" r="4.5" fill="#2e7d64"/><circle cx="32" cy="27" r="4" fill="#4a9a7d"/><circle cx="32" cy="37" r="4" fill="#a98a4e"/><circle cx="32" cy="47" r="4.5" fill="#c9a45c"/></svg><span class="wordmark">Align<small>Toronto, ON</small></span></a>
+<p>Downtown Toronto physiotherapy for busy professionals: private treatment rooms, early and late appointments, and evidence-based care for pain, injury and pelvic health.</p><p class="frate"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span> 4.9 from 780+ patient reviews</p></div>
+<div><h4>Explore</h4><ul class="flinks">
+<li><a href="">Home</a></li><li><a href="about/">About Us</a></li>
+<li><a href="services/">Services &amp; Pricing</a></li><li><a href="reviews/">Patient Reviews</a></li>
+<li><a href="contact/">Contact &amp; Booking</a></li></ul></div>
+<div><h4>Contact</h4><ul class="flinks">
+<li><a href="tel:+16475550317">(647) 555-0317</a></li><li><a href="mailto:hello@alignphysiotoronto.ca">hello@alignphysiotoronto.ca</a></li>
+<li>88 Queen Street East, Suite 410, Toronto, ON M5C 1S6</li><li>Serving Downtown Toronto, the Financial District, St. Lawrence, Corktown and Queen West</li></ul></div>
+<div><h4>Opening Hours</h4><ul class="fhours"><li><span>Monday – Thursday</span><span>6:00 AM – 8:00 PM</span></li><li><span>Friday</span><span>6:00 AM – 6:00 PM</span></li><li><span>Saturday</span><span>9:00 AM – 2:00 PM</span></li><li><span>Sunday</span><span>Closed</span></li></ul></div>
+</div><div class="wrap fbase"><span>© 2026 Align Physiotherapy, Toronto, ON. All rights reserved.</span><span>Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a></span></div></footer>
+<div class="mobilebar"><a href="tel:+16475550317">Call (647) 555-0317</a><a href="contact/">Book a Visit</a></div><script>
+const hdr=document.querySelector('header');addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>10),{passive:true});
+const burger=document.querySelector('.burger'),menu=document.querySelector('.menu');
+if(burger)burger.addEventListener('click',()=>{menu.classList.toggle('open');burger.setAttribute('aria-expanded',menu.classList.contains('open'))});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('[data-count]').forEach(el=>{const end=parseFloat(el.dataset.count),dec=el.dataset.count.includes('.')?1:0,suf=el.dataset.suffix||'';const o=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;o.disconnect();let t0=null;const step=t=>{if(!t0)t0=t;const p=Math.min((t-t0)/1400,1);el.textContent=(end*p).toFixed(dec)+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.4});o.observe(el)});
+document.querySelectorAll('.faq button').forEach(b=>b.addEventListener('click',()=>{const it=b.parentElement,open=it.classList.contains('open');document.querySelectorAll('.faq .item').forEach(i=>i.classList.remove('open'));if(!open)it.classList.add('open')}));
+const form=document.querySelector('form.book');if(form)form.addEventListener('submit',e=>{e.preventDefault();form.innerHTML='<div class="thanks"><h3>Thank you — request received.</h3><p>We will call you back within one business day to confirm your appointment. Need us sooner? Call the clinic and we will fit you in.</p></div>'});
+</script></body></html>

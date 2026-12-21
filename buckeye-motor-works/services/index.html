@@ -1,0 +1,177 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services & Prices — Buckeye Motor Works, Columbus, OH</title><meta name="description" content="Oil changes from $49, brakes from $149, diagnostics $89, tires and alignment, heating and AC, engine and transmission repair. Free 27-point inspection.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#211d1a;--scarlet:#b3192d;--scarlet2:#8f1224;--cream:#f7f3ec;--card:#fff;--muted:#6f655c;--line:#e8dfd2;--gold:#e9a13b;--char:#1c1c1e}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:'DM Serif Display',serif;font-weight:400;line-height:1.12}
+.wrap{max-width:min(94%,1680px);margin:0 auto;padding:0 24px}
+.eyebrow{display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--scarlet);margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--scarlet),var(--scarlet2));color:#fff;font-weight:700;text-decoration:none;padding:15px 30px;border-radius:999px;transition:.25s;box-shadow:0 10px 24px rgba(179,25,45,.28)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(179,25,45,.34)}
+.btn.ghost{background:transparent;color:var(--char);border:2px solid var(--char);box-shadow:none}
+.btn.ghost:hover{background:var(--char);color:#fff}
+header{position:sticky;top:0;z-index:50;background:rgba(247,243,236,.94);backdrop-filter:blur(10px);transition:.25s}
+header.scrolled{box-shadow:0 8px 30px rgba(28,28,30,.12)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--char)}
+.logo b{font-family:'DM Serif Display';font-size:1.35rem;font-weight:400}
+.logo small{display:block;font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-family:'DM Sans'}
+.pill-menu{display:flex;gap:4px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px;box-shadow:0 6px 18px rgba(28,28,30,.06)}
+.pill-menu a{text-decoration:none;font-weight:600;color:var(--ink);padding:9px 18px;border-radius:999px;transition:.2s}
+.pill-menu a:hover{color:var(--scarlet)}
+.pill-menu a.active{background:var(--char);color:#fff}
+.burger{display:none;background:none;border:0;font-size:1.7rem;cursor:pointer;color:var(--char)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:76px 0 90px}
+.hero h1{font-size:clamp(2.9rem,6vw,4.7rem);margin-bottom:22px}
+.hero h1 .hl{color:var(--scarlet);font-style:italic}
+.hero p.lead{font-size:1.16rem;color:var(--muted);max-width:520px;margin-bottom:30px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:28px}
+.badge-row{display:flex;gap:12px;flex-wrap:wrap}
+.pill{background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 18px;font-weight:700;font-size:.92rem;box-shadow:0 4px 14px rgba(28,28,30,.06)}
+.pill .stars{color:var(--gold)}
+.collage{position:relative;height:560px}
+.collage .main{position:absolute;right:0;top:0;width:78%;height:78%;object-fit:cover;border-radius:26px;box-shadow:0 30px 60px rgba(28,28,30,.24)}
+.collage .small{position:absolute;left:0;bottom:0;width:52%;height:48%;object-fit:cover;border-radius:22px;border:8px solid var(--cream);box-shadow:0 24px 48px rgba(28,28,30,.22)}
+.rate-card{position:absolute;left:6%;top:8%;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 18px 40px rgba(28,28,30,.18);display:flex;gap:12px;align-items:center}
+.rate-card b{font-family:'DM Serif Display';font-size:1.7rem}
+.rate-card .stars{color:var(--gold);letter-spacing:2px}
+.rate-card small{color:var(--muted);display:block}
+section{padding:84px 0}
+.sec-head{max-width:680px;margin-bottom:46px}
+.sec-head.center{margin:0 auto 46px;text-align:center}
+.sec-head h2{font-size:clamp(2.1rem,4vw,3rem);margin-bottom:14px}
+.sec-head p{color:var(--muted);font-size:1.08rem}
+.price-table{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 20px 44px rgba(28,28,30,.07)}
+.price-row{display:grid;grid-template-columns:1.2fr 1.6fr .7fr auto;gap:24px;align-items:center;padding:28px 34px;border-bottom:1px solid var(--line);transition:.25s}
+.price-row:last-child{border-bottom:0}
+.price-row:hover{background:#fdfaf5}
+.price-row h3{font-size:1.35rem}
+.price-row .meta{font-size:.88rem;font-weight:700;color:var(--scarlet);text-transform:uppercase;letter-spacing:.06em}
+.price-row p{color:var(--muted)}
+.price-row .price{font-family:'DM Serif Display';font-size:2rem;color:var(--char);white-space:nowrap}
+.price-row .price small{display:block;font-family:'DM Sans';font-size:.8rem;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.price-row a{font-weight:700;color:var(--scarlet);text-decoration:none;white-space:nowrap}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(28,28,30,.12)}
+.card h3{font-size:1.4rem;margin-bottom:10px}.card p{color:var(--muted)}
+.review{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px;transition:.3s}
+.review:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(28,28,30,.12)}
+.review .stars{color:var(--gold);letter-spacing:3px;margin-bottom:14px}
+.review p{margin-bottom:20px}
+.who{display:flex;gap:12px;align-items:center}
+.avatar{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--scarlet),var(--scarlet2));color:#fff;display:grid;place-items:center;font-weight:700;font-family:'DM Serif Display'}
+.who b{display:block}.who small{color:var(--muted)}
+.timeline{max-width:780px;margin:0 auto;position:relative;padding-left:36px}
+.timeline::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.t-item{position:relative;padding-bottom:40px}
+.t-item::before{content:"";position:absolute;left:-36px;top:6px;width:20px;height:20px;border-radius:50%;background:var(--scarlet);border:4px solid var(--cream);box-shadow:0 0 0 2px var(--scarlet)}
+.t-item .year{font-weight:800;color:var(--scarlet);letter-spacing:.08em;text-transform:uppercase;font-size:.85rem}
+.t-item h3{font-size:1.5rem;margin:6px 0 8px}
+.t-item p{color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.split img{width:100%;height:440px;object-fit:cover;border-radius:24px;box-shadow:0 24px 50px rgba(28,28,30,.18)}
+.split h2{font-size:clamp(2rem,4vw,2.8rem);margin-bottom:18px}
+.split p{color:var(--muted);margin-bottom:16px;font-size:1.05rem}
+.checks{list-style:none;margin:22px 0 30px}
+.checks li{padding:8px 0 8px 34px;position:relative;font-weight:600}
+.checks li::before{content:"✓";position:absolute;left:0;top:6px;width:24px;height:24px;border-radius:50%;background:var(--scarlet);color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:800}
+.guarantee{background:var(--char);color:#f3ece1;border-radius:28px;padding:60px 48px;display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center}
+.guarantee .seal{width:120px;height:120px;border-radius:50%;border:3px dashed var(--gold);display:grid;place-items:center;text-align:center;font-family:'DM Serif Display';font-size:1.5rem;color:var(--gold);line-height:1.15;padding:12px}
+.guarantee h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin-bottom:12px;color:#fff}
+.guarantee p{color:#cfc4b4;font-size:1.06rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;text-align:center}
+.stat b{font-family:'DM Serif Display';font-size:2.8rem;display:block;color:var(--char)}
+.stat span{color:var(--muted);font-weight:600}
+.cta{background:linear-gradient(135deg,var(--scarlet),var(--scarlet2));color:#fff;border-radius:28px;padding:64px 48px;text-align:center}
+.cta h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:14px}
+.cta p{color:#f6d9de;max-width:560px;margin:0 auto 30px;font-size:1.08rem}
+.cta .btn{background:#fff;color:var(--scarlet2);box-shadow:0 12px 28px rgba(0,0,0,.22)}
+.cta .btn.ghost{background:transparent;color:#fff;border-color:#fff;box-shadow:none}
+.faq{max-width:820px;margin:0 auto}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 26px;margin-bottom:14px}
+.faq summary{font-weight:700;cursor:pointer;font-size:1.05rem;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq p{color:var(--muted);margin-top:12px}
+.page-hero{padding:76px 0 16px;text-align:center}
+.page-hero h1{font-size:clamp(2.5rem,5vw,3.9rem);margin-bottom:16px}
+.page-hero p{color:var(--muted);font-size:1.14rem;max-width:640px;margin:0 auto}
+.form-card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:40px;box-shadow:0 24px 50px rgba(28,28,30,.09)}
+.form-card label{display:block;font-weight:700;margin:18px 0 8px}
+.form-card input,.form-card select,.form-card textarea{width:100%;padding:15px 18px;border:1.5px solid var(--line);border-radius:12px;font:inherit;background:#fff;transition:.2s}
+.form-card input:focus,.form-card select:focus,.form-card textarea:focus{outline:none;border-color:var(--scarlet);box-shadow:0 0 0 4px rgba(179,25,45,.13)}
+.thanks{display:none;background:#e9f7ee;border:1px solid #bfe6cc;color:#146c2e;border-radius:14px;padding:18px 22px;margin-top:22px;font-weight:600}
+.info-list{list-style:none}.info-list li{padding:16px 0;border-bottom:1px solid var(--line)}
+.info-list b{display:block;font-family:'DM Serif Display';font-size:1.1rem;margin-bottom:4px}
+.info-list a{color:var(--scarlet);font-weight:700;text-decoration:none}
+footer{background:var(--char);color:#cfc4b4;padding:72px 0 0;margin-top:40px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:44px;padding-bottom:52px}
+footer h4{color:#fff;font-family:'DM Serif Display';font-weight:400;font-size:1.2rem;margin-bottom:16px}
+footer a{color:#cfc4b4;text-decoration:none;display:block;padding:5px 0;transition:.2s}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding:22px 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.92rem}
+.foot-bottom a{display:inline;color:#fff;font-weight:700}
+.mobile-bar{display:none}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+ .hero,.split{grid-template-columns:1fr;gap:44px;padding:52px 0 64px}
+ .collage{height:420px}
+ .grid3{grid-template-columns:1fr}
+ .stats{grid-template-columns:repeat(2,1fr)}
+ .foot-grid{grid-template-columns:1fr 1fr}
+ .price-row{grid-template-columns:1fr;gap:8px;padding:26px}
+ .guarantee{grid-template-columns:1fr;text-align:center;justify-items:center;padding:44px 28px}
+ .pill-menu{display:none;position:absolute;top:100%;left:16px;right:16px;flex-direction:column;border-radius:20px;padding:14px}
+ .pill-menu.open{display:flex}.pill-menu a{padding:13px 18px}
+ .burger{display:block}
+ section{padding:64px 0}
+ .mobile-bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;box-shadow:0 -8px 24px rgba(28,28,30,.2)}
+ .mobile-bar a{text-align:center;padding:16px;font-weight:800;text-decoration:none;color:#fff;background:var(--char)}
+ .mobile-bar a.book{background:linear-gradient(135deg,var(--scarlet),var(--scarlet2))}
+ body{padding-bottom:56px}
+}
+</style></head><body><header><div class="wrap nav"><a class="logo" href="../"><svg width="46" height="46" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="blg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b3192d"/><stop offset="1" stop-color="#8f1224"/></linearGradient></defs><circle cx="24" cy="24" r="23" fill="url(#blg)"/><circle cx="24" cy="24" r="18.5" fill="none" stroke="#f3d9a4" stroke-width="1.6" stroke-dasharray="3 3.4"/><path d="M24 12c4.5 4.8 6.5 9 6.5 13a6.5 6.5 0 1 1-13 0c0-4 2-8.2 6.5-13z" fill="#fff"/><path d="M24 18v14" stroke="#b3192d" stroke-width="2.4" stroke-linecap="round"/></svg><span><b>Buckeye</b><small>Motor Works · Short North</small></span></a>
+<nav class="pill-menu"><a href="../" class="">Home</a><a href="../about/" class="">About</a><a href="../services/" class="active">Services</a><a href="../reviews/" class="">Reviews</a><a href="../contact/" class="">Contact</a></nav>
+<span style="display:flex;gap:10px;align-items:center"><a class="btn" href="tel:+16145550141" style="padding:12px 22px">Call (614) 555-0141</a>
+<button class="burger" aria-label="Menu">☰</button></span></div></header><main><div class="wrap"><section class="page-hero reveal in"><span class="eyebrow">Services &amp; Pricing</span>
+<h1>Honest work, honest prices</h1>
+<p>Every service includes a free 27-point inspection and a written estimate before we begin. No add-ons at pickup.</p></section>
+<section style="padding-top:48px"><div class="price-table"><div class="price-row reveal"><div><h3>Oil Change</h3><span class="meta">~30 minutes · Full synthetic</span></div>
+<p>Full-synthetic oil, a new filter, and a top-off of every fluid — done in about half an hour while you wait.</p><div class="price">$49<small>from</small></div><a href="../contact/">Book this service →</a></div><div class="price-row reveal"><div><h3>Brake Service</h3><span class="meta">Pads & rotors · Free brake check</span></div>
+<p>Pads, rotors, and a full inspection of lines and fluid. We show you the worn parts so you can see for yourself.</p><div class="price">$149<small>from</small></div><a href="../contact/">Book this service →</a></div><div class="price-row reveal"><div><h3>Engine Diagnostics</h3><span class="meta">Full computer scan · Fee waived with repair</span></div>
+<p>Check engine light, strange noise, or a warning you cannot place? We track down the real cause, fast.</p><div class="price">$89<small>flat fee</small></div><a href="../contact/">Book this service →</a></div><div class="price-row reveal"><div><h3>Tires, Rotation & Alignment</h3><span class="meta">Rotation $29 · Alignment $99</span></div>
+<p>Rotation, balancing, wheel alignment, and new tires at fair prices — no upsell on tread you do not need.</p><div class="price">$29<small>from</small></div><a href="../contact/">Book this service →</a></div><div class="price-row reveal"><div><h3>Heating & Air Conditioning</h3><span class="meta">Recharge · Leak detection</span></div>
+<p>Ohio weather swings hard both ways. We keep your heat hot in January and your AC cold in July.</p><div class="price">$129<small>from</small></div><a href="../contact/">Book this service →</a></div><div class="price-row reveal"><div><h3>Engine & Transmission Repair</h3><span class="meta">Master technicians · 2-year warranty</span></div>
+<p>From timing belts to full rebuilds, our master technicians handle the big jobs — with a written estimate first.</p><div class="price">$299+<small>from</small></div><a href="../contact/">Book this service →</a></div></div></section>
+<section style="background:#fff;border-block:1px solid var(--line)"><div class="wrap split">
+<img class="reveal" src="https://images.unsplash.com/photo-1486572788966-cfd3df1f5b42?q=80&w=1600&auto=format&fit=crop" alt="Diagnostics and repair work at Buckeye Motor Works">
+<div class="reveal"><span class="eyebrow">Every Visit Includes</span><h2>The Buckeye standard</h2>
+<ul class="checks"><li>Free 27-point inspection with written report</li><li>Old parts shown to you before you pay</li><li>Written estimate — quoted price is the price</li><li>2-year / 24,000-mile warranty, nationwide</li><li>Free parking behind the shop off E 3rd Ave</li></ul>
+<a class="btn" href="../contact/">Book a service →</a></div></div></section>
+<section><div class="wrap"><div class="sec-head center reveal"><span class="eyebrow">Questions</span><h2>Before you book</h2></div>
+<div class="faq"><details class="reveal"><summary>Do I need an appointment?</summary><p>Same-day appointments are usually open if you call before noon. Walk-ins are welcome too — Saturdays fill up fast, so calling ahead helps.</p></details><details class="reveal"><summary>Is the quoted price really the final price?</summary><p>Yes. Written estimates before any work begins. If we find something unexpected, we call you first — we never just add it on.</p></details><details class="reveal"><summary>What does the 2-year warranty cover?</summary><p>Every repair, parts and labor, for 24 months or 24,000 miles — honored at shops nationwide.</p></details><details class="reveal"><summary>Where do I park?</summary><p>Free parking in the lot behind the shop, off the alley on E 3rd Ave, right in the Short North.</p></details><details class="reveal"><summary>Do you work on all makes?</summary><p>Yes — domestic, import, hybrid and EV routine service. Three generations of the Hart family have fixed just about everything on High Street.</p></details></div></div></section><section style="padding-top:0"><div class="wrap"><div class="cta reveal"><h2>Your car deserves an honest shop.</h2>
+<p>Call us today or just stop by — same-day appointments are open, and we will tell you straight what your car needs.</p>
+<a class="btn" href="../contact/">Book a Visit →</a> <a class="btn ghost" href="tel:+16145550141">Call (614) 555-0141</a></div></div></section></main><footer><div class="wrap"><div class="foot-grid">
+<div><a class="logo" href="../" style="color:#fff"><svg width="46" height="46" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="blg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b3192d"/><stop offset="1" stop-color="#8f1224"/></linearGradient></defs><circle cx="24" cy="24" r="23" fill="url(#blg)"/><circle cx="24" cy="24" r="18.5" fill="none" stroke="#f3d9a4" stroke-width="1.6" stroke-dasharray="3 3.4"/><path d="M24 12c4.5 4.8 6.5 9 6.5 13a6.5 6.5 0 1 1-13 0c0-4 2-8.2 6.5-13z" fill="#fff"/><path d="M24 18v14" stroke="#b3192d" stroke-width="2.4" stroke-linecap="round"/></svg><span><b>Buckeye</b><small style="color:#cfc4b4">Motor Works · Short North</small></span></a>
+<p style="margin-top:18px">Family-owned auto repair in the Short North since 1997. Honest pricing, certified technicians, and a 2-year warranty on every repair.</p></div>
+<div><h4>Pages</h4><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a></div>
+<div><h4>Services</h4><a href="../services/">Oil Change — from $49</a><a href="../services/">Brake Service — from $149</a><a href="../services/">Engine Diagnostics — from $89</a><a href="../services/">Tires, Rotation & Alignment — from $29</a><a href="../services/">Heating & Air Conditioning — from $129</a></div>
+<div><h4>Visit</h4><p>873 N High St, Columbus, OH 43215<br><a href="tel:+16145550141" style="display:inline;font-weight:700;color:#fff">(614) 555-0141</a><br>Mon–Fri: 8 AM – 6 PM<br>Sat: 8 AM – 3 PM · Sun: Closed</p>
+<p style="margin-top:12px">Serving Short North, Clintonville, German Village, Grandview &amp; Worthington.</p></div></div>
+<div class="foot-bottom"><span>© 2026 Buckeye Motor Works, Columbus OH. All rights reserved.</span>
+<span>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></span></div></div></footer>
+<div class="mobile-bar"><a href="tel:+16145550141">Call (614) 555-0141</a><a class="book" href="../contact/">Book a Visit</a></div><script>
+const b=document.querySelector('.burger'),m=document.querySelector('.pill-menu');
+if(b)b.addEventListener('click',()=>m.classList.toggle('open'));
+addEventListener('scroll',()=>document.querySelector('header').classList.toggle('scrolled',scrollY>10),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,end=parseFloat(el.dataset.count),suf=el.dataset.suffix||'';let t0=null;
+const tick=t=>{if(!t0)t0=t;const p=Math.min((t-t0)/1400,1);el.textContent=(end%1?(end*p).toFixed(1):Math.round(end*p).toLocaleString())+suf;if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick);cio.unobserve(el)}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+const f=document.querySelector('form.book');if(f)f.addEventListener('submit',e=>{e.preventDefault();f.querySelector('.thanks').style.display='block';f.reset()});
+</script></body></html>
