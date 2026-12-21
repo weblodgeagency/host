@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Osteria Lume, Charleston, SC</title><meta name="description" content="A family-run Italian osteria in the heart of downtown Charleston — fresh pasta rolled every morning, wood-fired pizza, and recipes from Nonna&#x27;s kitchen in Emilia-Romagna.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700;800&family=Jost:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f3ea;--ink:#1e2b22;--muted:#5f6f63;--brand:#2e5339;--brand2:#1d3826;--soft:#e9e2d0;--dark:#14231a}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Jost',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;line-height:1.12;letter-spacing:-.01em}
+h1{font-size:clamp(2.6rem,6vw,4.4rem)}h2{font-size:clamp(2rem,4.5vw,3rem);margin-bottom:16px}h3{font-size:1.35rem}
+.wrap{max-width:min(94%,1680px);margin:0 auto;padding:0 24px}section{padding:88px 0}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--brand);margin-bottom:14px}
+.lead{font-size:1.15rem;color:var(--muted);max-width:640px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;font-weight:700;text-decoration:none;padding:15px 32px;border-radius:999px;transition:.25s;box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 32px rgba(0,0,0,.24)}
+.btn.ghost{background:transparent;color:var(--brand);border:2px solid var(--brand);box-shadow:none}
+.btn.ghost:hover{background:var(--brand);color:#fff}
+header{position:sticky;top:0;z-index:50;background:var(--bg);transition:box-shadow .3s}
+header.scrolled{box-shadow:0 8px 30px rgba(0,0,0,.14)}
+.utility{background:var(--dark);color:#fff;font-size:.88rem;padding:8px 0}
+.utility .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.utility a{color:#fff;font-weight:700;text-decoration:none}
+nav.main{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700}
+.navlinks{display:flex;gap:28px;align-items:center}
+.navlinks a{text-decoration:none;color:var(--ink);font-weight:600;position:relative;padding:6px 0}
+.navlinks a.active{color:var(--brand)}
+.navlinks a::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--brand);border-radius:3px;transition:.25s}
+.navlinks a:hover::after,.navlinks a.active::after{width:100%}
+.burger{display:none;background:none;border:0;font-size:1.7rem;cursor:pointer;color:var(--ink)}
+.trust{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.trust span{background:#fff;border:1px solid var(--soft);border-radius:999px;padding:9px 18px;font-weight:600;font-size:.92rem;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:44px}
+.card{background:#fff;border-radius:20px;padding:30px;box-shadow:0 8px 28px rgba(0,0,0,.07);transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(0,0,0,.13)}
+.card .price{font-family:'Cormorant Garamond',serif;font-size:1.7rem;color:var(--brand);font-weight:700}
+.card p{color:var(--muted);margin-top:8px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:44px}
+.step{background:var(--soft);border-radius:20px;padding:32px}
+.step b{display:inline-flex;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;align-items:center;justify-content:center;font-size:1.2rem;margin-bottom:16px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.split img,.wide-img{width:100%;border-radius:24px;object-fit:cover;box-shadow:0 24px 50px rgba(0,0,0,.18)}
+.split img{height:460px}
+.badge{display:inline-flex;gap:8px;align-items:center;background:#fff;border-radius:999px;padding:10px 20px;font-weight:700;box-shadow:0 10px 26px rgba(0,0,0,.16)}
+.stars{color:#f59e0b;letter-spacing:2px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;text-align:center;margin-top:44px}
+.stat b{font-family:'Cormorant Garamond',serif;font-size:3rem;color:var(--brand);display:block}
+.stat span{color:var(--muted);font-weight:600}
+.review-card{background:#fff;border-radius:20px;padding:30px;box-shadow:0 8px 28px rgba(0,0,0,.07);transition:.3s}
+.review-card:hover{transform:translateY(-6px)}
+.avatar{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.2rem;margin-bottom:14px}
+.cta-band{background:linear-gradient(135deg,var(--brand2),var(--dark));color:#fff;border-radius:28px;padding:64px 48px;text-align:center}
+.cta-band p{color:rgba(255,255,255,.85);max-width:560px;margin:0 auto 28px}
+.faq details{background:#fff;border-radius:16px;padding:22px 26px;margin-bottom:14px;box-shadow:0 6px 20px rgba(0,0,0,.06)}
+.faq summary{font-weight:700;cursor:pointer;font-size:1.05rem}
+.faq p{color:var(--muted);margin-top:10px}
+form .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{font-weight:700;font-size:.92rem;display:block;margin:18px 0 6px}
+input,select,textarea{width:100%;padding:15px 18px;border:2px solid var(--soft);border-radius:14px;font:inherit;background:#fff}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--brand)}
+footer{background:var(--dark);color:#fff;padding:72px 0 36px;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:40px}
+footer a{color:rgba(255,255,255,.85);text-decoration:none;display:block;margin-bottom:10px}
+footer a:hover{color:#fff}
+footer h4{margin-bottom:16px;font-size:1rem;letter-spacing:.08em;text-transform:uppercase}
+.credit{border-top:1px solid rgba(255,255,255,.18);margin-top:48px;padding-top:24px;text-align:center;color:rgba(255,255,255,.75);font-size:.92rem}
+.credit a{display:inline;color:#fff;font-weight:700}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.mobile-bar{display:none}
+@media(max-width:900px){
+ .grid3,.steps,.stats{grid-template-columns:1fr}
+ .split{grid-template-columns:1fr;gap:32px}.split img{height:320px}
+ .foot-grid{grid-template-columns:1fr 1fr}
+ .navlinks{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;padding:24px;gap:18px;box-shadow:0 20px 40px rgba(0,0,0,.15)}
+ .navlinks.open{display:flex}.burger{display:block}
+ section{padding:60px 0}form .row{grid-template-columns:1fr}
+ .mobile-bar{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:60;gap:10px}
+ .mobile-bar a{flex:1;text-align:center;padding:16px;border-radius:999px;font-weight:800;text-decoration:none;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand2));box-shadow:0 14px 30px rgba(0,0,0,.28)}
+ .mobile-bar a.call{background:var(--dark)}
+ body{padding-bottom:84px}
+}
+</style></head><body>
+<header><div class="wrap"><nav class="main">
+<a class="brand" href="../"><svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4c3 8 12 12 12 22a12 12 0 1 1-24 0c0-6 4-9 6-14 1 4 3 6 6 7-1-5-1-10 0-15z" fill="#2e5339"/></svg>Osteria Lume</a>
+<button class="burger" aria-label="Menu">☰</button>
+<div class="navlinks"><a href="../" class="">Home</a><a href="../about/" class="">About</a><a href="../services/" class="">Services</a><a href="../reviews/" class="">Reviews</a><a href="../contact/" class="active">Contact</a><a class="btn" href="../contact/">Reserve a Table</a></div>
+</nav></div></header>
+<section style="padding-top:64px"><div class="wrap">
+<span class="eyebrow">Contact</span><h1>Reserve a Table.</h1>
+<p class="lead" style="margin-top:18px">Send the form and we will confirm within the hour during opening times — or simply call us.</p>
+<div class="split" style="margin-top:52px;align-items:start">
+<div class="reveal" style="background:#fff;border-radius:24px;padding:40px;box-shadow:0 14px 40px rgba(0,0,0,.09)">
+<form id="cform"><div class="row"><div><label>Your name</label><input required name="name"></div>
+<div><label>Phone or email</label><input required name="contact"></div></div>
+<label>I would like to</label><select name="service"><option>Reserve a Table</option><option>Book a private event</option><option>Ask about catering</option><option>Something else</option></select>
+<label>Message</label><textarea name="message" rows="4"></textarea>
+<p style="margin-top:26px"><button class="btn" type="submit" style="border:0;cursor:pointer;font:inherit">Send Request →</button></p>
+<p id="thanks" style="display:none;margin-top:20px;font-weight:700;color:var(--brand)">Thank you! We received your request and will confirm shortly. For anything urgent, call (843) 555-0100.</p>
+</form></div>
+<div class="reveal">
+<img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?q=80&w=1600&auto=format&fit=crop" alt="Visit Osteria Lume" style="width:100%;height:300px;object-fit:cover;border-radius:24px;box-shadow:0 20px 44px rgba(0,0,0,.16)">
+<div style="margin-top:32px;font-size:1.05rem;line-height:1.9">
+<p><strong>Call:</strong> <a href="tel:+18435550100" style="color:var(--brand);font-weight:800">(843) 555-0100</a></p>
+<p><strong>Email:</strong> <a href="mailto:hello@osterialume.com" style="color:var(--brand);font-weight:700">hello@osterialume.com</a></p>
+<p><strong>Visit:</strong> 18 Tradd Street, Charleston, SC 29401</p><p><strong>Monday – Thursday:</strong> 5:00 PM – 10:00 PM<br><strong>Friday – Saturday:</strong> 5:00 PM – 11:00 PM<br><strong>Sunday:</strong> 4:00 PM – 9:00 PM</p>
+<p style="color:var(--muted)">Serving Downtown Charleston, the French Quarter, South of Broad, Mount Pleasant and West Ashley.</p>
+<p style="margin-top:16px"><strong>What happens next:</strong> we confirm your request by phone or email, hold your table or order, and have everything ready when you arrive.</p>
+</div></div></div></div></section>
+<script>document.getElementById('cform').addEventListener('submit',e=>{e.preventDefault();document.getElementById('thanks').style.display='block';e.target.reset();});</script>
+<footer><div class="wrap"><div class="foot-grid">
+<div><a class="brand" style="color:#fff" href="../"><svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4c3 8 12 12 12 22a12 12 0 1 1-24 0c0-6 4-9 6-14 1 4 3 6 6 7-1-5-1-10 0-15z" fill="#2e5339"/></svg>Osteria Lume</a>
+<p style="color:rgba(255,255,255,.8);margin-top:16px">A family-run Italian osteria in the heart of downtown Charleston — fresh pasta rolled every morning, wood-fired pizza, and recipes from Nonna's kitchen in Emilia-Romagna.</p></div>
+<div><h4>Explore</h4><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a></div>
+<div><h4>Contact</h4><a href="tel:+18435550100">(843) 555-0100</a><a href="mailto:hello@osterialume.com">hello@osterialume.com</a><span style="color:rgba(255,255,255,.85)">18 Tradd Street, Charleston, SC 29401</span></div>
+<div><h4>Opening Hours</h4><span style="color:rgba(255,255,255,.85)">Monday – Thursday: 5:00 PM – 10:00 PM<br>Friday – Saturday: 5:00 PM – 11:00 PM<br>Sunday: 4:00 PM – 9:00 PM</span>
+<p style="color:rgba(255,255,255,.7);margin-top:14px">Serving Downtown Charleston, the French Quarter, South of Broad, Mount Pleasant and West Ashley.</p></div>
+</div><div class="credit">Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></div>
+</div></footer>
+<div class="mobile-bar"><a class="call" href="tel:+18435550100">Call Now</a><a href="../contact/">Reserve a Table</a></div>
+
+<script>
+const hdr=document.querySelector('header');
+addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>10),{passive:true});
+document.querySelector('.burger').addEventListener('click',()=>document.querySelector('.navlinks').classList.toggle('open'));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,end=parseFloat(el.dataset.count),dec=String(el.dataset.count).includes('.')?1:0;let t0=null;
+ const tick=t=>{if(!t0)t0=t;const p=Math.min((t-t0)/1400,1);el.textContent=(end*p).toFixed(dec);if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick);cio.unobserve(el)}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+</script></body></html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services — Oak &amp; Iron Furniture, Chicago, IL</title>
+<meta name="description" content="Oak &amp; Iron Furniture in Chicago, IL — services page. Call (773) 555-0340.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#faf6ef;color:#2b1d12;line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:'Fraunces',serif;line-height:1.08;font-weight:600}
+h1{font-size:clamp(2.6rem,5.2vw,4.6rem)}h2{font-size:clamp(2rem,3.6vw,3.1rem);margin-bottom:1rem}
+h1 em,h2 em{color:#8a4b1f;font-style:italic}
+.wrap{width:min(94%,1680px);margin:0 auto}section{padding:clamp(4rem,7vw,7rem) 0}
+.eyebrow{display:inline-block;text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:700;color:#8a4b1f;background:#f1e6d6;padding:.45rem 1rem;border-radius:999px;margin-bottom:1.2rem}
+.lead{font-size:clamp(1.05rem,1.4vw,1.25rem);color:#6f5d4d;max-width:62ch}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(135deg,#c97b2d,#8a4b1f);color:#fff;padding:1rem 1.9rem;border-radius:999px;font-weight:700;text-decoration:none;transition:.3s;box-shadow:0 12px 28px rgba(0,0,0,.18)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 18px 36px rgba(0,0,0,.22)}
+.btn.ghost{background:transparent;color:#2b1d12;border:2px solid #8a4b1f;box-shadow:none}
+.btn.ghost:hover{background:#8a4b1f;color:#fff}
+header{position:sticky;top:0;z-index:50;transition:.3s}
+header.scrolled{box-shadow:0 10px 34px rgba(0,0,0,.14)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:1rem 0}
+.logo{display:flex;align-items:center;gap:.8rem;text-decoration:none;color:inherit}
+.logo svg{width:48px;height:48px;flex:none}
+.logo b{font-family:'Fraunces',serif;font-size:1.45rem;display:block;line-height:1.05}
+.logo small{text-transform:uppercase;letter-spacing:.16em;font-size:.62rem;color:#6f5d4d;font-weight:700}
+.menu{display:flex;gap:2.2rem;align-items:center}
+.menu a{text-decoration:none;color:inherit;font-weight:600;position:relative;padding:.3rem 0}
+.menu a.active{color:#8a4b1f}
+.menu a.active::after{content:'';position:absolute;left:0;right:0;bottom:-2px;height:3px;border-radius:3px;background:#c97b2d}
+.callbtn{background:#241a12;color:#fff!important;padding:.8rem 1.5rem!important;border-radius:999px}
+.burger{display:none;background:none;border:0;font-size:1.9rem;cursor:pointer;color:inherit}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+.stars{color:#e8a33d;letter-spacing:.15em}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.trust div{background:#fff;border:1px solid #e5d8c4;border-radius:20px;padding:1.4rem;font-weight:600;transition:.3s}
+.trust div:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(0,0,0,.1)}
+.trust span{display:block;font-size:1.5rem;margin-bottom:.4rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.card{background:#fff;border:1px solid #e5d8c4;border-radius:26px;padding:2.2rem;transition:.35s}
+.card:hover{transform:translateY(-8px);box-shadow:0 26px 50px rgba(0,0,0,.13)}
+.card h3{font-size:1.55rem;margin-bottom:.6rem}.card p{color:#6f5d4d}
+.price{font-family:'Fraunces',serif;font-size:2.1rem;color:#8a4b1f;margin:1.1rem 0 .2rem}
+.price small{font-family:'Inter',sans-serif;font-size:.85rem;color:#6f5d4d;text-transform:uppercase;letter-spacing:.1em}
+.card a{font-weight:700;color:#8a4b1f;text-decoration:none}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.step{background:#241a12;color:#f5efe4;border-radius:26px;padding:2.4rem}
+.step b{font-family:'Fraunces',serif;font-size:2.6rem;color:#c97b2d;display:block}
+.step p{opacity:.85}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,5.5rem);align-items:center}
+.split img,.ph{width:100%;height:100%;min-height:420px;object-fit:cover;border-radius:30px}
+.badge{position:absolute;left:1.4rem;bottom:1.4rem;background:#fff;border-radius:20px;padding:1.1rem 1.4rem;box-shadow:0 20px 44px rgba(0,0,0,.2)}
+.imgwrap{position:relative}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center}
+.stats b{font-family:'Fraunces',serif;font-size:clamp(2.2rem,4vw,3.4rem);color:#8a4b1f;display:block}
+.stats span{color:#6f5d4d;font-weight:600}
+.revgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.rev{background:#fff;border:1px solid #e5d8c4;border-radius:26px;padding:2rem;transition:.3s}
+.rev:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(0,0,0,.11)}
+.who{display:flex;gap:.9rem;align-items:center;margin-top:1.3rem}
+.avatar{width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,#c97b2d,#8a4b1f);color:#fff;display:grid;place-items:center;font-weight:800;font-size:1.15rem;flex:none}
+.who small{display:block;color:#6f5d4d}
+.cta{background:linear-gradient(135deg,#241a12,#8a4b1f);color:#fdf9f2;border-radius:36px;padding:clamp(2.6rem,5vw,4.5rem);text-align:center}
+.cta h2{color:#fff}.cta p{opacity:.88;max-width:60ch;margin:0 auto 2rem}
+footer{background:#241a12;color:#efe8da;padding:4.5rem 0 2rem;margin-top:0}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2.5rem}
+footer a{color:#efe8da;text-decoration:none;display:block;margin:.45rem 0;opacity:.88}
+footer a:hover{opacity:1;color:#c97b2d}
+footer h4{text-transform:uppercase;letter-spacing:.16em;font-size:.8rem;margin-bottom:1rem;color:#c97b2d}
+.credit{border-top:1px solid rgba(255,255,255,.16);margin-top:3rem;padding-top:1.6rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.92rem}
+.credit a{display:inline;margin:0;font-weight:700}
+.mobilebar{display:none}
+.faq details{background:#fff;border:1px solid #e5d8c4;border-radius:18px;padding:1.3rem 1.6rem;margin-bottom:1rem}
+.faq summary{font-weight:700;cursor:pointer;font-size:1.05rem}
+.faq p{color:#6f5d4d;margin-top:.7rem}
+form label{display:block;font-weight:700;margin:1.1rem 0 .4rem}
+form input,form select,form textarea{width:100%;padding:1rem 1.1rem;border:1.5px solid #e5d8c4;border-radius:14px;font:inherit;background:#fff}
+form button{margin-top:1.6rem;border:0;cursor:pointer;font:inherit}
+.thanks{display:none;background:#f1e6d6;border-radius:18px;padding:1.6rem;font-weight:600;margin-top:1.4rem}
+.hours div,.det div{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px solid #e5d8c4}
+@media(max-width:1000px){.cards,.revgrid,.steps{grid-template-columns:1fr 1fr}.trust,.stats{grid-template-columns:1fr 1fr}.fgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.split{grid-template-columns:1fr}.cards,.revgrid,.steps,.trust,.stats,.fgrid{grid-template-columns:1fr}
+.menu{display:none;position:absolute;top:100%;left:3%;right:3%;flex-direction:column;background:#fff;color:#2b1d12;border-radius:22px;padding:1.6rem;box-shadow:0 26px 50px rgba(0,0,0,.2);align-items:flex-start}
+.menu.open{display:flex}.burger{display:block}
+.mobilebar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#241a12;padding:.7rem 3%;gap:.7rem}
+.mobilebar a{flex:1;text-align:center;color:#fff;text-decoration:none;font-weight:800;padding:.95rem;border-radius:999px;background:linear-gradient(135deg,#c97b2d,#8a4b1f)}
+.mobilebar a:last-child{background:#fff;color:#241a12}body{padding-bottom:74px}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+
+.utility{background:#241a12;color:#f3e9d8;font-size:.9rem;padding:.55rem 0}
+.utility .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+.utility a{color:#fff;font-weight:700;text-decoration:none}
+header{background:rgba(250,246,239,.96);backdrop-filter:blur(8px)}
+.hero{padding:clamp(3rem,6vw,6rem) 0}
+.heroimg{position:relative}.heroimg img{width:100%;height:640px;object-fit:cover;border-radius:36px}
+.hero .btns{display:flex;gap:1rem;flex-wrap:wrap;margin:2rem 0 1.4rem}
+</style></head><body>
+<div class="utility"><div class="wrap"><span>1847 N Milwaukee Avenue, Chicago, IL 60647</span><span>Monday – Saturday · 10:00 AM – 6:00 PM</span><a href="tel:+17735550340">Call (773) 555-0340</a></div></div><header id="hdr"><div class="wrap nav">
+<a class="logo" href="../"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c97b2d"/><stop offset="1" stop-color="#6e3a14"/></linearGradient></defs><rect x="2" y="2" width="44" height="44" rx="13" fill="url(#lgA)"/><path d="M24 9c5 5 8 9.5 8 14a8 8 0 1 1-16 0c0-4.5 3-9 8-14z" fill="#fff7ea"/><path d="M24 15v20M24 21l5-4M24 27l-5-4" stroke="#8a4b1f" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg><span><b>Oak &amp; Iron</b><small>Furniture Workshop · Chicago</small></span></a>
+<button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+<nav class="menu" id="menu"><a href="../" class="">Home</a><a href="../about/" class="">About</a><a href="../services/" class="active">Services</a><a href="../reviews/" class="">Reviews</a><a href="../contact/" class="">Contact</a><a class="callbtn" href="tel:+17735550340">Call (773) 555-0340</a></nav>
+</div></header><section style="padding-bottom:1rem"><div class="wrap"><span class="eyebrow">Oak &amp; Iron Furniture · Chicago, IL</span><h1>Services &amp; pricing.</h1><p class="lead" style="margin-top:1rem">Clear pricing before you commit, and friendly advice on what is right for you — including what can wait. No pressure, no surprises.</p></div></section><section><div class="wrap"><div class="cards"><article class="card rv"><h3>Dining Tables</h3><p>Reclaimed oak tops on forged iron bases, sized for four to fourteen and finished with natural hardwax oil.</p><div class="price">$1,895 <small>from</small></div><a href="../contact/">Enquire →</a></article><article class="card rv"><h3>Beds &amp; Headboards</h3><p>Solid oak frames with iron detailing, built for standard and custom mattress sizes.</p><div class="price">$1,450 <small>from</small></div><a href="../contact/">Enquire →</a></article><article class="card rv"><h3>Shelving &amp; Storage</h3><p>Wall shelving, bookcases and media consoles in oak and blackened steel.</p><div class="price">$685 <small>from</small></div><a href="../contact/">Enquire →</a></article><article class="card rv"><h3>Seating</h3><p>Benches, stools and lounge chairs with hand-stitched leather or woven cord seats.</p><div class="price">$425 <small>from</small></div><a href="../contact/">Enquire →</a></article><article class="card rv"><h3>Custom Commissions</h3><p>Bars, desks, conference tables and one-off pieces designed with you, drawn to scale before we build.</p><div class="price">$950 <small>from</small></div><a href="../contact/">Enquire →</a></article><article class="card rv"><h3>Restoration</h3><p>Refinishing and repair of solid-wood furniture, from farmhouse tables to mid-century classics.</p><div class="price">$180 <small>from</small></div><a href="../contact/">Enquire →</a></article></div>
+<div class="imgwrap rv" style="margin-top:2.6rem"><img class="ph" style="min-height:380px" src="https://images.unsplash.com/photo-1499933374294-4584851497cc?q=80&w=1600&auto=format&fit=crop" alt="Inside Oak &amp; Iron Furniture"></div></div></section>
+<section style="background:#f1e6d6"><div class="wrap"><span class="eyebrow">How It Works</span><h2>From first visit to <em>final placement.</em></h2>
+<div class="steps" style="margin-top:2.4rem"><div class="step rv"><b>01</b><h3 style="margin:.6rem 0">Visit &amp; choose</h3><p>See the grain in person, sit at the tables, and talk sizes with the makers.</p></div><div class="step rv"><b>02</b><h3 style="margin:.6rem 0">Drawn to scale</h3><p>We sketch your piece to scale and confirm timber, finish and price in writing.</p></div><div class="step rv"><b>03</b><h3 style="margin:.6rem 0">Built &amp; delivered</h3><p>Milled, joined and finished in Logan Square, then delivered and placed in your home.</p></div></div></div></section>
+<section><div class="wrap"><span class="eyebrow">Questions</span><h2>Before you <em>visit.</em></h2>
+<div class="faq" style="margin-top:2.2rem;max-width:980px"><details class="rv"><summary>How long does a custom piece take?</summary><p>Most dining tables and beds are ready in 6–8 weeks. Custom commissions are drawn to scale first, so you approve the design before we cut a single board.</p></details><details class="rv"><summary>Can I choose my timber?</summary><p>Yes. We send photos of available barn oak boards so you can pick the grain, knots and character marks for your piece.</p></details><details class="rv"><summary>What finish do you use?</summary><p>Natural hardwax oil. It protects against rings and spills, feels like bare wood, and can be spot-repaired at home in minutes.</p></details><details class="rv"><summary>Do you deliver and install?</summary><p>Delivery across Chicagoland is free on orders over $750, and shelving installation is included. We place, level and remove all packaging.</p></details><details class="rv"><summary>What does the warranty cover?</summary><p>Ten years on joints, finishes and hardware. If a joint ever loosens or a finish fails, we repair it free.</p></details></div></div></section>
+<section><div class="wrap"><div class="cta rv"><h2>Come and knock on the wood.</h2><p>Visit the showroom to see the grain, feel the weight and talk through a custom piece with the makers themselves.</p>
+<a class="btn" href="tel:+17735550340">Call (773) 555-0340 →</a> <a class="btn ghost" style="color:#fff;border-color:#fff" href="../contact/">Contact Us</a></div></div></section><footer><div class="wrap"><div class="fgrid">
+<div><a class="logo" href="../" style="color:#fff"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c97b2d"/><stop offset="1" stop-color="#6e3a14"/></linearGradient></defs><rect x="2" y="2" width="44" height="44" rx="13" fill="url(#lgA)"/><path d="M24 9c5 5 8 9.5 8 14a8 8 0 1 1-16 0c0-4.5 3-9 8-14z" fill="#fff7ea"/><path d="M24 15v20M24 21l5-4M24 27l-5-4" stroke="#8a4b1f" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg><span><b>Oak &amp; Iron</b><small style="color:#cfc4ae">Furniture Workshop · Chicago</small></span></a>
+<p style="margin-top:1.2rem;opacity:.85">Oak &amp; Iron Furniture — serving Chicago, IL with care, craft and honest pricing.</p>
+<p style="margin-top:1rem"><span class="stars">★★★★★</span> <b>4.9 out of 5</b> from 540+ customer reviews</p></div>
+<div><h4>Explore</h4><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a></div>
+<div><h4>Services</h4><a href="../services/">Dining Tables</a><a href="../services/">Beds &amp; Headboards</a><a href="../services/">Shelving &amp; Storage</a><a href="../services/">Seating</a></div>
+<div><h4>Visit &amp; Contact</h4><p>1847 N Milwaukee Avenue, Chicago, IL 60647</p><a href="tel:+17735550340">(773) 555-0340</a><a href="mailto:hello@oakandironchicago.com">hello@oakandironchicago.com</a><div>Monday – Saturday<br><b>10:00 AM – 6:00 PM</b></div><div>Sunday<br><b>11:00 AM – 4:00 PM</b></div><div>Workshop tours<br><b>First Saturday monthly</b></div></div>
+</div><div class="credit"><span>© 2026 Oak &amp; Iron Furniture, Chicago, IL. All rights reserved.</span>
+<span>Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a></span></div></div></footer>
+<div class="mobilebar"><a href="tel:+17735550340">Call (773) 555-0340</a><a href="../contact/">Book a Visit</a></div>
+<script>
+const hdr=document.getElementById('hdr');addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>30),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,end=parseFloat(el.dataset.count),dec=String(el.dataset.count).includes('.')?1:0;let t0=null;
+const tick=t=>{if(!t0)t0=t;const k=Math.min((t-t0)/1400,1);el.textContent=(end*k).toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec});if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick);cio.unobserve(el)}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+</script></body></html>

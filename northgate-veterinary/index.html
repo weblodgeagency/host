@@ -1,135 +1,188 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Northgate Veterinary Care | Seattle, WA</title>
-<meta name="description" content="Northgate Veterinary Care in Seattle, WA. Northgate Veterinary Care looks after Seattle dogs and cats with advanced diagnostics, thoughtful pain management and appointments that never feel rushed — even on busy days.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<style>
-:root{--primary:#0369a1;--dark:#082f49;--accent:#f97316;--soft:#f0f9ff;--ink:#22252a;--muted:#5f6b76;--line:#e7e2d9;--radius:20px;--shadow:0 16px 38px rgba(0,0,0,.13)}
-*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
-body{font-family:'DM Sans',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:'DM Serif Display',serif;line-height:1.16;color:var(--dark)}
-a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}.section{padding:88px 0}
-.eyebrow{display:inline-block;background:var(--soft);color:var(--primary);padding:7px 16px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
-.section-head{max-width:660px;margin-bottom:48px}.section-head h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:12px}.section-head p{color:var(--muted);font-size:17.5px}
-.btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:700;font-size:16px;transition:.2s;border:2px solid transparent;text-align:center}
-.btn-main{background:var(--primary);color:#fff}.btn-main:hover{background:var(--dark);transform:translateY(-1px)}
-.btn-dark{background:var(--dark);color:#fff}.btn-dark:hover{opacity:.88}
-.btn-outline{background:#fff;color:var(--dark);border-color:var(--primary)}.btn-outline:hover{background:var(--soft)}
-.nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.nav-inner{max-width:1120px;margin:0 auto;padding:0 24px;min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{display:inline-flex;align-items:center;gap:11px;font-family:'DM Serif Display',serif;font-size:22px;font-weight:700;color:var(--dark)}
-.logo svg{flex-shrink:0}.nav-links{display:flex;gap:30px;list-style:none;font-weight:700;font-size:15px}
-.nav-links a{color:#3d454e}.nav-links a:hover{color:var(--primary)}.nav-cta{padding:11px 22px;font-size:15px;white-space:nowrap}
-.hero{background:linear-gradient(135deg,var(--soft) 0%,#fff 78%);border-radius:0 0 48px 48px}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:80px 0 96px}
-.hero h1{font-size:clamp(38px,5.4vw,56px);margin-bottom:18px}.hero h1 em{font-style:normal;color:var(--primary)}
-.hero p.lead{font-size:18.5px;color:var(--muted);max-width:530px;margin-bottom:30px}
-.hero-actions{display:flex;gap:14px;flex-wrap:wrap}.hero-note{margin-top:22px;font-size:14.5px;color:var(--muted);font-weight:600}
-.hero-note strong{color:var(--primary)}
-.hero-img{position:relative}.hero-img img{width:100%;height:480px;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}
-.hero-card{position:absolute;left:-14px;bottom:28px;background:#fff;border-radius:16px;padding:16px 20px;box-shadow:var(--shadow)}
-.hero-card b{font-family:'DM Serif Display',serif;color:var(--dark);display:block;font-size:16px;line-height:1.3}
-.hero-card span{font-size:13px;color:var(--muted)}.stars{color:var(--accent);font-size:16px;letter-spacing:2px;margin-bottom:6px}
-.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.service{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:var(--soft);transition:.2s}
-.service:hover{transform:translateY(-4px);box-shadow:var(--shadow);background:#fff}
-.service-num{width:46px;height:46px;border-radius:14px;background:var(--primary);color:#fff;display:grid;place-items:center;font-family:'DM Serif Display',serif;font-weight:700;font-size:18px;margin-bottom:18px}
-.service h3{font-size:20px;margin-bottom:8px}.service p{color:var(--muted);font-size:15.5px;margin-bottom:16px}
-.service-foot{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:14px}
-.price{font-family:'DM Serif Display',serif;font-weight:700;font-size:20px;color:var(--primary)}.price small{font-family:'DM Sans',sans-serif;font-size:12px;color:var(--muted);font-weight:600}
-.service-foot a{font-weight:700;font-size:14.5px;color:var(--dark);white-space:nowrap}.service-foot a:hover{color:var(--primary)}
-.about{background:var(--soft)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-.about-img img{width:100%;height:460px;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}
-.about h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:16px}.about p.body{color:var(--muted);font-size:17px;margin-bottom:22px}
-.checks{list-style:none;margin-bottom:30px}.checks li{padding:8px 0 8px 32px;position:relative;font-weight:600}
-.checks li::before{content:"✓";position:absolute;left:0;top:7px;width:22px;height:22px;border-radius:50%;background:var(--primary);color:#fff;font-size:13px;display:grid;place-items:center}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.stat{background:#fff;border-radius:16px;padding:18px;text-align:center}
-.stat b{font-family:'DM Serif Display',serif;font-size:24px;color:var(--primary);display:block}.stat span{font-size:13px;color:var(--muted);font-weight:600}
-.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.review{border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;background:#fff}
-.review p{font-size:16px;margin-bottom:18px}.review cite{font-style:normal;font-weight:700;color:var(--dark)}
-.review cite span{display:block;font-weight:500;font-size:14px;color:var(--muted)}
-.visit{background:var(--soft)}.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.visit-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 30px}
-.visit-card h3{font-size:22px;margin-bottom:18px}.hours{width:100%;border-collapse:collapse}
-.hours td{padding:9px 0;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right;font-weight:700;color:var(--dark)}
-.hours tr:last-child td{border-bottom:none}.visit-note{margin-top:18px;color:var(--muted);font-size:15px}
-.contact-line{margin-bottom:16px;color:var(--muted)}.contact-line strong{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--primary);margin-bottom:3px}
-.contact-line a{color:var(--dark);font-weight:700}.contact-line a:hover{color:var(--primary)}
-.cta{text-align:center}.cta h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:14px}
-.cta p{color:var(--muted);font-size:18px;max-width:580px;margin:0 auto 30px}
-.cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-footer{background:var(--dark);color:#cfd6cf;padding:48px 0 30px;font-size:14.5px}
-.footer-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.16)}
-.footer-brand{max-width:350px}.footer-brand .logo{color:#fff}.footer-brand p{margin-top:10px}
-.footer-col h4{color:#fff;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
-.footer-col a{display:block;margin-bottom:8px;color:#e3e8e3}.footer-col a:hover{color:#fff}
-.footer-bottom{padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-.footer-bottom a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
-@media(max-width:900px){.hero-grid,.about-grid,.visit-grid{grid-template-columns:1fr;gap:36px}.services-grid,.reviews-grid{grid-template-columns:repeat(2,1fr)}.hero-img img,.about-img img{height:340px}.section{padding:64px 0}.hero{border-radius:0 0 32px 32px}}
-@media(max-width:620px){.nav-links{display:none}.services-grid,.reviews-grid{grid-template-columns:1fr}.stats{gap:10px}.stat{padding:14px 8px}.hero-card{left:12px;right:12px;bottom:12px}.btn{width:100%}.hero-actions .btn{width:auto;flex:1 1 auto}.nav-cta{width:auto}}
-</style>
-</head>
-<body>
-<header class="nav"><div class="nav-inner">
-<a href="#" class="logo"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="9" fill="#0369a1"/><path d="M16 8v16M8 16h16" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/><circle cx="23.5" cy="8.5" r="2.2" fill="#f97316"/></svg>Northgate Veterinary Care</a>
-<nav aria-label="Main navigation"><ul class="nav-links">
-<li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#visit">Visit</a></li>
-</ul></nav>
-<a href="tel:+12065550314" class="btn btn-main nav-cta">(206) 555-0314</a>
-</div></header>
-<section class="hero"><div class="wrap"><div class="hero-grid">
-<div>
-<p class="eyebrow">Veterinary Care · Seattle, WA</p>
-<h1>Modern medicine, <em>calm visits,</em> honest advice.</h1>
-<p class="lead">Northgate Veterinary Care looks after Seattle dogs and cats with advanced diagnostics, thoughtful pain management and appointments that never feel rushed — even on busy days.</p>
-<div class="hero-actions"><a href="tel:+12065550314" class="btn btn-main">Call (206) 555-0314</a><a href="#services" class="btn btn-outline">See Services &amp; Prices</a></div>
-<p class="hero-note"><strong>Open 7 days</strong> · Online booking · Cat-only exam room</p>
-</div>
-<div class="hero-img"><img src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=1600&q=80" alt="Veterinarian caring for a dog during an examination">
-<div class="hero-card"><div class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div><b>4.8 out of 5</b><span>from 1,100+ client reviews</span></div></div>
-</div></div></section>
-<section id="services" class="section"><div class="wrap">
-<div class="section-head"><p class="eyebrow">Services &amp; Pricing</p><h2>Clear prices, no surprises.</h2><p>Everything below is priced up front. If your needs are different, call us and we will give you an honest quote before you commit to anything.</p></div>
-<div class="services-grid"><article class="service"><div class="service-num">1</div><h3>Comprehensive Exam</h3><p>Full physical exam with lifestyle, diet and behaviour discussion.</p><div class="service-foot"><span class="price">$85 <small>per visit</small></span><a href="tel:+12065550314">Book now &rarr;</a></div></article><article class="service"><div class="service-num">2</div><h3>Puppy &amp; Kitten Plans</h3><p>Vaccines, parasite prevention and growth checks through the first year.</p><div class="service-foot"><span class="price">$49 <small>per month</small></span><a href="tel:+12065550314">Book now &rarr;</a></div></article><article class="service"><div class="service-num">3</div><h3>Dentistry</h3><p>Cleaning, X-rays and extractions with dedicated anaesthesia monitoring.</p><div class="service-foot"><span class="price">from $420 <small>complete</small></span><a href="tel:+12065550314">Book now &rarr;</a></div></article><article class="service"><div class="service-num">4</div><h3>Surgery</h3><p>Soft-tissue surgery from lump removals to abdominal procedures.</p><div class="service-foot"><span class="price">from $650 <small>with estimate</small></span><a href="tel:+12065550314">Book now &rarr;</a></div></article><article class="service"><div class="service-num">5</div><h3>Allergy &amp; Skin Care</h3><p>Work-ups for itchy ears, paws and skin, with long-term control plans.</p><div class="service-foot"><span class="price">$95 <small>consult</small></span><a href="tel:+12065550314">Book now &rarr;</a></div></article><article class="service"><div class="service-num">6</div><h3>Travel Certificates</h3><p>Domestic and international health certificates and microchipping.</p><div class="service-foot"><span class="price">from $175 <small>per pet</small></span><a href="tel:+12065550314">Book now &rarr;</a></div></article></div>
-</div></section>
-<section id="about" class="section about"><div class="wrap"><div class="about-grid">
-<div class="about-img"><img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=1200&q=80" alt="Relaxed cat resting at home" loading="lazy"></div>
-<div><p class="eyebrow">About Us</p><h2>Built for Seattle pets — and their people.</h2><p class="body">Our Roosevelt Way clinic pairs ultrasound, digital imaging and a full surgical suite with a team that genuinely loves follow-up calls. You will always know what we found, what it costs, and what we recommend next.</p>
-<ul class="checks"><li>Ultrasound and digital X-ray on site</li><li>Dedicated feline exam room</li><li>Written treatment plans to take home</li></ul><div class="stats"><div class="stat"><b>7 days</b><span>Open every week</span></div><div class="stat"><b>12</b><span>Vets and nurses</span></div><div class="stat"><b>24 hrs</b><span>Most lab results back</span></div></div></div>
-</div></div></section>
-<section id="reviews" class="section"><div class="wrap">
-<div class="section-head"><p class="eyebrow">Reviews</p><h2>What our customers say.</h2><p>Rated 4.8 out of 5 from 1,100+ client reviews.</p></div>
-<div class="reviews-grid"><article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;The cat-only room made a huge difference. Our shy cat was examined without a single hiss.&rdquo;</p><cite>Megan T. <span>Maple Leaf · Cat owner</span></cite></article><article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Clear pricing, kind staff, and they emailed the full treatment plan before we decided anything.&rdquo;</p><cite>Jordan L. <span>Northgate · Dog owner</span></cite></article><article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;They caught a thyroid issue early at a routine senior check. I am so grateful for their thoroughness.&rdquo;</p><cite>Ellen W. <span>Green Lake · Senior cat</span></cite></article></div>
-</div></section>
-<section id="visit" class="section visit"><div class="wrap">
-<div class="section-head"><p class="eyebrow">Visit &amp; Contact</p><h2>Find us in Seattle.</h2><p>Two minutes from Northgate Station with free client parking, step-free access and a covered dog relief area.</p></div>
-<div class="visit-grid">
-<div class="visit-card"><h3>Opening Hours</h3><table class="hours"><tr><td>Monday – Friday</td><td>7:00 AM – 7:00 PM</td></tr><tr><td>Saturday</td><td>8:00 AM – 5:00 PM</td></tr><tr><td>Sunday</td><td>9:00 AM – 4:00 PM</td></tr></table><p class="visit-note">Holiday hours may vary — please call ahead on public holidays.</p></div>
-<div class="visit-card"><h3>Location &amp; Contact</h3>
-<p class="contact-line"><strong>Address</strong>11208 Roosevelt Way NE<br>Seattle, WA 98125</p>
-<p class="contact-line"><strong>Phone</strong><a href="tel:+12065550314">(206) 555-0314</a></p>
-<p class="contact-line" style="margin-bottom:0"><strong>Email</strong><a href="mailto:care@northgatevetcare.com">care@northgatevetcare.com</a></p>
-</div></div>
-</div></section>
-<section class="section cta"><div class="wrap">
-<p class="eyebrow">Northgate Veterinary Care · Seattle, WA</p><h2>Book a calmer vet visit.</h2><p>New patients are welcome seven days a week. Call us or send a message and we will find a time that suits you and your pet.</p>
-<div class="cta-actions"><a href="tel:+12065550314" class="btn btn-main">Call (206) 555-0314</a><a href="mailto:care@northgatevetcare.com" class="btn btn-dark">Email Us</a></div>
-</div></section>
-<footer><div class="wrap">
-<div class="footer-grid">
-<div class="footer-brand"><a href="#" class="logo"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="9" fill="#0369a1"/><path d="M16 8v16M8 16h16" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/><circle cx="23.5" cy="8.5" r="2.2" fill="#f97316"/></svg>Northgate Veterinary Care</a><p>Northgate Veterinary Care looks after Seattle dogs and cats with advanced diagnostics, thoughtful pain management and appointments that never feel rushed — even on busy days.</p></div>
-<div class="footer-col"><h4>Explore</h4><a href="#services">Services &amp; Pricing</a><a href="#about">About Us</a><a href="#reviews">Reviews</a><a href="#visit">Visit &amp; Contact</a></div>
-<div class="footer-col"><h4>Contact</h4><a href="tel:+12065550314">(206) 555-0314</a><a href="mailto:care@northgatevetcare.com">care@northgatevetcare.com</a><a href="#visit">11208 Roosevelt Way NE, Seattle, WA 98125</a></div>
-</div>
-<div class="footer-bottom"><span>&copy; 2026 Northgate Veterinary Care, Seattle, WA. All rights reserved.</span>
-<span>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></span></div>
-</div></footer>
-</body>
-</html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home — Northgate Veterinary Care, Seattle, WA</title>
+<meta name="description" content="Northgate Veterinary Care in Seattle, WA. Northgate Veterinary Care looks after Seattle dogs and cats with advanced diagnostics, thoughtful pain management and ap">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>:root{--head:'Sora',sans-serif;--body:'Inter',sans-serif;--brand:#0b6e8c;--deep:#0a2e3f;--ink:#14313d;--muted:#52707c;--bg:#f7fbfd;--card:#fff;--line:#dce9ee;--tint:#e0f2f7;--tintbg:linear-gradient(120deg,#e6f4f8,#eefaf3);--grad:linear-gradient(120deg,#0b6e8c,#12a3a0);--shadow:rgba(11,110,140,.45);--headerbg:rgba(247,251,253,.94)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.65;overflow-x:hidden}
+.wrap{width:min(94%,1680px);margin:0 auto}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--head);line-height:1.12;font-weight:700}
+h1{font-size:clamp(2.6rem,5.2vw,4.6rem);letter-spacing:-.01em}
+h2{font-size:clamp(2rem,3.6vw,3.1rem)}
+h3{font-size:1.3rem}
+section{padding:clamp(4rem,7vw,6.5rem) 0}
+.eyebrow{display:inline-block;text-transform:uppercase;letter-spacing:.16em;font-size:.8rem;font-weight:700;color:var(--brand);background:var(--tint);padding:.45rem 1rem;border-radius:999px;margin-bottom:1.2rem}
+.lead{font-size:1.18rem;color:var(--muted);max-width:62ch}
+.btn{display:inline-flex;align-items:center;gap:.55rem;background:var(--grad);color:#fff;font-weight:700;padding:1rem 1.9rem;border-radius:999px;transition:.3s;box-shadow:0 12px 28px -10px var(--shadow)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 18px 34px -10px var(--shadow)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--brand);color:var(--brand)}
+.stars{color:#f5a623;letter-spacing:.15em}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+header{position:sticky;top:0;z-index:50;background:var(--headerbg);backdrop-filter:blur(10px);transition:.3s}
+header.scrolled{box-shadow:0 10px 30px -14px rgba(0,0,0,.25)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:1rem 0}
+.logo{display:flex;align-items:center;gap:.8rem}
+.logo .word{font-family:var(--head);font-weight:700;font-size:1.28rem;line-height:1.1}
+.logo .word small{display:block;font-family:var(--body);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--brand);font-weight:700}
+.menu{display:flex;gap:2rem;font-weight:600}
+.menu a{padding:.4rem 0;position:relative}
+.menu a.active{color:var(--brand)}
+.menu a.active:after{content:'';position:absolute;left:0;right:0;bottom:0;height:3px;border-radius:3px;background:var(--grad)}
+.burger{display:none;background:none;border:0;font-size:1.7rem;cursor:pointer;color:var(--ink)}
+.mobile-menu{display:none;flex-direction:column;gap:.4rem;padding:0 0 1.2rem;font-weight:600}
+.mobile-menu.open{display:flex}
+.mobile-menu a{padding:.7rem .4rem;border-top:1px solid var(--line)}
+.trust{display:flex;flex-wrap:wrap;gap:1rem 2.6rem;font-weight:600}
+.trust span{display:flex;align-items:center;gap:.55rem}
+.trust i{font-style:normal;color:var(--brand)}
+.grid{display:grid;gap:1.6rem}
+.cards{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:2rem;transition:.35s}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 44px -20px rgba(0,0,0,.28)}
+.card .price{font-family:var(--head);font-size:2rem;color:var(--brand);margin:.7rem 0 .2rem}
+.card .per{color:var(--muted);font-size:.92rem}
+.card p{color:var(--muted);margin-top:.6rem}
+.card a.more{display:inline-block;margin-top:1.1rem;font-weight:700;color:var(--brand)}
+.steps{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.step{background:var(--card);border-radius:22px;padding:2.2rem;border:1px solid var(--line)}
+.step .num{width:52px;height:52px;border-radius:16px;background:var(--grad);color:#fff;display:grid;place-items:center;font-family:var(--head);font-size:1.4rem;margin-bottom:1.1rem}
+.review{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:2rem;transition:.35s}
+.review:hover{transform:translateY(-5px);box-shadow:0 22px 40px -20px rgba(0,0,0,.25)}
+.review p{margin:.8rem 0 1.3rem;color:var(--ink)}
+.who{display:flex;align-items:center;gap:.9rem}
+.avatar{width:50px;height:50px;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font-weight:700;font-size:1.15rem;flex:none}
+.who small{display:block;color:var(--muted)}
+.cta{background:var(--deep);color:#fff;border-radius:0}
+.cta h2{color:#fff}.cta .lead{color:rgba(255,255,255,.82)}
+.cta .row{display:flex;flex-wrap:wrap;gap:2rem;align-items:center;justify-content:space-between}
+footer{background:var(--deep);color:rgba(255,255,255,.85);padding:4.5rem 0 2rem}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1.3fr;gap:2.5rem}
+footer h4{color:#fff;font-family:var(--head);margin-bottom:1rem;font-size:1.1rem}
+footer a{display:block;padding:.28rem 0}
+footer a:hover{color:#fff}
+footer .credit{border-top:1px solid rgba(255,255,255,.18);margin-top:3rem;padding-top:1.6rem;text-align:center}
+footer .credit a{display:inline;color:#fff;font-weight:700}
+footer .logo .word{color:#fff}
+.mobile-bar{display:none}
+.faq{border:1px solid var(--line);border-radius:18px;margin-bottom:1rem;background:var(--card);overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;padding:1.3rem 1.6rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.faq-a p{padding:0 1.6rem 1.4rem;color:var(--muted)}
+.faq.open .faq-a{max-height:300px}
+form.book{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:2.4rem}
+form.book label{display:block;font-weight:700;margin:1.1rem 0 .4rem}
+form.book input,form.book select,form.book textarea{width:100%;padding:.95rem 1.1rem;border:1.5px solid var(--line);border-radius:14px;font:inherit;background:var(--bg);color:var(--ink)}
+form.book button{margin-top:1.6rem;border:0;cursor:pointer;font:inherit}
+.thanks{text-align:center;padding:2rem 0}
+.page-hero{padding:clamp(3.5rem,6vw,5.5rem) 0 clamp(2.5rem,4vw,4rem);background:var(--tintbg)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.6rem;text-align:center}
+.stat b{font-family:var(--head);font-size:clamp(2.2rem,4vw,3.2rem);color:var(--brand);display:block}
+.stat span{color:var(--muted);font-weight:600}
+.checks{list-style:none}
+.checks li{padding:.55rem 0 .55rem 2.2rem;position:relative;font-weight:600}
+.checks li:before{content:'✓';position:absolute;left:0;top:.45rem;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font-size:.85rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.split img{border-radius:26px;box-shadow:0 30px 60px -28px rgba(0,0,0,.4)}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:.8rem 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:700}
+@media(max-width:900px){
+ .menu,.nav .btn{display:none}.burger{display:block}
+ .split{grid-template-columns:1fr}
+ footer .cols{grid-template-columns:1fr 1fr}
+ .mobile-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--deep);padding:.7rem 4%;gap:.8rem}
+ .mobile-bar a{flex:1;text-align:center;padding:.9rem;border-radius:999px;font-weight:700;color:#fff;background:var(--grad)}
+ .mobile-bar a.alt{background:rgba(255,255,255,.14)}
+ body{padding-bottom:74px}
+}
+@media(max-width:560px){footer .cols{grid-template-columns:1fr}}
+
+header{position:fixed;left:0;right:0;background:transparent}
+header.scrolled{background:var(--headerbg)}
+header:not(.scrolled) .menu a,header:not(.scrolled) .logo .word,header:not(.scrolled) .burger{color:#fff}
+header:not(.scrolled) .logo .word small{color:#a8e6e2}
+.hero{position:relative;min-height:96vh;display:flex;align-items:center;color:#fff;text-align:center;padding:9rem 0 6rem}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,38,52,.72),rgba(6,38,52,.45) 55%,rgba(6,38,52,.78))}
+.hero .wrap{position:relative;max-width:min(94%,1680px)}
+.hero .lead{color:rgba(255,255,255,.9);margin:1.5rem auto 2.2rem}
+.hero .btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.hero .btn.ghost{color:#fff;border-color:rgba(255,255,255,.6)}
+.hero .eyebrow{background:rgba(255,255,255,.16);color:#c9f2ef}
+.statsband{background:var(--deep);color:#fff;padding:3.2rem 0}
+.statsband .stat b{color:#5fd8d2}.statsband .stat span{color:rgba(255,255,255,.75)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center;margin-bottom:clamp(3rem,6vw,5rem)}
+.row img{border-radius:26px;box-shadow:0 30px 60px -28px rgba(0,0,0,.4)}
+.row.flip>*:first-child{order:2}
+.price-line{font-family:var(--head);font-size:1.6rem;color:var(--brand);margin:.6rem 0}
+.band{background:var(--tintbg)}
+.page-hero{padding-top:9rem}
+@media(max-width:900px){.row{grid-template-columns:1fr}.row.flip>*:first-child{order:0}}
+</style></head><body><header><div class="wrap"><div class="nav">
+<a href="./"><span class="logo"><svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><defs><linearGradient id="lgh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b6e8c"/><stop offset="1" stop-color="#12a3a0"/></linearGradient></defs><circle cx="26" cy="26" r="24" fill="url(#lgh)"/><circle cx="26" cy="26" r="20.5" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.6"/><g fill="#fff"><ellipse cx="26" cy="33" rx="8" ry="6.6"/><circle cx="16.5" cy="25.5" r="3.8"/><circle cx="22" cy="20.5" r="4.1"/><circle cx="30" cy="20.5" r="4.1"/><circle cx="35.5" cy="25.5" r="3.8"/></g></svg><span class="word">Northgate<small>Veterinary Care · Seattle</small></span></span></a>
+<nav class="menu"><a href="./" class="active">Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a></nav>
+<a class="btn" href="tel:+12065550314">Call (206) 555-0314</a>
+<button class="burger" aria-label="Menu">☰</button></div>
+<nav class="mobile-menu"><a href="./" class="active">Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a><a href="tel:+12065550314">Call (206) 555-0314</a></nav>
+</div></header><section class="hero"><img class="bg" src="https://images.unsplash.com/photo-1519052537078-e6302a4968d4?q=80&w=2000&auto=format&fit=crop" alt="Northgate Veterinary Care"><div class="shade"></div>
+<div class="wrap reveal"><span class="eyebrow">Veterinary Care · Seattle, WA</span><h1>Modern medicine, calm visits, honest advice.</h1>
+<p class="lead">Northgate Veterinary Care looks after Seattle dogs and cats with advanced diagnostics, thoughtful pain management and appointments that never feel rushed — even on busy days.</p><div class="btns"><a class="btn" href="tel:+12065550314">Call (206) 555-0314 →</a>
+<a class="btn ghost" href="services/">See Services &amp; Prices</a></div>
+<p style="margin-top:1.6rem"><span class="stars">★★★★★</span> <b>4.8 out of 5</b> from 1,100+ client reviews</p></div></section>
+<div class="statsband"><div class="wrap"><div class="stats"><div class="stat reveal"><b><span class="count" data-to="7" data-suf="">0</span></b><span>Days open every week</span></div><div class="stat reveal"><b><span class="count" data-to="12" data-suf="">0</span></b><span>Vets and nurses</span></div><div class="stat reveal"><b><span class="count" data-to="24" data-suf="">0</span></b><span>Hours for most lab results</span></div><div class="stat reveal"><b><span class="count" data-to="1100" data-suf="+">0</span></b><span>Client reviews</span></div></div></div></div><section><div class="wrap"><span class="eyebrow">Services &amp; Pricing</span>
+<h2 style="margin-bottom:1rem">Clear prices, no surprises.</h2>
+<p class="lead" style="margin-bottom:3rem">Everything is priced up front. If your needs are different, call us and we will give you an honest quote before you commit to anything.</p>
+<div class="row reveal"><img src="https://images.unsplash.com/photo-1511044568932-338cba0ad803?q=80&w=1600&auto=format&fit=crop" alt="Comprehensive Exam at Northgate Veterinary Care">
+<div><span class="eyebrow">Comprehensive Exam</span><h2>Comprehensive Exam</h2><div class="price-line">$85 <small style="font-size:1rem;color:var(--muted)">per visit</small></div>
+<p class="lead">Full physical exam with lifestyle, diet and behaviour discussion.</p><p style="margin-top:1.4rem"><a class="btn" href="contact/">Book now →</a></p></div></div><div class="row flip reveal"><img src="https://images.unsplash.com/photo-1529472119196-cb724127a98e?q=80&w=1600&auto=format&fit=crop" alt="Puppy &amp; Kitten Plans at Northgate Veterinary Care">
+<div><span class="eyebrow">Puppy &amp; Kitten Plans</span><h2>Puppy &amp; Kitten Plans</h2><div class="price-line">$49 <small style="font-size:1rem;color:var(--muted)">per month</small></div>
+<p class="lead">Vaccines, parasite prevention and growth checks through the first year.</p><p style="margin-top:1.4rem"><a class="btn" href="contact/">Book now →</a></p></div></div><div class="grid cards"><article class="card reveal"><h3>Comprehensive Exam</h3><div class="price">$85</div><div class="per">per visit</div><p>Full physical exam with lifestyle, diet and behaviour discussion.</p><a class="more" href="contact/">Book now →</a></article><article class="card reveal"><h3>Puppy &amp; Kitten Plans</h3><div class="price">$49</div><div class="per">per month</div><p>Vaccines, parasite prevention and growth checks through the first year.</p><a class="more" href="contact/">Book now →</a></article><article class="card reveal"><h3>Dentistry</h3><div class="price">from $420</div><div class="per">complete</div><p>Cleaning, X-rays and extractions with dedicated anaesthesia monitoring.</p><a class="more" href="contact/">Book now →</a></article><article class="card reveal"><h3>Surgery</h3><div class="price">from $650</div><div class="per">with estimate</div><p>Soft-tissue surgery from lump removals to abdominal procedures.</p><a class="more" href="contact/">Book now →</a></article><article class="card reveal"><h3>Allergy &amp; Skin Care</h3><div class="price">$95</div><div class="per">consult</div><p>Work-ups for itchy ears, paws and skin, with long-term control plans.</p><a class="more" href="contact/">Book now →</a></article><article class="card reveal"><h3>Travel Certificates</h3><div class="price">from $175</div><div class="per">per pet</div><p>Domestic and international health certificates and microchipping.</p><a class="more" href="contact/">Book now →</a></article></div></div></section><section class="band"><div class="wrap"><span class="eyebrow">How It Works</span>
+<h2 style="margin-bottom:2.6rem">Three easy steps to a calmer visit.</h2><div class="grid steps">
+<div class="step reveal"><div class="num">1</div><h3>Book in minutes</h3><p style="color:var(--muted)">Call (206) 555-0314 or send the booking form. Tell us what is worrying you — we will suggest the right appointment length.</p></div>
+<div class="step reveal"><div class="num">2</div><h3>Unhurried examination</h3><p style="color:var(--muted)">A thorough nose-to-tail check, honest options in plain language, and a clear estimate before any treatment begins.</p></div>
+<div class="step reveal"><div class="num">3</div><h3>Follow-up that happens</h3><p style="color:var(--muted)">We call you ourselves with results and check in after treatment, so nothing is left hanging.</p></div>
+</div></div></section><section><div class="wrap"><div class="split">
+<img class="reveal" src="https://images.unsplash.com/photo-1513360371669-4adf3dd7dff8?q=80&w=1600&auto=format&fit=crop" alt="Inside Northgate Veterinary Care">
+<div class="reveal"><span class="eyebrow">About Us</span><h2>Built for Seattle pets — and their people.</h2>
+<p class="lead" style="margin:1.2rem 0">Our Roosevelt Way clinic pairs ultrasound, digital imaging and a full surgical suite with a team that genuinely loves follow-up calls. You will always know what we found, what it costs, and what we recommend next.</p>
+<ul class="checks"><li>Ultrasound and digital X-ray on site</li><li>Dedicated feline exam room</li><li>Written treatment plans to take home</li><li>Open seven days a week</li></ul>
+<p style="margin-top:1.8rem"><a class="btn" href="about/">Meet the practice →</a></p></div>
+</div></div></section><section class="band"><div class="wrap"><span class="eyebrow">Reviews</span>
+<h2 style="margin-bottom:.8rem">What our clients say.</h2>
+<p class="lead" style="margin-bottom:2.6rem"><span class="stars">★★★★★</span> Rated 4.8 out of 5 from 1,100+ reviews. Serving Northgate, Maple Leaf, Green Lake, Lake City and greater Seattle.</p>
+<div class="grid cards"><article class="review reveal"><div class="stars">★★★★★</div><p>“The cat-only room made a huge difference. Our shy cat was examined without a single hiss.”</p>
+<div class="who"><span class="avatar">M</span><span><b>Megan T.</b><small>Maple Leaf · Cat owner</small></span></div></article><article class="review reveal"><div class="stars">★★★★★</div><p>“Clear pricing, kind staff, and they emailed the full treatment plan before we decided anything.”</p>
+<div class="who"><span class="avatar">J</span><span><b>Jordan L.</b><small>Northgate · Dog owner</small></span></div></article><article class="review reveal"><div class="stars">★★★★★</div><p>“They caught a thyroid issue early at a routine senior check. I am so grateful for their thoroughness.”</p>
+<div class="who"><span class="avatar">E</span><span><b>Ellen W.</b><small>Green Lake · Senior cat</small></span></div></article></div>
+<p style="margin-top:2rem"><a class="btn ghost" href="reviews/">Read more reviews →</a></p></div></section><section class="cta"><div class="wrap"><div class="row reveal">
+<div><h2>Book a calmer vet visit.</h2><p class="lead" style="margin-top:1rem">New patients are welcome seven days a week. Call us or send a message and we will find a time that suits you and your pet.</p></div>
+<div style="display:flex;gap:1rem;flex-wrap:wrap"><a class="btn" href="tel:+12065550314">Call (206) 555-0314 →</a>
+<a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.5)" href="contact/">Book online</a></div>
+</div></div></section><footer><div class="wrap"><div class="cols">
+<div><span class="logo"><svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><defs><linearGradient id="lgf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b6e8c"/><stop offset="1" stop-color="#12a3a0"/></linearGradient></defs><circle cx="26" cy="26" r="24" fill="url(#lgf)"/><circle cx="26" cy="26" r="20.5" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.6"/><g fill="#fff"><ellipse cx="26" cy="33" rx="8" ry="6.6"/><circle cx="16.5" cy="25.5" r="3.8"/><circle cx="22" cy="20.5" r="4.1"/><circle cx="30" cy="20.5" r="4.1"/><circle cx="35.5" cy="25.5" r="3.8"/></g></svg><span class="word">Northgate<small>Veterinary Care · Seattle</small></span></span><p style="margin-top:1.2rem">Northgate Veterinary Care looks after Seattle dogs and cats with advanced diagnostics, thoughtful pain management and appointments that never feel rushed — even on busy days.</p></div>
+<div><h4>Explore</h4><a href="./">Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a></div>
+<div><h4>Services</h4><a href="services/">Comprehensive Exam</a><a href="services/">Puppy &amp; Kitten Plans</a><a href="services/">Dentistry</a><a href="services/">Surgery</a></div>
+<div><h4>Contact</h4><a href="tel:+12065550314">(206) 555-0314</a><a href="mailto:care@northgatevetcare.com">care@northgatevetcare.com</a><p>11208 Roosevelt Way NE, Seattle, WA 98125</p><p style="margin-top:.6rem">Serving Northgate, Maple Leaf, Green Lake, Lake City and greater Seattle.</p></div>
+</div><p class="credit">© 2026 Northgate Veterinary Care. All rights reserved.<br>Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a></p></div></footer>
+<div class="mobile-bar"><a href="tel:+12065550314">Call now</a><a class="alt" href="contact/">Book a visit</a></div>
+<script>
+var h=document.querySelector('header');addEventListener('scroll',function(){h.classList.toggle('scrolled',scrollY>10)});
+var b=document.querySelector('.burger'),m=document.querySelector('.mobile-menu');
+if(b){b.addEventListener('click',function(){m.classList.toggle('open')})}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+document.querySelectorAll('.count').forEach(function(el){var t=parseFloat(el.dataset.to),d=el.dataset.dec?1:0,suf=el.dataset.suf||'';
+var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){o.disconnect();var st=null;
+function step(ts){if(!st)st=ts;var p=Math.min((ts-st)/1400,1);el.textContent=(t*p).toFixed(d)+suf;if(p<1)requestAnimationFrame(step)}
+requestAnimationFrame(step)}});o.observe(el)});
+document.querySelectorAll('.faq-q').forEach(function(q){q.addEventListener('click',function(){q.parentElement.classList.toggle('open')})});
+var f=document.querySelector('form.book');if(f){f.addEventListener('submit',function(e){e.preventDefault();
+f.innerHTML='<div class="thanks"><h3>Thank you — request received.</h3><p>We will call you back shortly to confirm your appointment. If it is urgent, please phone us now.</p></div>'})}
+</script></body></html>

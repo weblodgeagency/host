@@ -1,0 +1,158 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reviews — Northstar Moving Co., Hartford</title><meta name="description" content="4.8 average rating. See why Hartford families trust Northstar Moving Co. for local, senior, packing and long-distance moves.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:#22304a;background:#f4f7fc;line-height:1.65;overflow-x:hidden}
+.wrap{width:min(94%,1680px);margin:0 auto}
+h1,h2,h3{font-family:Sora,sans-serif;line-height:1.1;color:#0b1d3a}
+h1{font-size:clamp(2.8rem,6vw,5.2rem);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(2.1rem,3.8vw,3.3rem);font-weight:800;letter-spacing:-.015em}
+h3{font-size:1.3rem;font-weight:700}
+.eyebrow{text-transform:uppercase;letter-spacing:.24em;font-size:.78rem;font-weight:700;color:#0284c7;margin-bottom:1rem}
+.lead{font-size:1.16rem;color:#4b5b78;max-width:64ch}
+section{padding:clamp(4rem,8vw,7.5rem) 0}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(135deg,#38bdf8,#2563eb);color:#fff;font-weight:700;padding:1rem 2rem;border-radius:999px;border:0;cursor:pointer;font-size:1rem;transition:.25s;box-shadow:0 12px 28px rgba(37,99,235,.32)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 18px 36px rgba(37,99,235,.4)}
+.btn.light{background:#fff;color:#0b1d3a;box-shadow:0 12px 28px rgba(0,0,0,.25)}
+.btn.outline{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.85)}
+.btn.big{padding:1.12rem 2.5rem;font-size:1.06rem}
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:.3s}
+header .nav{display:flex;align-items:center;gap:2rem;padding:1.1rem 0}
+header.scrolled{background:rgba(11,29,58,.96);backdrop-filter:blur(10px);box-shadow:0 10px 34px rgba(11,29,58,.35)}
+header.solid{background:rgba(11,29,58,.97)}
+.logo{display:flex;align-items:center;gap:.8rem;margin-right:auto}
+.logo .mark{width:52px;height:52px}
+.wordmark{font-family:Sora,sans-serif;font-weight:800;font-size:1.5rem;color:#fff;line-height:1}
+.wordmark span{color:#facc15}
+.wordmark small{display:block;font-size:.66rem;letter-spacing:.36em;color:#9fc7ee;font-weight:700;margin-top:.28rem}
+.menu{display:flex;gap:2rem;font-weight:600;color:#e6eefb}
+.menu a{padding:.4rem 0;border-bottom:3px solid transparent;transition:.2s}
+.menu a:hover,.menu a.active{color:#facc15;border-color:#facc15}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:.6rem}
+.burger span{display:block;width:26px;height:3px;background:#fff;margin:5px 0;border-radius:2px}
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;color:#fff;padding:9rem 0 7rem}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,29,58,.62),rgba(11,29,58,.45) 45%,rgba(11,29,58,.82))}
+.hero .wrap{position:relative;z-index:2}
+.hero h1{color:#fff}
+.hero .eyebrow{color:#facc15}
+.hero p.sub{font-size:1.25rem;color:#dbe7fa;max-width:62ch;margin:1.6rem auto 2.4rem}
+.hero-cta{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.hero .trustline{margin-top:2.2rem;font-weight:600;color:#cfe0f7}
+.stars{color:#facc15;letter-spacing:.15em}
+.statsband{background:#0b1d3a;color:#fff;padding:3.2rem 0}
+.statsband .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center}
+.statsband b{font-family:Sora;font-size:clamp(2.2rem,4vw,3.4rem);display:block;color:#fff}
+.statsband b em{font-style:normal;color:#facc15}
+.statsband span{color:#9fc7ee;font-weight:600}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5.5rem);align-items:center;padding:clamp(2.2rem,4vw,3.6rem) 0}
+.row img{border-radius:28px;height:460px;width:100%;object-fit:cover;box-shadow:0 28px 56px rgba(11,29,58,.22)}
+.row.flip img{order:2}
+.row p{color:#4b5b78;margin:1rem 0 1.4rem;font-size:1.08rem}
+.price{font-family:Sora;font-weight:800;font-size:1.35rem;color:#0284c7}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;margin-top:3rem}
+.card{background:#fff;border-radius:24px;padding:2.3rem;box-shadow:0 8px 28px rgba(11,29,58,.08);transition:.3s;border-bottom:5px solid #38bdf8}
+.card:hover{transform:translateY(-8px);box-shadow:0 26px 48px rgba(11,29,58,.15)}
+.card .ic{width:58px;height:58px;border-radius:18px;background:linear-gradient(135deg,#e0f2fe,#dbeafe);display:grid;place-items:center;font-size:1.7rem;margin-bottom:1.2rem}
+.card p{color:#4b5b78;margin:.7rem 0 1.2rem}
+table.rates{width:100%;border-collapse:collapse;background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 14px 40px rgba(11,29,58,.1);margin-top:3rem}
+table.rates th{background:#0b1d3a;color:#fff;font-family:Sora;text-align:left;padding:1.2rem 1.8rem}
+table.rates td{padding:1.15rem 1.8rem;border-top:1px solid #e3ebf7}
+table.rates td:last-child{font-family:Sora;font-weight:800;color:#0284c7;white-space:nowrap}
+.check{list-style:none;margin-top:1.6rem;display:grid;gap:.9rem}
+.check li{padding-left:2.1rem;position:relative;font-weight:600}
+.check li:before{content:"★";position:absolute;left:0;color:#eab308;font-size:1.05rem}
+.wall{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;margin-top:3rem}
+.rcard{background:#fff;border-radius:24px;padding:2.2rem;box-shadow:0 8px 28px rgba(11,29,58,.08);transition:.3s}
+.rcard:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(11,29,58,.14)}
+.rhead{display:flex;gap:1rem;align-items:center;margin-bottom:.8rem}
+.avatar{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#0b1d3a,#1d4ed8);color:#facc15;display:grid;place-items:center;font-family:Sora;font-weight:800;font-size:1.25rem;flex:none}
+.rhead small{display:block;color:#7c8dab}
+.rcard p{color:#3c4c68;margin-top:.6rem}
+.faq{max-width:min(94%,1680px);margin:3rem auto 0}
+.faq .item{background:#fff;border-radius:18px;margin-bottom:1rem;box-shadow:0 5px 20px rgba(11,29,58,.07);overflow:hidden}
+.faq button{width:100%;text-align:left;background:none;border:0;padding:1.4rem 1.8rem;font:700 1.05rem Sora;color:#0b1d3a;cursor:pointer;display:flex;justify-content:space-between;gap:1rem}
+.faq button span{color:#0284c7;font-size:1.4rem;transition:.25s}
+.faq .ans{max-height:0;overflow:hidden;transition:max-height .35s}
+.faq .ans p{padding:0 1.8rem 1.5rem;color:#4b5b78}
+.faq .item.open .ans{max-height:260px}
+.faq .item.open button span{transform:rotate(45deg)}
+.cta{position:relative;color:#fff;text-align:center;overflow:hidden}
+.cta .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cta:after{content:"";position:absolute;inset:0;background:rgba(11,29,58,.86)}
+.cta .wrap{position:relative;z-index:2}
+.cta h2{color:#fff}
+.cta p{color:#cfe0f7;margin:1.2rem auto 2.2rem;max-width:60ch;font-size:1.12rem}
+.pagehero{position:relative;color:#fff;text-align:center;padding:11rem 0 6rem;overflow:hidden}
+.pagehero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pagehero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,29,58,.72),rgba(11,29,58,.6))}
+.pagehero .wrap{position:relative;z-index:2}
+.pagehero h1{color:#fff;font-size:clamp(2.6rem,5.4vw,4.4rem)}
+.pagehero .lead{color:#dbe7fa;margin:1.3rem auto 0}
+.pagehero .eyebrow{color:#facc15}
+form.quote{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;background:#fff;padding:2.6rem;border-radius:28px;box-shadow:0 22px 54px rgba(11,29,58,.14)}
+form.quote label{font-weight:600;font-size:.95rem;color:#0b1d3a;display:block}
+form.quote input,form.quote select,form.quote textarea{width:100%;margin-top:.45rem;padding:.95rem 1.1rem;border:2px solid #dbe5f3;border-radius:14px;font:inherit;background:#f8fbff;transition:.2s}
+form.quote input:focus,form.quote select:focus,form.quote textarea:focus{outline:none;border-color:#38bdf8;background:#fff}
+.full{grid-column:1/-1}
+.formnote{grid-column:1/-1;text-align:center;color:#7c8dab;font-size:.9rem}
+.thanks{grid-column:1/-1;text-align:center;padding:2rem 0}
+.info-card{background:#fff;border-radius:24px;padding:2.2rem;box-shadow:0 8px 28px rgba(11,29,58,.08);margin-bottom:1.4rem}
+.info-card h3{margin-bottom:.6rem}
+.info-card a{color:#0284c7;font-weight:700}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4.5rem);align-items:start}
+footer{background:#071426;color:#a9c2e4;padding:4.5rem 0 2rem}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:3rem}
+footer h4{font-family:Sora;color:#fff;margin-bottom:1.1rem}
+footer a{display:block;padding:.32rem 0;transition:.2s}
+footer a:hover{color:#facc15}
+.foot-bottom{border-top:1px solid #1b3358;margin-top:3rem;padding-top:1.6rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.92rem}
+.credit a{display:inline;color:#facc15;font-weight:700}
+.mobilebar{display:none}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media(max-width:1020px){.svc-grid,.wall{grid-template-columns:1fr 1fr}.statsband .wrap{grid-template-columns:1fr 1fr}.foot{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){
+.menu{display:none;position:absolute;top:100%;left:0;right:0;background:#0b1d3a;flex-direction:column;padding:1.4rem 4%;gap:1.1rem;box-shadow:0 24px 40px rgba(11,29,58,.4)}
+.menu.open{display:flex}.burger{display:block}header .btn{display:none}
+.row,.split{grid-template-columns:1fr}.row.flip img{order:0}.row img{height:320px}
+.svc-grid,.wall{grid-template-columns:1fr}form.quote{grid-template-columns:1fr;padding:1.8rem}
+table.rates td,table.rates th{padding:1rem}
+.mobilebar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;box-shadow:0 -8px 30px rgba(11,29,58,.35)}
+.mobilebar a{padding:1.05rem;text-align:center;font-weight:800;font-family:Sora}
+.mobilebar a:first-child{background:#0b1d3a;color:#fff}
+.mobilebar a:last-child{background:linear-gradient(135deg,#38bdf8,#2563eb);color:#fff}
+body{padding-bottom:58px}.foot{grid-template-columns:1fr}}
+</style></head><body><header><div class="wrap nav"><a class="logo" href="../"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="ng" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs><circle cx="24" cy="24" r="22" fill="#0b1d3a"/><circle cx="24" cy="24" r="21" fill="none" stroke="url(#ng)" stroke-width="2"/><path d="M24 7l3.2 13.8L41 24l-13.8 3.2L24 41l-3.2-13.8L7 24l13.8-3.2z" fill="#facc15"/><circle cx="24" cy="24" r="3" fill="#0b1d3a"/></svg><span class="wordmark">North<span>star</span><small>MOVING CO.</small></span></a>
+<nav class="menu"><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/" class="active">Reviews</a><a href="../contact/">Contact</a></nav>
+<a class="btn" href="../contact/">Free Quote →</a>
+<button class="burger" aria-label="Menu"><span></span><span></span><span></span></button></div></header><section class="pagehero" style="background:linear-gradient(135deg,#0b1d3a,#1d4ed8)">
+<div class="wrap"><p class="eyebrow rv in">Reviews</p><h1 class="rv in">Hartford moves<br>with Northstar.</h1>
+<p class="lead rv in"><span class="stars" aria-label="5 star rating">★★★★★</span> <strong>4.8 average rating</strong> across 6,500+ completed moves.</p></div></section>
+<section><div class="wrap"><div class="wall" style="margin-top:0"><article class="rcard rv"><div class="rhead"><span class="avatar">R</span><div><strong>Rachel M.</strong><small>West Hartford · Local move</small></div></div><span class="stars" aria-label="5 star rating">★★★★★</span><p>“From quote to last box, everything went exactly as promised. The crew was polite, quick, and careful with our antiques. Best moving experience we’ve ever had.”</p></article><article class="rcard rv"><div class="rhead"><span class="avatar">J</span><div><strong>James L.</strong><small>Glastonbury · Senior move</small></div></div><span class="stars" aria-label="5 star rating">★★★★★</span><p>“They moved my mother into her new apartment with real patience and kindness. They even hung her pictures. I can’t thank them enough.”</p></article><article class="rcard rv"><div class="rhead"><span class="avatar">S</span><div><strong>Sofia D.</strong><small>Hartford · Long-distance move</small></div></div><span class="stars" aria-label="5 star rating">★★★★★</span><p>“Flat-rate quote for our move to Boston, and the final bill was the same number. On time both ends, nothing damaged, crew was great.”</p></article><article class="rcard rv"><div class="rhead"><span class="avatar">M</span><div><strong>Mark & Erin P.</strong><small>Manchester · Local move</small></div></div><span class="stars" aria-label="5 star rating">★★★★★</span><p>“Booked the weekday discount and saved real money. Three movers, four hours, zero scratches on the hardwood.”</p></article><article class="rcard rv"><div class="rhead"><span class="avatar">H</span><div><strong>Helen K.</strong><small>Farmington · Packing & storage</small></div></div><span class="stars" aria-label="5 star rating">★★★★★</span><p>“They packed our whole colonial, stored it for two months, and delivered everything labeled and intact. Remarkably organized.”</p></article><article class="rcard rv"><div class="rhead"><span class="avatar">D</span><div><strong>David O.</strong><small>New Britain · Office relocation</small></div></div><span class="stars" aria-label="5 star rating">★★★★★</span><p>“Our office moved over one weekend and opened Monday like nothing happened. Desks, servers, files — all exactly where they belonged.”</p></article><article class="rcard rv"><div class="rhead"><span class="avatar">G</span><div><strong>Grace N.</strong><small>Simsbury · Local move</small></div></div><span class="stars" aria-label="5 star rating">★★★★★</span><p>“The crew introduced themselves by name, protected every doorway, and finished an hour early. This is how moving should feel.”</p></article></div></div></section><section class="cta" style="background:linear-gradient(135deg,#0b1d3a,#1d4ed8)"><div class="wrap rv">
+<p class="eyebrow" style="color:#facc15">Free Estimates</p><h2>Your next chapter starts with one call.</h2>
+<p>Tell us where you’re headed and we’ll give you an honest, binding quote — usually within the hour.</p>
+<a class="btn big light" href="tel:+18605550168">Call (860) 555-0168</a> <a class="btn big outline" href="../contact/">Get a Free Quote →</a></div></section><footer><div class="wrap"><div class="foot">
+<div><a class="logo" href="../"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="ng" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs><circle cx="24" cy="24" r="22" fill="#0b1d3a"/><circle cx="24" cy="24" r="21" fill="none" stroke="url(#ng)" stroke-width="2"/><path d="M24 7l3.2 13.8L41 24l-13.8 3.2L24 41l-3.2-13.8L7 24l13.8-3.2z" fill="#facc15"/><circle cx="24" cy="24" r="3" fill="#0b1d3a"/></svg><span class="wordmark">North<span>star</span><small>MOVING CO.</small></span></a>
+<p style="margin-top:1.2rem">Hartford’s steady crew for a stressful day — moving families and businesses since 2013.</p></div>
+<div><h4>Pages</h4><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a></div>
+<div><h4>Services</h4><a href="../services/">Local Moves</a><a href="../services/">Long-Distance Moves</a><a href="../services/">Packing Services</a><a href="../services/">Senior Moves</a><a href="../services/">Storage</a></div>
+<div><h4>Contact</h4><p>640 Farmington Avenue, Hartford, CT 06105</p><a href="tel:+18605550168">(860) 555-0168</a><a href="mailto:hello@northstarmovingco.com">hello@northstarmovingco.com</a><p style="margin-top:.8rem">Mon–Fri 7:00 AM – 7:00 PM<br>Sat 8:00 AM – 5:00 PM · Sun 9:00 AM – 3:00 PM</p></div>
+</div><div class="foot-bottom"><span>© 2026 Northstar Moving Co. All rights reserved. Licensed &amp; insured · CT DOT registered.</span><p class="credit">Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a></p></div></div></footer>
+<div class="mobilebar"><a href="tel:+18605550168">Call (860) 555-0168</a><a href="../contact/">Free Quote →</a></div>
+<script>
+const hdr=document.querySelector('header');
+addEventListener('scroll',()=>{hdr.classList.toggle('scrolled',scrollY>10)},{passive:true});
+const burger=document.querySelector('.burger'),menu=document.querySelector('.menu');
+burger.addEventListener('click',()=>{menu.classList.toggle('open');burger.classList.toggle('x')});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,end=parseFloat(el.dataset.count),dec=el.dataset.dec?1:0,suf=el.dataset.suf||'';let t0=null;const step=t=>{if(!t0)t0=t;const p=Math.min((t-t0)/1400,1);el.textContent=(end*p).toFixed(dec).replace(/\B(?=(\d{3})+(?!\d))/g,',')+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step);cio.unobserve(el)}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+document.querySelectorAll('.faq button').forEach(b=>b.addEventListener('click',()=>{const i=b.parentElement,o=i.classList.contains('open');document.querySelectorAll('.faq .item').forEach(x=>x.classList.remove('open'));if(!o)i.classList.add('open')}));
+const form=document.querySelector('form.quote');
+if(form)form.addEventListener('submit',e=>{e.preventDefault();form.innerHTML='<div class="thanks"><h3>Thank you — request received.</h3><p>We will call you back shortly with your free, binding quote. Need us sooner? Tap the call button below.</p></div>'});
+</script></body></html>

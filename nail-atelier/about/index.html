@@ -1,0 +1,179 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — The Nail Atelier, London, UK</title><meta name="description" content="The Nail Atelier opened on Marylebone High Street in 2019, founded by two nail technicians who believed London deserved slower, better manicures. We allow a full hour per client and never reuse a file.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>:root{--bg:#faf7f1;--card:#ffffff;--ink:#2c2620;--deep:#211c16;--accent:#a07c3f;--accent2:#d9bc7f;--grad:linear-gradient(120deg,#b98f4e,#8c6a2f);--shadow:rgba(140,106,47,.4);--headbg:rgba(250,247,241,.94);--head:"Playfair Display",serif;--body:"Inter",sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block} a{color:inherit;text-decoration:none}
+.wrap{width:min(94%,1680px);margin:0 auto}
+h1,h2,h3{font-family:var(--head);line-height:1.12;font-weight:600}
+h1{font-size:clamp(2.6rem,5.2vw,4.6rem)} h2{font-size:clamp(2rem,3.6vw,3.1rem);margin-bottom:.5em}
+h3{font-size:1.35rem}.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:.78rem;font-weight:700;color:var(--accent);margin-bottom:1rem}
+section{padding:clamp(4rem,8vw,7.5rem) 0}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--grad);color:#fff;padding:1rem 2rem;border-radius:999px;font-weight:700;transition:.3s;box-shadow:0 12px 30px -10px var(--shadow)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 20px 38px -12px var(--shadow)}
+.btn-sm{padding:.7rem 1.4rem}.btn-light{background:#fff;color:var(--deep)}
+.btn-ghost{background:transparent;border:2px solid rgba(255,255,255,.7);box-shadow:none}
+.btnrow{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2rem}
+header{position:sticky;top:0;z-index:50;background:var(--headbg);backdrop-filter:blur(14px);transition:.3s}
+header.scrolled{box-shadow:0 10px 40px -18px rgba(0,0,0,.35)}
+.navrow{display:flex;align-items:center;gap:2rem;padding:1rem 0}
+.brand{margin-right:auto}.logo{display:flex;align-items:center;gap:.8rem}
+.logo svg{width:52px;height:52px;flex:none}
+.logo .word{font-family:var(--head);font-size:1.45rem;line-height:1.05;display:flex;flex-direction:column}
+.logo .word em{color:var(--accent);font-style:italic}
+.logo .word small{font-family:var(--body);font-size:.62rem;letter-spacing:.3em;font-weight:700;opacity:.65;margin-top:.25rem}
+.mainnav{display:flex;gap:2.2rem;font-weight:600}
+.mainnav a{position:relative;padding:.4rem 0}
+.mainnav a:after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--accent);transition:.3s}
+.mainnav a:hover:after,.mainnav a.active:after{width:100%}
+.mainnav a.active{color:var(--accent)}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:.5rem}
+.burger span{display:block;width:26px;height:3px;background:var(--ink);margin:5px 0;border-radius:2px;transition:.3s}
+.mnav{display:none;flex-direction:column;padding:0 3% 1.2rem;gap:.2rem;font-weight:600}
+.mnav a{padding:.8rem 0;border-top:1px solid rgba(0,0,0,.07)}
+.mnav.open{display:flex}
+.stars{color:#e9a13b;letter-spacing:.15em}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+.card{background:var(--card);border-radius:24px;padding:2.2rem;transition:.35s;border:1px solid rgba(0,0,0,.05)}
+.card:hover{transform:translateY(-8px);box-shadow:0 30px 50px -25px var(--shadow)}
+.card p{opacity:.78;margin:.7rem 0 1.4rem}
+.cardfoot{display:flex;justify-content:space-between;align-items:center}
+.price{font-family:var(--head);font-size:1.5rem;color:var(--accent)}
+.cardfoot a{font-weight:700;color:var(--accent)}
+.rcard{background:var(--card);border-radius:24px;padding:2.2rem;transition:.35s;border:1px solid rgba(0,0,0,.05)}
+.rcard:hover{transform:translateY(-6px);box-shadow:0 30px 50px -25px var(--shadow)}
+.rcard p{font-size:1.08rem;margin:1rem 0 1.6rem}
+.rwho{display:flex;gap:1rem;align-items:center}
+.avatar{width:50px;height:50px;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font-family:var(--head);font-size:1.3rem;flex:none}
+.rwho small{display:block;opacity:.65}
+.faq{border-bottom:1px solid rgba(0,0,0,.1)}
+.faq button{width:100%;background:none;border:0;font:inherit;font-weight:700;font-size:1.1rem;text-align:left;padding:1.4rem 0;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink)}
+.faq button span{color:var(--accent);font-size:1.4rem;transition:.3s}
+.faq.open button span{transform:rotate(45deg)}
+.faqbody{max-height:0;overflow:hidden;transition:max-height .45s ease}
+.faq.open .faqbody{max-height:220px}.faqbody p{padding-bottom:1.4rem;opacity:.8;max-width:75ch}
+.ctaband{background:var(--grad);color:#fff;text-align:center}
+.ctaband p{opacity:.92;font-size:1.15rem;max-width:60ch;margin:0 auto}
+.ctaband .btnrow{justify-content:center}
+footer{background:var(--deep);color:#f3e9e4;padding:5rem 0 0}
+.fgrid{display:grid;grid-template-columns:1.6fr 1fr 1.3fr 1.2fr;gap:3rem}
+footer h4{font-family:var(--head);font-size:1.15rem;margin-bottom:1.1rem;color:#fff}
+footer a{display:block;padding:.32rem 0;opacity:.85}footer a:hover{opacity:1;color:var(--accent2)}
+.fbrand p{opacity:.8;margin:1.1rem 0;max-width:42ch}
+footer .logo .word{color:#fff}
+.hours{list-style:none}.hours li{display:flex;justify-content:space-between;gap:1rem;padding:.4rem 0;border-bottom:1px solid rgba(255,255,255,.12);opacity:.9}
+.areas{opacity:.7;font-size:.92rem}
+.fbase{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.14);margin-top:3.5rem;padding:1.6rem 0 6rem;font-size:.92rem;opacity:.9}
+.fbase a{display:inline;color:var(--accent2);font-weight:700}
+.mobilebar{display:none}
+form.book{background:var(--card);border-radius:28px;padding:2.6rem;box-shadow:0 40px 70px -40px var(--shadow)}
+form.book label{display:block;font-weight:700;margin:1.2rem 0 .4rem}
+form.book input,form.book select,form.book textarea{width:100%;padding:1rem 1.1rem;border:1.5px solid rgba(0,0,0,.14);border-radius:14px;font:inherit;background:#fff;color:var(--ink)}
+form.book input:focus,form.book select:focus,form.book textarea:focus{outline:2px solid var(--accent);border-color:transparent}
+form.book .btn{margin-top:1.8rem;border:0;cursor:pointer;font:inherit;font-weight:700;width:100%;justify-content:center}
+.thanks{text-align:center;padding:2rem 0}.thanks a{color:var(--accent);font-weight:700}
+.pagehero{padding:clamp(3.5rem,7vw,6rem) 0 clamp(2.5rem,5vw,4rem)}
+.pagehero p.lead{font-size:1.25rem;opacity:.8;max-width:65ch;margin-top:1rem}
+@media(max-width:900px){.mainnav,.navrow .btn{display:none}.burger{display:block}
+.fgrid{grid-template-columns:1fr 1fr}
+.mobilebar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;box-shadow:0 -10px 30px rgba(0,0,0,.18)}
+.mobilebar a{text-align:center;padding:1.05rem .5rem;font-weight:800;color:#fff;background:var(--deep)}
+.mobilebar a:last-child{background:var(--grad)}}
+@media(max-width:560px){.fgrid{grid-template-columns:1fr}.logo .word{font-size:1.2rem}.logo svg{width:44px;height:44px}}
+
+.mainnav{background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:999px;padding:.45rem .6rem;gap:.4rem;box-shadow:0 12px 30px -18px rgba(0,0,0,.3)}
+.mainnav a{padding:.55rem 1.15rem;border-radius:999px}
+.mainnav a:after{display:none}
+.mainnav a.active{background:var(--deep);color:#f3e7cf}
+.mainnav a:hover{background:#f1e8d8}
+.hero{padding:clamp(3rem,6vw,5.5rem) 0;overflow:hidden}
+.hero h1{font-size:clamp(3rem,6.5vw,5.6rem);max-width:13ch}
+.hero h1 em{color:var(--accent)}
+.herogrid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.hero p.lead{font-size:1.28rem;opacity:.82;margin:1.5rem 0 .5rem;max-width:52ch}
+.collage{position:relative;min-height:560px}
+.collage img.main{position:absolute;right:0;top:0;width:78%;height:480px;object-fit:cover;border-radius:28px;box-shadow:0 50px 90px -45px var(--shadow)}
+.collage img.small{position:absolute;left:0;bottom:0;width:52%;height:300px;object-fit:cover;border-radius:24px;border:8px solid var(--bg)}
+.badge{position:absolute;right:1.5rem;bottom:3.2rem;background:var(--deep);color:#f3e7cf;border-radius:18px;padding:1rem 1.4rem;font-weight:700;box-shadow:0 25px 50px -20px rgba(0,0,0,.45)}
+.badge b{font-family:var(--head);font-size:1.5rem;color:var(--accent2)}
+.badge small{display:block;opacity:.75;font-weight:600}
+.trustgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+.titem{display:flex;gap:.9rem;align-items:center;font-weight:600}
+.tico{width:46px;height:46px;border:1.5px solid var(--accent);border-radius:50%;color:var(--accent);display:grid;place-items:center;font-size:1.15rem;flex:none}
+.ptable{background:#fff;border-radius:30px;padding:clamp(1.6rem,4vw,3.2rem);box-shadow:0 40px 80px -50px var(--shadow)}
+.prow{display:grid;grid-template-columns:1fr auto;gap:.4rem 2rem;padding:1.5rem 0;border-bottom:1px solid rgba(0,0,0,.08);align-items:baseline}
+.prow:last-child{border-bottom:0}
+.prow h3{display:flex;align-items:baseline;gap:1rem}
+.prow h3:after{content:"";flex:1;border-bottom:2px dotted rgba(160,124,63,.45);transform:translateY(-4px)}
+.prow p{opacity:.75;max-width:65ch}
+.prow .price{font-size:1.7rem;white-space:nowrap}
+.prow a{font-weight:700;color:var(--accent)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem;margin-top:3rem}
+.timeline{position:relative;margin-top:3rem;padding-left:2.2rem}
+.timeline:before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent2),var(--accent))}
+.tl{position:relative;padding-bottom:2.4rem}
+.tl:before{content:"";position:absolute;left:-2.2rem;top:6px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.tl b{font-family:var(--head);color:var(--accent);font-size:1.3rem}
+.tl p{opacity:.8;max-width:70ch}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.split img{border-radius:28px;height:100%;min-height:440px;width:100%;object-fit:cover}
+.checks{list-style:none;margin:1.6rem 0}
+.checks li{padding:.65rem 0 .65rem 2.4rem;position:relative;font-weight:600}
+.checks li:before{content:"✓";position:absolute;left:0;top:.45rem;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--accent);color:var(--accent);display:grid;place-items:center;font-size:.85rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center}
+.stat b{font-family:var(--head);font-size:clamp(2.4rem,4vw,3.6rem);color:var(--accent);display:block}
+.stat span{font-weight:600;opacity:.7}
+.alt{background:#f2ebdd}
+.contactgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.contactgrid img{border-radius:28px;height:340px;width:100%;object-fit:cover;margin-bottom:2rem}
+.infoblock{background:#fff;border-radius:24px;padding:2rem;margin-bottom:1.4rem}
+.infoblock h3{margin-bottom:.8rem}.infoblock .hours li{border-color:rgba(0,0,0,.08)}
+@media(max-width:1000px){.herogrid,.split,.contactgrid{grid-template-columns:1fr}.grid3{grid-template-columns:1fr 1fr}.trustgrid,.stats{grid-template-columns:1fr 1fr}.collage{min-height:480px}}
+@media(max-width:600px){.grid3{grid-template-columns:1fr}.prow{grid-template-columns:1fr}}
+</style></head><body><header><div class="wrap navrow">
+<a class="brand" href="../"><span class="logo"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9a35c"/><stop offset="1" stop-color="#8c6a2f"/></linearGradient></defs><path d="M24 3l17 9v24L24 45 7 36V12z" fill="none" stroke="url(#lgC)" stroke-width="2.4"/><path d="M17 33V15l14 18V15" fill="none" stroke="url(#lgC)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="word">The Nail <em>Atelier</em><small>MARYLEBONE · LONDON</small></span></span></a>
+<nav class="mainnav"><a href="../">Home</a><a href="../about/" class="active">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a></nav>
+<a class="btn btn-sm" href="tel:+442079460312">Book · 020 7946 0312</a>
+<button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</div><nav class="mnav"><a href="../">Home</a><a href="../about/" class="active">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a><a href="tel:+442079460312">Call 020 7946 0312</a></nav></header><section class="pagehero"><div class="wrap"><p class="eyebrow rv">About Us</p>
+<h1 class="rv">About Nail Atelier.</h1><p class="lead rv">An elegant Marylebone nail atelier for BIAB manicures, luxury pedicures, and hand-painted art — by appointment, with proper coffee.</p></div></section><section style="padding-top:0"><div class="wrap split">
+<img class="rv" src="https://images.unsplash.com/photo-1633681926035-ec1ac984418a?q=80&w=1600&auto=format&fit=crop" alt="Inside The Nail Atelier, London, UK">
+<div class="rv"><p class="eyebrow">Our Story</p><h2>Slower, better manicures since 2019.</h2>
+<p style="opacity:.82;font-size:1.12rem">The Nail Atelier opened on Marylebone High Street in 2019, founded by two nail technicians who believed London deserved slower, better manicures. We allow a full hour per client and never reuse a file.</p><p style="opacity:.82;font-size:1.12rem;margin-top:1rem">Our BIAB work has a loyal following across Marylebone — many clients have grown their natural nails for the first time with us. Proper coffee, calm music, and nails that turn heads on the high street.</p>
+<ul class="checks"><li>A full hour booked for every client</li><li>Single-use files and sterilised tools</li><li>BIAB and natural-nail health specialists</li><li>180 shades, curated seasonally</li></ul></div></div></section>
+<section class="alt"><div class="wrap"><p class="eyebrow rv">The Atelier Years</p><h2 class="rv">How we got here.</h2>
+<div class="timeline">
+<div class="tl rv"><b>2019</b><h3>Two techs, one high street</h3><p>Founded by two nail technicians who believed London deserved manicures without the conveyor belt.</p></div>
+<div class="tl rv"><b>2021</b><h3>BIAB becomes our signature</h3><p>Clients began growing their natural nails for the first time — and telling their friends.</p></div>
+<div class="tl rv"><b>2024</b><h3>The private pedicure room</h3><p>A calm room of its own for luxury pedicures, hot towels, and proper quiet.</p></div>
+<div class="tl rv"><b>Today</b><h3>540+ five-star reviews</h3><p>A loyal Marylebone following, same-day slots each morning, and coffee always on.</p></div>
+</div></div></section>
+<section><div class="wrap split"><div class="rv"><p class="eyebrow">The Craft</p><h2>An hour, never rushed.</h2>
+<p style="opacity:.82;font-size:1.12rem">Every appointment is booked for a full hour. Files are single-use, tools sterilised, and cuticle work done with the patience it deserves. That is the whole secret.</p>
+<div class="btnrow"><a class="btn" href="../services/">See Services →</a></div></div>
+<img class="rv" src="https://images.unsplash.com/photo-1690749138086-7422f71dc159?q=80&w=1600&auto=format&fit=crop" alt="Nail technician at work at The Nail Atelier"></div></section><section class="ctaband"><div class="wrap rv"><h2>Book your atelier hour.</h2><p>Appointments by phone or walk in for a consultation — same-day slots are released each morning.</p>
+<div class="btnrow"><a class="btn btn-light" href="tel:+442079460312">Call 020 7946 0312</a><a class="btn btn-ghost" href="../contact/">Book Online →</a></div></div></section><footer><div class="wrap fgrid">
+<div class="fbrand"><span class="logo"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9a35c"/><stop offset="1" stop-color="#8c6a2f"/></linearGradient></defs><path d="M24 3l17 9v24L24 45 7 36V12z" fill="none" stroke="url(#lgC)" stroke-width="2.4"/><path d="M17 33V15l14 18V15" fill="none" stroke="url(#lgC)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="word">The Nail <em>Atelier</em><small>MARYLEBONE · LONDON</small></span></span><p>An elegant Marylebone nail atelier for BIAB manicures, luxury pedicures, and hand-painted art — by appointment, with proper coffee.</p><p class="stars">★★★★★ <b>4.9</b> from 540+ reviews</p></div>
+<div><h4>Explore</h4><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services &amp; Prices</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a></div>
+<div><h4>Visit</h4><p>42 Marylebone High Street, London W1U 5HF</p><p><a href="tel:+442079460312">020 7946 0312</a></p><p><a href="mailto:book@thenailatelier.co.uk">book@thenailatelier.co.uk</a></p><p class="areas">Marylebone · Fitzrovia · Mayfair · Primrose Hill · St John’s Wood · Notting Hill</p></div>
+<div><h4>Opening Hours</h4><ul class="hours"><li><span>Monday – Saturday</span><span>9:30 AM – 7:00 PM</span></li><li><span>Sunday</span><span>11:00 AM – 5:00 PM</span></li><li><span>Late night Thursday</span><span>Until 8:30 PM</span></li></ul></div>
+</div><div class="wrap fbase"><span>© 2026 The Nail Atelier, London, UK. All rights reserved.</span><span><a href="https://weblodge.agency">Website designed &amp; built by Weblodge Agency</a></span></div></footer>
+<div class="mobilebar"><a href="tel:+442079460312">Call Now</a><a href="../contact/">Book Appointment</a></div><script>
+var h=document.querySelector('header');addEventListener('scroll',function(){h.classList.toggle('scrolled',scrollY>10)},{passive:true});
+var t=document.querySelector('.burger'),m=document.querySelector('.mnav');
+if(t){t.addEventListener('click',function(){m.classList.toggle('open');t.classList.toggle('x')});}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+setTimeout(function(){document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')})},1600);
+var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);
+var end=+e.target.dataset.count,suf=e.target.dataset.suffix||'',t0=null;
+function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1400,1);e.target.textContent=Math.round(end*(1-Math.pow(1-p,3))).toLocaleString()+suf;if(p<1)requestAnimationFrame(step)}
+requestAnimationFrame(step)})},{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(function(el){cio.observe(el)});
+document.querySelectorAll('.faq button').forEach(function(btn){btn.addEventListener('click',function(){btn.parentElement.classList.toggle('open')})});
+var f=document.querySelector('form.book');if(f){f.addEventListener('submit',function(ev){ev.preventDefault();f.innerHTML='<div class="thanks"><h3>Thank you — request received.</h3><p>We will confirm your appointment shortly. Need us sooner? Call <a href="tel:'+f.dataset.tel+'">'+f.dataset.phone+'</a>.</p></div>'})}
+</script></body></html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About — Pacific Strength & Conditioning, Long Beach CA</title><meta name="description" content="About Pacific Strength & Conditioning, Long Beach strength gym since 2017. Meet the coaches.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:'Public Sans',sans-serif;color:#10222b;background:#f4f9f9;line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:'Sora',sans-serif;line-height:1.08;letter-spacing:-.02em}
+img{max-width:100%;display:block}a{text-decoration:none;color:inherit}
+.wrap{max-width:min(94%,1680px);margin:0 auto;padding:0 24px}
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:.3s}
+header.scrolled{background:rgba(8,38,48,.95);backdrop-filter:blur(10px);box-shadow:0 10px 30px rgba(0,0,0,.25)}
+header.solid{background:rgba(8,38,48,.97)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 24px;max-width:min(94%,1680px);margin:0 auto}
+.brand{display:flex;align-items:center;gap:13px;color:#fff}
+.wordmark{font-family:'Sora';font-weight:800;font-size:1.28rem;line-height:1.05}
+.wordmark span{display:block;font-size:.68rem;letter-spacing:.32em;color:#5ee0d2;font-weight:700;text-transform:uppercase}
+.menu{display:flex;gap:30px;align-items:center;font-weight:600;color:#e6f4f4}
+.menu a{padding:6px 2px;border-bottom:3px solid transparent;transition:.25s}
+.menu a:hover,.menu a.active{color:#5ee0d2;border-color:#12b5a5}
+.btn{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,#12b5a5,#0b7d8c);color:#fff;font-weight:700;padding:16px 32px;border-radius:999px;box-shadow:0 14px 30px rgba(11,125,140,.4);transition:.25s;border:0;cursor:pointer;font-size:1rem;font-family:inherit}
+.btn:hover{transform:translateY(-3px);box-shadow:0 20px 38px rgba(11,125,140,.48)}
+.btn.ghost{background:rgba(255,255,255,.12);color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}
+.btn.ghost:hover{background:rgba(255,255,255,.22)}
+.btn.dark{background:#0b2e3a}
+.btn.sm{padding:11px 22px}
+.burger{display:none;background:none;border:0;font-size:1.7rem;cursor:pointer;color:#fff}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;background:linear-gradient(rgba(6,32,42,.62),rgba(6,32,42,.78)),url(https://images.unsplash.com/photo-1571902943202-507ec2618e8f?q=80&w=2000&auto=format&fit=crop) center/cover;padding:150px 24px 110px}
+.hero h1{font-size:clamp(3rem,7vw,5.4rem);font-weight:800;max-width:16ch;margin:0 auto}
+.hero h1 em{font-style:normal;color:#5ee0d2}
+.hero .lead{font-size:1.22rem;max-width:40rem;margin:26px auto 38px;color:#d8eeee}
+.eyebrow{text-transform:uppercase;letter-spacing:.32em;font-size:.78rem;font-weight:800;color:#0b7d8c;margin-bottom:18px}
+.hero .eyebrow{color:#5ee0d2}
+.hero-ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.hero .stars{color:#ffc94d;letter-spacing:3px;margin-top:34px;font-weight:700}
+.pagehero{padding:170px 0 84px;color:#fff;background:linear-gradient(rgba(6,32,42,.66),rgba(6,32,42,.82)),url(https://images.unsplash.com/photo-1571902943202-507ec2618e8f?q=80&w=2000&auto=format&fit=crop) center/cover;text-align:center}
+.pagehero h1{font-size:clamp(2.6rem,5.6vw,4.2rem);font-weight:800}
+.pagehero h1 em{font-style:normal;color:#5ee0d2}
+.pagehero .lead{font-size:1.18rem;color:#d8eeee;max-width:42rem;margin:22px auto 0}
+.pagehero .eyebrow{color:#5ee0d2}
+.statsband{background:#0b2e3a;color:#fff;padding:54px 0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.stat b{font-family:'Sora';font-size:clamp(2.2rem,4vw,3.2rem);color:#5ee0d2;display:block}
+.stat span{color:#a9c8cc;font-weight:600}
+section{padding:96px 0}
+h2{font-size:clamp(2rem,4vw,3rem);font-weight:800;margin-bottom:16px}
+.sub{color:#3d5a63;font-size:1.1rem;max-width:44rem;margin-bottom:50px}
+.center{text-align:center}.center .sub{margin-left:auto;margin-right:auto}
+.altrow{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;margin-bottom:84px}
+.altrow:last-child{margin-bottom:0}
+.altrow img{border-radius:28px;height:460px;width:100%;object-fit:cover;box-shadow:0 30px 60px rgba(8,38,48,.25)}
+.altrow h3{font-size:1.9rem;margin-bottom:14px}
+.altrow p{color:#3d5a63;font-size:1.08rem}
+.meta{margin-top:18px;font-weight:800;color:#0b7d8c}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{background:#fff;border-radius:24px;padding:38px 32px;box-shadow:0 12px 34px rgba(8,38,48,.09);transition:.3s;border:1px solid #dcecea}
+.card:hover{transform:translateY(-7px);box-shadow:0 26px 50px rgba(8,38,48,.16)}
+.card h3{font-size:1.35rem;margin-bottom:10px}.card p{color:#3d5a63}
+.price{font-family:'Sora';font-size:2.5rem;font-weight:800}.price small{font-size:1rem;color:#7d9aa0}
+.pop{border:2px solid #12b5a5;position:relative}
+.pop:before{content:"Most Popular";position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,#12b5a5,#0b7d8c);color:#fff;padding:5px 18px;border-radius:999px;font-size:.8rem;font-weight:800}
+.check{list-style:none;margin:22px 0 30px}
+.check li{padding:9px 0 9px 38px;position:relative;font-weight:600}
+.check li:before{content:"✓";position:absolute;left:0;top:7px;width:26px;height:26px;border-radius:50%;background:#12b5a5;color:#fff;display:flex;align-items:center;justify-content:center;font-size:.85rem}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 14px 38px rgba(8,38,48,.1)}
+th{background:#0b2e3a;color:#fff;text-align:left;padding:18px 22px;font-family:'Sora'}
+td{padding:16px 22px;border-top:1px solid #e2efee}
+tr:hover td{background:#f0f8f7}
+.review{background:#fff;border-radius:24px;padding:36px 32px;box-shadow:0 12px 34px rgba(8,38,48,.09);border:1px solid #dcecea;transition:.3s}
+.review:hover{transform:translateY(-6px)}
+.stars{color:#f5a623;letter-spacing:2px}
+.review p{color:#27434c;margin:14px 0 22px;font-size:1.05rem}
+.who{display:flex;align-items:center;gap:13px}
+.avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#12b5a5,#0b5e73);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-family:'Sora'}
+.who small{display:block;color:#7d9aa0}
+.faq{border-bottom:1px solid #d5e6e4}
+.faq button{width:100%;text-align:left;background:none;border:0;padding:23px 4px;font-size:1.13rem;font-weight:700;font-family:'Sora';cursor:pointer;display:flex;justify-content:space-between;gap:16px;color:#10222b}
+.faq .ans{display:none;padding:0 4px 25px;color:#3d5a63;max-width:46rem}
+.faq.open .ans{display:block}
+.cta{background:linear-gradient(135deg,#0b7d8c,#083544);color:#fff;border-radius:34px;padding:70px 56px;text-align:center;box-shadow:0 32px 64px rgba(8,53,68,.4)}
+.cta h2{color:#fff}.cta p{font-size:1.16rem;color:#cde8e6;margin-bottom:34px}
+.cta .btn{background:#fff;color:#083544}
+.form{background:#fff;border-radius:28px;padding:44px;box-shadow:0 22px 52px rgba(8,38,48,.14);border:1px solid #dcecea}
+.form label{font-weight:700;display:block;margin:18px 0 7px}
+.form input,.form select,.form textarea{width:100%;padding:15px 17px;border:2px solid #d5e6e4;border-radius:14px;font:inherit;background:#f4f9f9}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:#12b5a5}
+.form .btn{width:100%;justify-content:center;margin-top:26px}
+.thanks{display:none;text-align:center;padding:30px 0}.thanks b{font-family:'Sora';font-size:1.6rem;display:block;margin-bottom:10px}
+.info-card{background:#0b2e3a;color:#cde8e6;border-radius:28px;padding:44px}
+.info-card h3{color:#fff;margin-bottom:18px;font-size:1.4rem}
+.info-card p{margin-bottom:14px}.info-card a{color:#5ee0d2;font-weight:700}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+footer{background:#06202a;color:#a9c8cc;padding:78px 0 0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:44px;padding-bottom:54px}
+footer h4{color:#fff;font-family:'Sora';margin-bottom:18px}
+footer a{display:block;padding:5px 0;transition:.2s}footer a:hover{color:#5ee0d2}
+.credit{border-top:1px solid #12333f;padding:24px 0;text-align:center;font-size:.94rem}
+.credit a{display:inline;color:#5ee0d2;font-weight:700}
+.mobilebar{display:none}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+.menu{display:none;position:absolute;top:100%;left:0;right:0;background:#082630;flex-direction:column;align-items:flex-start;padding:22px 24px;gap:16px}
+.menu.open{display:flex}.burger{display:block}.nav .btn{display:none}
+.altrow,.split{grid-template-columns:1fr}.altrow img{height:330px}
+.grid3{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}
+.foot-grid{grid-template-columns:1fr 1fr}section{padding:66px 0}.cta{padding:50px 26px}
+table{font-size:.92rem}th,td{padding:13px 14px}
+.mobilebar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#06202a;padding:12px 16px;gap:12px}
+.mobilebar a{flex:1;text-align:center;padding:14px;border-radius:999px;font-weight:800}
+.mobilebar .call{background:#fff;color:#06202a}.mobilebar .book{background:linear-gradient(135deg,#12b5a5,#0b7d8c);color:#fff}
+body{padding-bottom:76px}
+}
+</style></head><body>
+<header class=""><div class="nav">
+<a class="brand" href="../"><svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="plg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12b5a5"/><stop offset="1" stop-color="#0b5e73"/></linearGradient></defs><circle cx="24" cy="24" r="22" fill="url(#plg)"/><path d="M8 30c5-6 10-6 16 0s11 6 16 0" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round"/><path d="M8 21c5-6 10-6 16 0s11 6 16 0" stroke="#bff3ec" stroke-width="3.4" fill="none" stroke-linecap="round"/></svg><span class="wordmark">Pacific Strength<span>Strength &amp; Conditioning</span></span></a>
+<nav class="menu"><a href="../" class="">Home</a><a href="../about/" class="active">About</a><a href="../services/" class="">Services</a><a href="../reviews/" class="">Reviews</a><a href="../contact/" class="">Contact</a></nav>
+<a class="btn sm" href="../contact/">Try a Free Class →</a>
+<button class="burger" aria-label="Menu">☰</button>
+</div></header>
+
+<div class="pagehero"><div class="wrap"><p class="eyebrow">About Us</p><h1>Serious lifting.<br><em>Friendly floor.</em></h1>
+<p class="lead">Pacific Strength &amp; Conditioning has served Long Beach since 2017 — 10,000 square feet, eight platforms, and coaches who know your name and your numbers.</p></div></div>
+<section><div class="wrap">
+<div class="altrow"><div><p class="eyebrow">Our Story</p><h2>Opened because Long Beach deserved better.</h2>
+<p>We opened Pacific Strength in 2017 because Long Beach needed a gym that took lifting seriously without taking itself too seriously. No mirrors everywhere, no waiting for a squat rack, no upselling — just good equipment, good coaching, and good people.</p>
+<p style="margin-top:16px">Our 10,000-square-foot facility two blocks from the beach has eight lifting platforms, a full dumbbell range up to 150 lbs, sled turf, a dedicated conditioning area, plus sauna and cold plunge. Beginners get a free onboarding session so day one never feels overwhelming.</p></div>
+<img class="reveal" src="https://images.unsplash.com/photo-1546483875-ad9014c88eba?q=80&w=1400&auto=format&fit=crop" alt="Athlete training with battle ropes at Pacific Strength"></div>
+<div class="altrow"><img class="reveal" src="https://images.unsplash.com/photo-1532384748853-8f54a8f476e2?q=80&w=1400&auto=format&fit=crop" alt="Focused lifting session at Pacific Strength">
+<div><p class="eyebrow">The Coaches</p><h2>Coached properly, every session</h2>
+<ul class="check">
+<li><b>Marcus</b> — Barbell Club head coach, squat/bench/deadlift programming</li>
+<li><b>Priya</b> — Pacific Conditioning, intervals &amp; engine building</li>
+<li><b>Dan</b> — Olympic lifting, USAW-certified technique coach</li>
+<li><b>Lena</b> — Mobility &amp; recovery, breathwork and joint health</li></ul>
+<p>Every class is capped at 14 people, so a coach sees every set you lift.</p></div></div>
+</div></section>
+<div class="statsband"><div class="wrap stats">
+<div class="stat"><b data-count="9">0</b><span>Years serving Long Beach</span></div>
+<div class="stat"><b data-count="1400">0</b><span>Active members</span></div>
+<div class="stat"><b data-count="40" data-suffix="+">0</b><span>Classes weekly</span></div>
+<div class="stat"><b data-count="390" data-suffix="+">0</b><span>Google reviews</span></div>
+</div></div>
+<section><div class="wrap"><div class="cta reveal"><h2>Come lift with us — first class free.</h2><p>No card, no commitment. Show up, train, and see if Pacific Strength feels like home.</p><a class="btn" href="../contact/">Try a Free Class →</a></div></div></section>
+<footer><div class="wrap"><div class="foot-grid">
+<div><a class="brand" href="../"><svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="plg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12b5a5"/><stop offset="1" stop-color="#0b5e73"/></linearGradient></defs><circle cx="24" cy="24" r="22" fill="url(#plg)"/><path d="M8 30c5-6 10-6 16 0s11 6 16 0" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round"/><path d="M8 21c5-6 10-6 16 0s11 6 16 0" stroke="#bff3ec" stroke-width="3.4" fill="none" stroke-linecap="round"/></svg><span class="wordmark">Pacific Strength<span>Strength &amp; Conditioning</span></span></a>
+<p style="margin-top:18px">A strength gym in Long Beach, CA. Real coaching, real equipment, and a community that lifts each other up.</p></div>
+<div><h4>Explore</h4><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a></div>
+<div><h4>Visit Us</h4><p>418 East Broadway<br>Long Beach, CA 90802</p><a href="tel:+15625550201">(562) 555-0201</a><a href="mailto:train@pacificstrengthlb.com">train@pacificstrengthlb.com</a></div>
+<div><h4>Hours</h4><p>Mon–Fri · 5:30 AM – 9 PM<br>Saturday · 7 AM – 7 PM<br>Sunday · 8 AM – 5 PM</p><p>Serving Downtown, Belmont Shore, Naples &amp; Signal Hill.</p></div>
+</div><div class="credit">© 2026 Pacific Strength &amp; Conditioning. All rights reserved. · Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a></div></div></footer>
+<div class="mobilebar"><a class="call" href="tel:+15625550201">Call Now</a><a class="book" href="../contact/">Free Class</a></div>
+
+<script>
+var h=document.querySelector('header');addEventListener('scroll',function(){h.classList.toggle('scrolled',scrollY>40)});
+document.querySelector('.burger').addEventListener('click',function(){document.querySelector('.menu').classList.toggle('open')});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);var el=e.target,end=parseFloat(el.dataset.count),suf=el.dataset.suffix||'',t0=null;function tick(t){if(!t0)t0=t;var p=Math.min((t-t0)/1400,1);el.textContent=Math.round(end*p).toLocaleString()+suf;if(p<1)requestAnimationFrame(tick)}requestAnimationFrame(tick)})},{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(function(el){cio.observe(el)});
+document.querySelectorAll('.faq button').forEach(function(b){b.addEventListener('click',function(){b.parentElement.classList.toggle('open')})});
+var f=document.querySelector('form.lead');if(f){f.addEventListener('submit',function(ev){ev.preventDefault();f.style.display='none';document.querySelector('.thanks').style.display='block'})}
+</script></body></html>
