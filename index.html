@@ -35,7 +35,7 @@
     overflow-x:hidden;
   }
   a{color:inherit}
-  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  .wrap{width:min(94%,1680px);margin:0 auto;padding:0}
 
   /* Header */
   header{padding:28px 0 8px}
@@ -1609,6 +1609,13 @@
       history.replaceState(null, '', '#' + this.value);
     }
   });
+</script>
+<button id="backTop" aria-label="Back to top" title="Back to top" style="position:fixed;right:22px;bottom:22px;width:52px;height:52px;border:none;border-radius:50%;background:linear-gradient(135deg,#26c6f9,#0d0046);color:#fff;font-size:22px;line-height:1;cursor:pointer;box-shadow:0 10px 28px rgba(13,0,70,.35);opacity:0;pointer-events:none;transform:translateY(12px);transition:opacity .3s,transform .3s;z-index:999">&#8593;</button>
+<script>
+(function(){var b=document.getElementById('backTop');
+function onScroll(){var s=window.scrollY>500;b.style.opacity=s?'1':'0';b.style.pointerEvents=s?'auto':'none';b.style.transform=s?'translateY(0)':'translateY(12px)';}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();
 </script>
 </body>
 </html>
