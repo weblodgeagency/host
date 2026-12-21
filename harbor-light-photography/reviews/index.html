@@ -1,0 +1,171 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reviews — Harbor Light Photography, Seattle WA</title>
+<meta name="description" content="Harbor Light Photography — wedding and family photographer in Seattle, Washington. Soft light, honest moments around Puget Sound.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#12222e;--deep:#0b1822;--sea:#2e7d8c;--foam:#a8d5d8;--mist:#eef4f4;--gold:#c9a45c;--mut:#5c7180}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:Jost,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.7;overflow-x:hidden;font-size:1.05rem}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;line-height:1.08;font-weight:600}
+h1{font-size:clamp(2.8rem,6vw,4.6rem)}h2{font-size:clamp(2.1rem,4vw,3.1rem);margin-bottom:.7rem}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+.wrap{max-width:min(94%,1680px);margin:0 auto;padding:0 24px}
+.eyebrow{text-transform:uppercase;letter-spacing:.32em;font-size:.74rem;font-weight:600;color:var(--sea);margin-bottom:.9rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--sea);color:#fff;padding:1rem 2.1rem;
+border-radius:999px;font-weight:600;letter-spacing:.04em;transition:.3s;box-shadow:0 12px 28px rgba(46,125,140,.35)}
+.btn:hover{transform:translateY(-3px);background:#256876}
+.btn.light{background:#fff;color:var(--ink)}
+.btn.outline{background:transparent;border:2px solid #fff;color:#fff;box-shadow:none}
+.btn.outline:hover{background:#fff;color:var(--ink)}
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:.35s;color:#fff}
+header.scrolled{background:rgba(11,24,34,.94);backdrop-filter:blur(10px);box-shadow:0 10px 34px rgba(0,0,0,.3)}
+header.solid{background:rgba(11,24,34,.97)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.05rem 0}
+.logo{display:flex;align-items:center;gap:.75rem}
+.logo .word{font-family:'Cormorant Garamond',serif;font-size:1.55rem;font-weight:700;line-height:1}
+.logo .word small{display:block;font-family:Jost,sans-serif;font-size:.6rem;letter-spacing:.34em;text-transform:uppercase;color:var(--foam);font-weight:600;margin-top:.25rem}
+.nav-links{display:flex;gap:2.1rem;align-items:center;font-weight:500;letter-spacing:.05em}
+.nav-links a{opacity:.88;transition:.25s;padding:.3rem 0;border-bottom:2px solid transparent}
+.nav-links a:hover,.nav-links a.active{opacity:1;border-color:var(--gold)}
+.nav .btn{padding:.65rem 1.5rem}
+.nav-toggle{display:none;background:none;border:0;font-size:1.7rem;cursor:pointer;color:#fff}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;position:relative;
+background:linear-gradient(rgba(11,24,34,.45),rgba(11,24,34,.62)),url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=2000&auto=format&fit=crop') center/cover}
+.hero .inner{max-width:840px;padding:9rem 24px 6rem}
+.hero p.lead{font-size:1.25rem;opacity:.94;margin:1.4rem auto 2.4rem;max-width:38rem}
+.hero-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.hero .areas{margin-top:2.6rem;letter-spacing:.22em;text-transform:uppercase;font-size:.78rem;opacity:.85}
+.page-hero{color:#fff;text-align:center;padding:10.5rem 0 5.5rem;background:linear-gradient(rgba(11,24,34,.55),rgba(11,24,34,.7)),url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=2000&auto=format&fit=crop') center/cover}
+.page-hero p{opacity:.92;max-width:38rem;margin:1rem auto 0;font-size:1.12rem}
+.page-hero .eyebrow{color:var(--foam)}
+section{padding:6rem 0}
+.stats-band{background:var(--deep);color:#fff;padding:3.2rem 0}
+.stats-band .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center}
+.stats-band b{font-family:'Cormorant Garamond',serif;font-size:2.7rem;color:var(--foam);display:block}
+.stats-band span{letter-spacing:.14em;text-transform:uppercase;font-size:.74rem;opacity:.8}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;padding:3rem 0}
+.row img{border-radius:8px;height:520px;width:100%;object-fit:cover;box-shadow:0 30px 60px rgba(18,34,46,.25)}
+.row.flip img{order:2}
+.price{font-family:'Cormorant Garamond',serif;font-size:2.2rem;color:var(--sea)}
+.row ul{list-style:none;margin:1.1rem 0 1.8rem;color:var(--mut)}
+.row li{padding:.35rem 0 .35rem 1.7rem;position:relative}
+.row li:before{content:'—';position:absolute;left:0;color:var(--gold);font-weight:700}
+.stars{color:var(--gold);letter-spacing:.18em}
+.wall{background:var(--mist)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem;margin-top:2.8rem}
+.rev{background:#fff;border-radius:8px;padding:2.3rem;box-shadow:0 14px 36px rgba(18,34,46,.08);transition:.35s;border-top:4px solid var(--foam)}
+.rev:hover{transform:translateY(-7px);border-top-color:var(--sea)}
+.rev p{margin:.9rem 0 1.3rem;font-family:'Cormorant Garamond',serif;font-size:1.22rem;line-height:1.5}
+.who{display:flex;align-items:center;gap:.9rem}
+.avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--sea),var(--deep));
+color:#fff;display:flex;align-items:center;justify-content:center;font-weight:600;font-family:'Cormorant Garamond',serif;font-size:1.1rem}
+.who small{display:block;color:var(--mut)}
+.faq{max-width:820px;margin:2.6rem auto 0}
+.faq-item{border-bottom:1px solid #d9e6e8}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1.4rem .4rem;font-size:1.12rem;font-weight:600;
+cursor:pointer;display:flex;justify-content:space-between;font-family:Jost,sans-serif;color:var(--ink)}
+.faq-a{max-height:0;overflow:hidden;transition:.4s;color:var(--mut);padding:0 .4rem}
+.faq-item.open .faq-a{max-height:220px;padding:0 .4rem 1.4rem}
+.faq-q span{transition:.3s;color:var(--sea);font-size:1.4rem}
+.faq-item.open .faq-q span{transform:rotate(45deg)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.split img{border-radius:8px;height:540px;width:100%;object-fit:cover;box-shadow:0 30px 60px rgba(18,34,46,.25)}
+.quote{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-style:italic;color:var(--sea);margin-top:1.6rem;line-height:1.4}
+.check{list-style:none;margin-top:1.2rem;color:var(--mut)}
+.check li{padding:.45rem 0 .45rem 1.8rem;position:relative}
+.check li:before{content:'✓';position:absolute;left:0;color:var(--sea);font-weight:700}
+.cta{background:linear-gradient(rgba(11,24,34,.72),rgba(11,24,34,.72)),url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=2000&auto=format&fit=crop') center/cover;color:#fff;text-align:center;padding:6rem 2rem}
+.cta p{opacity:.92;max-width:36rem;margin:0 auto 2.2rem;font-size:1.12rem}
+.form-card{background:#fff;border-radius:10px;padding:2.8rem;box-shadow:0 22px 54px rgba(18,34,46,.13)}
+label{font-weight:600;font-size:.92rem;display:block;margin:1.15rem 0 .4rem;letter-spacing:.03em}
+input,select,textarea{width:100%;padding:.95rem 1.1rem;border:2px solid #d9e6e8;border-radius:8px;font:inherit;background:var(--mist)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sea)}
+.thanks{text-align:center;padding:2.5rem 1rem}
+.info-card{background:var(--deep);color:#cfe0e4;border-radius:10px;padding:2.8rem}
+.info-card h3{color:#fff;margin-bottom:1rem}
+.info-card p{margin:.75rem 0}.info-card a{color:var(--foam);font-weight:600}
+footer{background:var(--deep);color:#9db6c0;padding:5rem 0 0}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2.6rem;padding-bottom:3.2rem}
+footer h4{color:#fff;margin-bottom:1.1rem;font-family:'Cormorant Garamond',serif;font-size:1.25rem}
+footer a{display:block;padding:.32rem 0;transition:.2s}footer a:hover{color:var(--foam)}
+footer .logo .word{color:#fff}
+.credit{border-top:1px solid rgba(255,255,255,.12);padding:1.5rem 0;text-align:center;font-size:.92rem}
+.credit a{display:inline;color:var(--foam);font-weight:600}
+.mobile-bar{display:none}
+.reveal{opacity:0;transform:translateY(30px);transition:.85s cubic-bezier(.2,.7,.3,1)}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+.row,.split{grid-template-columns:1fr;gap:2rem}.row.flip img{order:0}
+.grid3{grid-template-columns:1fr}.stats-band .wrap{grid-template-columns:repeat(2,1fr)}
+.foot{grid-template-columns:1fr 1fr}.row img,.split img{height:380px}
+.nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--deep);flex-direction:column;
+padding:1.5rem;gap:1.15rem;box-shadow:0 24px 44px rgba(0,0,0,.35)}
+.nav-links.open{display:flex}.nav-toggle{display:block}.nav .btn{display:none}
+section{padding:4rem 0}
+.mobile-bar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;background:#fff;
+box-shadow:0 -8px 30px rgba(18,34,46,.2);padding:.7rem;gap:.7rem}
+.mobile-bar a{flex:1;text-align:center;padding:.85rem;border-radius:999px;font-weight:600}
+.mobile-bar .call{border:2px solid var(--sea);color:var(--sea)}
+.mobile-bar .book{background:var(--sea);color:#fff}
+body{padding-bottom:72px}}
+</style></head><body><header class="solid"><div class="wrap nav">
+<a class="logo" href="../"><svg width="54" height="54" viewBox="0 0 54 54" aria-hidden="true"><defs>
+<linearGradient id="hlg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2e7d8c"/><stop offset="1" stop-color="#12222e"/></linearGradient></defs>
+<circle cx="27" cy="27" r="26" fill="url(#hlg)"/><circle cx="27" cy="27" r="24.5" fill="none" stroke="#a8d5d8" stroke-width="1" opacity=".6"/>
+<g fill="#eef4f4"><path d="M24 40 L25.6 20 L28.4 20 L30 40 Z"/><rect x="23.4" y="16.5" width="7.2" height="3.4" rx="1"/></g>
+<circle cx="27" cy="14" r="2.6" fill="#c9a45c"/>
+<g stroke="#c9a45c" stroke-width="1.8" stroke-linecap="round" opacity=".9">
+<path d="M20 11 L13 7.5"/><path d="M34 11 L41 7.5"/></g>
+<path d="M13 43 q4.7-3.4 9.4 0 t9.3 0 t9.3 0" fill="none" stroke="#a8d5d8" stroke-width="2" stroke-linecap="round"/></svg><span class="word">Harbor Light<small>Photography · Seattle</small></span></a>
+<nav class="nav-links"><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/" class="active">Reviews</a><a href="../contact/">Contact</a></nav>
+<a class="btn" href="../contact/">Book a Session</a>
+<button class="nav-toggle" aria-label="Menu">☰</button></div></header>
+<section class="page-hero"><div class="wrap"><p class="eyebrow reveal">Client Reviews</p>
+<h1 class="reveal">Kind words from<br>happy clients.</h1>
+<p class="reveal"><b style="font-size:1.7rem;color:var(--foam)">4.9</b> <span class="stars">★★★★★</span> average from 150+ weddings, elopements, and family sessions.</p></div></section>
+<section class="wall" style="padding-top:4rem"><div class="wrap"><div class="grid3" style="margin-top:0">
+<div class="rev reveal"><span class="stars">★★★★★</span><p>“Claire was invisible on our wedding day — and yet she caught every single moment. The photos feel like being there all over again. We are so grateful.”</p>
+<div class="who"><span class="avatar">AP</span><span><b>Anna &amp; Peter</b><small>Wedding · Bainbridge Island</small></span></div></div><div class="rev reveal"><span class="stars">★★★★★</span><p>“Our family photos are the first ones where the kids actually look like themselves — laughing, messy, and happy. Claire has a gift with children.”</p>
+<div class="who"><span class="avatar">MR</span><span><b>Melissa R.</b><small>Family session · Discovery Park</small></span></div></div><div class="rev reveal"><span class="stars">★★★★★</span><p>“We eloped on a rainy beach and Claire made it look like a dream. She helped us plan everything and kept us calm the whole time. Worth every penny.”</p>
+<div class="who"><span class="avatar">JA</span><span><b>Jenna &amp; Alex</b><small>Elopement · San Juan Islands</small></span></div></div><div class="rev reveal"><span class="stars">★★★★★</span><p>“Soft light, real laughter, not one stiff pose. Our album looks like a film still of the best day of our lives.”</p>
+<div class="who"><span class="avatar">KS</span><span><b>Kate &amp; Sam</b><small>Wedding · San Juan Islands</small></span></div></div><div class="rev reveal"><span class="stars">★★★★★</span><p>“Booked for professional portraits, stayed for the experience. Relaxed, quick, and the results are superb.”</p>
+<div class="who"><span class="avatar">DL</span><span><b>David L.</b><small>Portrait session · Ballard</small></span></div></div><div class="rev reveal"><span class="stars">★★★★★</span><p>“Three kids, one dog, zero meltdowns. Claire turned chaos into the most beautiful gallery we've ever received.”</p>
+<div class="who"><span class="avatar">TN</span><span><b>The Nguyen Family</b><small>Family session · Green Lake</small></span></div></div><div class="rev reveal"><span class="stars">★★★★★</span><p>“She scouted three locations for us and timed everything to the sunset. The photos are pure Pacific Northwest magic.”</p>
+<div class="who"><span class="avatar">RT</span><span><b>Rachel &amp; Tom</b><small>Engagement · Tacoma</small></span></div></div></div></div></section>
+<div class="cta"><h2 class="reveal">Your story could be next.</h2>
+<p class="reveal">Wedding dates book 6–12 months ahead. Let's save yours.</p>
+<a class="btn light reveal" href="../contact/">Book Your Session →</a></div>
+<footer><div class="wrap foot">
+<div><a class="logo" href="../"><svg width="54" height="54" viewBox="0 0 54 54" aria-hidden="true"><defs>
+<linearGradient id="hlg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2e7d8c"/><stop offset="1" stop-color="#12222e"/></linearGradient></defs>
+<circle cx="27" cy="27" r="26" fill="url(#hlg)"/><circle cx="27" cy="27" r="24.5" fill="none" stroke="#a8d5d8" stroke-width="1" opacity=".6"/>
+<g fill="#eef4f4"><path d="M24 40 L25.6 20 L28.4 20 L30 40 Z"/><rect x="23.4" y="16.5" width="7.2" height="3.4" rx="1"/></g>
+<circle cx="27" cy="14" r="2.6" fill="#c9a45c"/>
+<g stroke="#c9a45c" stroke-width="1.8" stroke-linecap="round" opacity=".9">
+<path d="M20 11 L13 7.5"/><path d="M34 11 L41 7.5"/></g>
+<path d="M13 43 q4.7-3.4 9.4 0 t9.3 0 t9.3 0" fill="none" stroke="#a8d5d8" stroke-width="2" stroke-linecap="round"/></svg><span class="word">Harbor Light<small>Photography · Seattle</small></span></a>
+<p style="margin-top:1.2rem">Wedding and family photography in Seattle, Washington. Soft light, honest moments, photos that feel like you.</p></div>
+<div><h4>Explore</h4><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a></div>
+<div><h4>Contact</h4><a href="tel:+12065550126">(206) 555-0126</a><a href="mailto:hello@harborlightphoto.com">hello@harborlightphoto.com</a>
+<p>2209 NW Market Street, Suite 310, Seattle, WA 98107</p></div>
+<div><h4>Studio Hours</h4><p>Mon – Fri: 9 AM – 5 PM<br>Saturday: By appointment<br>Sunday: Closed</p>
+<p style="margin-top:.8rem">Serving Seattle, Tacoma, Bainbridge Island &amp; the San Juans.</p></div></div>
+<div class="credit"><div class="wrap">© 2026 Harbor Light Photography, Seattle WA. All rights reserved.<br>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></div></div></footer>
+<div class="mobile-bar"><a class="call" href="tel:+12065550126">Call (206) 555-0126</a><a class="book" href="../contact/">Book a Session</a></div>
+<script>
+var t=document.querySelector('.nav-toggle'),m=document.querySelector('.nav-links');
+if(t)t.addEventListener('click',function(){m.classList.toggle('open')});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+window.addEventListener('scroll',function(){document.querySelector('header').classList.toggle('scrolled',window.scrollY>10)},{passive:true});
+document.querySelectorAll('[data-count]').forEach(function(el){var end=parseFloat(el.dataset.count),dec=el.dataset.count.indexOf('.')>-1,suf=el.dataset.suffix||'';
+var cio=new IntersectionObserver(function(es){if(es[0].isIntersecting){cio.disconnect();var st=null;
+function step(ts){if(!st)st=ts;var p=Math.min((ts-st)/1400,1);var v=end*(1-Math.pow(1-p,3));
+el.textContent=(dec?v.toFixed(1):Math.round(v).toLocaleString())+suf;if(p<1)requestAnimationFrame(step)}
+requestAnimationFrame(step)}});cio.observe(el)});
+document.querySelectorAll('.faq-q').forEach(function(q){q.addEventListener('click',function(){q.parentElement.classList.toggle('open')})});
+var f=document.querySelector('.contact-form');
+if(f)f.addEventListener('submit',function(e){e.preventDefault();f.innerHTML='<div class="thanks"><h3>Thank you — message received!</h3><p>We reply within one business day. Talk soon.</p></div>'});
+</script></body></html>

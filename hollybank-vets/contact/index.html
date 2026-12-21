@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — Hollybank Vets, Edinburgh, UK</title>
+<meta name="description" content="Hollybank Vets in Edinburgh, UK. Hollybank is a proudly independent practice in Comely Bank. Fifteen-minute appointments as standard, familiar faces at e">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>:root{--head:'Playfair Display',serif;--body:'Public Sans',sans-serif;--brand:#7a1f2b;--deep:#3d0f16;--ink:#33202a;--muted:#755d66;--bg:#fdf9f4;--card:#fff;--line:#ecdfd2;--tint:#f7e8e4;--tintbg:linear-gradient(120deg,#f9ece6,#f3f6ec);--grad:linear-gradient(120deg,#7a1f2b,#b03a48);--shadow:rgba(122,31,43,.4);--headerbg:rgba(253,249,244,.94)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.65;overflow-x:hidden}
+.wrap{width:min(94%,1680px);margin:0 auto}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--head);line-height:1.12;font-weight:700}
+h1{font-size:clamp(2.6rem,5.2vw,4.6rem);letter-spacing:-.01em}
+h2{font-size:clamp(2rem,3.6vw,3.1rem)}
+h3{font-size:1.3rem}
+section{padding:clamp(4rem,7vw,6.5rem) 0}
+.eyebrow{display:inline-block;text-transform:uppercase;letter-spacing:.16em;font-size:.8rem;font-weight:700;color:var(--brand);background:var(--tint);padding:.45rem 1rem;border-radius:999px;margin-bottom:1.2rem}
+.lead{font-size:1.18rem;color:var(--muted);max-width:62ch}
+.btn{display:inline-flex;align-items:center;gap:.55rem;background:var(--grad);color:#fff;font-weight:700;padding:1rem 1.9rem;border-radius:999px;transition:.3s;box-shadow:0 12px 28px -10px var(--shadow)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 18px 34px -10px var(--shadow)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--brand);color:var(--brand)}
+.stars{color:#f5a623;letter-spacing:.15em}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+header{position:sticky;top:0;z-index:50;background:var(--headerbg);backdrop-filter:blur(10px);transition:.3s}
+header.scrolled{box-shadow:0 10px 30px -14px rgba(0,0,0,.25)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:1rem 0}
+.logo{display:flex;align-items:center;gap:.8rem}
+.logo .word{font-family:var(--head);font-weight:700;font-size:1.28rem;line-height:1.1}
+.logo .word small{display:block;font-family:var(--body);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--brand);font-weight:700}
+.menu{display:flex;gap:2rem;font-weight:600}
+.menu a{padding:.4rem 0;position:relative}
+.menu a.active{color:var(--brand)}
+.menu a.active:after{content:'';position:absolute;left:0;right:0;bottom:0;height:3px;border-radius:3px;background:var(--grad)}
+.burger{display:none;background:none;border:0;font-size:1.7rem;cursor:pointer;color:var(--ink)}
+.mobile-menu{display:none;flex-direction:column;gap:.4rem;padding:0 0 1.2rem;font-weight:600}
+.mobile-menu.open{display:flex}
+.mobile-menu a{padding:.7rem .4rem;border-top:1px solid var(--line)}
+.trust{display:flex;flex-wrap:wrap;gap:1rem 2.6rem;font-weight:600}
+.trust span{display:flex;align-items:center;gap:.55rem}
+.trust i{font-style:normal;color:var(--brand)}
+.grid{display:grid;gap:1.6rem}
+.cards{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:2rem;transition:.35s}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 44px -20px rgba(0,0,0,.28)}
+.card .price{font-family:var(--head);font-size:2rem;color:var(--brand);margin:.7rem 0 .2rem}
+.card .per{color:var(--muted);font-size:.92rem}
+.card p{color:var(--muted);margin-top:.6rem}
+.card a.more{display:inline-block;margin-top:1.1rem;font-weight:700;color:var(--brand)}
+.steps{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.step{background:var(--card);border-radius:22px;padding:2.2rem;border:1px solid var(--line)}
+.step .num{width:52px;height:52px;border-radius:16px;background:var(--grad);color:#fff;display:grid;place-items:center;font-family:var(--head);font-size:1.4rem;margin-bottom:1.1rem}
+.review{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:2rem;transition:.35s}
+.review:hover{transform:translateY(-5px);box-shadow:0 22px 40px -20px rgba(0,0,0,.25)}
+.review p{margin:.8rem 0 1.3rem;color:var(--ink)}
+.who{display:flex;align-items:center;gap:.9rem}
+.avatar{width:50px;height:50px;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font-weight:700;font-size:1.15rem;flex:none}
+.who small{display:block;color:var(--muted)}
+.cta{background:var(--deep);color:#fff;border-radius:0}
+.cta h2{color:#fff}.cta .lead{color:rgba(255,255,255,.82)}
+.cta .row{display:flex;flex-wrap:wrap;gap:2rem;align-items:center;justify-content:space-between}
+footer{background:var(--deep);color:rgba(255,255,255,.85);padding:4.5rem 0 2rem}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1.3fr;gap:2.5rem}
+footer h4{color:#fff;font-family:var(--head);margin-bottom:1rem;font-size:1.1rem}
+footer a{display:block;padding:.28rem 0}
+footer a:hover{color:#fff}
+footer .credit{border-top:1px solid rgba(255,255,255,.18);margin-top:3rem;padding-top:1.6rem;text-align:center}
+footer .credit a{display:inline;color:#fff;font-weight:700}
+footer .logo .word{color:#fff}
+.mobile-bar{display:none}
+.faq{border:1px solid var(--line);border-radius:18px;margin-bottom:1rem;background:var(--card);overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;padding:1.3rem 1.6rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.faq-a p{padding:0 1.6rem 1.4rem;color:var(--muted)}
+.faq.open .faq-a{max-height:300px}
+form.book{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:2.4rem}
+form.book label{display:block;font-weight:700;margin:1.1rem 0 .4rem}
+form.book input,form.book select,form.book textarea{width:100%;padding:.95rem 1.1rem;border:1.5px solid var(--line);border-radius:14px;font:inherit;background:var(--bg);color:var(--ink)}
+form.book button{margin-top:1.6rem;border:0;cursor:pointer;font:inherit}
+.thanks{text-align:center;padding:2rem 0}
+.page-hero{padding:clamp(3.5rem,6vw,5.5rem) 0 clamp(2.5rem,4vw,4rem);background:var(--tintbg)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.6rem;text-align:center}
+.stat b{font-family:var(--head);font-size:clamp(2.2rem,4vw,3.2rem);color:var(--brand);display:block}
+.stat span{color:var(--muted);font-weight:600}
+.checks{list-style:none}
+.checks li{padding:.55rem 0 .55rem 2.2rem;position:relative;font-weight:600}
+.checks li:before{content:'✓';position:absolute;left:0;top:.45rem;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font-size:.85rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.split img{border-radius:26px;box-shadow:0 30px 60px -28px rgba(0,0,0,.4)}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:.8rem 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:700}
+@media(max-width:900px){
+ .menu,.nav .btn{display:none}.burger{display:block}
+ .split{grid-template-columns:1fr}
+ footer .cols{grid-template-columns:1fr 1fr}
+ .mobile-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--deep);padding:.7rem 4%;gap:.8rem}
+ .mobile-bar a{flex:1;text-align:center;padding:.9rem;border-radius:999px;font-weight:700;color:#fff;background:var(--grad)}
+ .mobile-bar a.alt{background:rgba(255,255,255,.14)}
+ body{padding-bottom:74px}
+}
+@media(max-width:560px){footer .cols{grid-template-columns:1fr}}
+
+header{background:transparent;position:sticky}
+.nav{background:var(--headerbg);border:1px solid var(--line);border-radius:999px;padding:.7rem .7rem .7rem 1.4rem;margin-top:1rem;box-shadow:0 16px 36px -20px rgba(0,0,0,.3)}
+.menu{background:var(--tint);border-radius:999px;padding:.45rem}
+.menu a{padding:.5rem 1.15rem;border-radius:999px}
+.menu a.active{background:var(--grad);color:#fff}
+.menu a.active:after{display:none}
+.hero{padding:clamp(3rem,5vw,5rem) 0 clamp(4rem,7vw,6rem);background:var(--tintbg)}
+.hero h1{font-size:clamp(2.9rem,5.6vw,5rem)}
+.hero .lead{margin:1.4rem 0 2rem}
+.hero .btns{display:flex;gap:1rem;flex-wrap:wrap}
+.collage{position:relative;padding-bottom:3.2rem}
+.collage .main{border-radius:30px;box-shadow:0 36px 70px -30px rgba(0,0,0,.45)}
+.collage .small{position:absolute;right:-1rem;bottom:0;width:46%;border-radius:22px;border:6px solid var(--bg);box-shadow:0 26px 50px -22px rgba(0,0,0,.4)}
+.rating-card{position:absolute;left:-1.2rem;top:1.4rem;background:#fff;border-radius:18px;padding:1rem 1.4rem;box-shadow:0 22px 44px -18px rgba(0,0,0,.35)}
+.rating-card b{font-family:var(--head);font-size:1.2rem}.rating-card small{display:block;color:var(--muted)}
+.ptable{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:1rem 2.4rem}
+.prow{display:flex;align-items:baseline;gap:1rem;padding:1.35rem 0;border-bottom:1px dashed var(--line)}
+.prow:last-child{border-bottom:0}
+.prow .dots{flex:1;border-bottom:2px dotted var(--line);transform:translateY(-4px)}
+.prow .p{font-family:var(--head);font-size:1.5rem;color:var(--brand);white-space:nowrap}
+.prow small{display:block;color:var(--muted);max-width:52ch}
+.timeline{border-left:3px solid var(--line);padding-left:2rem;display:grid;gap:2rem}
+.timeline div{position:relative}
+.timeline div:before{content:'';position:absolute;left:-2.62rem;top:.35rem;width:1.05rem;height:1.05rem;border-radius:50%;background:var(--grad)}
+.timeline b{font-family:var(--head);font-size:1.25rem;color:var(--brand)}
+.band{background:var(--tintbg)}
+@media(max-width:900px){.nav{border-radius:26px}.collage .small{right:0}}
+</style></head><body><header><div class="wrap"><div class="nav">
+<a href="../"><span class="logo"><svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><defs><linearGradient id="lgh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a1f2b"/><stop offset="1" stop-color="#b03a48"/></linearGradient></defs><path d="M26 3 45 9v16c0 12-8 20-19 24C15 45 7 37 7 25V9Z" fill="url(#lgh)"/><path d="M26 12c3 4 8 5 11 4-1 4-4 7-8 8 3 1 5 4 5 7-3 1-6 0-8-2-2 2-5 3-8 2 0-3 2-6 5-7-4-1-7-4-8-8 3 1 8 0 11-4Z" fill="#fff" opacity=".92"/><circle cx="26" cy="24" r="3.4" fill="#7a1f2b"/></svg><span class="word">Hollybank<small>Independent Vets · Edinburgh</small></span></span></a>
+<nav class="menu"><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/" class="active">Contact</a></nav>
+<a class="btn" href="tel:+441314960315">Call 0131 496 0315</a>
+<button class="burger" aria-label="Menu">☰</button></div>
+<nav class="mobile-menu"><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/" class="active">Contact</a><a href="tel:+441314960315">Call 0131 496 0315</a></nav>
+</div></header><section class="page-hero"><div class="wrap reveal"><span class="eyebrow">Contact</span>
+<h1>Find us in Edinburgh.</h1><p class="lead" style="margin-top:1.2rem">On Comely Bank Road with client parking at the rear and bus stops a short walk away on Queensferry Road.</p></div></section><section><div class="wrap"><div class="split" style="align-items:start"><form class="book reveal">
+<h3>Book an appointment</h3>
+<label for="nm">Your name</label><input id="nm" name="name" required autocomplete="name">
+<label for="ph">Phone or email</label><input id="ph" name="contact" required>
+<label for="sv">Service needed</label><select id="sv" name="service"><option>Consultation</option><option>Vaccinations</option><option>Dental Treatment</option><option>Neutering</option><option>Nurse Clinics</option><option>Senior Health Check</option><option>Something else</option></select>
+<label for="ms">Tell us about your pet</label><textarea id="ms" name="message" rows="4"></textarea>
+<button class="btn" type="submit">Request appointment →</button></form><div class="reveal"><img src="https://images.unsplash.com/photo-1516475429286-465d815a0df7?q=80&w=1600&auto=format&fit=crop" alt="Visit Hollybank Vets" style="border-radius:26px;box-shadow:0 30px 60px -28px rgba(0,0,0,.4);margin-bottom:2rem">
+<h3>Visit &amp; contact</h3><p style="color:var(--muted);margin:.8rem 0 1.4rem">On Comely Bank Road with client parking at the rear and bus stops a short walk away on Queensferry Road.</p>
+<p><b>Address</b><br>18 Comely Bank Road, Edinburgh EH4 1AW</p>
+<p style="margin-top:1rem"><b>Phone</b><br><a href="tel:+441314960315" style="color:var(--brand);font-weight:700;font-size:1.25rem">0131 496 0315</a></p>
+<p style="margin-top:1rem"><b>Email</b><br><a href="mailto:hello@hollybankvets.co.uk">hello@hollybankvets.co.uk</a></p>
+<h3 style="margin:2rem 0 .6rem">Opening hours</h3><table class="hours"><tr><td>Monday – Friday</td><td>8:30 AM – 6:30 PM</td></tr><tr><td>Saturday</td><td>9:00 AM – 1:00 PM</td></tr><tr><td>Sunday</td><td>Closed · Emergency cover by phone</td></tr></table>
+<p style="color:var(--muted);margin-top:1rem">Holiday hours may vary — please call ahead on public holidays.</p>
+<p style="margin-top:1.4rem"><b>Service area</b><br>Serving Comely Bank, Stockbridge, Leith, Inverleith and greater Edinburgh.</p>
+<div class="card" style="margin-top:2rem"><h3>What happens next?</h3>
+<p>Send the form or call us. We reply the same working day to confirm a time, and we will tell you honestly if your pet should be seen sooner.</p></div></div></div></div></section><section class="cta"><div class="wrap"><div class="row reveal">
+<div><h2>Join a practice that knows your pet.</h2><p class="lead" style="margin-top:1rem">Registering takes two minutes. Call us to book a first visit, or ask about our monthly pet health plan covering vaccinations and parasite treatment.</p></div>
+<div style="display:flex;gap:1rem;flex-wrap:wrap"><a class="btn" href="tel:+441314960315">Call 0131 496 0315 →</a>
+<a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.5)" href="../contact/">Book online</a></div>
+</div></div></section><footer><div class="wrap"><div class="cols">
+<div><span class="logo"><svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><defs><linearGradient id="lgf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a1f2b"/><stop offset="1" stop-color="#b03a48"/></linearGradient></defs><path d="M26 3 45 9v16c0 12-8 20-19 24C15 45 7 37 7 25V9Z" fill="url(#lgf)"/><path d="M26 12c3 4 8 5 11 4-1 4-4 7-8 8 3 1 5 4 5 7-3 1-6 0-8-2-2 2-5 3-8 2 0-3 2-6 5-7-4-1-7-4-8-8 3 1 8 0 11-4Z" fill="#fff" opacity=".92"/><circle cx="26" cy="24" r="3.4" fill="#7a1f2b"/></svg><span class="word">Hollybank<small>Independent Vets · Edinburgh</small></span></span><p style="margin-top:1.2rem">Hollybank is a proudly independent practice in Comely Bank. Fifteen-minute appointments as standard, familiar faces at every visit, and honest advice you can trust.</p></div>
+<div><h4>Explore</h4><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a></div>
+<div><h4>Services</h4><a href="../services/">Consultation</a><a href="../services/">Vaccinations</a><a href="../services/">Dental Treatment</a><a href="../services/">Neutering</a></div>
+<div><h4>Contact</h4><a href="tel:+441314960315">0131 496 0315</a><a href="mailto:hello@hollybankvets.co.uk">hello@hollybankvets.co.uk</a><p>18 Comely Bank Road, Edinburgh EH4 1AW</p><p style="margin-top:.6rem">Serving Comely Bank, Stockbridge, Leith, Inverleith and greater Edinburgh.</p></div>
+</div><p class="credit">© 2026 Hollybank Vets. All rights reserved.<br>Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a></p></div></footer>
+<div class="mobile-bar"><a href="tel:+441314960315">Call now</a><a class="alt" href="../contact/">Book a visit</a></div>
+<script>
+var h=document.querySelector('header');addEventListener('scroll',function(){h.classList.toggle('scrolled',scrollY>10)});
+var b=document.querySelector('.burger'),m=document.querySelector('.mobile-menu');
+if(b){b.addEventListener('click',function(){m.classList.toggle('open')})}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+document.querySelectorAll('.count').forEach(function(el){var t=parseFloat(el.dataset.to),d=el.dataset.dec?1:0,suf=el.dataset.suf||'';
+var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){o.disconnect();var st=null;
+function step(ts){if(!st)st=ts;var p=Math.min((ts-st)/1400,1);el.textContent=(t*p).toFixed(d)+suf;if(p<1)requestAnimationFrame(step)}
+requestAnimationFrame(step)}});o.observe(el)});
+document.querySelectorAll('.faq-q').forEach(function(q){q.addEventListener('click',function(){q.parentElement.classList.toggle('open')})});
+var f=document.querySelector('form.book');if(f){f.addEventListener('submit',function(e){e.preventDefault();
+f.innerHTML='<div class="thanks"><h3>Thank you — request received.</h3><p>We will call you back shortly to confirm your appointment. If it is urgent, please phone us now.</p></div>'})}
+</script></body></html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — Hearthside Home Furnishings, Denver, CO</title>
+<meta name="description" content="Hearthside Home Furnishings in Denver, CO — about page. Call (303) 555-0341.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Jost',sans-serif;background:#fbf7f1;color:#26302a;line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.08;font-weight:600}
+h1{font-size:clamp(2.6rem,5.2vw,4.6rem)}h2{font-size:clamp(2rem,3.6vw,3.1rem);margin-bottom:1rem}
+h1 em,h2 em{color:#9c4a2f;font-style:italic}
+.wrap{width:min(94%,1680px);margin:0 auto}section{padding:clamp(4rem,7vw,7rem) 0}
+.eyebrow{display:inline-block;text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:700;color:#9c4a2f;background:#eef0e6;padding:.45rem 1rem;border-radius:999px;margin-bottom:1.2rem}
+.lead{font-size:clamp(1.05rem,1.4vw,1.25rem);color:#68736a;max-width:62ch}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(135deg,#c97b4a,#9c4a2f);color:#fff;padding:1rem 1.9rem;border-radius:999px;font-weight:700;text-decoration:none;transition:.3s;box-shadow:0 12px 28px rgba(0,0,0,.18)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 18px 36px rgba(0,0,0,.22)}
+.btn.ghost{background:transparent;color:#26302a;border:2px solid #9c4a2f;box-shadow:none}
+.btn.ghost:hover{background:#9c4a2f;color:#fff}
+header{position:sticky;top:0;z-index:50;transition:.3s}
+header.scrolled{box-shadow:0 10px 34px rgba(0,0,0,.14)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:1rem 0}
+.logo{display:flex;align-items:center;gap:.8rem;text-decoration:none;color:inherit}
+.logo svg{width:48px;height:48px;flex:none}
+.logo b{font-family:'Playfair Display',serif;font-size:1.45rem;display:block;line-height:1.05}
+.logo small{text-transform:uppercase;letter-spacing:.16em;font-size:.62rem;color:#68736a;font-weight:700}
+.menu{display:flex;gap:2.2rem;align-items:center}
+.menu a{text-decoration:none;color:inherit;font-weight:600;position:relative;padding:.3rem 0}
+.menu a.active{color:#9c4a2f}
+.menu a.active::after{content:'';position:absolute;left:0;right:0;bottom:-2px;height:3px;border-radius:3px;background:#c97b4a}
+.callbtn{background:#1e2b24;color:#fff!important;padding:.8rem 1.5rem!important;border-radius:999px}
+.burger{display:none;background:none;border:0;font-size:1.9rem;cursor:pointer;color:inherit}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+.stars{color:#e8a33d;letter-spacing:.15em}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.trust div{background:#fff;border:1px solid #e3ddcf;border-radius:20px;padding:1.4rem;font-weight:600;transition:.3s}
+.trust div:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(0,0,0,.1)}
+.trust span{display:block;font-size:1.5rem;margin-bottom:.4rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.card{background:#fff;border:1px solid #e3ddcf;border-radius:26px;padding:2.2rem;transition:.35s}
+.card:hover{transform:translateY(-8px);box-shadow:0 26px 50px rgba(0,0,0,.13)}
+.card h3{font-size:1.55rem;margin-bottom:.6rem}.card p{color:#68736a}
+.price{font-family:'Playfair Display',serif;font-size:2.1rem;color:#9c4a2f;margin:1.1rem 0 .2rem}
+.price small{font-family:'Jost',sans-serif;font-size:.85rem;color:#68736a;text-transform:uppercase;letter-spacing:.1em}
+.card a{font-weight:700;color:#9c4a2f;text-decoration:none}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.step{background:#1e2b24;color:#f5efe4;border-radius:26px;padding:2.4rem}
+.step b{font-family:'Playfair Display',serif;font-size:2.6rem;color:#c97b4a;display:block}
+.step p{opacity:.85}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,5.5rem);align-items:center}
+.split img,.ph{width:100%;height:100%;min-height:420px;object-fit:cover;border-radius:30px}
+.badge{position:absolute;left:1.4rem;bottom:1.4rem;background:#fff;border-radius:20px;padding:1.1rem 1.4rem;box-shadow:0 20px 44px rgba(0,0,0,.2)}
+.imgwrap{position:relative}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center}
+.stats b{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,4vw,3.4rem);color:#9c4a2f;display:block}
+.stats span{color:#68736a;font-weight:600}
+.revgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.rev{background:#fff;border:1px solid #e3ddcf;border-radius:26px;padding:2rem;transition:.3s}
+.rev:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(0,0,0,.11)}
+.who{display:flex;gap:.9rem;align-items:center;margin-top:1.3rem}
+.avatar{width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,#c97b4a,#9c4a2f);color:#fff;display:grid;place-items:center;font-weight:800;font-size:1.15rem;flex:none}
+.who small{display:block;color:#68736a}
+.cta{background:linear-gradient(135deg,#1e2b24,#9c4a2f);color:#fdf9f2;border-radius:36px;padding:clamp(2.6rem,5vw,4.5rem);text-align:center}
+.cta h2{color:#fff}.cta p{opacity:.88;max-width:60ch;margin:0 auto 2rem}
+footer{background:#1e2b24;color:#efe8da;padding:4.5rem 0 2rem;margin-top:0}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2.5rem}
+footer a{color:#efe8da;text-decoration:none;display:block;margin:.45rem 0;opacity:.88}
+footer a:hover{opacity:1;color:#c97b4a}
+footer h4{text-transform:uppercase;letter-spacing:.16em;font-size:.8rem;margin-bottom:1rem;color:#c97b4a}
+.credit{border-top:1px solid rgba(255,255,255,.16);margin-top:3rem;padding-top:1.6rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.92rem}
+.credit a{display:inline;margin:0;font-weight:700}
+.mobilebar{display:none}
+.faq details{background:#fff;border:1px solid #e3ddcf;border-radius:18px;padding:1.3rem 1.6rem;margin-bottom:1rem}
+.faq summary{font-weight:700;cursor:pointer;font-size:1.05rem}
+.faq p{color:#68736a;margin-top:.7rem}
+form label{display:block;font-weight:700;margin:1.1rem 0 .4rem}
+form input,form select,form textarea{width:100%;padding:1rem 1.1rem;border:1.5px solid #e3ddcf;border-radius:14px;font:inherit;background:#fff}
+form button{margin-top:1.6rem;border:0;cursor:pointer;font:inherit}
+.thanks{display:none;background:#eef0e6;border-radius:18px;padding:1.6rem;font-weight:600;margin-top:1.4rem}
+.hours div,.det div{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px solid #e3ddcf}
+@media(max-width:1000px){.cards,.revgrid,.steps{grid-template-columns:1fr 1fr}.trust,.stats{grid-template-columns:1fr 1fr}.fgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.split{grid-template-columns:1fr}.cards,.revgrid,.steps,.trust,.stats,.fgrid{grid-template-columns:1fr}
+.menu{display:none;position:absolute;top:100%;left:3%;right:3%;flex-direction:column;background:#fff;color:#26302a;border-radius:22px;padding:1.6rem;box-shadow:0 26px 50px rgba(0,0,0,.2);align-items:flex-start}
+.menu.open{display:flex}.burger{display:block}
+.mobilebar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#1e2b24;padding:.7rem 3%;gap:.7rem}
+.mobilebar a{flex:1;text-align:center;color:#fff;text-decoration:none;font-weight:800;padding:.95rem;border-radius:999px;background:linear-gradient(135deg,#c97b4a,#9c4a2f)}
+.mobilebar a:last-child{background:#fff;color:#1e2b24}body{padding-bottom:74px}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+
+header{position:fixed;left:0;right:0;background:transparent;color:#fff}
+header.scrolled{background:rgba(251,247,241,.97);color:#26302a}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;color:#fff;background-size:cover;background-position:center;position:relative;padding:9rem 0 6rem}
+.hero::before{content:'';position:absolute;inset:0;background:linear-gradient(rgba(20,28,22,.55),rgba(20,28,22,.68))}
+.hero .wrap{position:relative;z-index:2}.hero h1{color:#fff}.hero .lead{color:#f0e9dc;margin:1.4rem auto}
+.hero .btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:2.2rem}
+.hero .btn.ghost{color:#fff;border-color:#fff}.hero .btn.ghost:hover{background:#fff;color:#26302a}
+.pagehero{padding:11rem 0 4.5rem;background-size:cover;background-position:center;color:#fff;position:relative}
+.pagehero::before{content:'';position:absolute;inset:0;background:linear-gradient(rgba(20,28,22,.6),rgba(20,28,22,.72))}
+.pagehero .wrap{position:relative;z-index:2}.pagehero h1{color:#fff}
+.rows{display:grid;gap:4rem}.row{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.row img{width:100%;height:460px;object-fit:cover;border-radius:30px}
+.row:nth-child(even) img{order:2}
+@media(max-width:760px){.row{grid-template-columns:1fr}.row:nth-child(even) img{order:0}}
+.wall{columns:3;column-gap:1.6rem}.wall .rev{break-inside:avoid;margin-bottom:1.6rem}
+@media(max-width:1000px){.wall{columns:2}}@media(max-width:640px){.wall{columns:1}}
+</style></head><body>
+<header id="hdr"><div class="wrap nav">
+<a class="logo" href="../"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c97b4a"/><stop offset="1" stop-color="#7e3520"/></linearGradient></defs><path d="M6 44V22C6 12 14 5 24 5s18 7 18 17v22z" fill="url(#lgB)"/><path d="M24 13c3.5 4.5 6 7.8 6 11.5a6 6 0 1 1-12 0C18 20.8 20.5 17.5 24 13z" fill="#fff3e2"/><path d="M14 38h20" stroke="#fff3e2" stroke-width="3" stroke-linecap="round"/></svg><span><b>Hearthside</b><small>Home Furnishings · Denver</small></span></a>
+<button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+<nav class="menu" id="menu"><a href="../" class="">Home</a><a href="../about/" class="active">About</a><a href="../services/" class="">Services</a><a href="../reviews/" class="">Reviews</a><a href="../contact/" class="">Contact</a><a class="callbtn" href="tel:+13035550341">Call (303) 555-0341</a></nav>
+</div></header><section class="pagehero" style="background-image:url(https://images.unsplash.com/photo-1567016376408-0226e4d0c1ea?q=80&w=1600&auto=format&fit=crop)"><div class="wrap"><span class="eyebrow">Hearthside Home Furnishings · Denver, CO</span><h1>Our story.</h1><p class="lead" style="color:#f0e9dc;margin-top:1rem">Hearthside is Cherry Creek’s independent furniture store — comfortable sofas, solid-wood dining, and layered textiles chosen for Colorado light and real family life, with free in-home design help.</p></div></section><section><div class="wrap split"><div class="rv"><h2>Independent, family-owned, design-obsessed.</h2>
+<p class="lead">We opened Hearthside in 2009 because Denver deserved a furniture store that felt like a home, not a warehouse. Our 14,000-square-foot Cherry Creek showroom is arranged as real rooms, so you can sit, stretch out and imagine properly.</p><p class="lead" style="margin-top:1.1rem">Our designers work on salary, never commission — their only job is a room you will love living in for a decade.</p><p class="lead" style="margin-top:1.1rem">From Front Range family homes to mountain places in Breckenridge and Vail, we deliver white-glove across Colorado: carried in, placed, assembled, packaging removed. If a piece is not right in your light, tell us within 30 days and we will make it right.</p></div>
+<div class="imgwrap rv"><img class="ph" src="https://images.unsplash.com/photo-1616046229478-9901c5536a45?q=80&w=1600&auto=format&fit=crop" alt="Inside Hearthside Home Furnishings"><div class="badge"><span class="stars">★★★★★</span><br><b>4.8 out of 5</b><br><small>690+ customer reviews</small></div></div></div></section>
+<section style="background:#eef0e6"><div class="wrap"><div class="stats"><div class="rv"><b data-count="16">16</b><span>Years in Cherry Creek</span></div><div class="rv"><b data-count="690">690</b><span>Five-star reviews</span></div><div class="rv"><b data-count="4.8">4.8</b><span>Average rating</span></div><div class="rv"><b data-count="14000">14000</b><span>Sq ft of real rooms</span></div></div></div></section>
+<section><div class="wrap split"><div class="imgwrap rv"><img class="ph" src="https://images.unsplash.com/photo-1567016376408-0226e4d0c1ea?q=80&w=1600&auto=format&fit=crop" alt="Hearthside Home Furnishings showroom detail"></div>
+<div class="rv"><span class="eyebrow">What We Promise</span><h2>Chosen with care, <em>backed properly.</em></h2>
+<ul class="check" style="margin-top:1.8rem"><li class="rv">Free design consultations</li><li class="rv">White-glove delivery statewide</li><li class="rv">Designers on salary, never commission</li><li class="rv">Performance fabrics for kids &amp; dogs</li></ul>
+<p class="lead" style="margin-top:1.8rem">Cherry Creek, Wash Park, Highland, Boulder, Greenwood Village and white-glove delivery across the Front Range and mountain towns.</p></div></div></section>
+<section><div class="wrap"><div class="cta rv"><h2>Start with a free design visit.</h2><p>Bring photos and measurements, or book a designer to come to you. Coffee is on us, pressure is not on the menu.</p>
+<a class="btn" href="tel:+13035550341">Call (303) 555-0341 →</a> <a class="btn ghost" style="color:#fff;border-color:#fff" href="../contact/">Contact Us</a></div></div></section><footer><div class="wrap"><div class="fgrid">
+<div><a class="logo" href="../" style="color:#fff"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c97b4a"/><stop offset="1" stop-color="#7e3520"/></linearGradient></defs><path d="M6 44V22C6 12 14 5 24 5s18 7 18 17v22z" fill="url(#lgB)"/><path d="M24 13c3.5 4.5 6 7.8 6 11.5a6 6 0 1 1-12 0C18 20.8 20.5 17.5 24 13z" fill="#fff3e2"/><path d="M14 38h20" stroke="#fff3e2" stroke-width="3" stroke-linecap="round"/></svg><span><b>Hearthside</b><small style="color:#cfc4ae">Home Furnishings · Denver</small></span></a>
+<p style="margin-top:1.2rem;opacity:.85">Hearthside Home Furnishings — serving Denver, CO with care, craft and honest pricing.</p>
+<p style="margin-top:1rem"><span class="stars">★★★★★</span> <b>4.8 out of 5</b> from 690+ customer reviews</p></div>
+<div><h4>Explore</h4><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a></div>
+<div><h4>Services</h4><a href="../services/">Sofas &amp; Sectionals</a><a href="../services/">Dining Rooms</a><a href="../services/">Bedrooms</a><a href="../services/">Rugs &amp; Lighting</a></div>
+<div><h4>Visit &amp; Contact</h4><p>2620 E 3rd Avenue, Denver, CO 80206</p><a href="tel:+13035550341">(303) 555-0341</a><a href="mailto:hello@hearthsidedenver.com">hello@hearthsidedenver.com</a><div>Monday – Saturday<br><b>10:00 AM – 7:00 PM</b></div><div>Sunday<br><b>11:00 AM – 5:00 PM</b></div><div>Design studio<br><b>By appointment</b></div></div>
+</div><div class="credit"><span>© 2026 Hearthside Home Furnishings, Denver, CO. All rights reserved.</span>
+<span>Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a></span></div></div></footer>
+<div class="mobilebar"><a href="tel:+13035550341">Call (303) 555-0341</a><a href="../contact/">Book a Visit</a></div>
+<script>
+const hdr=document.getElementById('hdr');addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>30),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,end=parseFloat(el.dataset.count),dec=String(el.dataset.count).includes('.')?1:0;let t0=null;
+const tick=t=>{if(!t0)t0=t;const k=Math.min((t-t0)/1400,1);el.textContent=(end*k).toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec});if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick);cio.unobserve(el)}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+</script></body></html>

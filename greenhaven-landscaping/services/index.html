@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services &amp; Pricing — Greenhaven Landscaping, Boston, MA</title><meta name="description" content="Landscaping services and prices from Greenhaven Landscaping in Boston, MA. Free estimates — call (617) 555-0161.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#17301f;--brand:#1d5c33;--accent:#7fb069;--bg:#faf7f0;--card:#ffffff;--muted:#5a6b5e;--line:#e3ddcf}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px;overflow-x:hidden}
+h1,h2,h3{font-family:'Fraunces',serif;line-height:1.12;letter-spacing:-.01em}
+h1{font-size:clamp(2.4rem,5.2vw,4rem);font-weight:700}
+h2{font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:700;margin-bottom:16px}
+h3{font-size:1.25rem}
+p{color:var(--muted)}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:min(94%,1680px);margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--brand);color:#fff;font-weight:700;padding:15px 30px;border-radius:999px;transition:.25s;box-shadow:0 10px 24px rgba(0,0,0,.14)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(0,0,0,.2)}
+.btn.ghost{background:transparent;color:var(--brand);border:2px solid var(--brand);box-shadow:none}
+.btn.ghost:hover{background:var(--brand);color:#fff}
+.btn.light{background:#fff;color:var(--brand)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);transition:box-shadow .3s}
+header.site.scrolled{box-shadow:0 8px 30px rgba(0,0,0,.12)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Fraunces',serif;font-size:1.45rem;font-weight:700}
+.logo em{font-style:normal;color:var(--accent)}
+.logo svg{width:34px;height:34px;flex-shrink:0}
+.nav-links{display:flex;align-items:center;gap:30px;font-weight:600}
+.nav-links a{position:relative;padding:6px 2px}
+.nav-links a::after{content:'';position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--accent);border-radius:2px;transition:width .25s}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.nav-links a.active{color:var(--brand)}
+.nav .btn{padding:11px 22px}
+.burger{display:none;background:none;border:0;cursor:pointer;width:44px;height:44px;position:relative}
+.burger span{display:block;width:26px;height:3px;background:var(--ink);margin:5px auto;border-radius:2px;transition:.3s}
+.burger.x span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.burger.x span:nth-child(2){opacity:0}
+.burger.x span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+.utility{background:var(--brand);color:#fff;font-size:.9rem}
+.utility .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+.utility a{font-weight:700}
+.stars{color:#f2b01e;letter-spacing:2px}
+.badge{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 18px;font-weight:700;box-shadow:0 8px 22px rgba(0,0,0,.08)}
+.trust{display:flex;flex-wrap:wrap;gap:14px 36px;justify-content:center;padding:26px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-weight:600}
+.trust span::before{content:'✓ ';color:var(--accent);font-weight:800}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(0,0,0,.12)}
+.card h3{margin-bottom:10px}
+.price{font-family:'Fraunces',serif;font-size:1.5rem;font-weight:700;color:var(--brand);margin-top:16px}
+.price small{font-size:.9rem;color:var(--muted);font-family:'Inter',sans-serif}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.split img.photo{border-radius:24px;height:100%;min-height:380px;object-fit:cover;width:100%;box-shadow:0 26px 54px rgba(0,0,0,.16)}
+.checks{list-style:none;margin-top:22px;display:grid;gap:12px;font-weight:600}
+.checks li::before{content:'✓';display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font-size:.8rem;margin-right:12px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;counter-reset:step}
+.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:34px;transition:.3s}
+.step:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(0,0,0,.12)}
+.step b.num{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;font-size:1.1rem;margin-bottom:16px}
+.review{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px;transition:.3s}
+.review:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(0,0,0,.12)}
+.review p{color:var(--ink);margin:14px 0 20px}
+.who{display:flex;align-items:center;gap:14px}
+.avatar{width:48px;height:48px;border-radius:50%;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.1rem;flex-shrink:0}
+.who b{display:block;line-height:1.3}
+.who small{color:var(--muted)}
+.cta-band{background:var(--brand);color:#fff;border-radius:28px;padding:64px 48px;text-align:center}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.85);max-width:560px;margin:0 auto 30px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;text-align:center}
+.stats b{font-family:'Fraunces',serif;font-size:clamp(2.2rem,4vw,3.2rem);color:var(--brand);display:block;line-height:1.1}
+.faq{border:1px solid var(--line);border-radius:16px;background:var(--card);margin-bottom:14px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;padding:20px 24px;cursor:pointer;display:flex;justify-content:space-between;gap:16px}
+.faq-q::after{content:'+';font-size:1.4rem;color:var(--accent);line-height:1}
+.faq.open .faq-q::after{content:'–'}
+.faq-a{display:none;padding:0 24px 22px}
+.faq.open .faq-a{display:block}
+form.quote{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:38px;box-shadow:0 24px 50px rgba(0,0,0,.08)}
+form.quote label{display:block;font-weight:700;margin:18px 0 8px}
+form.quote label:first-child{margin-top:0}
+form.quote input,form.quote select,form.quote textarea{width:100%;font:inherit;padding:14px 16px;border:1.5px solid var(--line);border-radius:12px;background:#fff}
+form.quote input:focus,form.quote select:focus,form.quote textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px rgba(0,0,0,.05)}
+form.quote button{margin-top:26px;width:100%;justify-content:center;border:0;cursor:pointer;font:inherit}
+.thanks{text-align:center;padding:30px 10px}
+.page-hero{padding:72px 0 20px;text-align:center}
+.page-hero p{max-width:640px;margin:0 auto;font-size:1.12rem}
+footer.site{background:var(--ink);color:#e8ece8;padding:72px 0 0;margin-top:0}
+footer.site h4{color:#fff;margin-bottom:16px;font-size:1rem;letter-spacing:.06em;text-transform:uppercase}
+footer.site p,footer.site a{color:rgba(255,255,255,.78)}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:44px;padding-bottom:52px}
+.foot-grid ul{list-style:none;display:grid;gap:10px}
+.credit{border-top:1px solid rgba(255,255,255,.16);padding:22px 0;text-align:center;font-size:.92rem;color:rgba(255,255,255,.65)}
+.credit a{color:#fff;font-weight:700}
+.mobile-bar{display:none}
+@media(max-width:900px){
+ .grid3,.steps{grid-template-columns:1fr 1fr}
+ .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:720px){
+ section{padding:60px 0}
+ .split,.grid2,.grid3,.steps,.stats{grid-template-columns:1fr}
+ .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:10px 24px 20px;box-shadow:0 24px 40px rgba(0,0,0,.14)}
+ .nav-links.open{display:flex}
+ .nav-links a{padding:14px 4px;border-bottom:1px solid var(--line)}
+ .nav-links .btn{margin-top:14px;justify-content:center}
+ .burger{display:block}
+ header.site{position:sticky}
+ .cta-band{padding:48px 26px}
+ form.quote{padding:28px 22px}
+ .mobile-bar{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:60;gap:10px}
+ .mobile-bar a{flex:1;text-align:center;font-weight:800;padding:16px;border-radius:999px;box-shadow:0 16px 34px rgba(0,0,0,.28)}
+ .mobile-bar .call{background:var(--brand);color:#fff}
+ .mobile-bar .book{background:#fff;color:var(--brand);border:2px solid var(--brand)}
+ body{padding-bottom:84px}
+}
+</style></head><body>
+<div class="utility"><div class="wrap"><span>Free estimates · Boston, MA</span><span>Call <a href="tel:+16175550161">(617) 555-0161</a> · Monday – Friday 7:00 AM – 6:00 PM</span></div></div><header class="site"><div class="wrap nav">
+<a class="logo" href="../"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#1d5c33"/><path d="M24 36c0-10 2-18 10-24-1 10-3 18-10 24Zm0 0c0-8-2-14-8-19 1 8 3 14 8 19Z" fill="#7fb069"/></svg><span>Green<em>haven</em></span></a>
+<nav class="nav-links"><a href="../">Home</a><a href="../about/">About</a><a href="../services/" class="active">Services</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a><a class="btn" href="tel:+16175550161">Call (617) 555-0161</a></nav>
+<button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></header>
+<main><section class="page-hero"><div class="wrap">
+<span class="eyebrow reveal in">Services &amp; Pricing</span>
+<h1 class="reveal in">Everything your yard needs.</h1>
+<p class="reveal in">Free estimates on every job. Written quotes, honest starting prices, and crews that show up when they say they will.</p>
+<div style="margin-top:26px"><span class="badge"><span class="stars">★★★★★</span> 4.9 · 480+ reviews</span></div>
+</div></section>
+<section><div class="wrap"><div class="grid3"><article class="card reveal"><h3>Weekly Lawn Care</h3><p>Mowing, edging, and blowing on a regular schedule, plus seasonal feeding to keep your grass thick and green.</p><div class="price">from $55 <small>/ visit</small></div></article><article class="card reveal"><h3>Garden Design &amp; Planting</h3><p>Custom beds, shrubs, and perennials chosen for your soil and sunlight — planted and mulched by our team.</p><div class="price">from $450 <small>/ project</small></div></article><article class="card reveal"><h3>Patios &amp; Walkways</h3><p>Stone and paver patios, walkways, and edging built to handle New England freeze-and-thaw cycles.</p><div class="price">from $1,800 <small>/ project</small></div></article><article class="card reveal"><h3>Spring &amp; Fall Cleanups</h3><p>Leaf removal, bed clearing, pruning, and mulching to put your yard to bed — or wake it up right.</p><div class="price">from $275 <small>/ cleanup</small></div></article><article class="card reveal"><h3>Hedge &amp; Tree Trimming</h3><p>Shaping, pruning, and safe removal of small trees and overgrown hedges, with all debris hauled away.</p><div class="price">from $120 <small>/ visit</small></div></article><article class="card reveal"><h3>Irrigation &amp; Drainage</h3><p>Smart sprinkler installs, drip systems, and drainage fixes that keep water where it belongs.</p><div class="price">from $650 <small>/ install</small></div></article></div>
+<div class="split" style="margin-top:72px">
+<div class="reveal"><img class="photo" src="https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?q=80&w=1600&auto=format&fit=crop" alt="Landscaping work by Greenhaven" loading="lazy"></div>
+<div class="reveal"><span class="eyebrow">What’s included</span><h2>Every service, done properly.</h2>
+<ul class="checks"><li>Free on-site estimate and written quote</li><li>Licensed, insured, background-checked crews</li><li>All debris hauled away, yard left tidy</li><li>Eco-friendly options safe for kids and pets</li><li>Satisfaction guaranteed — we come back free if it isn’t right</li></ul></div>
+</div></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="cta-band reveal">
+<span class="eyebrow" style="color:#fff">Most popular</span><h2>The Greenhaven Care Plan — $189/mo</h2><p>Weekly mowing, spring and fall cleanups, hedge trimming, and mulching — bundled into one simple plan, one monthly price, no contracts to lock you in. Most homes · Cancel anytime.</p>
+<a class="btn light" href="../contact/">Start With a Free Estimate →</a></div></div></section>
+<section style="background:#fff;border-top:1px solid var(--line)"><div class="wrap" style="max-width:860px">
+<span class="eyebrow reveal">Questions</span><h2 class="reveal">Before you book</h2>
+<div style="margin-top:36px"><div class="faq reveal"><button class="faq-q">How much does weekly lawn care cost?</button><div class="faq-a"><p>Most Boston homes pay from $55 per visit, depending on yard size. Your free walk-through gives you an exact written price before we start.</p></div></div><div class="faq reveal"><button class="faq-q">Do I need to be home during service?</button><div class="faq-a"><p>No. Most customers aren’t. We just need gate access — and we always close the gate behind us, especially with pets.</p></div></div><div class="faq reveal"><button class="faq-q">Are your treatments safe for kids and pets?</button><div class="faq-a"><p>Yes. We use eco-friendly treatments and will always tell you if anything needs a short drying time.</p></div></div><div class="faq reveal"><button class="faq-q">Can I pause or cancel the Care Plan?</button><div class="faq-a"><p>Anytime. The Care Plan is month to month with no contract — pause for winter or cancel with one call.</p></div></div><div class="faq reveal"><button class="faq-q">How fast can I get an estimate?</button><div class="faq-a"><p>We answer within one business day and usually schedule the free walk-through within two days.</p></div></div></div>
+</div></section>
+<section style="padding-top:0"><div class="wrap"><div class="cta-band reveal">
+<h2>Ready for a yard you’re proud of?</h2>
+<p>Free on-site estimate, clear written quote, no pressure. Serving Boston, Brookline, Newton, Cambridge and nearby.</p>
+<a class="btn light" href="../contact/">Get My Free Estimate →</a>
+<a class="btn light" href="tel:+16175550161" style="margin-left:10px">Call (617) 555-0161</a>
+</div></div></section></main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="../" style="color:#fff"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#1d5c33"/><path d="M24 36c0-10 2-18 10-24-1 10-3 18-10 24Zm0 0c0-8-2-14-8-19 1 8 3 14 8 19Z" fill="#7fb069"/></svg><span>Green<em>haven</em></span></a>
+<p style="margin-top:16px">Your yard, loved all four seasons. Serving Boston, MA and nearby towns with honest prices and crews that show up when they say they will.</p></div>
+<div><h4>Pages</h4><ul>
+<li><a href="../">Home</a></li><li><a href="../about/">About</a></li>
+<li><a href="../services/">Services</a></li><li><a href="../reviews/">Reviews</a></li>
+<li><a href="../contact/">Contact</a></li></ul></div>
+<div><h4>Contact</h4><ul>
+<li><a href="tel:+16175550161">(617) 555-0161</a></li>
+<li><a href="mailto:hello@greenhavenlandscaping.com">hello@greenhavenlandscaping.com</a></li>
+<li>148 Beacon Street, Boston, MA 02116</li></ul></div>
+<div><h4>Hours &amp; Area</h4><p>Monday – Friday: 7:00 AM – 6:00 PM<br>Saturday: 8:00 AM – 4:00 PM<br>Sunday: Closed</p><p style="margin-top:12px">Boston, Brookline, Newton, Cambridge, Somerville, Quincy, Arlington, Medford</p></div>
+</div>
+<div class="credit">© 2026 Greenhaven Landscaping. All rights reserved.<br>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></div>
+</div></footer>
+<div class="mobile-bar"><a class="call" href="tel:+16175550161">Call Now</a><a class="book" href="../contact/">Free Estimate</a></div>
+
+<script>
+const hdr=document.querySelector('header.site');
+addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>10),{passive:true});
+const burger=document.querySelector('.burger'),menu=document.querySelector('.nav-links');
+if(burger){burger.addEventListener('click',()=>{menu.classList.toggle('open');burger.classList.toggle('x');});}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,end=+el.dataset.count,t0=performance.now();
+ const tick=t=>{const p=Math.min((t-t0)/1400,1);el.textContent=Math.round(end*(1-Math.pow(1-p,3))).toLocaleString()+'+';if(p<1)requestAnimationFrame(tick);};
+ requestAnimationFrame(tick);cio.unobserve(el);}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+document.querySelectorAll('.faq-q').forEach(q=>q.addEventListener('click',()=>q.parentElement.classList.toggle('open')));
+const form=document.querySelector('form.quote');
+if(form){form.addEventListener('submit',e=>{e.preventDefault();form.innerHTML='<div class="thanks"><h3>Thank you — request received.</h3><p>We will reply within one business day to schedule your free estimate.</p></div>';});}
+</script>
+</body></html>

@@ -1,392 +1,206 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Harbor Light Photography — Wedding &amp; Family Photographer in Seattle, Washington</title>
-<meta name="description" content="Harbor Light Photography is a Seattle wedding and family photographer. Soft, natural light and honest moments — weddings, elopements, families and portraits around Puget Sound.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Harbor Light Photography — Wedding &amp; Family Photographer in Seattle, WA</title>
+<meta name="description" content="Harbor Light Photography — wedding and family photographer in Seattle, Washington. Soft light, honest moments around Puget Sound.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --slate:#274156;
-    --slate-dark:#182c3d;
-    --slate-light:#eef3f6;
-    --sea:#4a7d8c;
-    --sea-dark:#35606d;
-    --mist:#f7f9fa;
-    --ink:#2c3a45;
-    --muted:#6b7c88;
-    --line:#e0e7eb;
-    --radius:10px;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{font-family:'Karla',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased}
-  h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.15;font-weight:600}
-  a{color:inherit;text-decoration:none}
-  img{display:block;max-width:100%}
-  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-  .section{padding:90px 0}
-  .eyebrow{font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--sea);margin-bottom:12px}
-  .section-title{font-size:clamp(31px,4.5vw,44px);color:var(--slate-dark);margin-bottom:14px}
-  .section-sub{color:var(--muted);max-width:640px;font-size:18px}
-  .center{text-align:center}
-  .center .section-sub{margin-left:auto;margin-right:auto}
-  .btn{display:inline-block;padding:14px 30px;border-radius:4px;font-weight:700;font-size:15px;letter-spacing:.05em;text-transform:uppercase;transition:.2s}
-  .btn:hover{transform:translateY(-2px)}
-  .btn-sea{background:var(--sea);color:#fff}
-  .btn-sea:hover{background:var(--sea-dark)}
-  .btn-outline{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.85)}
-  .btn-outline:hover{background:#fff;color:var(--slate-dark)}
-  .btn-dark{background:var(--slate-dark);color:#fff}
-  .btn-dark:hover{background:var(--slate)}
-
-  /* Nav */
-  .nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-  .nav-inner{max-width:1120px;margin:0 auto;padding:0 24px;height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-  .logo{display:inline-flex;align-items:center;gap:11px;font-family:'Playfair Display',Georgia,serif;font-size:24px;font-weight:700;color:var(--slate-dark)}
-  .logo em{font-style:italic;color:var(--sea)}
-  .logo svg{flex-shrink:0}
-  .nav-links{display:flex;gap:30px;list-style:none;font-weight:600;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--slate)}
-  .nav-links a:hover{color:var(--sea)}
-  .nav-cta{padding:11px 22px;font-size:13.5px}
-
-  /* Hero */
-  .hero{position:relative;min-height:86vh;display:flex;align-items:center;text-align:center;color:#fff;background:var(--slate-dark) url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=1800&auto=format&fit=crop') center/cover no-repeat}
-  .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(24,44,61,.55),rgba(24,44,61,.72))}
-  .hero-inner{position:relative;max-width:800px;margin:0 auto;padding:110px 24px}
-  .hero-inner .eyebrow{color:#bcd8e0}
-  .hero h1{font-size:clamp(42px,6.5vw,68px);margin-bottom:20px}
-  .hero h1 em{font-style:italic;color:#bcd8e0}
-  .hero p{font-size:19px;color:#e2ecf0;margin-bottom:34px;max-width:620px;margin-left:auto;margin-right:auto}
-  .hero-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-  .hero-meta{margin-top:30px;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#bcd8e0}
-
-  /* About */
-  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-  .about-grid img{border-radius:var(--radius);width:100%;height:460px;object-fit:cover}
-  .about-copy p{color:var(--muted);margin-bottom:16px;font-size:18px}
-  .about-quote{border-left:3px solid var(--sea);padding-left:20px;margin-top:24px;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:22px;color:var(--slate);line-height:1.4}
-
-  /* Portfolio — editorial grid */
-  .portfolio-section{background:var(--mist)}
-  .portfolio-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:14px;margin-top:48px}
-  .portfolio-grid figure{position:relative;border-radius:var(--radius);overflow:hidden}
-  .portfolio-grid img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
-  .portfolio-grid figure:hover img{transform:scale(1.05)}
-  .portfolio-grid .wide{grid-column:span 2}
-  .portfolio-grid .tall{grid-row:span 2}
-  .portfolio-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 12px;background:linear-gradient(transparent,rgba(24,44,61,.85));color:#fff;font-family:'Playfair Display',Georgia,serif;font-size:19px}
-
-  /* Packages */
-  .packages-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
-  .package{border:1px solid var(--line);border-radius:var(--radius);padding:34px 30px;display:flex;flex-direction:column;background:#fff;transition:.2s}
-  .package:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(39,65,86,.1)}
-  .package.featured{background:var(--slate-dark);color:#dbe7ec;border-color:var(--slate-dark)}
-  .package.featured h3{color:#fff}
-  .package.featured .price{color:#bcd8e0}
-  .package.featured .price-note,.package.featured li{color:#c3d4dc}
-  .package.featured .btn{background:#fff;color:var(--slate-dark)}
-  .package h3{font-size:26px;color:var(--slate-dark);margin-bottom:6px}
-  .price{font-family:'Playfair Display',Georgia,serif;font-size:38px;font-weight:700;color:var(--sea);margin-bottom:4px}
-  .price-note{font-size:13.5px;color:var(--muted);margin-bottom:20px}
-  .package ul{list-style:none;display:flex;flex-direction:column;gap:9px;margin-bottom:28px;font-size:15.5px}
-  .package li::before{content:"\2713  ";color:var(--sea);font-weight:700}
-  .package.featured li::before{color:#bcd8e0}
-  .package .btn{margin-top:auto;text-align:center}
-  .packages-note{text-align:center;margin-top:28px;color:var(--muted)}
-  .packages-note a{color:var(--sea-dark);font-weight:700}
-
-  /* Reviews */
-  .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
-  .review{background:var(--mist);border-radius:var(--radius);padding:30px 26px}
-  .stars{color:var(--sea);letter-spacing:2px;font-size:17px;margin-bottom:14px}
-  .review p{font-size:16.5px;margin-bottom:18px}
-  .review cite{font-style:normal;font-weight:700;color:var(--slate-dark)}
-  .review cite span{display:block;font-weight:400;font-size:14px;color:var(--muted)}
-
-  /* Visit */
-  .visit-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;margin-top:48px}
-  .visit-card{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:#fff}
-  .visit-card h3{font-size:21px;color:var(--slate-dark);margin-bottom:12px}
-  .visit-card p{font-size:15.5px;color:var(--muted)}
-  .visit-card a{color:var(--sea-dark);font-weight:700}
-  .hours{width:100%;border-collapse:collapse}
-  .hours td{padding:8px 0;border-bottom:1px solid var(--line);color:var(--muted)}
-  .hours td:last-child{text-align:right;color:var(--slate-dark);font-weight:600}
-
-  /* CTA */
-  .cta{background:linear-gradient(rgba(24,44,61,.82),rgba(24,44,61,.82)),url('https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;color:#fff;text-align:center}
-  .cta h2{font-size:clamp(31px,4.5vw,44px);margin-bottom:14px}
-  .cta p{color:#dbe7ec;font-size:18px;max-width:580px;margin:0 auto 30px}
-  .cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-  .cta small{display:block;margin-top:20px;color:#bcd8e0}
-
-  footer{background:var(--slate-dark);color:#9fb4c0;padding:48px 0 30px;font-size:15px}
-  .footer-inner{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.12)}
-  .footer-brand .logo{color:#fff}
-  .footer-brand p{margin-top:10px;max-width:340px}
-  .footer-col h4{color:#fff;font-family:'Karla',sans-serif;font-size:13px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:12px}
-  .footer-col a{display:block;margin-bottom:8px}
-  .footer-col a:hover{color:#bcd8e0}
-  .footer-bottom{padding-top:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-  .footer-bottom a{color:#bcd8e0;font-weight:700}
-
-  @media (max-width:900px){
-    .about-grid{grid-template-columns:1fr;gap:36px}
-    .about-grid img{height:340px}
-    .portfolio-grid{grid-template-columns:1fr 1fr;grid-auto-rows:200px}
-    .packages-grid,.reviews-grid,.visit-grid{grid-template-columns:1fr 1fr}
-    .section{padding:68px 0}
-  }
-  @media (max-width:640px){
-    .nav-links{display:none}
-    .portfolio-grid{grid-template-columns:1fr;grid-auto-rows:240px}
-    .portfolio-grid .wide,.portfolio-grid .tall{grid-column:span 1;grid-row:span 1}
-    .packages-grid,.reviews-grid,.visit-grid{grid-template-columns:1fr}
-    .hero-inner{padding:88px 24px}
-  }
-</style>
-</head>
-<body>
-
-<header class="nav">
-  <div class="nav-inner">
-    <a href="#" class="logo"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3l2.2 5.6L24 10l-4.4 3.9L21 20l-5-3.4L11 20l1.4-6.1L8 10l5.8-1.4L16 3z" fill="#4a7d8c"/><path d="M4 25c2.5-2 5-2 8 0s5.5 2 8 0 5-2 8 0" stroke="#274156" stroke-width="2" stroke-linecap="round" fill="none"/><path d="M4 29c2.5-2 5-2 8 0s5.5 2 8 0 5-2 8 0" stroke="#4a7d8c" stroke-width="2" stroke-linecap="round" fill="none" opacity=".6"/></svg>Harbor <em>Light</em></a>
-    <nav aria-label="Main navigation">
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#portfolio">Portfolio</a></li>
-        <li><a href="#packages">Packages</a></li>
-        <li><a href="#reviews">Reviews</a></li>
-        <li><a href="#visit">Contact</a></li>
-      </ul>
-    </nav>
-    <a href="#book" class="btn btn-sea nav-cta">Book a Session</a>
-  </div>
-</header>
-
-<main>
-
-<section class="hero">
-  <div class="hero-inner">
-    <p class="eyebrow">Wedding &amp; Family Photography &middot; Seattle, Washington</p>
-    <h1>Soft light. <em>Honest moments.</em> Photos that feel like you.</h1>
-    <p>Harbor Light Photography is a Seattle studio for weddings, elopements, families, and portraits — quiet, natural photography around Puget Sound and the Pacific Northwest.</p>
-    <div class="hero-actions">
-      <a href="#portfolio" class="btn btn-sea">View Portfolio</a>
-      <a href="#book" class="btn btn-outline">Check Availability</a>
-    </div>
-    <p class="hero-meta">Serving Seattle &middot; Tacoma &middot; Bainbridge Island &middot; The San Juans</p>
-  </div>
-</section>
-
-<section id="about" class="section">
-  <div class="wrap">
-    <div class="about-grid">
-      <img src="https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?q=80&w=1200&auto=format&fit=crop" alt="Photographer capturing a moment in soft natural light" loading="lazy">
-      <div class="about-copy">
-        <p class="eyebrow">Meet Your Photographer</p>
-        <h2 class="section-title">Hi, I'm Claire.</h2>
-        <p>I'm a Seattle photographer who believes the best photos happen when nobody is posing. I photograph weddings, elopements, and families all around Puget Sound — from misty beach ceremonies on Bainbridge Island to golden-hour portraits in Discovery Park.</p>
-        <p>My approach is quiet and unobtrusive. I'll guide you when you need it and disappear when you don't, so your photos show the day as it really felt: joyful, a little wild, and completely yours.</p>
-        <p class="about-quote">&ldquo;I don't want stiff photos. I want the laugh you didn't know I caught, and the look that says everything.&rdquo;</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="portfolio" class="section portfolio-section">
-  <div class="wrap">
-    <div class="center">
-      <p class="eyebrow">Portfolio</p>
-      <h2 class="section-title">Recent work around Puget Sound.</h2>
-      <p class="section-sub">A few favorites from recent weddings, elopements, and family sessions across the Pacific Northwest.</p>
-    </div>
-    <div class="portfolio-grid">
-      <figure class="wide tall">
-        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200&auto=format&fit=crop" alt="Bride and groom at their wedding celebration" loading="lazy">
-        <figcaption>Wedding &middot; Anna &amp; Peter, Bainbridge Island</figcaption>
-      </figure>
-      <figure>
-        <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=600&auto=format&fit=crop" alt="Couple holding hands during their engagement session" loading="lazy">
-        <figcaption>Engagement &middot; Discovery Park</figcaption>
-      </figure>
-      <figure>
-        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=600&auto=format&fit=crop" alt="Portrait of a woman in soft natural light" loading="lazy">
-        <figcaption>Portrait &middot; Golden hour</figcaption>
-      </figure>
-      <figure class="tall">
-        <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?q=80&w=600&auto=format&fit=crop" alt="Bride standing in a bright landscape" loading="lazy">
-        <figcaption>Wedding &middot; Kate &amp; Sam, San Juan Islands</figcaption>
-      </figure>
-      <figure>
-        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=600&auto=format&fit=crop" alt="Portrait of a man in natural light" loading="lazy">
-        <figcaption>Portrait &middot; Studio session</figcaption>
-      </figure>
-      <figure>
-        <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?q=80&w=600&auto=format&fit=crop" alt="Wedding celebration with sparklers at dusk" loading="lazy">
-        <figcaption>Wedding &middot; Send-off, Tacoma</figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<section id="packages" class="section">
-  <div class="wrap">
-    <div class="center">
-      <p class="eyebrow">Packages &amp; Pricing</p>
-      <h2 class="section-title">Clear packages, no hidden fees.</h2>
-      <p class="section-sub">Every package includes an online gallery, high-resolution downloads, and printing rights. Elopements and custom coverage are available on request.</p>
-    </div>
-    <div class="packages-grid">
-      <article class="package">
-        <h3>Family &amp; Portrait</h3>
-        <div class="price">$350</div>
-        <p class="price-note">Families, couples &amp; individuals</p>
-        <ul>
-          <li>1-hour session at a location of your choice</li>
-          <li>50+ edited high-resolution photos</li>
-          <li>Online gallery to share &amp; download</li>
-          <li>Printing rights included</li>
-          <li>Gallery delivered in 7 days</li>
-        </ul>
-        <a href="#book" class="btn btn-dark">Book Portraits</a>
-      </article>
-      <article class="package featured">
-        <h3>Wedding Day</h3>
-        <div class="price">$2,800</div>
-        <p class="price-note">Full-day wedding coverage</p>
-        <ul>
-          <li>8 hours of coverage, getting ready to send-off</li>
-          <li>Second photographer included</li>
-          <li>700+ edited high-resolution photos</li>
-          <li>Complimentary engagement session</li>
-          <li>Online gallery &amp; printing rights</li>
-          <li>Sneak peek within 48 hours</li>
-        </ul>
-        <a href="#book" class="btn">Book Your Wedding</a>
-      </article>
-      <article class="package">
-        <h3>Elopement</h3>
-        <div class="price">$1,200</div>
-        <p class="price-note">Intimate ceremonies, just the two of you</p>
-        <ul>
-          <li>3 hours of coverage</li>
-          <li>200+ edited high-resolution photos</li>
-          <li>Location help &amp; timeline planning</li>
-          <li>Online gallery &amp; printing rights</li>
-          <li>Travel within the Seattle area included</li>
-        </ul>
-        <a href="#book" class="btn btn-dark">Book an Elopement</a>
-      </article>
-    </div>
-    <p class="packages-note">Need something different? <a href="tel:+12065550126">Call (206) 555-0126</a> — custom packages are always available.</p>
-  </div>
-</section>
-
-<section id="reviews" class="section" style="padding-top:0">
-  <div class="wrap">
-    <div class="center">
-      <p class="eyebrow">Client Reviews</p>
-      <h2 class="section-title">Kind words from happy clients.</h2>
-    </div>
-    <div class="reviews-grid">
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p>&ldquo;Claire was invisible on our wedding day — and yet she caught every single moment. The photos feel like being there all over again. We are so grateful.&rdquo;</p>
-        <cite>Anna &amp; Peter <span>Wedding &middot; Bainbridge Island</span></cite>
-      </article>
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p>&ldquo;Our family photos are the first ones where the kids actually look like themselves — laughing, messy, and happy. Claire has a gift with children.&rdquo;</p>
-        <cite>Melissa <span>Family session &middot; Discovery Park</span></cite>
-      </article>
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p>&ldquo;We eloped on a rainy beach and Claire made it look like a dream. She helped us plan everything and kept us calm the whole time. Worth every penny.&rdquo;</p>
-        <cite>Jenna &amp; Alex <span>Elopement &middot; San Juan Islands</span></cite>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="visit" class="section" style="padding-top:0">
-  <div class="wrap">
-    <p class="eyebrow">Studio &amp; Contact</p>
-    <h2 class="section-title">Let's talk about your day.</h2>
-    <div class="visit-grid">
-      <div class="visit-card">
-        <h3>Studio</h3>
-        <p>Harbor Light Photography<br>2209 NW Market Street, Suite 310<br>Seattle, WA 98107<br><br>Ballard neighborhood — street parking on Market Street and 22nd Ave NW.</p>
-      </div>
-      <div class="visit-card">
-        <h3>Contact</h3>
-        <p><a href="tel:+12065550126">(206) 555-0126</a><br><a href="mailto:hello@harborlightphoto.com">hello@harborlightphoto.com</a></p>
-        <p style="margin-top:12px">Every inquiry gets a personal reply within one business day — usually much faster.</p>
-      </div>
-      <div class="visit-card">
-        <h3>Studio Hours</h3>
-        <table class="hours">
-          <tr><td>Monday – Friday</td><td>9:00 AM – 5:00 PM</td></tr>
-          <tr><td>Saturday</td><td>By appointment</td></tr>
-          <tr><td>Sunday</td><td>Closed</td></tr>
-        </table>
-        <p style="margin-top:12px">Sessions run seven days a week, sunrise to sunset — studio hours are for meetings and consultations.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="book" class="section cta">
-  <div class="wrap">
-    <h2>Your date is waiting.</h2>
-    <p>Wedding dates book 6–12 months ahead, and summer weekends go first. Reach out today and let's save your date — no obligation, just a friendly chat over coffee.</p>
-    <div class="cta-actions">
-      <a href="tel:+12065550126" class="btn btn-sea">Call (206) 555-0126</a>
-      <a href="mailto:hello@harborlightphoto.com" class="btn btn-outline">Email to Book</a>
-    </div>
-    <small>Weekend weddings require a 30% retainer to reserve your date. Payment plans are available.</small>
-  </div>
-</section>
-
-</main>
-
-<footer>
-  <div class="wrap">
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <span class="logo"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3l2.2 5.6L24 10l-4.4 3.9L21 20l-5-3.4L11 20l1.4-6.1L8 10l5.8-1.4L16 3z" fill="#bcd8e0"/><path d="M4 25c2.5-2 5-2 8 0s5.5 2 8 0 5-2 8 0" stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none"/><path d="M4 29c2.5-2 5-2 8 0s5.5 2 8 0 5-2 8 0" stroke="#4a7d8c" stroke-width="2" stroke-linecap="round" fill="none" opacity=".7"/></svg>Harbor <em>Light</em></span>
-        <p>Wedding and family photography in Seattle, Washington. Soft light, honest moments, photos that feel like you.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Explore</h4>
-        <a href="#about">About</a>
-        <a href="#portfolio">Portfolio</a>
-        <a href="#packages">Packages</a>
-        <a href="#reviews">Reviews</a>
-      </div>
-      <div class="footer-col">
-        <h4>Contact</h4>
-        <a href="tel:+12065550126">(206) 555-0126</a>
-        <a href="mailto:hello@harborlightphoto.com">hello@harborlightphoto.com</a>
-        <a href="#visit">2209 NW Market St, Seattle, WA 98107</a>
-      </div>
-      <div class="footer-col">
-        <h4>Hours</h4>
-        <a href="#visit">Mon – Fri: 9 AM – 5 PM</a>
-        <a href="#visit">Saturday: By appointment</a>
-        <a href="#visit">Sunday: Closed</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>&copy; 2026 Harbor Light Photography, Seattle WA. All rights reserved.</span>
-      <span>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></span>
-    </div>
-  </div>
-</footer>
-
-</body>
-</html>
+:root{--ink:#12222e;--deep:#0b1822;--sea:#2e7d8c;--foam:#a8d5d8;--mist:#eef4f4;--gold:#c9a45c;--mut:#5c7180}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:Jost,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.7;overflow-x:hidden;font-size:1.05rem}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;line-height:1.08;font-weight:600}
+h1{font-size:clamp(2.8rem,6vw,4.6rem)}h2{font-size:clamp(2.1rem,4vw,3.1rem);margin-bottom:.7rem}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+.wrap{max-width:min(94%,1680px);margin:0 auto;padding:0 24px}
+.eyebrow{text-transform:uppercase;letter-spacing:.32em;font-size:.74rem;font-weight:600;color:var(--sea);margin-bottom:.9rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--sea);color:#fff;padding:1rem 2.1rem;
+border-radius:999px;font-weight:600;letter-spacing:.04em;transition:.3s;box-shadow:0 12px 28px rgba(46,125,140,.35)}
+.btn:hover{transform:translateY(-3px);background:#256876}
+.btn.light{background:#fff;color:var(--ink)}
+.btn.outline{background:transparent;border:2px solid #fff;color:#fff;box-shadow:none}
+.btn.outline:hover{background:#fff;color:var(--ink)}
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:.35s;color:#fff}
+header.scrolled{background:rgba(11,24,34,.94);backdrop-filter:blur(10px);box-shadow:0 10px 34px rgba(0,0,0,.3)}
+header.solid{background:rgba(11,24,34,.97)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.05rem 0}
+.logo{display:flex;align-items:center;gap:.75rem}
+.logo .word{font-family:'Cormorant Garamond',serif;font-size:1.55rem;font-weight:700;line-height:1}
+.logo .word small{display:block;font-family:Jost,sans-serif;font-size:.6rem;letter-spacing:.34em;text-transform:uppercase;color:var(--foam);font-weight:600;margin-top:.25rem}
+.nav-links{display:flex;gap:2.1rem;align-items:center;font-weight:500;letter-spacing:.05em}
+.nav-links a{opacity:.88;transition:.25s;padding:.3rem 0;border-bottom:2px solid transparent}
+.nav-links a:hover,.nav-links a.active{opacity:1;border-color:var(--gold)}
+.nav .btn{padding:.65rem 1.5rem}
+.nav-toggle{display:none;background:none;border:0;font-size:1.7rem;cursor:pointer;color:#fff}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;position:relative;
+background:linear-gradient(rgba(11,24,34,.45),rgba(11,24,34,.62)),url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=2000&auto=format&fit=crop') center/cover}
+.hero .inner{max-width:840px;padding:9rem 24px 6rem}
+.hero p.lead{font-size:1.25rem;opacity:.94;margin:1.4rem auto 2.4rem;max-width:38rem}
+.hero-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.hero .areas{margin-top:2.6rem;letter-spacing:.22em;text-transform:uppercase;font-size:.78rem;opacity:.85}
+.page-hero{color:#fff;text-align:center;padding:10.5rem 0 5.5rem;background:linear-gradient(rgba(11,24,34,.55),rgba(11,24,34,.7)),url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=2000&auto=format&fit=crop') center/cover}
+.page-hero p{opacity:.92;max-width:38rem;margin:1rem auto 0;font-size:1.12rem}
+.page-hero .eyebrow{color:var(--foam)}
+section{padding:6rem 0}
+.stats-band{background:var(--deep);color:#fff;padding:3.2rem 0}
+.stats-band .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center}
+.stats-band b{font-family:'Cormorant Garamond',serif;font-size:2.7rem;color:var(--foam);display:block}
+.stats-band span{letter-spacing:.14em;text-transform:uppercase;font-size:.74rem;opacity:.8}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;padding:3rem 0}
+.row img{border-radius:8px;height:520px;width:100%;object-fit:cover;box-shadow:0 30px 60px rgba(18,34,46,.25)}
+.row.flip img{order:2}
+.price{font-family:'Cormorant Garamond',serif;font-size:2.2rem;color:var(--sea)}
+.row ul{list-style:none;margin:1.1rem 0 1.8rem;color:var(--mut)}
+.row li{padding:.35rem 0 .35rem 1.7rem;position:relative}
+.row li:before{content:'—';position:absolute;left:0;color:var(--gold);font-weight:700}
+.stars{color:var(--gold);letter-spacing:.18em}
+.wall{background:var(--mist)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem;margin-top:2.8rem}
+.rev{background:#fff;border-radius:8px;padding:2.3rem;box-shadow:0 14px 36px rgba(18,34,46,.08);transition:.35s;border-top:4px solid var(--foam)}
+.rev:hover{transform:translateY(-7px);border-top-color:var(--sea)}
+.rev p{margin:.9rem 0 1.3rem;font-family:'Cormorant Garamond',serif;font-size:1.22rem;line-height:1.5}
+.who{display:flex;align-items:center;gap:.9rem}
+.avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--sea),var(--deep));
+color:#fff;display:flex;align-items:center;justify-content:center;font-weight:600;font-family:'Cormorant Garamond',serif;font-size:1.1rem}
+.who small{display:block;color:var(--mut)}
+.faq{max-width:820px;margin:2.6rem auto 0}
+.faq-item{border-bottom:1px solid #d9e6e8}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1.4rem .4rem;font-size:1.12rem;font-weight:600;
+cursor:pointer;display:flex;justify-content:space-between;font-family:Jost,sans-serif;color:var(--ink)}
+.faq-a{max-height:0;overflow:hidden;transition:.4s;color:var(--mut);padding:0 .4rem}
+.faq-item.open .faq-a{max-height:220px;padding:0 .4rem 1.4rem}
+.faq-q span{transition:.3s;color:var(--sea);font-size:1.4rem}
+.faq-item.open .faq-q span{transform:rotate(45deg)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.split img{border-radius:8px;height:540px;width:100%;object-fit:cover;box-shadow:0 30px 60px rgba(18,34,46,.25)}
+.quote{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-style:italic;color:var(--sea);margin-top:1.6rem;line-height:1.4}
+.check{list-style:none;margin-top:1.2rem;color:var(--mut)}
+.check li{padding:.45rem 0 .45rem 1.8rem;position:relative}
+.check li:before{content:'✓';position:absolute;left:0;color:var(--sea);font-weight:700}
+.cta{background:linear-gradient(rgba(11,24,34,.72),rgba(11,24,34,.72)),url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=2000&auto=format&fit=crop') center/cover;color:#fff;text-align:center;padding:6rem 2rem}
+.cta p{opacity:.92;max-width:36rem;margin:0 auto 2.2rem;font-size:1.12rem}
+.form-card{background:#fff;border-radius:10px;padding:2.8rem;box-shadow:0 22px 54px rgba(18,34,46,.13)}
+label{font-weight:600;font-size:.92rem;display:block;margin:1.15rem 0 .4rem;letter-spacing:.03em}
+input,select,textarea{width:100%;padding:.95rem 1.1rem;border:2px solid #d9e6e8;border-radius:8px;font:inherit;background:var(--mist)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sea)}
+.thanks{text-align:center;padding:2.5rem 1rem}
+.info-card{background:var(--deep);color:#cfe0e4;border-radius:10px;padding:2.8rem}
+.info-card h3{color:#fff;margin-bottom:1rem}
+.info-card p{margin:.75rem 0}.info-card a{color:var(--foam);font-weight:600}
+footer{background:var(--deep);color:#9db6c0;padding:5rem 0 0}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2.6rem;padding-bottom:3.2rem}
+footer h4{color:#fff;margin-bottom:1.1rem;font-family:'Cormorant Garamond',serif;font-size:1.25rem}
+footer a{display:block;padding:.32rem 0;transition:.2s}footer a:hover{color:var(--foam)}
+footer .logo .word{color:#fff}
+.credit{border-top:1px solid rgba(255,255,255,.12);padding:1.5rem 0;text-align:center;font-size:.92rem}
+.credit a{display:inline;color:var(--foam);font-weight:600}
+.mobile-bar{display:none}
+.reveal{opacity:0;transform:translateY(30px);transition:.85s cubic-bezier(.2,.7,.3,1)}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+.row,.split{grid-template-columns:1fr;gap:2rem}.row.flip img{order:0}
+.grid3{grid-template-columns:1fr}.stats-band .wrap{grid-template-columns:repeat(2,1fr)}
+.foot{grid-template-columns:1fr 1fr}.row img,.split img{height:380px}
+.nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--deep);flex-direction:column;
+padding:1.5rem;gap:1.15rem;box-shadow:0 24px 44px rgba(0,0,0,.35)}
+.nav-links.open{display:flex}.nav-toggle{display:block}.nav .btn{display:none}
+section{padding:4rem 0}
+.mobile-bar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;background:#fff;
+box-shadow:0 -8px 30px rgba(18,34,46,.2);padding:.7rem;gap:.7rem}
+.mobile-bar a{flex:1;text-align:center;padding:.85rem;border-radius:999px;font-weight:600}
+.mobile-bar .call{border:2px solid var(--sea);color:var(--sea)}
+.mobile-bar .book{background:var(--sea);color:#fff}
+body{padding-bottom:72px}}
+</style></head><body><header class=""><div class="wrap nav">
+<a class="logo" href="./"><svg width="54" height="54" viewBox="0 0 54 54" aria-hidden="true"><defs>
+<linearGradient id="hlg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2e7d8c"/><stop offset="1" stop-color="#12222e"/></linearGradient></defs>
+<circle cx="27" cy="27" r="26" fill="url(#hlg)"/><circle cx="27" cy="27" r="24.5" fill="none" stroke="#a8d5d8" stroke-width="1" opacity=".6"/>
+<g fill="#eef4f4"><path d="M24 40 L25.6 20 L28.4 20 L30 40 Z"/><rect x="23.4" y="16.5" width="7.2" height="3.4" rx="1"/></g>
+<circle cx="27" cy="14" r="2.6" fill="#c9a45c"/>
+<g stroke="#c9a45c" stroke-width="1.8" stroke-linecap="round" opacity=".9">
+<path d="M20 11 L13 7.5"/><path d="M34 11 L41 7.5"/></g>
+<path d="M13 43 q4.7-3.4 9.4 0 t9.3 0 t9.3 0" fill="none" stroke="#a8d5d8" stroke-width="2" stroke-linecap="round"/></svg><span class="word">Harbor Light<small>Photography · Seattle</small></span></a>
+<nav class="nav-links"><a href="./" class="active">Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a></nav>
+<a class="btn" href="contact/">Book a Session</a>
+<button class="nav-toggle" aria-label="Menu">☰</button></div></header>
+<section class="hero" style="padding:0"><div class="inner">
+<p class="eyebrow reveal" style="color:var(--foam)">Wedding &amp; Family Photography · Seattle, Washington</p>
+<h1 class="reveal">Soft light. Honest moments.<br>Photos that feel like you.</h1>
+<p class="lead reveal">Harbor Light Photography is a Seattle studio for weddings, elopements, families, and portraits — quiet, natural photography around Puget Sound and the Pacific Northwest.</p>
+<div class="hero-btns reveal"><a class="btn light" href="services/">View Packages</a><a class="btn outline" href="contact/">Check Availability</a></div>
+<p class="areas reveal">Seattle · Tacoma · Bainbridge Island · The San Juans</p>
+</div></section>
+<div class="stats-band"><div class="wrap">
+<div><b data-count="150" data-suffix="+">0</b><span>weddings &amp; elopements</span></div>
+<div><b data-count="4.9">0</b><span>average client rating</span></div>
+<div><b data-count="48">0</b><span>hour sneak peek</span></div>
+<div><b data-count="10">0</b><span>years around Puget Sound</span></div></div></div>
+<section><div class="wrap">
+<p class="eyebrow reveal">Packages &amp; Pricing</p><h2 class="reveal">Clear packages, no hidden fees.</h2>
+<p class="reveal" style="color:var(--mut);max-width:40rem">Every package includes an online gallery, high-resolution downloads, and printing rights. Elopements and custom coverage are available on request.</p>
+<div class="row reveal"><img src="https://images.unsplash.com/photo-1531306760863-7fb02a41db12?q=80&w=1600&auto=format&fit=crop" alt="Wedding bouquet and celebration in soft Seattle light">
+<div><h3 style="font-size:2rem">Wedding Day</h3><div class="price">$2,800</div>
+<p>Full-day wedding coverage</p><ul><li>8 hours of coverage, getting ready to send-off</li><li>Second photographer included</li><li>700+ edited high-resolution photos</li><li>Complimentary engagement session</li><li>Online gallery &amp; printing rights</li><li>Sneak peek within 48 hours</li></ul>
+<a class="btn" href="services/">See All Packages →</a></div></div>
+<div class="grid3" style="margin-top:1rem">
+<div class="rev reveal"><h3 style="font-size:1.6rem">Family &amp; Portrait</h3><div class="price">$350</div>
+<p style="font-family:Jost,sans-serif;font-size:1rem">Families, couples &amp; individuals — 50+ edited photos, gallery in 7 days.</p>
+<a class="btn" href="services/">Details →</a></div>
+<div class="rev reveal"><h3 style="font-size:1.6rem">Elopement</h3><div class="price">$1,200</div>
+<p style="font-family:Jost,sans-serif;font-size:1rem">Intimate ceremonies, just the two of you — location help and planning included.</p>
+<a class="btn" href="services/">Details →</a></div>
+<div class="rev reveal"><h3 style="font-size:1.6rem">Custom Coverage</h3><div class="price">Let's talk</div>
+<p style="font-family:Jost,sans-serif;font-size:1rem">Events, multi-day celebrations, and destination weddings across the Pacific Northwest.</p>
+<a class="btn" href="contact/">Ask for a Quote →</a></div></div>
+</div></section>
+<section class="wall"><div class="wrap"><p class="eyebrow reveal">Client Reviews</p>
+<h2 class="reveal">Kind words from happy clients.</h2>
+<div class="grid3"><div class="rev reveal"><span class="stars">★★★★★</span><p>“Claire was invisible on our wedding day — and yet she caught every single moment. The photos feel like being there all over again. We are so grateful.”</p>
+<div class="who"><span class="avatar">AP</span><span><b>Anna &amp; Peter</b><small>Wedding · Bainbridge Island</small></span></div></div><div class="rev reveal"><span class="stars">★★★★★</span><p>“Our family photos are the first ones where the kids actually look like themselves — laughing, messy, and happy. Claire has a gift with children.”</p>
+<div class="who"><span class="avatar">MR</span><span><b>Melissa R.</b><small>Family session · Discovery Park</small></span></div></div><div class="rev reveal"><span class="stars">★★★★★</span><p>“We eloped on a rainy beach and Claire made it look like a dream. She helped us plan everything and kept us calm the whole time. Worth every penny.”</p>
+<div class="who"><span class="avatar">JA</span><span><b>Jenna &amp; Alex</b><small>Elopement · San Juan Islands</small></span></div></div></div>
+<p class="reveal" style="text-align:center;margin-top:2.4rem"><a class="btn" href="reviews/">Read All Reviews →</a></p>
+</div></section>
+<section><div class="wrap"><p class="eyebrow reveal" style="text-align:center">Questions</p>
+<h2 class="reveal" style="text-align:center">Before you book</h2><div class="faq">
+<div class="faq-item reveal"><button class="faq-q">How far ahead should we book?<span>+</span></button>
+<div class="faq-a">Wedding dates book 6–12 months ahead and summer weekends go first. Family sessions usually book 2–3 weeks out.</div></div>
+<div class="faq-item reveal"><button class="faq-q">What if it rains on our day?<span>+</span></button>
+<div class="faq-a">This is Seattle — we plan for it. Soft overcast light is beautiful for portraits, and I always scout covered backup locations.</div></div>
+<div class="faq-item reveal"><button class="faq-q">When do we receive our gallery?<span>+</span></button>
+<div class="faq-a">A sneak peek within 48 hours, and your full edited gallery within two weeks for weddings, seven days for portraits.</div></div>
+</div></div></section>
+<div class="cta"><h2 class="reveal">Your date is waiting.</h2>
+<p class="reveal">Wedding dates book 6–12 months ahead. Reach out today and let's save your date — no obligation, just a friendly chat over coffee.</p>
+<a class="btn light reveal" href="contact/">Check Your Date →</a></div>
+<footer><div class="wrap foot">
+<div><a class="logo" href="./"><svg width="54" height="54" viewBox="0 0 54 54" aria-hidden="true"><defs>
+<linearGradient id="hlg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2e7d8c"/><stop offset="1" stop-color="#12222e"/></linearGradient></defs>
+<circle cx="27" cy="27" r="26" fill="url(#hlg)"/><circle cx="27" cy="27" r="24.5" fill="none" stroke="#a8d5d8" stroke-width="1" opacity=".6"/>
+<g fill="#eef4f4"><path d="M24 40 L25.6 20 L28.4 20 L30 40 Z"/><rect x="23.4" y="16.5" width="7.2" height="3.4" rx="1"/></g>
+<circle cx="27" cy="14" r="2.6" fill="#c9a45c"/>
+<g stroke="#c9a45c" stroke-width="1.8" stroke-linecap="round" opacity=".9">
+<path d="M20 11 L13 7.5"/><path d="M34 11 L41 7.5"/></g>
+<path d="M13 43 q4.7-3.4 9.4 0 t9.3 0 t9.3 0" fill="none" stroke="#a8d5d8" stroke-width="2" stroke-linecap="round"/></svg><span class="word">Harbor Light<small>Photography · Seattle</small></span></a>
+<p style="margin-top:1.2rem">Wedding and family photography in Seattle, Washington. Soft light, honest moments, photos that feel like you.</p></div>
+<div><h4>Explore</h4><a href="./">Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a></div>
+<div><h4>Contact</h4><a href="tel:+12065550126">(206) 555-0126</a><a href="mailto:hello@harborlightphoto.com">hello@harborlightphoto.com</a>
+<p>2209 NW Market Street, Suite 310, Seattle, WA 98107</p></div>
+<div><h4>Studio Hours</h4><p>Mon – Fri: 9 AM – 5 PM<br>Saturday: By appointment<br>Sunday: Closed</p>
+<p style="margin-top:.8rem">Serving Seattle, Tacoma, Bainbridge Island &amp; the San Juans.</p></div></div>
+<div class="credit"><div class="wrap">© 2026 Harbor Light Photography, Seattle WA. All rights reserved.<br>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></div></div></footer>
+<div class="mobile-bar"><a class="call" href="tel:+12065550126">Call (206) 555-0126</a><a class="book" href="contact/">Book a Session</a></div>
+<script>
+var t=document.querySelector('.nav-toggle'),m=document.querySelector('.nav-links');
+if(t)t.addEventListener('click',function(){m.classList.toggle('open')});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+window.addEventListener('scroll',function(){document.querySelector('header').classList.toggle('scrolled',window.scrollY>10)},{passive:true});
+document.querySelectorAll('[data-count]').forEach(function(el){var end=parseFloat(el.dataset.count),dec=el.dataset.count.indexOf('.')>-1,suf=el.dataset.suffix||'';
+var cio=new IntersectionObserver(function(es){if(es[0].isIntersecting){cio.disconnect();var st=null;
+function step(ts){if(!st)st=ts;var p=Math.min((ts-st)/1400,1);var v=end*(1-Math.pow(1-p,3));
+el.textContent=(dec?v.toFixed(1):Math.round(v).toLocaleString())+suf;if(p<1)requestAnimationFrame(step)}
+requestAnimationFrame(step)}});cio.observe(el)});
+document.querySelectorAll('.faq-q').forEach(function(q){q.addEventListener('click',function(){q.parentElement.classList.toggle('open')})});
+var f=document.querySelector('.contact-form');
+if(f)f.addEventListener('submit',function(e){e.preventDefault();f.innerHTML='<div class="thanks"><h3>Thank you — message received!</h3><p>We reply within one business day. Talk soon.</p></div>'});
+</script></body></html>

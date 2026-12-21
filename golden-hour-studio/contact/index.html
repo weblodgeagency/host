@@ -1,0 +1,204 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — Golden Hour Studio, Sacramento CA</title>
+<meta name="description" content="Golden Hour Studio — wedding and portrait photography in Sacramento, California. Warm light, natural posing, photos you'll treasure.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#33241a;--amber:#d9822b;--amber2:#f0a845;--cream:#fffaf2;--sand:#f7ead6;--mut:#7d6a58}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:'DM Serif Display',serif;line-height:1.1;font-weight:400}
+h1{font-size:clamp(2.9rem,6.2vw,4.9rem)}h2{font-size:clamp(2rem,3.8vw,2.9rem);margin-bottom:.6rem}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+.wrap{max-width:min(94%,1680px);margin:0 auto;padding:0 24px}
+.eyebrow{text-transform:uppercase;letter-spacing:.2em;font-size:.76rem;font-weight:700;color:var(--amber);margin-bottom:.8rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(135deg,var(--amber),var(--amber2));color:#fff;
+padding:.95rem 2rem;border-radius:999px;font-weight:700;transition:.3s;box-shadow:0 12px 28px rgba(217,130,43,.35)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 18px 36px rgba(217,130,43,.42)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink);box-shadow:none}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+header{position:sticky;top:14px;z-index:50}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;background:rgba(255,250,242,.92);
+backdrop-filter:blur(10px);border:1px solid #f0dfc6;border-radius:999px;padding:.55rem .7rem .55rem 1.3rem;transition:.3s}
+header.scrolled .nav{box-shadow:0 16px 40px rgba(51,36,26,.16)}
+.logo{display:flex;align-items:center;gap:.65rem}
+.logo .word{font-family:'DM Serif Display',serif;font-size:1.3rem;line-height:1.02}
+.logo .word small{display:block;font-family:'DM Sans',sans-serif;font-size:.58rem;letter-spacing:.3em;text-transform:uppercase;color:var(--amber);font-weight:700}
+.nav-links{display:flex;gap:.35rem;align-items:center;font-weight:600}
+.nav-links a{padding:.55rem 1.05rem;border-radius:999px;transition:.25s}
+.nav-links a:hover{background:var(--sand)}
+.nav-links a.active{background:var(--ink);color:#fff}
+.nav .btn{padding:.7rem 1.5rem}
+.nav-toggle{display:none;background:none;border:0;font-size:1.6rem;cursor:pointer;color:var(--ink)}
+section{padding:5.5rem 0}
+.hero{padding:4.5rem 0 6rem;background:radial-gradient(1000px 520px at 90% -10%,#fbe3bd,transparent)}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:3rem;align-items:center}
+.hero h1 em{font-style:italic;color:var(--amber)}
+.hero p.lead{font-size:1.18rem;color:var(--mut);margin:1.3rem 0 2.1rem;max-width:33rem}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap}
+.collage{position:relative;height:580px}
+.collage .main{position:absolute;right:0;top:0;width:78%;height:82%;object-fit:cover;border-radius:28px;box-shadow:0 32px 64px rgba(51,36,26,.28)}
+.collage .small{position:absolute;left:0;bottom:0;width:52%;height:52%;object-fit:cover;border-radius:24px;
+border:8px solid var(--cream);box-shadow:0 24px 50px rgba(51,36,26,.25)}
+.float-card{position:absolute;left:6%;top:6%;background:#fff;border-radius:18px;padding:1rem 1.3rem;box-shadow:0 18px 42px rgba(51,36,26,.2)}
+.float-card b{font-family:'DM Serif Display',serif;font-size:1.5rem}
+.stars{color:var(--amber2);letter-spacing:.15em}
+.trust{display:flex;gap:2.2rem;flex-wrap:wrap;margin-top:2.6rem;font-weight:700}
+.trust span:before{content:'✓ ';color:var(--amber)}
+.page-hero{padding:4.5rem 0 1rem;text-align:center}
+.page-hero p{color:var(--mut);max-width:38rem;margin:1rem auto 0;font-size:1.1rem}
+.table-card{background:#fff;border-radius:26px;box-shadow:0 18px 46px rgba(51,36,26,.1);overflow:hidden;margin-top:2.8rem}
+.ptable{width:100%;border-collapse:collapse}
+.ptable th{text-align:left;padding:1.3rem 1.8rem;background:var(--ink);color:#fff;font-family:'DM Serif Display',serif;font-weight:400;font-size:1.1rem}
+.ptable td{padding:1.5rem 1.8rem;border-top:1px solid #f3e5cf;vertical-align:top}
+.ptable tr{transition:.25s}.ptable tbody tr:hover{background:var(--cream)}
+.ptable .pkg{font-family:'DM Serif Display',serif;font-size:1.45rem}
+.ptable .price{font-family:'DM Serif Display',serif;font-size:1.9rem;color:var(--amber);white-space:nowrap}
+.ptable ul{list-style:none;color:var(--mut);font-size:.95rem}
+.ptable li{padding:.22rem 0 .22rem 1.4rem;position:relative}
+.ptable li:before{content:'✓';position:absolute;left:0;color:var(--amber);font-weight:800}
+.pop{display:inline-block;background:var(--amber);color:#fff;font-size:.68rem;font-weight:800;letter-spacing:.1em;
+text-transform:uppercase;padding:.28rem .8rem;border-radius:999px;margin-left:.6rem;vertical-align:middle}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
+.split img{border-radius:26px;height:500px;width:100%;object-fit:cover;box-shadow:0 26px 54px rgba(51,36,26,.22)}
+.timeline{max-width:760px;margin:3rem auto 0;position:relative;padding-left:2.4rem}
+.timeline:before{content:'';position:absolute;left:9px;top:6px;bottom:6px;width:3px;background:linear-gradient(var(--amber),var(--sand));border-radius:2px}
+.tl-item{position:relative;padding:0 0 2.4rem}
+.tl-item:before{content:'';position:absolute;left:-2.4rem;top:6px;width:21px;height:21px;border-radius:50%;
+background:var(--cream);border:5px solid var(--amber)}
+.tl-item .when{font-weight:800;color:var(--amber);letter-spacing:.08em;text-transform:uppercase;font-size:.78rem}
+.tl-item h3{font-size:1.5rem;margin:.3rem 0}
+.tl-item p{color:var(--mut)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem;margin-top:2.8rem}
+.rev{background:#fff;border-radius:24px;padding:2.2rem;box-shadow:0 14px 36px rgba(51,36,26,.09);transition:.35s}
+.rev:hover{transform:translateY(-7px)}
+.rev p{margin:.9rem 0 1.3rem}
+.who{display:flex;align-items:center;gap:.9rem}
+.avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--amber),var(--amber2));
+color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-family:'DM Serif Display',serif}
+.who small{display:block;color:var(--mut)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem;margin-top:2.8rem}
+.step{background:#fff;border-radius:22px;padding:2rem;box-shadow:0 12px 32px rgba(51,36,26,.08);transition:.35s}
+.step:hover{transform:translateY(-6px)}
+.step .num{font-family:'DM Serif Display',serif;font-size:2.4rem;color:var(--amber);opacity:.6}
+.check{list-style:none;margin-top:1.1rem}
+.check li{padding:.5rem 0 .5rem 2rem;position:relative}
+.check li:before{content:'✓';position:absolute;left:0;top:.42rem;width:24px;height:24px;border-radius:50%;
+background:var(--sand);color:var(--amber);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.8rem}
+.guarantee{background:var(--ink);color:#f7ead6;border-radius:26px;padding:3rem}
+.guarantee h3{color:#fff;font-size:1.9rem;margin-bottom:.8rem}
+.faq{max-width:820px;margin:2.6rem auto 0}
+.faq-item{background:#fff;border-radius:18px;margin-bottom:1rem;box-shadow:0 10px 28px rgba(51,36,26,.07);overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1.35rem 1.7rem;font-size:1.05rem;font-weight:700;
+cursor:pointer;display:flex;justify-content:space-between;font-family:'DM Sans',sans-serif;color:var(--ink)}
+.faq-a{max-height:0;overflow:hidden;transition:.4s;color:var(--mut);padding:0 1.7rem}
+.faq-item.open .faq-a{max-height:220px;padding:0 1.7rem 1.4rem}
+.faq-q span{transition:.3s;color:var(--amber);font-size:1.3rem}
+.faq-item.open .faq-q span{transform:rotate(45deg)}
+.cta{background:linear-gradient(135deg,var(--amber),#b45f14);color:#fff;text-align:center;border-radius:30px;padding:4.2rem 2rem}
+.cta p{opacity:.94;max-width:36rem;margin:0 auto 2.1rem}
+.cta .btn{background:#fff;color:var(--amber)}
+.form-card{background:#fff;border-radius:26px;padding:2.7rem;box-shadow:0 20px 48px rgba(51,36,26,.11)}
+label{font-weight:700;font-size:.9rem;display:block;margin:1.15rem 0 .4rem}
+input,select,textarea{width:100%;padding:.92rem 1.1rem;border:2px solid #f0dfc6;border-radius:14px;font:inherit;background:var(--cream)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--amber)}
+.thanks{text-align:center;padding:2.5rem 1rem}
+.info-card{background:var(--ink);color:#f7ead6;border-radius:26px;padding:2.7rem}
+.info-card h3{color:#fff;margin-bottom:1rem}
+.info-card p{margin:.75rem 0}.info-card a{color:var(--amber2);font-weight:700}
+footer{background:var(--ink);color:#d9c6ae;padding:4.5rem 0 0;margin-top:2rem}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2.5rem;padding-bottom:3rem}
+footer h4{color:#fff;margin-bottom:1rem;font-family:'DM Serif Display',serif;font-weight:400;font-size:1.2rem}
+footer a{display:block;padding:.3rem 0;transition:.2s}footer a:hover{color:var(--amber2)}
+footer .logo .word{color:#fff}
+.credit{border-top:1px solid rgba(255,255,255,.14);padding:1.4rem 0;text-align:center;font-size:.9rem}
+.credit a{display:inline;color:var(--amber2);font-weight:700}
+.mobile-bar{display:none}
+.reveal{opacity:0;transform:translateY(28px);transition:.8s cubic-bezier(.2,.7,.3,1)}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+.hero-grid,.split{grid-template-columns:1fr}.grid3,.steps{grid-template-columns:1fr}
+.foot{grid-template-columns:1fr 1fr}.collage{height:440px}.split img{height:380px}
+.ptable th:nth-child(2),.ptable td:nth-child(2){display:none}
+.nav-links{display:none;position:absolute;top:calc(100% + 10px);left:24px;right:24px;background:#fff;
+flex-direction:column;padding:1.2rem;border-radius:22px;box-shadow:0 24px 48px rgba(51,36,26,.2);align-items:stretch}
+.nav-links.open{display:flex}.nav-links a{text-align:center}
+.nav-toggle{display:block}.nav .btn{display:none}
+section{padding:3.8rem 0}
+.mobile-bar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;background:#fff;
+box-shadow:0 -8px 30px rgba(51,36,26,.18);padding:.7rem;gap:.7rem}
+.mobile-bar a{flex:1;text-align:center;padding:.85rem;border-radius:999px;font-weight:800}
+.mobile-bar .call{border:2px solid var(--amber);color:var(--amber)}
+.mobile-bar .book{background:linear-gradient(135deg,var(--amber),var(--amber2));color:#fff}
+body{padding-bottom:72px}}
+</style></head><body><header><div class="wrap"><div class="nav">
+<a class="logo" href="../"><svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><defs>
+<linearGradient id="ghg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0a845"/><stop offset="1" stop-color="#b45f14"/></linearGradient></defs>
+<rect width="52" height="52" rx="16" fill="url(#ghg)"/>
+<circle cx="26" cy="30" r="9" fill="#fffaf2"/>
+<g stroke="#fffaf2" stroke-width="2.6" stroke-linecap="round">
+<path d="M26 12 v4"/><path d="M13.5 17.5 l2.8 2.8"/><path d="M38.5 17.5 l-2.8 2.8"/>
+<path d="M9 30 h4"/><path d="M39 30 h4"/></g>
+<path d="M8 40 q9-5 18 0 t18 0" fill="none" stroke="#33241a" stroke-width="3" stroke-linecap="round"/></svg><span class="word">Golden Hour<small>Studio · Sacramento</small></span></a>
+<nav class="nav-links"><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/" class="active">Contact</a></nav>
+<a class="btn" href="../contact/">Book a Session →</a>
+<button class="nav-toggle" aria-label="Menu">☰</button></div></div></header>
+<section class="page-hero"><div class="wrap"><p class="eyebrow reveal">Studio &amp; Contact</p>
+<h1 class="reveal">Let's talk about your session.</h1>
+<p class="reveal">Every inquiry gets a reply within one business day. No obligation — just a friendly chat.</p></div></section>
+<section style="padding-top:3rem"><div class="wrap split" style="align-items:start">
+<div class="form-card reveal"><h2 style="font-size:1.9rem">Check your date</h2>
+<form class="contact-form">
+<label for="n">Your name</label><input id="n" required>
+<label for="e">Email or phone</label><input id="e" required>
+<label for="s">I'm interested in</label><select id="s">
+<option>Wedding Day — $2,200</option><option>Portrait Session — $275</option>
+<option>Mini Session — $150</option><option>Elopement / custom coverage</option></select>
+<label for="m">Tell me about your session</label><textarea id="m" rows="4"></textarea>
+<p style="margin-top:1.6rem"><button class="btn" type="submit" style="border:0;cursor:pointer;font:inherit">Send Inquiry →</button></p>
+</form></div>
+<div>
+<div class="info-card reveal"><h3>Golden Hour Studio</h3>
+<p>📍 2710 Capitol Avenue, Suite 102, Sacramento, CA 95816<br><small>Midtown Sacramento — free street parking on Capitol Avenue after 6 PM.</small></p>
+<p>📞 <a href="tel:+19165550127">(916) 555-0127</a></p>
+<p>✉️ <a href="mailto:hello@goldenhourstudio.com">hello@goldenhourstudio.com</a></p>
+<p>🕘 Mon–Fri 9 AM–5 PM · Saturday by appointment · Sunday closed<br>
+<small>Sessions run seven days a week, sunrise to sunset — studio hours are for meetings.</small></p>
+<p>📍 Serving Sacramento, Folsom, Auburn, Napa &amp; Tahoe.</p></div>
+<img class="reveal" src="https://images.unsplash.com/photo-1587271636175-90d58cdad458?q=80&w=1200&auto=format&fit=crop" alt="Couple sharing a moment in warm golden light" style="border-radius:26px;height:300px;width:100%;object-fit:cover;margin-top:1.8rem;box-shadow:0 22px 48px rgba(51,36,26,.22)">
+<div class="reveal" style="background:var(--sand);border-radius:22px;padding:1.9rem;margin-top:1.8rem">
+<h3>What happens next?</h3><p style="margin-top:.6rem">I reply within one business day to confirm availability, then we plan your location and timing around the best light. Weekend weddings reserve with a 30% retainer.</p></div>
+</div></div></section>
+<footer><div class="wrap foot">
+<div><a class="logo" href="../"><svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><defs>
+<linearGradient id="ghg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0a845"/><stop offset="1" stop-color="#b45f14"/></linearGradient></defs>
+<rect width="52" height="52" rx="16" fill="url(#ghg)"/>
+<circle cx="26" cy="30" r="9" fill="#fffaf2"/>
+<g stroke="#fffaf2" stroke-width="2.6" stroke-linecap="round">
+<path d="M26 12 v4"/><path d="M13.5 17.5 l2.8 2.8"/><path d="M38.5 17.5 l-2.8 2.8"/>
+<path d="M9 30 h4"/><path d="M39 30 h4"/></g>
+<path d="M8 40 q9-5 18 0 t18 0" fill="none" stroke="#33241a" stroke-width="3" stroke-linecap="round"/></svg><span class="word">Golden Hour<small>Studio · Sacramento</small></span></a>
+<p style="margin-top:1.1rem">Wedding and portrait photography in Sacramento, California. Warm light, natural posing, photos you'll treasure.</p></div>
+<div><h4>Explore</h4><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a></div>
+<div><h4>Contact</h4><a href="tel:+19165550127">(916) 555-0127</a><a href="mailto:hello@goldenhourstudio.com">hello@goldenhourstudio.com</a>
+<p>2710 Capitol Avenue, Suite 102, Sacramento, CA 95816</p></div>
+<div><h4>Studio Hours</h4><p>Mon – Fri: 9 AM – 5 PM<br>Saturday: By appointment<br>Sunday: Closed</p>
+<p style="margin-top:.8rem">Serving Sacramento, Folsom, Auburn, Napa &amp; Tahoe.</p></div></div>
+<div class="credit"><div class="wrap">© 2026 Golden Hour Studio, Sacramento CA. All rights reserved.<br>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></div></div></footer>
+<div class="mobile-bar"><a class="call" href="tel:+19165550127">Call (916) 555-0127</a><a class="book" href="../contact/">Book a Session</a></div>
+<script>
+var t=document.querySelector('.nav-toggle'),m=document.querySelector('.nav-links');
+if(t)t.addEventListener('click',function(){m.classList.toggle('open')});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+window.addEventListener('scroll',function(){document.querySelector('header').classList.toggle('scrolled',window.scrollY>10)},{passive:true});
+document.querySelectorAll('[data-count]').forEach(function(el){var end=parseFloat(el.dataset.count),dec=el.dataset.count.indexOf('.')>-1,suf=el.dataset.suffix||'';
+var cio=new IntersectionObserver(function(es){if(es[0].isIntersecting){cio.disconnect();var st=null;
+function step(ts){if(!st)st=ts;var p=Math.min((ts-st)/1400,1);var v=end*(1-Math.pow(1-p,3));
+el.textContent=(dec?v.toFixed(1):Math.round(v).toLocaleString())+suf;if(p<1)requestAnimationFrame(step)}
+requestAnimationFrame(step)}});cio.observe(el)});
+document.querySelectorAll('.faq-q').forEach(function(q){q.addEventListener('click',function(){q.parentElement.classList.toggle('open')})});
+var f=document.querySelector('.contact-form');
+if(f)f.addEventListener('submit',function(e){e.preventDefault();f.innerHTML='<div class="thanks"><h3>Thank you — message received!</h3><p>We reply within one business day. Talk soon.</p></div>'});
+</script></body></html>
