@@ -190,7 +190,13 @@ header .cat-select{padding:12px 52px 12px 22px}
 .whatsapp-container:hover .whatsapp-default{opacity:0}
 .whatsapp-link{color:#26c6f9;font-weight:600;font-size:1.05rem;transition:color .25s}
 .whatsapp-container:hover .whatsapp-link{color:#7fdcff}
-</style></head>
+</style><style>/*header-center-dropdown*/
+.brand{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:16px}
+.brand .logo{justify-self:start}
+header .cat-picker{justify-self:center;width:min(520px,44vw);max-width:520px;margin:0}
+.brand-links{justify-self:end}
+@media(max-width:860px){.brand{grid-template-columns:1fr auto}header .cat-picker{grid-column:1/-1;order:3;width:100%;max-width:none;justify-self:stretch}}
+</style><style>header .cat-select-wrap{width:100%}header .cat-select{width:100%}</style></head>
 <body>
 
 <header>
