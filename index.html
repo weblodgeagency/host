@@ -196,7 +196,10 @@ header .cat-select{padding:12px 52px 12px 22px}
 header .cat-picker{justify-self:center;width:min(520px,44vw);max-width:520px;margin:0}
 .brand-links{justify-self:end}
 @media(max-width:860px){.brand{grid-template-columns:1fr auto}header .cat-picker{grid-column:1/-1;order:3;width:100%;max-width:none;justify-self:stretch}}
-</style><style>header .cat-select-wrap{width:100%}header .cat-select{width:100%}</style></head>
+</style><style>header .cat-select-wrap{width:100%}header .cat-select{width:100%}</style><style>/*sticky-header-center*/
+header .cat-select-wrap{max-width:none;width:100%}
+header{position:sticky;top:0;z-index:1000;background:rgba(13,0,70,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:14px 0;box-shadow:0 6px 24px rgba(0,0,0,.25)}
+</style><style>@media(max-width:860px){header .cat-picker{margin:0}}</style></head>
 <body>
 
 <header>
