@@ -1,301 +1,207 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Liberty Line Movers — Moving Company in Washington, DC</title>
-<meta name="description" content="Liberty Line Movers serves Washington, DC: local and long-distance moves, packing, and storage. Careful crews, honest quotes, and on-time service across the DMV.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Liberty Line Movers — Moving Company in Washington, DC</title><meta name="description" content="DC movers since 2015. Licensed & insured, binding quotes, local moves from $129/hr, white-glove and long-distance service. Call (202) 555-0169.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --navy:#1b2f4a; --navy-dark:#12203a; --red:#b23a3a; --red-dark:#93302f;
-    --cream:#faf7f1; --sand:#f0e9dc; --ink:#26262a; --muted:#63636b; --line:#e4dccd; --gold:#c8a24a;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{font-family:'Work Sans',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;font-size:17px}
-  h1,h2,h3{font-family:'Libre Caslon Text',Georgia,serif;line-height:1.2}
-  a{color:inherit;text-decoration:none}
-  img{display:block;max-width:100%}
-  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-  .section{padding:88px 0}
-  .eyebrow{font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-bottom:12px}
-  .section-title{font-size:clamp(30px,4.5vw,42px);color:var(--navy);margin-bottom:14px}
-  .section-sub{color:var(--muted);max-width:620px;font-size:18px}
-  .center{text-align:center}
-  .center .section-sub{margin:0 auto}
-  .btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:700;font-size:16px;transition:.2s}
-  .btn:hover{transform:translateY(-2px)}
-  .btn-red{background:var(--red);color:#fff}
-  .btn-red:hover{background:var(--red-dark)}
-  .btn-navy{background:var(--navy);color:#fff}
-  .btn-navy:hover{background:var(--navy-dark)}
-  .btn-ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.8)}
-  .btn-ghost:hover{background:rgba(255,255,255,.14)}
-  .btn-outline{background:transparent;color:var(--navy);border:2px solid var(--navy)}
-  .btn-outline:hover{background:var(--navy);color:#fff}
-
-  .nav{position:sticky;top:0;z-index:100;background:rgba(27,47,74,.98);box-shadow:0 2px 14px rgba(0,0,0,.2)}
-  .nav-inner{max-width:1120px;margin:0 auto;padding:0 24px;height:70px;display:flex;align-items:center;justify-content:space-between}
-  .logo{display:inline-flex;align-items:center;gap:10px;font-family:'Libre Caslon Text',Georgia,serif;font-size:22px;font-weight:700;color:#fff}
-  .logo svg{flex-shrink:0}
-  .logo em{font-style:italic;color:#e8b4b4}
-  .nav-links{display:flex;gap:30px;list-style:none}
-  .nav-links a{color:#d4dce6;font-weight:500;font-size:15px}
-  .nav-links a:hover{color:#fff}
-  .nav-cta{padding:10px 20px;font-size:15px}
-
-  .hero{position:relative;min-height:86vh;display:flex;align-items:center;color:#fff;text-align:center;background:var(--navy-dark) url('https://images.unsplash.com/photo-1516550893923-42d28e5677af?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat}
-  .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(18,32,58,.68),rgba(18,32,58,.82))}
-  .hero-inner{position:relative;max-width:780px;margin:0 auto;padding:110px 24px}
-  .hero h1{font-size:clamp(40px,6.5vw,66px);margin-bottom:18px}
-  .hero h1 em{font-style:italic;color:#e8b4b4}
-  .hero p{font-size:19px;color:#e6e2d8;margin-bottom:32px}
-  .hero-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-  .hero-note{margin-top:28px;font-size:15px;color:#c9c2b2}
-
-  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-  .about-grid img{border-radius:16px;width:100%;height:420px;object-fit:cover}
-  .about-copy p{color:var(--muted);margin-bottom:14px;font-size:18px}
-  .about-stats{display:flex;gap:36px;margin-top:26px;flex-wrap:wrap}
-  .stat b{display:block;font-family:'Libre Caslon Text',Georgia,serif;font-size:32px;color:var(--red)}
-  .stat span{font-size:14px;color:var(--muted)}
-
-  .services-section{background:var(--sand)}
-  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
-  .service{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 8px 22px rgba(27,47,74,.08)}
-  .service img{width:100%;height:170px;object-fit:cover}
-  .service-body{padding:24px}
-  .service-body h3{font-size:21px;color:var(--navy);margin-bottom:8px}
-  .service-body p{color:var(--muted);font-size:15.5px;margin-bottom:12px}
-  .service-body .price{font-weight:700;color:var(--red);font-size:16px}
-
-  .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:48px}
-  .why{border:1px solid var(--line);border-radius:12px;padding:28px 24px;background:#fff}
-  .why-icon{font-size:30px;margin-bottom:12px}
-  .why h3{font-size:19px;color:var(--navy);margin-bottom:8px}
-  .why p{color:var(--muted);font-size:15.5px}
-
-  .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
-  .review{background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px 26px}
-  .stars{color:var(--gold);letter-spacing:2px;font-size:17px;margin-bottom:14px}
-  .review blockquote{font-size:16.5px;margin-bottom:18px}
-  .review cite{font-style:normal;font-weight:700;color:var(--navy)}
-  .review cite span{display:block;font-weight:400;font-size:14px;color:var(--muted)}
-
-  .visit-section{background:var(--navy);color:#d4dce6}
-  .visit-section .section-title{color:#fff}
-  .visit-section .eyebrow{color:#e8b4b4}
-  .visit-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;margin-top:44px;align-items:start}
-  .visit-grid img{border-radius:14px;width:100%;height:320px;object-fit:cover}
-  .visit-block{margin-bottom:26px}
-  .visit-block h3{font-size:20px;color:#fff;margin-bottom:8px}
-  .visit-block a{color:#fff;font-weight:700}
-  .visit-block a:hover{color:#e8b4b4}
-  .hours-table{width:100%;border-collapse:collapse}
-  .hours-table td{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.12);color:#c3ccd8}
-  .hours-table td:last-child{text-align:right;color:#fff;font-weight:600}
-
-  .cta{text-align:center}
-  .cta h2{font-size:clamp(30px,4.5vw,42px);color:var(--navy);margin-bottom:14px}
-  .cta p{color:var(--muted);font-size:18px;max-width:580px;margin:0 auto 30px}
-  .cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-
-  footer{background:var(--navy-dark);color:#9aa8ba;padding:44px 0;text-align:center;font-size:15px}
-  footer .logo{color:#fff;font-size:21px;display:block;margin-bottom:12px}
-  footer a{color:#e8b4b4;font-weight:700}
-  footer a:hover{text-decoration:underline}
-
-  @media (max-width:900px){
-    .services-grid,.reviews-grid{grid-template-columns:1fr 1fr}
-    .why-grid{grid-template-columns:1fr 1fr}
-    .about-grid,.visit-grid{grid-template-columns:1fr;gap:32px}
-  }
-  @media (max-width:640px){
-    .nav-links{display:none}
-    .section{padding:64px 0}
-    .services-grid,.reviews-grid,.why-grid{grid-template-columns:1fr}
-    .hero-inner{padding:90px 24px}
-    .about-grid img{height:300px}
-    .visit-grid img{height:240px}
-  }
-</style>
-</head>
-<body>
-
-<header class="nav">
-  <div class="nav-inner">
-    <a href="#" class="logo"><svg width="32" height="30" viewBox="0 0 34 30" fill="none" aria-hidden="true"><path d="M2 21V7a1 1 0 0 1 1-1h15a1 1 0 0 1 1 1v14H2Z" fill="#b23a3a"/><path d="M19 11h5l6 5v5H19v-10Z" fill="#ffffff"/><circle cx="8.5" cy="23.5" r="3.2" fill="#1b2f4a" stroke="#fff" stroke-width="1.5"/><circle cx="25" cy="23.5" r="3.2" fill="#1b2f4a" stroke="#fff" stroke-width="1.5"/><path d="M10.5 8l1 2.6 2.7.4-2 1.9.5 2.7-2.2-1.2-2.2 1.2.5-2.7-2-1.9 2.7-.4 1-2.6Z" fill="#fff"/></svg>Liberty <em>Line</em> Movers</a>
-    <nav aria-label="Main navigation">
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#why">Why Us</a></li>
-        <li><a href="#reviews">Reviews</a></li>
-        <li><a href="#visit">Contact</a></li>
-      </ul>
-    </nav>
-    <a href="tel:+12025550169" class="btn btn-red nav-cta">Free Quote</a>
-  </div>
-</header>
-
-<section class="hero">
-  <div class="hero-inner">
-    <p class="eyebrow" style="color:#e8b4b4">Moving Company — Washington, DC</p>
-    <h1>Moving across the <em>capital,</em> made simple.</h1>
-    <p>Liberty Line Movers has served the DC area since 2015 — from Capitol Hill rowhomes to Arlington high-rises. Careful crews, honest pricing, and moves that finish on time.</p>
-    <div class="hero-actions">
-      <a href="#services" class="btn btn-red">See Services &amp; Rates</a>
-      <a href="tel:+12025550169" class="btn btn-ghost">Call (202) 555-0169</a>
-    </div>
-    <p class="hero-note">Licensed &amp; insured &middot; Serving DC, Maryland &amp; Virginia &middot; Free estimates, 7 days a week</p>
-  </div>
-</section>
-
-<section id="about" class="section">
-  <div class="wrap">
-    <div class="about-grid">
-      <img src="https://images.unsplash.com/photo-1600518464441-9154a4dea21b?q=80&w=1200&auto=format&fit=crop" alt="Boxes packed and labeled for a DC move" loading="lazy">
-      <div class="about-copy">
-        <p class="eyebrow">About Liberty Line</p>
-        <h2 class="section-title">We know the District — every block of it.</h2>
-        <p>DC moves are their own kind of puzzle: narrow rowhome stairs, loading-dock reservations, parking permits, and elevators booked by the hour. We've solved that puzzle thousands of times, and we handle the logistics so you don't have to.</p>
-        <p>Our movers are full-time professionals, trained in-house and background-checked. And every quote is binding — the number we give you is the number on your bill.</p>
-        <div class="about-stats">
-          <div class="stat"><b>11 yrs</b><span>serving the DMV</span></div>
-          <div class="stat"><b>7,200+</b><span>moves completed</span></div>
-          <div class="stat"><b>4.9</b><span>average rating</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="services" class="section services-section">
-  <div class="wrap center">
-    <p class="eyebrow">Services &amp; Rates</p>
-    <h2 class="section-title">Every move, handled with care.</h2>
-    <p class="section-sub">Free estimates by phone, video, or in person. Every quote includes the truck, fuel, padding, and basic protection.</p>
-    <div class="services-grid" style="text-align:left">
-      <article class="service">
-        <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?q=80&w=800&auto=format&fit=crop" alt="DC home ready for moving day" loading="lazy">
-        <div class="service-body"><h3>Local Moves</h3><p>Homes, condos, and apartments across DC, Maryland, and Virginia — including high-rise and rowhome specialists.</p><p class="price">from $129 / hour (2 movers + truck)</p></div>
-      </article>
-      <article class="service">
-        <img src="https://images.unsplash.com/photo-1600121848594-d8644e57abab?q=80&w=800&auto=format&fit=crop" alt="Furniture prepared for a long-distance move" loading="lazy">
-        <div class="service-body"><h3>Long-Distance Moves</h3><p>Relocations anywhere in the US with dedicated trucks, guaranteed windows, and real-time updates.</p><p class="price">from $1,550 flat rate</p></div>
-      </article>
-      <article class="service">
-        <img src="https://images.unsplash.com/photo-1600518464441-9154a4dea21b?q=80&w=800&auto=format&fit=crop" alt="Professional packing with quality materials" loading="lazy">
-        <div class="service-body"><h3>Packing &amp; Unpacking</h3><p>Full-service packing, fragile-only packing, or unpacking and setup at your new place.</p><p class="price">from $290 / home</p></div>
-      </article>
-      <article class="service">
-        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=800&auto=format&fit=crop" alt="Office relocation in progress" loading="lazy">
-        <div class="service-body"><h3>Office &amp; Commercial</h3><p>After-hours and weekend office moves across the DMV — desks, IT, and files, with minimal downtime.</p><p class="price">Free on-site estimate</p></div>
-      </article>
-      <article class="service">
-        <img src="https://images.unsplash.com/photo-1516550893923-42d28e5677af?q=80&w=800&auto=format&fit=crop" alt="Secure storage facility" loading="lazy">
-        <div class="service-body"><h3>Storage</h3><p>Climate-controlled storage in our DC warehouse — short-term between moves or long-term, your call.</p><p class="price">from $110 / month</p></div>
-      </article>
-      <article class="service">
-        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=800&auto=format&fit=crop" alt="Happy customer after a smooth move" loading="lazy">
-        <div class="service-body"><h3>White-Glove Service</h3><p>Art, antiques, pianos, and delicate pieces — crated, padded, and moved by our most experienced crew.</p><p class="price">from $240 / item</p></div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="why" class="section">
-  <div class="wrap">
-    <p class="eyebrow">Why Liberty Line</p>
-    <h2 class="section-title">The details that make moving day easy.</h2>
-    <div class="why-grid">
-      <div class="why"><div class="why-icon" aria-hidden="true">&#128221;</div><h3>Binding Quotes</h3><p>The price we quote is the price you pay. No hourly creep, no mystery fees at the end of the day.</p></div>
-      <div class="why"><div class="why-icon" aria-hidden="true">&#128663;</div><h3>Modern Fleet</h3><p>Clean, well-maintained trucks in three sizes — so we send the right truck, not the biggest one.</p></div>
-      <div class="why"><div class="why-icon" aria-hidden="true">&#128100;</div><h3>Trained Crews</h3><p>Full-time, background-checked movers trained in-house. The same faces you'll see at your door.</p></div>
-      <div class="why"><div class="why-icon" aria-hidden="true">&#128274;</div><h3>Fully Protected</h3><p>Licensed and insured, with furniture padding and floor protection included on every move.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="reviews" class="section" style="background:var(--sand)">
-  <div class="wrap">
-    <p class="eyebrow">Reviews</p>
-    <h2 class="section-title">Trusted across the DMV.</h2>
-    <div class="reviews-grid">
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <blockquote>"They handled our Capitol Hill move — narrow stairs, street parking, the works — and made it look easy. Final bill matched the quote to the dollar."</blockquote>
-        <cite>Andrew <span>Capitol Hill &middot; Local move</span></cite>
-      </article>
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <blockquote>"Moved us from DC to Richmond with a dedicated truck and a guaranteed delivery window. Everything arrived on time and in perfect shape."</blockquote>
-        <cite>Lauren <span>Logan Circle &middot; Long-distance move</span></cite>
-      </article>
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <blockquote>"The white-glove crew moved our piano and a collection of framed art. They crated everything, and it all arrived flawless. True professionals."</blockquote>
-        <cite>Michael <span>Georgetown &middot; White-glove move</span></cite>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="visit" class="section visit-section">
-  <div class="wrap">
-    <p class="eyebrow">Contact</p>
-    <h2 class="section-title">Get your free moving quote.</h2>
-    <div class="visit-grid">
-      <div>
-        <div class="visit-block">
-          <h3>Office</h3>
-          <p>1710 Connecticut Avenue NW<br>Washington, DC 20009</p>
-        </div>
-        <div class="visit-block">
-          <h3>Contact</h3>
-          <p><a href="tel:+12025550169">(202) 555-0169</a><br><a href="mailto:hello@libertylinemovers.com">hello@libertylinemovers.com</a></p>
-        </div>
-        <div class="visit-block">
-          <h3>Service Area</h3>
-          <p>Washington, DC, Arlington, Alexandria, Bethesda, Silver Spring, and long-distance moves nationwide.</p>
-        </div>
-        <div class="visit-block">
-          <h3>Hours</h3>
-          <table class="hours-table">
-            <tr><td>Monday – Friday</td><td>7:00 AM – 7:00 PM</td></tr>
-            <tr><td>Saturday</td><td>8:00 AM – 5:00 PM</td></tr>
-            <tr><td>Sunday</td><td>9:00 AM – 3:00 PM</td></tr>
-          </table>
-        </div>
-      </div>
-      <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?q=80&w=1200&auto=format&fit=crop" alt="Home in Washington DC ready for moving day" loading="lazy">
-    </div>
-  </div>
-</section>
-
-<section class="section cta">
-  <div class="wrap">
-    <p class="eyebrow">Free Estimates</p>
-    <h2>Ready to move? Let's make it easy.</h2>
-    <p>Call for a free, binding quote in about ten minutes — or email us and we'll reply the same day.</p>
-    <div class="cta-actions">
-      <a href="tel:+12025550169" class="btn btn-red">Call (202) 555-0169</a>
-      <a href="mailto:hello@libertylinemovers.com" class="btn btn-navy">Email for a Quote</a>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <span class="logo"><svg width="32" height="30" viewBox="0 0 34 30" fill="none" aria-hidden="true"><path d="M2 21V7a1 1 0 0 1 1-1h15a1 1 0 0 1 1 1v14H2Z" fill="#b23a3a"/><path d="M19 11h5l6 5v5H19v-10Z" fill="#ffffff"/><circle cx="8.5" cy="23.5" r="3.2" fill="#1b2f4a" stroke="#fff" stroke-width="1.5"/><circle cx="25" cy="23.5" r="3.2" fill="#1b2f4a" stroke="#fff" stroke-width="1.5"/><path d="M10.5 8l1 2.6 2.7.4-2 1.9.5 2.7-2.2-1.2-2.2 1.2.5-2.7-2-1.9 2.7-.4 1-2.6Z" fill="#fff"/></svg> Liberty <em>Line</em> Movers</span>
-    <p>1710 Connecticut Avenue NW, Washington, DC 20009 &middot; (202) 555-0169 &middot; hello@libertylinemovers.com</p>
-    <p style="margin-top:12px">&copy; 2026 Liberty Line Movers. All rights reserved. Licensed &amp; insured.</p>
-    <p style="margin-top:8px">Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a></p>
-  </div>
-</footer>
-
-</body>
-</html>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:"DM Sans",system-ui,sans-serif;color:#2a3328;background:#f7f3ea;line-height:1.65;overflow-x:hidden}
+.wrap{width:min(94%,1680px);margin:0 auto}
+h1,h2{font-family:"DM Serif Display",serif;font-weight:400;line-height:1.08;color:#123524}
+h1{font-size:clamp(3rem,6.4vw,5.6rem)}
+h2{font-size:clamp(2.2rem,4vw,3.5rem)}
+h3{font-size:1.22rem;font-weight:700;color:#123524}
+.eyebrow{text-transform:uppercase;letter-spacing:.26em;font-size:.76rem;font-weight:700;color:#a9832f;margin-bottom:1rem}
+.lead{font-size:1.16rem;color:#55614f;max-width:62ch}
+section{padding:clamp(4rem,8vw,7.5rem) 0}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:#123524;color:#f3e9cf;font-weight:700;padding:1rem 2.1rem;border-radius:999px;border:0;cursor:pointer;font-size:1rem;transition:.25s;box-shadow:0 12px 28px rgba(18,53,36,.3)}
+.btn:hover{transform:translateY(-3px);background:#1a4a33;box-shadow:0 18px 36px rgba(18,53,36,.36)}
+.btn.brass{background:linear-gradient(135deg,#e3c878,#c9a24b);color:#2c2105}
+.btn.ghost{background:transparent;color:#123524;box-shadow:inset 0 0 0 2px #123524}
+.btn.big{padding:1.12rem 2.5rem;font-size:1.06rem}
+header{position:sticky;top:0;z-index:50;background:rgba(247,243,234,.94);backdrop-filter:blur(10px);transition:.25s}
+header.scrolled{box-shadow:0 10px 32px rgba(18,53,36,.16)}
+.nav{display:flex;align-items:center;gap:1.6rem;padding:.9rem 0}
+.logo{display:flex;align-items:center;gap:.8rem;margin-right:auto}
+.logo .mark{width:48px;height:48px}
+.wordmark{font-family:"DM Serif Display",serif;font-size:1.55rem;color:#123524;line-height:1}
+.wordmark small{display:block;font-family:"DM Sans";font-size:.64rem;letter-spacing:.38em;color:#a9832f;font-weight:700;margin-top:.3rem}
+.menu{display:flex;gap:.4rem;background:#fff;border:1px solid #e6dcc4;border-radius:999px;padding:.35rem;box-shadow:0 6px 20px rgba(18,53,36,.08)}
+.menu a{padding:.55rem 1.25rem;border-radius:999px;font-weight:600;transition:.2s}
+.menu a:hover{color:#a9832f}
+.menu a.active{background:#123524;color:#f3e9cf}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:.6rem}
+.burger span{display:block;width:26px;height:3px;background:#123524;margin:5px 0;border-radius:2px}
+.hero{padding:clamp(3rem,6vw,5.5rem) 0 clamp(4.5rem,8vw,7rem)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.hero p.sub{font-size:1.2rem;color:#55614f;margin:1.5rem 0 2.2rem;max-width:54ch}
+.hero-cta{display:flex;gap:1rem;flex-wrap:wrap}
+.collage{position:relative;min-height:560px}
+.collage .main{position:absolute;right:0;top:0;width:78%;height:480px;object-fit:cover;border-radius:28px;box-shadow:0 30px 60px rgba(18,53,36,.28)}
+.collage .small{position:absolute;left:0;bottom:0;width:52%;height:300px;object-fit:cover;border-radius:24px;border:8px solid #f7f3ea;box-shadow:0 24px 48px rgba(18,53,36,.24)}
+.floatcard{position:absolute;right:4%;bottom:6%;background:#fff;border-radius:18px;padding:1rem 1.4rem;box-shadow:0 18px 42px rgba(18,53,36,.22);display:flex;gap:.9rem;align-items:center}
+.floatcard b{font-family:"DM Serif Display";font-size:1.8rem;color:#123524}
+.stars{color:#c9a24b;letter-spacing:.15em}
+.trust{background:#123524;color:#e9e2cb;padding:2rem 0}
+.trust .wrap{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;font-weight:600}
+.trust span b{color:#e3c878}
+.ptable{background:#fff;border-radius:28px;box-shadow:0 16px 44px rgba(18,53,36,.1);overflow:hidden;margin-top:3rem}
+.prow{display:grid;grid-template-columns:64px 1fr auto;gap:1.6rem;align-items:center;padding:1.9rem 2.4rem;border-top:1px solid #efe7d2;transition:.25s}
+.prow:first-child{border-top:0}
+.prow:hover{background:#fbf7ec;transform:translateX(6px)}
+.prow .n{font-family:"DM Serif Display";font-size:1.7rem;color:#d8c690}
+.prow p{color:#55614f;margin-top:.3rem;max-width:70ch}
+.prow .price{font-family:"DM Serif Display";font-size:1.55rem;color:#123524;text-align:right;white-space:nowrap}
+.prow .price small{display:block;font-family:"DM Sans";font-size:.82rem;color:#98a08d}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.split img{border-radius:28px;height:520px;width:100%;object-fit:cover;box-shadow:0 26px 54px rgba(18,53,36,.2)}
+.check{list-style:none;margin-top:1.6rem;display:grid;gap:.95rem}
+.check li{padding-left:2.1rem;position:relative;font-weight:600}
+.check li:before{content:"✓";position:absolute;left:0;top:.05rem;width:1.45rem;height:1.45rem;border-radius:50%;background:#123524;color:#e3c878;display:grid;place-items:center;font-size:.85rem;font-weight:800}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem;margin-top:3rem}
+.why .card{background:#fff;border-radius:24px;padding:2.2rem;box-shadow:0 8px 28px rgba(18,53,36,.08);transition:.3s}
+.why .card:hover{transform:translateY(-8px);box-shadow:0 24px 46px rgba(18,53,36,.15)}
+.why .ic{width:58px;height:58px;border-radius:50%;background:#f3ecd9;display:grid;place-items:center;font-size:1.7rem;margin-bottom:1.2rem}
+.why p{color:#55614f;margin-top:.6rem}
+.timeline{max-width:min(94%,1680px);margin:3.5rem auto 0;position:relative;padding-left:2.6rem}
+.timeline:before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:3px;background:linear-gradient(#c9a24b,#123524);border-radius:2px}
+.titem{position:relative;padding-bottom:2.6rem}
+.titem:before{content:"";position:absolute;left:-2.6rem;top:4px;width:25px;height:25px;border-radius:50%;background:#123524;border:5px solid #e3c878}
+.titem .yr{font-family:"DM Serif Display";font-size:1.5rem;color:#a9832f}
+.titem p{color:#55614f;max-width:68ch;margin-top:.4rem}
+.guarantee{background:#123524;color:#e9e2cb;border-radius:32px;padding:clamp(2.4rem,5vw,4rem);display:grid;grid-template-columns:1.2fr .8fr;gap:3rem;align-items:center}
+.guarantee h2{color:#fff}
+.guarantee p{margin-top:1rem;color:#cfd8c2;font-size:1.1rem}
+.guarantee .seal{text-align:center}
+.guarantee .seal .ring{width:190px;height:190px;margin:0 auto;border:3px dashed #c9a24b;border-radius:50%;display:grid;place-items:center;padding:1.2rem}
+.guarantee .seal b{font-family:"DM Serif Display";font-size:1.35rem;color:#e3c878;line-height:1.25}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;text-align:center}
+.stats b{font-family:"DM Serif Display";font-size:clamp(2.6rem,4.5vw,3.8rem);color:#123524;display:block}
+.stats span{color:#7d8772;font-weight:600}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;margin-top:3rem}
+.rcard{background:#fff;border-radius:24px;padding:2.2rem;box-shadow:0 8px 28px rgba(18,53,36,.08);transition:.3s}
+.rcard:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(18,53,36,.14)}
+.rhead{display:flex;gap:1rem;align-items:center;margin-bottom:.8rem}
+.avatar{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#123524,#1f5c3d);color:#e3c878;display:grid;place-items:center;font-family:"DM Serif Display";font-size:1.3rem;flex:none}
+.rhead small{display:block;color:#98a08d}
+.rcard p{color:#45513f;margin-top:.6rem}
+.faq{max-width:min(94%,1680px);margin:3rem auto 0}
+.faq .item{background:#fff;border-radius:18px;margin-bottom:1rem;box-shadow:0 5px 20px rgba(18,53,36,.07);overflow:hidden}
+.faq button{width:100%;text-align:left;background:none;border:0;padding:1.4rem 1.8rem;font:700 1.05rem "DM Sans";color:#123524;cursor:pointer;display:flex;justify-content:space-between;gap:1rem}
+.faq button span{color:#a9832f;font-size:1.4rem;transition:.25s}
+.faq .ans{max-height:0;overflow:hidden;transition:max-height .35s}
+.faq .ans p{padding:0 1.8rem 1.5rem;color:#55614f}
+.faq .item.open .ans{max-height:260px}
+.faq .item.open button span{transform:rotate(45deg)}
+.cta{background:#123524;color:#e9e2cb;text-align:center}
+.cta h2{color:#fff}
+.cta p{color:#cfd8c2;margin:1.2rem auto 2.2rem;max-width:60ch;font-size:1.12rem}
+.pagehero{padding:clamp(3.5rem,7vw,6rem) 0 0;text-align:center}
+.pagehero .lead{margin:1.3rem auto 0}
+form.quote{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;background:#fff;padding:2.6rem;border-radius:28px;box-shadow:0 22px 54px rgba(18,53,36,.14)}
+form.quote label{font-weight:600;font-size:.95rem;color:#123524;display:block}
+form.quote input,form.quote select,form.quote textarea{width:100%;margin-top:.45rem;padding:.95rem 1.1rem;border:2px solid #e6dcc4;border-radius:14px;font:inherit;background:#fdfaf2;transition:.2s}
+form.quote input:focus,form.quote select:focus,form.quote textarea:focus{outline:none;border-color:#c9a24b;background:#fff}
+.full{grid-column:1/-1}
+.formnote{grid-column:1/-1;text-align:center;color:#98a08d;font-size:.9rem}
+.thanks{grid-column:1/-1;text-align:center;padding:2rem 0}
+.info-card{background:#fff;border-radius:24px;padding:2.2rem;box-shadow:0 8px 28px rgba(18,53,36,.08);margin-bottom:1.4rem}
+.info-card h3{margin-bottom:.6rem}
+.info-card a{color:#a9832f;font-weight:700}
+footer{background:#0b2417;color:#b9c6ae;padding:4.5rem 0 2rem}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:3rem}
+footer .wordmark{color:#fff}
+footer h4{color:#fff;margin-bottom:1.1rem;font-size:1.05rem}
+footer a{display:block;padding:.32rem 0;transition:.2s}
+footer a:hover{color:#e3c878}
+.foot-bottom{border-top:1px solid #1e4030;margin-top:3rem;padding-top:1.6rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.92rem}
+.credit a{display:inline;color:#e3c878;font-weight:700}
+.mobilebar{display:none}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media(max-width:1100px){.why{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:1fr 1fr}.foot{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){
+.menu{display:none;position:absolute;top:100%;left:3%;right:3%;background:#fff;flex-direction:column;padding:1rem;border-radius:22px;gap:.3rem}
+.menu.open{display:flex}.burger{display:block}.nav .btn{display:none}
+.hero-grid,.split,.guarantee{grid-template-columns:1fr}
+.collage{min-height:440px}.collage .main{height:360px}.collage .small{height:220px}
+.grid3,.why,.stats{grid-template-columns:1fr}
+.prow{grid-template-columns:1fr;gap:.6rem;padding:1.6rem}.prow .price{text-align:left}
+.split img{height:340px}form.quote{grid-template-columns:1fr;padding:1.8rem}
+.mobilebar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;box-shadow:0 -8px 30px rgba(18,53,36,.3)}
+.mobilebar a{padding:1.05rem;text-align:center;font-weight:800}
+.mobilebar a:first-child{background:#123524;color:#fff}
+.mobilebar a:last-child{background:linear-gradient(135deg,#e3c878,#c9a24b);color:#2c2105}
+body{padding-bottom:58px}.foot{grid-template-columns:1fr}}
+</style></head><body><header><div class="wrap nav"><a class="logo" href="./"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3c878"/><stop offset="1" stop-color="#c9a24b"/></linearGradient></defs><path d="M6 44V22C6 12 14 4 24 4s18 8 18 18v22z" fill="#123524"/><path d="M24 10c2.6 3.4 4 5.6 4 8a4 4 0 1 1-8 0c0-2.4 1.4-4.6 4-8z" fill="url(#lg)"/><rect x="15" y="27" width="3.4" height="11" rx="1" fill="url(#lg)"/><rect x="22.3" y="27" width="3.4" height="11" rx="1" fill="url(#lg)"/><rect x="29.6" y="27" width="3.4" height="11" rx="1" fill="url(#lg)"/><rect x="13" y="39.5" width="22" height="2.6" rx="1.3" fill="url(#lg)"/></svg><span class="wordmark">Liberty Line<small>MOVERS</small></span></a>
+<nav class="menu"><a href="./" class="active">Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a></nav>
+<a class="btn brass" href="contact/">Free Quote →</a>
+<button class="burger" aria-label="Menu"><span></span><span></span><span></span></button></div></header><section class="hero"><div class="wrap hero-grid">
+<div class="rv in"><p class="eyebrow">Moving Company — Washington, DC</p>
+<h1>Moving across the capital, made simple.</h1>
+<p class="sub">Liberty Line Movers has served the DC area since 2015 — from Capitol Hill rowhomes to Arlington high-rises. Careful crews, honest pricing, and moves that finish on time.</p>
+<div class="hero-cta"><a class="btn big" href="contact/">Get My Free Quote →</a><a class="btn big ghost" href="services/">See Services &amp; Rates</a></div>
+<p style="margin-top:1.8rem;font-weight:600"><span class="stars" aria-label="5 star rating">★★★★★</span> 4.9 average rating · 7,200+ moves completed</p></div>
+<div class="collage rv in">
+<img class="main" src="https://images.unsplash.com/photo-1516550893923-42d28e5677af?q=80&w=1600&auto=format&fit=crop" alt="Liberty Line Movers crew at work in Washington DC">
+<img class="small" src="https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?q=80&w=1600&auto=format&fit=crop" alt="An elegant DC home ready for moving day">
+<div class="floatcard"><b>4.9</b><div><span class="stars" aria-label="5 star rating">★★★★★</span><br><small>Trusted across the DMV</small></div></div>
+</div></div></section>
+<div class="trust"><div class="wrap">
+<span>🛡️ <b>Licensed &amp; insured</b></span><span>📍 Serving <b>DC, Maryland &amp; Virginia</b></span>
+<span>📋 <b>Binding quotes</b> — no mystery fees</span><span>🗓️ Free estimates, <b>7 days a week</b></span>
+</div></div>
+<section><div class="wrap"><p class="eyebrow rv">Services &amp; Rates</p><h2 class="rv">Every move, handled with care.</h2>
+<p class="lead rv" style="margin-top:1rem">Free estimates by phone, video, or in person. Every quote includes the truck, fuel, padding, and basic protection.</p>
+<div class="ptable"><div class="prow rv"><div class="n">01</div><div><h3>Local Moves</h3><p>Homes, condos, and apartments across DC, Maryland, and Virginia — including high-rise and rowhome specialists.</p></div><div class="price">from $129 / hour<small>2 movers + truck</small></div></div><div class="prow rv"><div class="n">02</div><div><h3>Long-Distance Moves</h3><p>Relocations anywhere in the US with dedicated trucks, guaranteed windows, and real-time updates.</p></div><div class="price">from $1,550<small>flat rate</small></div></div><div class="prow rv"><div class="n">03</div><div><h3>Packing & Unpacking</h3><p>Full-service packing, fragile-only packing, or unpacking and setup at your new place.</p></div><div class="price">from $290 / home<small>materials included</small></div></div><div class="prow rv"><div class="n">04</div><div><h3>Office & Commercial</h3><p>After-hours and weekend office moves across the DMV — desks, IT, and files, with minimal downtime.</p></div><div class="price">Free on-site estimate<small>quoted per office</small></div></div><div class="prow rv"><div class="n">05</div><div><h3>Storage</h3><p>Climate-controlled storage in our DC warehouse — short-term between moves or long-term, your call.</p></div><div class="price">from $110 / month<small>climate-controlled</small></div></div><div class="prow rv"><div class="n">06</div><div><h3>White-Glove Service</h3><p>Art, antiques, pianos, and delicate pieces — crated, padded, and moved by our most experienced crew.</p></div><div class="price">from $240 / item<small>specialist crew</small></div></div></div>
+<p style="text-align:center;margin-top:2.6rem"><a class="btn" href="services/">All Services &amp; Pricing →</a></p></div></section>
+<section style="background:#fff"><div class="wrap split">
+<div class="rv"><p class="eyebrow">About Liberty Line</p><h2>We know the District — every block of it.</h2>
+<p class="lead" style="margin-top:1.2rem">DC moves are their own kind of puzzle: narrow rowhome stairs, loading-dock reservations, parking permits, and elevators booked by the hour. We’ve solved that puzzle thousands of times.</p>
+<ul class="check">
+<li>Full-time, background-checked professional movers</li>
+<li>Binding quotes — the number we give is the number on your bill</li>
+<li>Furniture padding &amp; floor protection included</li>
+<li>Modern fleet in three truck sizes</li></ul>
+<p style="margin-top:2rem"><a class="btn ghost" href="about/">Our Story →</a></p></div>
+<div class="rv"><div class="stats" style="grid-template-columns:1fr;text-align:left;gap:2.2rem">
+<div><b data-count="11">0</b><span>Years serving the DMV</span></div>
+<div><b data-count="7200" data-suf="+">0</b><span>Moves completed</span></div>
+<div><b data-count="4.9" data-dec="1">0</b><span>Average rating</span></div>
+</div></div></div></section>
+<section><div class="wrap"><p class="eyebrow rv" style="text-align:center">Why Liberty Line</p>
+<h2 class="rv" style="text-align:center">The details that make moving day easy.</h2>
+<div class="why">
+<div class="card rv"><div class="ic">📝</div><h3>Binding Quotes</h3><p>The price we quote is the price you pay. No hourly creep, no mystery fees at the end of the day.</p></div>
+<div class="card rv"><div class="ic">🚚</div><h3>Modern Fleet</h3><p>Clean, well-maintained trucks in three sizes — so we send the right truck, not the biggest one.</p></div>
+<div class="card rv"><div class="ic">👥</div><h3>Trained Crews</h3><p>Full-time, background-checked movers trained in-house. The same faces you’ll see at your door.</p></div>
+<div class="card rv"><div class="ic">🔒</div><h3>Fully Protected</h3><p>Licensed and insured, with furniture padding and floor protection included on every move.</p></div>
+</div></div></section>
+<section style="background:#fff"><div class="wrap"><p class="eyebrow rv">Reviews</p><h2 class="rv">Trusted across the DMV.</h2>
+<div class="grid3"><article class="rcard rv"><div class="rhead"><span class="avatar">A</span><div><strong>Andrew S.</strong><small>Capitol Hill · Local move</small></div></div><span class="stars" aria-label="5 star rating">★★★★★</span><p>“They handled our Capitol Hill move — narrow stairs, street parking, the works — and made it look easy. Final bill matched the quote to the dollar.”</p></article><article class="rcard rv"><div class="rhead"><span class="avatar">L</span><div><strong>Lauren B.</strong><small>Logan Circle · Long-distance move</small></div></div><span class="stars" aria-label="5 star rating">★★★★★</span><p>“Moved us from DC to Richmond with a dedicated truck and a guaranteed delivery window. Everything arrived on time and in perfect shape.”</p></article><article class="rcard rv"><div class="rhead"><span class="avatar">M</span><div><strong>Michael D.</strong><small>Georgetown · White-glove move</small></div></div><span class="stars" aria-label="5 star rating">★★★★★</span><p>“The white-glove crew moved our piano and a collection of framed art. They crated everything, and it all arrived flawless. True professionals.”</p></article></div>
+<p style="text-align:center;margin-top:2.6rem"><a class="btn ghost" href="reviews/">Read All Reviews →</a></p>
+<p class="lead rv" style="margin:3rem auto 0;text-align:center">Serving Washington, DC, Arlington, Alexandria, Bethesda, and Silver Spring — and long-distance moves nationwide.</p>
+</div></section><section class="cta"><div class="wrap rv"><p class="eyebrow" style="color:#e3c878">Free Estimates</p>
+<h2>Ready to move? Let’s make it easy.</h2>
+<p>Call for a free, binding quote in about ten minutes — or send us a message and we’ll reply the same day.</p>
+<a class="btn big brass" href="tel:+12025550169">Call (202) 555-0169</a> <a class="btn big ghost" href="contact/" style="color:#f3e9cf;box-shadow:inset 0 0 0 2px #f3e9cf">Get a Free Quote →</a></div></section><footer><div class="wrap"><div class="foot">
+<div><a class="logo" href="./"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3c878"/><stop offset="1" stop-color="#c9a24b"/></linearGradient></defs><path d="M6 44V22C6 12 14 4 24 4s18 8 18 18v22z" fill="#123524"/><path d="M24 10c2.6 3.4 4 5.6 4 8a4 4 0 1 1-8 0c0-2.4 1.4-4.6 4-8z" fill="url(#lg)"/><rect x="15" y="27" width="3.4" height="11" rx="1" fill="url(#lg)"/><rect x="22.3" y="27" width="3.4" height="11" rx="1" fill="url(#lg)"/><rect x="29.6" y="27" width="3.4" height="11" rx="1" fill="url(#lg)"/><rect x="13" y="39.5" width="22" height="2.6" rx="1.3" fill="url(#lg)"/></svg><span class="wordmark">Liberty Line<small>MOVERS</small></span></a>
+<p style="margin-top:1.2rem">Moving across the capital, made simple — serving DC, Maryland &amp; Virginia since 2015.</p></div>
+<div><h4>Pages</h4><a href="./">Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a></div>
+<div><h4>Services</h4><a href="services/">Local Moves</a><a href="services/">Long-Distance Moves</a><a href="services/">Packing &amp; Unpacking</a><a href="services/">White-Glove Service</a><a href="services/">Storage</a></div>
+<div><h4>Contact</h4><p>1710 Connecticut Avenue NW, Washington, DC 20009</p><a href="tel:+12025550169">(202) 555-0169</a><a href="mailto:hello@libertylinemovers.com">hello@libertylinemovers.com</a><p style="margin-top:.8rem">Mon–Fri 7:00 AM – 7:00 PM<br>Sat 8:00 AM – 5:00 PM · Sun 9:00 AM – 3:00 PM</p></div>
+</div><div class="foot-bottom"><span>© 2026 Liberty Line Movers. All rights reserved. Licensed &amp; insured.</span><p class="credit">Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a></p></div></div></footer>
+<div class="mobilebar"><a href="tel:+12025550169">Call (202) 555-0169</a><a href="contact/">Free Quote →</a></div>
+<script>
+const hdr=document.querySelector('header');
+addEventListener('scroll',()=>{hdr.classList.toggle('scrolled',scrollY>10)},{passive:true});
+const burger=document.querySelector('.burger'),menu=document.querySelector('.menu');
+burger.addEventListener('click',()=>{menu.classList.toggle('open');burger.classList.toggle('x')});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,end=parseFloat(el.dataset.count),dec=el.dataset.dec?1:0,suf=el.dataset.suf||'';let t0=null;const step=t=>{if(!t0)t0=t;const p=Math.min((t-t0)/1400,1);el.textContent=(end*p).toFixed(dec).replace(/\B(?=(\d{3})+(?!\d))/g,',')+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step);cio.unobserve(el)}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+document.querySelectorAll('.faq button').forEach(b=>b.addEventListener('click',()=>{const i=b.parentElement,o=i.classList.contains('open');document.querySelectorAll('.faq .item').forEach(x=>x.classList.remove('open'));if(!o)i.classList.add('open')}));
+const form=document.querySelector('form.quote');
+if(form)form.addEventListener('submit',e=>{e.preventDefault();form.innerHTML='<div class="thanks"><h3>Thank you — request received.</h3><p>We will call you back shortly with your free, binding quote. Need us sooner? Tap the call button below.</p></div>'});
+</script></body></html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About — Ledger & Lane Accounting, Boston, MA</title><meta name="description" content="Ledger & Lane was founded by two CPAs who left large firms to work the way clients actually want: fixed prices agreed up front, plain-English explanations, and the same accountant year after year.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><style>*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:#10243e;background:#faf7f0;line-height:1.65;overflow-x:hidden}
+.wrap{width:min(94%,1680px);margin:0 auto}
+h1,h2,h3{font-family:'Source Serif 4',Georgia,serif;line-height:1.12;font-weight:700}
+h1{font-size:clamp(2.6rem,5.2vw,4.6rem);letter-spacing:-.01em}h1 em{color:#c9a227;font-style:normal}
+h2{font-size:clamp(2rem,3.6vw,3.1rem);margin-bottom:18px}h3{font-size:1.35rem}
+p.lead{font-size:1.22rem;color:#5a6a7d;max-width:62ch}
+.eyebrow{display:inline-block;text-transform:uppercase;letter-spacing:.16em;font-size:.82rem;font-weight:800;color:#8a6d14;background:color-mix(in srgb,#c9a227 16%,#fff);padding:8px 16px;border-radius:999px;margin-bottom:22px}
+section{padding:110px 0}.alt{background:#fff}.dark{background:#0d2b4c;color:#fff}.dark p.lead{color:rgba(255,255,255,.78)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,#c9a227,#8a6d14);color:#fff;font-weight:800;padding:17px 32px;border-radius:999px;text-decoration:none;font-size:1.05rem;transition:.3s;box-shadow:0 14px 30px -12px #8a6d14}
+.btn:hover{transform:translateY(-3px);box-shadow:0 20px 36px -12px #8a6d14}
+.btn.ghost{background:transparent;color:#0d2b4c;border:2px solid #0d2b4c;box-shadow:none}
+.btn.ghost:hover{background:#0d2b4c;color:#fff}
+header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);transition:.3s}
+header.scrolled{box-shadow:0 10px 34px rgba(0,0,0,.13)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px 0}
+.logo{display:flex;align-items:center;gap:14px;text-decoration:none;color:#10243e}
+.logo svg{width:54px;height:54px;flex:none}
+.logo .wm{font-family:'Source Serif 4',Georgia,serif;font-size:1.45rem;font-weight:700;line-height:1.05}
+.logo .sub{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:#5a6a7d;font-weight:700}
+nav.main{display:flex;gap:36px;align-items:center}
+nav.main a{text-decoration:none;color:#10243e;font-weight:700;font-size:1.02rem;position:relative;padding:6px 0}
+nav.main a:after{content:'';position:absolute;left:0;bottom:0;height:3px;width:0;background:#c9a227;border-radius:3px;transition:.3s}
+nav.main a:hover:after,nav.main a.on:after{width:100%}
+.callbtn{background:#0d2b4c;color:#fff!important;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;transition:.3s}
+.callbtn:hover{background:#8a6d14;transform:translateY(-2px)}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:10px}
+.burger span{display:block;width:28px;height:3px;background:#10243e;margin:6px 0;border-radius:3px;transition:.3s}
+.mnav{display:none;flex-direction:column;gap:4px;padding:10px 0 22px}
+.mnav.open{display:flex}.mnav a{text-decoration:none;color:#10243e;font-weight:700;padding:13px 6px;border-bottom:1px solid rgba(0,0,0,.07);font-size:1.1rem}
+.stars{color:#c9a227;letter-spacing:3px;font-size:1.05rem}
+.badge{background:#fff;border-radius:20px;padding:20px 24px;box-shadow:0 24px 50px -18px rgba(0,0,0,.35)}
+.badge b{font-size:1.15rem}.badge small{color:#5a6a7d;display:block}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.trust .ti{background:#fff;border-radius:20px;padding:28px;box-shadow:0 16px 40px -24px rgba(0,0,0,.3);transition:.3s}
+.trust .ti:hover{transform:translateY(-6px)}
+.trust .ic{width:52px;height:52px;border-radius:16px;background:color-mix(in srgb,#c9a227 18%,#fff);display:grid;place-items:center;font-size:1.5rem;margin-bottom:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{background:#ffffff;border-radius:24px;padding:38px;box-shadow:0 20px 46px -28px rgba(0,0,0,.35);transition:.35s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-8px);box-shadow:0 30px 56px -26px rgba(0,0,0,.4)}
+.card p{color:#5a6a7d;margin:12px 0 20px;flex:1}
+.price{font-family:'Source Serif 4',Georgia,serif;font-size:2.3rem;font-weight:700;color:#0d2b4c}
+.price small{font-size:.95rem;color:#5a6a7d;font-family:'Inter',system-ui,sans-serif;font-weight:600}
+.card ul{list-style:none;margin:0 0 24px}.card li{padding:7px 0 7px 30px;position:relative;color:#10243e}
+.card li:before{content:'✓';position:absolute;left:0;color:#8a6d14;font-weight:900}
+.more{font-weight:800;color:#8a6d14;text-decoration:none}.more:hover{text-decoration:underline}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;counter-reset:s}
+.step{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:24px;padding:38px}
+.step .n{font-family:'Source Serif 4',Georgia,serif;font-size:3rem;color:#c9a227;font-weight:700}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.split img{width:100%;height:100%;min-height:440px;object-fit:cover;border-radius:28px;box-shadow:0 34px 70px -30px rgba(0,0,0,.45)}
+.check{list-style:none;margin:26px 0}.check li{padding:10px 0 10px 38px;position:relative;font-size:1.08rem;font-weight:600}
+.check li:before{content:'✓';position:absolute;left:0;top:8px;width:26px;height:26px;border-radius:50%;background:#c9a227;color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:900}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;text-align:center}
+.stats .v{font-family:'Source Serif 4',Georgia,serif;font-size:clamp(2.4rem,4vw,3.6rem);font-weight:700;color:#c9a227}
+.stats .l{color:rgba(255,255,255,.8);font-weight:600}
+.rev{background:#fff;border-radius:24px;padding:36px;box-shadow:0 20px 46px -28px rgba(0,0,0,.32);transition:.35s}
+.rev:hover{transform:translateY(-6px)}
+.rev p{font-size:1.08rem;margin:14px 0 22px}
+.who{display:flex;gap:14px;align-items:center}
+.av{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#c9a227,#8a6d14);color:#fff;display:grid;place-items:center;font-weight:800;flex:none}
+.who small{color:#5a6a7d;display:block}
+.faq .item{background:#fff;border-radius:18px;margin-bottom:14px;box-shadow:0 14px 34px -24px rgba(0,0,0,.3);overflow:hidden}
+.faq button{width:100%;text-align:left;background:none;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:1.12rem;padding:24px 28px;display:flex;justify-content:space-between;gap:16px;color:#10243e}
+.faq button:after{content:'+';color:#8a6d14;font-size:1.5rem;line-height:1}
+.faq .item.open button:after{content:'–'}
+.faq .a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.faq .item.open .a{max-height:300px}.faq .a p{padding:0 28px 26px;color:#5a6a7d}
+.cta{text-align:center}.cta .row{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+footer{background:#10243e;color:rgba(255,255,255,.82);padding:90px 0 0}
+.fgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:50px;padding-bottom:60px}
+footer .logo{color:#fff}footer .logo .sub{color:rgba(255,255,255,.55)}
+footer h4{color:#fff;font-size:1.05rem;margin-bottom:18px;letter-spacing:.04em}
+footer a{color:rgba(255,255,255,.82);text-decoration:none;display:block;padding:6px 0}
+footer a:hover{color:#c9a227}
+.fbot{border-top:1px solid rgba(255,255,255,.14);padding:26px 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.95rem}
+.fbot a{display:inline;padding:0;color:#c9a227;font-weight:700}
+form.ct{background:#fff;border-radius:26px;padding:44px;box-shadow:0 30px 64px -32px rgba(0,0,0,.4)}
+form.ct label{font-weight:800;display:block;margin:20px 0 8px}
+form.ct input,form.ct select,form.ct textarea{width:100%;padding:16px 18px;border:2px solid #e3e0d8;border-radius:14px;font:inherit;font-size:1.02rem;background:#fdfcf9}
+form.ct input:focus,form.ct select:focus,form.ct textarea:focus{outline:none;border-color:#c9a227}
+form.ct button{margin-top:28px;border:0;cursor:pointer;width:100%;justify-content:center}
+.thanks{text-align:center;padding:40px 10px}.thanks h3{margin-bottom:12px}
+.info .row{display:flex;gap:18px;padding:20px 0;border-bottom:1px solid rgba(0,0,0,.08)}
+.info .ic{width:50px;height:50px;flex:none;border-radius:15px;background:color-mix(in srgb,#c9a227 18%,#fff);display:grid;place-items:center;font-size:1.35rem}
+.info a{color:#8a6d14;font-weight:800;text-decoration:none}
+.pagehero{padding:90px 0 70px}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+.mobilebar{display:none}
+@media(max-width:1020px){.grid3,.steps{grid-template-columns:1fr 1fr}.trust,.stats{grid-template-columns:1fr 1fr}.fgrid{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr;gap:44px}}
+@media(max-width:760px){nav.main,.callbtn.hd{display:none}.burger{display:block}section{padding:70px 0}
+.grid3,.steps,.trust,.stats,.fgrid{grid-template-columns:1fr}form.ct{padding:30px 24px}
+.mobilebar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;background:#0d2b4c;padding:12px 16px calc(12px + env(safe-area-inset-bottom));gap:12px}
+.mobilebar a{flex:1;text-align:center;color:#fff;text-decoration:none;font-weight:800;padding:15px;border-radius:999px;background:rgba(255,255,255,.14)}
+.mobilebar a:first-child{background:linear-gradient(135deg,#c9a227,#8a6d14)}
+body{padding-bottom:82px}}
+.util{background:#0d2b4c;color:#fff;font-size:.95rem;padding:10px 0}
+.util .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.util a{color:#e9c85c;text-decoration:none;font-weight:800}
+.hero{padding:96px 0 110px;background:radial-gradient(1100px 520px at 85% -10%,rgba(201,162,39,.20),transparent 60%),linear-gradient(180deg,#fdfaf3,#faf7f0)}
+.herogrid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.heroimg{position:relative}.heroimg img{width:100%;height:640px;object-fit:cover;border-radius:30px;box-shadow:0 40px 80px -34px rgba(13,43,76,.55)}
+.heroimg .badge{position:absolute;left:-34px;bottom:38px}
+.herobtns{display:flex;gap:16px;flex-wrap:wrap;margin:38px 0 26px}
+.tickrow{display:flex;gap:26px;flex-wrap:wrap;font-weight:700;color:#0d2b4c}
+@media(max-width:1020px){.herogrid{grid-template-columns:1fr}.heroimg img{height:460px}.heroimg .badge{left:18px}}</style></head><body><div class="util"><div class="wrap"><span>📞 <a href="tel:+16175550343">(617) 555-0343</a></span><span>Mon–Fri 8:30 AM – 5:30 PM · 88 Broad Street, Suite 510, Boston, MA 02110</span></div></div><header><div class="wrap"><div class="nav"><a class="logo" href="../"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9a227"/><stop offset="1" stop-color="#8a6d14"/></linearGradient></defs><rect x="2" y="2" width="60" height="60" rx="16" fill="url(#lg1)"/><path d="M20 16v32M32 16v32M44 16v32" stroke="#0d2b4c" stroke-width="4" stroke-linecap="round"/><path d="M14 48h36" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M14 20l18-6 18 6" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="wm">Ledger & Lane</span><br><span class="sub">Boston, MA</span></span></a>
+<nav class="main"><a href="../" class="">Home</a><a href="../about/" class="on">About</a><a href="../services/" class="">Services</a><a href="../reviews/" class="">Reviews</a><a href="../contact/" class="">Contact</a></nav><a class="callbtn hd" href="tel:+16175550343">Call (617) 555-0343</a>
+<button class="burger" aria-label="Menu"><span></span><span></span><span></span></button></div>
+<div class="mnav"><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a><a href="tel:+16175550343">Call (617) 555-0343</a></div></div></header><section class="pagehero"><div class="wrap rv"><span class="eyebrow">About us</span>
+<h1 style="font-size:clamp(2.4rem,4.4vw,3.8rem)">A CPA firm that answers its email.</h1><p class="lead">Ledger & Lane was founded by two CPAs who left large firms to work the way clients actually want: fixed prices agreed up front, plain-English explanations, and the same accountant year after year.</p></div></section><section><div class="wrap split"><div class="rv"><span class="eyebrow">Our story</span>
+<h2>A CPA firm that answers its email.</h2><p class="lead" style="margin-bottom:20px">Ledger & Lane was founded by two CPAs who left large firms to work the way clients actually want: fixed prices agreed up front, plain-English explanations, and the same accountant year after year.</p><p class="lead" style="margin-bottom:20px">We serve 240+ Boston-area businesses — restaurants, agencies, trades, clinics and tech startups — and we still pick up the phone ourselves.</p><p class="lead" style="margin-bottom:20px">No hourly billing surprises. No jargon without a translation. Just clean books, filed returns and advice you can act on before decisions are made, not after.</p>
+<ul class="check"><li>Fixed pricing agreed before work begins</li><li>The same accountant, year after year</li><li>Answers within one business day</li><li>Plain English, always</li><li>Books closed by the 10th, guaranteed</li></ul></div>
+<div><img class="rv" style="width:100%;height:420px;object-fit:cover;border-radius:28px;margin-bottom:26px" src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=1600&auto=format&fit=crop" alt="Ledger & Lane Accounting office">
+<img class="rv" style="width:100%;height:340px;object-fit:cover;border-radius:28px" src="https://images.unsplash.com/photo-1455390582262-044cdead277a?q=80&w=1600&auto=format&fit=crop" alt="Ledger & Lane Accounting team at work"></div></div></section><section class="dark" style="padding:84px 0"><div class="wrap"><div class="stats"><div class="rv"><div class="v"><span class="num" data-n="240">240</span>+</div><div class="l">Boston-area businesses served</div></div><div class="rv"><div class="v"><span class="num" data-n="4.9">4.9</span></div><div class="l">Average client rating</div></div><div class="rv"><div class="v"><span class="num" data-n="10">10</span>th</div><div class="l">Books closed by, every month</div></div><div class="rv"><div class="v"><span class="num" data-n="1">1</span></div><div class="l">Business-day response promise</div></div></div></div></section>
+<section class="alt"><div class="wrap"><div class="rv"><span class="eyebrow">Meet the team</span>
+<h2>People you will know by name.</h2></div><div style="height:46px"></div><div class="grid3"><div class="card rv"><span class="av" style="width:64px;height:64px;font-size:1.2rem">ML</span>
+<h3 style="margin-top:20px">Margaret Lane, CPA</h3><p style="margin:4px 0 12px"><b>Managing Partner</b></p><p>Twenty years in public accounting, Margaret leads tax strategy for our business clients and still reviews every return herself.</p></div><div class="card rv"><span class="av" style="width:64px;height:64px;font-size:1.2rem">DO</span>
+<h3 style="margin-top:20px">Daniel Okafor, CPA</h3><p style="margin:4px 0 12px"><b>Partner, Advisory</b></p><p>Daniel runs our fractional CFO practice, helping founders turn monthly numbers into hiring and pricing decisions.</p></div><div class="card rv"><span class="av" style="width:64px;height:64px;font-size:1.2rem">PR</span>
+<h3 style="margin-top:20px">Priya Raman</h3><p style="margin:4px 0 12px"><b>Bookkeeping Lead</b></p><p>Priya keeps 240 sets of books closed by the 10th — calmly, accurately, and with a checklist for everything.</p></div></div></div></section><section class="dark cta"><div class="wrap rv"><span class="eyebrow">Get started</span>
+<h2>Come and meet us.</h2><p class="lead" style="margin:0 auto">Book a free first meeting and see how different a personal, fixed-fee service feels.</p>
+<div class="row"><a class="btn" href="../contact/">Book a Free Consultation →</a>
+<a class="btn ghost" style="color:#fff;border-color:#fff" href="tel:+16175550343">Call (617) 555-0343</a></div></div></section><footer><div class="wrap"><div class="fgrid">
+<div><a class="logo" href="../"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9a227"/><stop offset="1" stop-color="#8a6d14"/></linearGradient></defs><rect x="2" y="2" width="60" height="60" rx="16" fill="url(#lg1)"/><path d="M20 16v32M32 16v32M44 16v32" stroke="#0d2b4c" stroke-width="4" stroke-linecap="round"/><path d="M14 48h36" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M14 20l18-6 18 6" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="wm">Ledger & Lane</span><br><span class="sub">Boston, MA</span></span></a><p style="margin-top:20px;max-width:38ch">Ledger & Lane Accounting — serving Boston, MA with care, craft and honest pricing.</p>
+<p style="margin-top:16px"><span class="stars">★★★★★</span> <b style="color:#fff">4.9 out of 5</b> from 380+ client reviews</p></div>
+<div><h4>Explore</h4><a href="../">Home</a><a href="../about/">About Us</a><a href="../services/">Services &amp; Prices</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a></div>
+<div><h4>Services</h4><a href="../services/">Monthly Bookkeeping</a><a href="../services/">Business Tax Returns</a><a href="../services/">Personal Tax Returns</a><a href="../services/">Payroll & Compliance</a><a href="../services/">Fractional CFO</a></div>
+<div><h4>Contact</h4><a href="tel:+16175550343">(617) 555-0343</a><a href="mailto:hello@ledgerandlane.com">hello@ledgerandlane.com</a>
+<p style="padding:6px 0">88 Broad Street, Suite 510<br>Boston, MA 02110</p><p style="padding:6px 0">Monday – Friday: 8:30 AM – 5:30 PM<br>Saturday (Jan – Apr): 9:00 AM – 1:00 PM<br>Sunday: Closed</p></div></div>
+<div class="fbot"><span>© 2026 Ledger & Lane Accounting, Boston, MA. All rights reserved.</span>
+<span>Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a></span></div></div></footer>
+<div class="mobilebar"><a href="tel:+16175550343">📞 Call Now</a><a href="../contact/">Book a</a></div>
+<script>
+var h=document.querySelector('header');addEventListener('scroll',function(){h.classList.toggle('scrolled',scrollY>10)},{passive:true});
+var b=document.querySelector('.burger'),m=document.querySelector('.mnav');
+if(b){b.addEventListener('click',function(){m.classList.toggle('open');b.classList.toggle('x')})}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);
+var el=e.target,end=parseFloat(el.dataset.n),dec=String(el.dataset.n).indexOf('.')>-1,t0=null;
+function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1400,1);var v=end*(1-Math.pow(1-p,3));
+el.textContent=dec?v.toFixed(1):Math.round(v).toLocaleString();if(p<1)requestAnimationFrame(step)}
+requestAnimationFrame(step)})},{threshold:.4});
+document.querySelectorAll('.num').forEach(function(el){cio.observe(el)});
+document.querySelectorAll('.faq button').forEach(function(btn){btn.addEventListener('click',function(){
+var it=btn.parentElement,open=it.classList.contains('open');
+document.querySelectorAll('.faq .item').forEach(function(i){i.classList.remove('open')});
+if(!open)it.classList.add('open')})});
+var f=document.querySelector('form.ct');
+if(f){f.addEventListener('submit',function(ev){ev.preventDefault();
+f.innerHTML='<div class="thanks"><h3>Thank you — message received.</h3><p>We will reply within one business day. If it is urgent, please call us.</p></div>'})}
+</script></body></html>

@@ -1,141 +1,211 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MapleShield Pest Control | Pest Control in Ottawa, ON</title>
-<meta name="description" content="MapleShield Pest Control serves Ottawa, ON and nearby communities. MapleShield Pest Control handles carpenter ants, mice, wasps and spiders across Ottawa and Gatineau — bilingual service, humane wildlife options and winter-proof exclusion work.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MapleShield Pest Control | Pest Control in Ottawa, ON</title><meta name="description" content="MapleShield Pest Control — pest control in Ottawa, ON. Clear prices, free estimates, guaranteed work. Call (613) 555-0333.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--primary:#b91c1c;--dark:#450a0a;--accent:#f87171;--tint:#fef2f2;--ink:#1f2937;--muted:#64748b;--line:#e5e7eb;--radius:20px;--shadow:0 14px 34px rgba(0,0,0,.12)}
-*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
-body{font-family:'Public Sans',system-ui,sans-serif;color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:'Public Sans',sans-serif;line-height:1.18;color:var(--dark)}
-a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}.section{padding:88px 0}
-.eyebrow{display:inline-block;background:var(--tint);color:var(--primary);padding:7px 16px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
-.section-head{max-width:660px;margin-bottom:48px}.section-head h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:12px}
-.section-head p{color:var(--muted);font-size:17.5px}
-.btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:700;font-size:16px;transition:.2s;border:2px solid transparent;text-align:center}
-.btn-primary{background:var(--primary);color:#fff}.btn-primary:hover{filter:brightness(.92);transform:translateY(-1px)}
-.btn-dark{background:var(--dark);color:#fff}.btn-outline{background:#fff;color:var(--dark);border-color:var(--primary)}.btn-outline:hover{background:var(--tint)}
-.nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.nav-inner{max-width:1120px;margin:0 auto;padding:0 24px;height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{display:inline-flex;align-items:center;gap:11px;font-family:'Public Sans',sans-serif;font-size:21px;font-weight:700;color:var(--dark)}
-.logo-badge{width:38px;height:38px;border-radius:11px;background:var(--primary);display:grid;place-items:center;flex-shrink:0}
-.nav-links{display:flex;gap:30px;list-style:none;font-weight:700;font-size:15px}.nav-links a:hover{color:var(--primary)}
-.nav-cta{padding:11px 22px;font-size:15px}
-.hero{background:linear-gradient(135deg,var(--tint),#fff 70%);border-radius:0 0 48px 48px}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:80px 0 96px}
-.hero h1{font-size:clamp(38px,5.4vw,56px);margin-bottom:18px}.hero h1 em{font-style:normal;color:var(--primary)}
-.hero p.lead{font-size:18.5px;color:var(--muted);max-width:540px;margin-bottom:30px}
-.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
-.hero-note{margin-top:22px;font-size:14.5px;color:var(--muted);font-weight:600}.hero-note strong{color:var(--primary)}
-.hero-img{position:relative}.hero-img>img{width:100%;height:480px;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}
-.hero-card{position:absolute;left:-14px;bottom:28px;background:#fff;border-radius:16px;padding:16px 20px;box-shadow:var(--shadow)}
-.hero-card .stars{color:#f59e0b;letter-spacing:1px}.hero-card b{display:block;color:var(--dark)}.hero-card span{font-size:13px;color:var(--muted)}
-.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.service{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:var(--tint);transition:.2s}
-.service:hover{transform:translateY(-4px);box-shadow:var(--shadow);background:#fff}
-.service-icon{width:52px;height:52px;border-radius:16px;background:var(--primary);display:grid;place-items:center;margin-bottom:18px}
-.service h3{font-size:20px;margin-bottom:8px}.service p{color:var(--muted);font-size:15.5px;margin-bottom:16px}
-.service-foot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding-top:14px}
-.price{font-weight:800;font-size:20px;color:var(--primary)}.price small{font-size:12px;color:var(--muted);font-weight:600}
-.service-foot a{font-weight:700;font-size:14.5px;color:var(--dark)}.service-foot a:hover{color:var(--primary)}
-.about{background:var(--tint)}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
-.about-photos{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
-.about-photos img{width:100%;height:100%;min-height:220px;object-fit:cover;border-radius:22px}
-.about-photos img:first-child{grid-row:span 2;min-height:460px}
-.about h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:16px}.about p{color:var(--muted);font-size:17px;margin-bottom:26px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.stat{background:#fff;border-radius:16px;padding:20px 14px;text-align:center}
-.stat b{display:block;font-size:26px;color:var(--primary);font-family:'Public Sans',sans-serif}.stat span{font-size:13px;color:var(--muted);font-weight:600}
-.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.review{border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;background:#fff}
-.review .stars{color:#f59e0b;letter-spacing:2px;margin-bottom:14px}.review p{margin-bottom:18px}
-.review cite{font-style:normal;font-weight:700;color:var(--dark)}.review cite span{display:block;font-weight:500;font-size:14px;color:var(--muted)}
-.visit{background:var(--tint)}.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.visit-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 30px}
-.visit-card h3{font-size:22px;margin-bottom:18px}
-.hours{width:100%;border-collapse:collapse}.hours td{padding:9px 0;border-bottom:1px solid #eef2f7}
-.hours td:last-child{text-align:right;font-weight:700;color:var(--dark)}.hours tr:last-child td{border-bottom:none}
-.contact-line{margin-bottom:16px;color:var(--muted)}
-.contact-line strong{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--primary);margin-bottom:3px}
-.contact-line a{color:var(--dark);font-weight:700}
-.cta{text-align:center}.cta h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:14px}
-.cta p{color:var(--muted);font-size:18px;max-width:580px;margin:0 auto 30px}
-.cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-footer{background:var(--dark);color:#cbd5e1;padding:48px 0 30px;font-size:14.5px}
-.footer-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.14)}
-.footer-brand{max-width:340px}.footer-brand .logo{color:#fff}.footer-brand p{margin-top:10px}
-.footer-col h4{color:#fff;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
-.footer-col a{display:block;margin-bottom:8px}.footer-col a:hover{color:#fff}
-.footer-bottom{padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-.footer-bottom a{color:var(--accent);font-weight:700}.footer-bottom a:hover{text-decoration:underline}
-@media(max-width:900px){.hero-grid,.about-grid,.visit-grid{grid-template-columns:1fr;gap:36px}.services-grid,.reviews-grid{grid-template-columns:repeat(2,1fr)}.hero-img>img{height:340px}.section{padding:64px 0}.hero{border-radius:0 0 32px 32px}}
-@media(max-width:620px){.nav-links{display:none}.services-grid,.reviews-grid{grid-template-columns:1fr}.hero-card{left:12px;right:12px;bottom:12px}.btn{width:100%}.hero-actions .btn{width:auto;flex:1 1 auto}.about-photos img:first-child{min-height:300px}}
-</style>
-</head>
-<body>
-<header class="nav"><div class="nav-inner">
-<a href="#" class="logo"><span class="logo-badge"><svg width="24" height="24" viewBox="0 0 32 32" fill="#fff" aria-hidden="true"><path d="M16 3c4 5 8 7 8 12a8 8 0 1 1-16 0c0-5 4-7 8-12Z"/></svg></span>MapleShield Pest Control</a>
-<nav aria-label="Main navigation"><ul class="nav-links"><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#visit">Visit</a></li></ul></nav>
-<a href="tel:+16135550333" class="btn btn-primary nav-cta">Call (613) 555-0333</a>
-</div></header>
-<section class="hero"><div class="wrap"><div class="hero-grid">
-<div><p class="eyebrow">Pest Control · Ottawa, ON</p><h1>Ottawa homes protected, <em>season after season.</em></h1><p class="lead">MapleShield Pest Control handles carpenter ants, mice, wasps and spiders across Ottawa and Gatineau — bilingual service, humane wildlife options and winter-proof exclusion work.</p>
-<div class="hero-actions"><a href="tel:+16135550333" class="btn btn-primary">Call (613) 555-0333</a><a href="#services" class="btn btn-outline">See Services &amp; Prices</a></div>
-<p class="hero-note"><strong>Bilingual service EN/FR</strong> &middot; Free estimates &middot; Serving Ottawa, ON and nearby areas</p></div>
-<div class="hero-img"><img src="https://images.unsplash.com/photo-1448630360428-65456885c650?auto=format&fit=crop&w=1600&q=80" alt="MapleShield Pest Control at work in Ottawa, ON">
-<div class="hero-card"><div class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div><b>Highly rated locally</b><span>by customers across Ottawa, ON</span></div></div>
-</div></div></section>
-<section id="services" class="section"><div class="wrap">
-<div class="section-head"><p class="eyebrow">Services &amp; Pricing</p><h2>Clear prices, quality work.</h2><p>Every job starts with a free, no-obligation estimate. The price we quote is the price you pay — explained in plain language before we begin.</p></div>
-<div class="services-grid">
-<article class="service"><div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg></div><h3>Seasonal Protection Plan</h3><p>Spring, summer and fall visits timed to local pest cycles.</p><div class="service-foot"><span class="price">$54 <small>per month</small></span><a href="tel:+16135550333">Book now &rarr;</a></div></article>
-<article class="service"><div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Carpenter Ant Treatment</h3><p>Nest location and targeted treatment, guaranteed one year.</p><div class="service-foot"><span class="price">$329 <small>starting</small></span><a href="tel:+16135550333">Book now &rarr;</a></div></article>
-<article class="service"><div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.2 2.2M16.9 16.9l2.2 2.2M19.1 4.9l-2.2 2.2M7.1 16.9l-2.2 2.2"/></svg></div><h3>Mouse Exclusion</h3><p>Trapping plus steel-mesh sealing of every entry point.</p><div class="service-foot"><span class="price">$449 <small>starting</small></span><a href="tel:+16135550333">Book now &rarr;</a></div></article>
-<article class="service"><div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7Z"/></svg></div><h3>Wasp &amp; Hornet Removal</h3><p>Nests removed safely, same week in season.</p><div class="service-foot"><span class="price">$179 <small>starting</small></span><a href="tel:+16135550333">Book now &rarr;</a></div></article>
-<article class="service"><div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20c8 0 16-8 16-16-8 0-16 8-16 16Z"/><path d="M4 20C7 14 11 10 17 7"/></svg></div><h3>Bed Bug Treatment</h3><p>Heat treatment with preparation support and follow-up.</p><div class="service-foot"><span class="price">$899 <small>starting</small></span><a href="tel:+16135550333">Book now &rarr;</a></div></article>
-<article class="service"><div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><h3>Cottage Service</h3><p>Opening and closing treatments for Ottawa Valley cottages.</p><div class="service-foot"><span class="price">$249 <small>per visit</small></span><a href="tel:+16135550333">Book now &rarr;</a></div></article>
-</div></div></section>
-<section id="about" class="section about"><div class="wrap"><div class="about-grid">
-<div class="about-photos"><img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80" alt="Finished work by MapleShield Pest Control" loading="lazy"><img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=900&q=80" alt="MapleShield Pest Control team and craftsmanship" loading="lazy"></div>
-<div><p class="eyebrow">About Us</p><h2>Canadian-owned and winter-ready.</h2><p>Cold snaps drive mice indoors and spring wakes the carpenter ants. Our seasonal plans time treatments to Ottawa's pest calendar, with sealing work guaranteed for two years.</p><div class="stats"><div class="stat"><b>7,200+</b><span>homes protected</span></div><div class="stat"><b>10 yrs</b><span>in business</span></div><div class="stat"><b>2 yr</b><span>exclusion warranty</span></div></div></div>
-</div></div></section>
-<section id="reviews" class="section"><div class="wrap">
-<div class="section-head"><p class="eyebrow">Customer Reviews</p><h2>Ottawa customers recommend us.</h2><p>Real feedback from neighbors who hired MapleShield Pest Control.</p></div>
-<div class="reviews-grid">
-<article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Carpenter ants in our Glebe century home — gone after one treatment, guaranteed.&rdquo;</p><cite>Claire D. <span>The Glebe</span></cite></article>
-<article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;They sealed our foundation before winter and the mice never came back. Bilingual and punctual.&rdquo;</p><cite>Marc L. <span>Orléans</span></cite></article>
-<article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Wasp nest over the front door removed the same afternoon I called.&rdquo;</p><cite>Susan P. <span>Kanata</span></cite></article>
-</div></div></section>
-<section id="visit" class="section visit"><div class="wrap">
-<div class="section-head"><p class="eyebrow">Visit &amp; Contact</p><h2>Find us in Ottawa.</h2><p>Call, email or stop by during business hours — estimates are always free.</p></div>
-<div class="visit-grid">
-<div class="visit-card"><h3>Business Hours</h3><table class="hours"><tr><td>Monday – Friday</td><td>8:00 AM – 6:00 PM</td></tr><tr><td>Saturday</td><td>9:00 AM – 4:00 PM</td></tr><tr><td>Sunday</td><td>Closed</td></tr></table><p style="margin-top:18px;color:var(--muted);font-size:15px">After-hours messages are returned the next business morning.</p></div>
-<div class="visit-card"><h3>Location &amp; Contact</h3>
-<p class="contact-line"><strong>Address</strong>1547 Bank Street, Ottawa, ON K1H 7Z3</p>
-<p class="contact-line"><strong>Phone</strong><a href="tel:+16135550333">(613) 555-0333</a></p>
-<p class="contact-line"><strong>Service Area</strong>Ottawa, ON and surrounding communities</p>
-<p class="contact-line" style="margin-bottom:0"><strong>Estimates</strong>Free, with no obligation</p></div>
-</div></div></section>
-<section class="section cta"><div class="wrap">
-<p class="eyebrow">Free estimates</p><h2>Pests moving in this season?</h2>
-<p>Call MapleShield Pest Control today for a free estimate and honest advice. We respond within one business day.</p>
-<div class="cta-actions"><a href="tel:+16135550333" class="btn btn-primary">Call (613) 555-0333</a><a href="#services" class="btn btn-dark">View Services</a></div>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ink:#241114;--mut:#6e565b;--brand:#991b1b;--brand2:#dc2626;--cream:#fff8f6;--rose:#fee2e2;--line:#f3d9d7}
+html{scroll-behavior:smooth}body{font-family:'DM Sans',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.65;overflow-x:hidden}
+.wrap{width:min(94%,1680px);margin:0 auto}
+h1,h2,h3{font-family:'DM Serif Display',serif;line-height:1.06;font-weight:400}
+h1{font-size:clamp(3rem,6vw,5.4rem)}h1 em{color:var(--brand);font-style:italic}
+h2{font-size:clamp(2.1rem,3.8vw,3.3rem)}h3{font-size:1.45rem}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;font-weight:800;color:var(--brand);background:var(--rose);padding:.45rem 1rem;border-radius:99px;margin-bottom:1.2rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(135deg,var(--brand2),var(--brand));color:#fff;font-weight:800;padding:1rem 2.1rem;border-radius:99px;text-decoration:none;border:0;cursor:pointer;font-size:1rem;transition:.25s;box-shadow:0 12px 26px rgba(153,27,27,.3)}
+.btn:hover{transform:translateY(-3px)}
+.btn-ghost{background:#fff;color:var(--ink);border:2px solid var(--line);box-shadow:none}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn-big{width:100%;justify-content:center;padding:1.1rem}
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);transition:.25s}
+header.site.scrolled{box-shadow:0 8px 30px rgba(36,17,20,.12)}
+.navrow{display:flex;align-items:center;gap:2rem;padding:.9rem 0}
+.brand{display:flex;align-items:center;gap:.8rem;text-decoration:none;color:var(--ink);margin-right:auto}
+.logo-mark{width:50px;height:50px;flex:none}
+.wordmark{font-family:'DM Serif Display',serif;font-size:1.5rem;line-height:1.05}
+.wordmark em{color:var(--brand);font-style:normal}
+.wordmark small{display:block;font-family:'DM Sans',sans-serif;font-size:.66rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--mut)}
+.mainnav{display:flex;gap:.3rem;background:var(--cream);border:1px solid var(--line);border-radius:99px;padding:.35rem}
+.mainnav a{color:var(--ink);text-decoration:none;font-weight:700;padding:.55rem 1.15rem;border-radius:99px;transition:.2s}
+.mainnav a:hover{color:var(--brand)}
+.mainnav a.active{background:linear-gradient(135deg,var(--brand2),var(--brand));color:#fff}
+.btn-call{padding:.8rem 1.6rem}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:.5rem}
+.burger span{display:block;width:26px;height:3px;background:var(--ink);margin:5px 0;border-radius:3px}
+.mobile-menu{display:none;flex-direction:column;padding:0 3% 1.2rem}
+.mobile-menu a{padding:.85rem .4rem;text-decoration:none;color:var(--ink);font-weight:700;border-bottom:1px solid var(--line)}
+.mobile-menu.open{display:flex}
+section{padding:5.5rem 0}
+.hero{background:radial-gradient(900px 500px at 85% 0%,var(--rose),transparent),linear-gradient(180deg,var(--cream),#fff);padding:4rem 0 6rem;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:4rem;align-items:center}
+.hero p.lead{font-size:1.22rem;color:var(--mut);max-width:54ch;margin-top:1.4rem}
+.hero-cta{display:flex;gap:1rem;flex-wrap:wrap;margin:2.2rem 0 1.5rem}
+.hero-points{display:flex;gap:1.5rem;flex-wrap:wrap;font-weight:700;color:var(--mut)}
+.hero-points b{color:var(--brand)}
+.collage{position:relative;min-height:600px}
+.collage .main-img{position:absolute;right:0;top:0;width:78%;height:520px;object-fit:cover;border-radius:30px;box-shadow:0 30px 60px rgba(36,17,20,.22)}
+.collage .sub-img{position:absolute;left:0;bottom:0;width:52%;height:330px;object-fit:cover;border-radius:26px;border:8px solid #fff;box-shadow:0 24px 48px rgba(36,17,20,.2)}
+.rating-card{position:absolute;right:4%;bottom:6%;background:#fff;border-radius:18px;padding:1.1rem 1.4rem;box-shadow:0 18px 40px rgba(36,17,20,.18)}
+.rating-card strong{display:block}.rating-card span{color:var(--mut);font-size:.9rem}
+.stars{color:#f59e0b;letter-spacing:.15em}
+.stats{background:var(--ink);color:#fff;padding:3.6rem 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center}
+.stat strong{font-family:'DM Serif Display',serif;font-size:clamp(2.3rem,4.2vw,3.6rem);display:block;color:#fca5a5}
+.stat span{opacity:.85;font-weight:600}
+.sec-head{max-width:780px;margin-bottom:3rem}
+.sec-head p{color:var(--mut);font-size:1.12rem;margin-top:.9rem}
+.price-table{border:1px solid var(--line);border-radius:26px;overflow:hidden}
+.price-row{display:grid;grid-template-columns:1.2fr 2fr auto auto;gap:2rem;align-items:center;padding:1.7rem 2.2rem;background:#fff;transition:.25s}
+.price-row:nth-child(even){background:var(--cream)}
+.price-row:hover{background:var(--rose)}
+.price-row h3{font-size:1.3rem}.price-row p{color:var(--mut)}
+.price-row .amount{font-family:'DM Serif Display',serif;font-size:2rem;color:var(--brand);white-space:nowrap}
+.price-row .amount small{display:block;font-family:'DM Sans',sans-serif;font-size:.78rem;font-weight:700;color:var(--mut);text-align:right}
+.price-row a.book{font-weight:800;color:var(--brand);text-decoration:none;white-space:nowrap}
+.price-row a.book:hover{text-decoration:underline}
+.band{background:var(--cream)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:4.5rem;align-items:center}
+.split img{width:100%;height:520px;object-fit:cover;border-radius:26px;box-shadow:0 24px 50px rgba(36,17,20,.18)}
+.checklist{list-style:none;display:grid;gap:.8rem;font-weight:700;margin:1.4rem 0}
+.checklist li::before{content:'✓';color:#fff;background:var(--brand);border-radius:50%;width:1.4rem;height:1.4rem;display:inline-flex;align-items:center;justify-content:center;margin-right:.7rem;font-size:.8rem}
+.guarantee{background:linear-gradient(135deg,var(--brand2),var(--brand));color:#fff;border-radius:26px;padding:2.6rem;display:flex;gap:2rem;align-items:center}
+.guarantee .seal{font-size:3.4rem;flex:none}
+.guarantee p{color:#fee2e2;margin-top:.5rem}
+.timeline{display:grid;gap:0;max-width:900px}
+.tl-item{display:grid;grid-template-columns:130px 1fr;gap:2rem;padding:1.8rem 0;border-bottom:1px dashed var(--line)}
+.tl-item .yr{font-family:'DM Serif Display',serif;font-size:1.9rem;color:var(--brand)}
+.tl-item p{color:var(--mut);margin-top:.4rem}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.review{background:#fff;border:1px solid var(--line);border-radius:22px;padding:2.1rem;transition:.3s}
+.review:hover{transform:translateY(-5px);box-shadow:0 20px 40px rgba(36,17,20,.13)}
+.review p{margin:.9rem 0 1.4rem;font-size:1.05rem}
+.review footer{display:flex;gap:.9rem;align-items:center}
+.review footer span{display:block;color:var(--mut);font-size:.88rem}
+.avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--brand2),var(--brand));color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:800;flex:none}
+.rating-summary{text-align:center;margin-bottom:3rem}
+.rating-summary .big{font-family:'DM Serif Display',serif;font-size:4.6rem;color:var(--brand);line-height:1}
+.faq-list{display:grid;gap:1rem;max-width:980px}
+.faq{border:1px solid var(--line);border-radius:16px;background:#fff;overflow:hidden}
+.faq-q{width:100%;display:flex;justify-content:space-between;gap:1rem;text-align:left;background:none;border:0;padding:1.35rem 1.6rem;font-size:1.08rem;font-weight:800;font-family:'DM Sans',sans-serif;color:var(--ink);cursor:pointer}
+.faq-q span{color:var(--brand);font-size:1.4rem;line-height:1;transition:.25s}
+.faq.open .faq-q span{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s}
+.faq.open .faq-a{max-height:240px}
+.faq-a p{padding:0 1.6rem 1.4rem;color:var(--mut)}
+.cta{background:var(--ink);color:#fff;text-align:center}
+.cta p{color:#fecaca;margin:1rem auto 2.2rem;max-width:60ch;font-size:1.15rem}
+.page-hero{background:radial-gradient(800px 420px at 90% 0%,var(--rose),transparent),linear-gradient(180deg,var(--cream),#fff);padding:4.5rem 0 3.5rem}
+.page-hero p{color:var(--mut);font-size:1.18rem;max-width:64ch;margin-top:1rem}
+form.lead{background:#fff;border:1px solid var(--line);border-radius:24px;padding:2.4rem;box-shadow:0 20px 44px rgba(36,17,20,.1);display:grid;gap:1.2rem}
+form.lead label{font-weight:800;display:grid;gap:.45rem}
+form.lead input,form.lead select,form.lead textarea{font:inherit;padding:.95rem 1.1rem;border:2px solid var(--line);border-radius:14px;background:#fffafa;color:var(--ink)}
+form.lead input:focus,form.lead select:focus,form.lead textarea:focus{outline:none;border-color:var(--brand2)}
+.form-note{color:var(--mut);text-align:center;font-size:.92rem}
+.thanks{text-align:center;padding:2rem 0}.thanks-ic{width:70px;height:70px;margin:0 auto 1.2rem;border-radius:50%;background:linear-gradient(135deg,var(--brand2),var(--brand));color:#fff;font-size:2rem;display:flex;align-items:center;justify-content:center}
+.info-card{background:var(--cream);border:1px solid var(--line);border-radius:22px;padding:2.2rem}
+.info-card h3{margin-bottom:1rem}
+.info-rows{display:grid;gap:.9rem}
+.info-rows div{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px dashed var(--line);padding-bottom:.7rem}
+.info-rows a{color:var(--brand);font-weight:800;text-decoration:none}
+footer.site{background:#180a0c;color:#e8cdd0;padding:4.5rem 0 0}
+.footgrid{display:grid;grid-template-columns:1.6fr .8fr 1fr 1.2fr;gap:3rem;padding-bottom:3rem}
+footer.site .wordmark{color:#fff}footer.site h4{color:#fff;margin-bottom:1.1rem;font-size:1rem;letter-spacing:.06em;text-transform:uppercase}
+footer.site h4.mt{margin-top:1.8rem}
+footer.site ul{list-style:none;display:grid;gap:.6rem}
+footer.site a{color:#e8cdd0;text-decoration:none}footer.site a:hover{color:#fca5a5}
+.foot-brand p{margin:1.2rem 0;max-width:38ch}
+.foot-hours li{display:flex;justify-content:space-between;gap:1rem}
+.foot-base{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.14);padding:1.4rem 0;font-size:.92rem}
+.credit{text-align:center;padding:1.1rem;background:#100608;font-size:.95rem}
+.credit a{color:#fca5a5;font-weight:800}
+.mobile-bar{display:none}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media(max-width:1080px){.review-grid{grid-template-columns:repeat(2,1fr)}.stats-grid{grid-template-columns:repeat(2,1fr)}.footgrid{grid-template-columns:1fr 1fr}.price-row{grid-template-columns:1fr auto}.price-row p{grid-column:1/-1;order:3}}
+@media(max-width:900px){.mainnav,.btn-call{display:none}.burger{display:block}
+.hero-grid,.split{grid-template-columns:1fr;gap:2.5rem}.collage{min-height:460px}.collage .main-img{height:380px}.collage .sub-img{height:240px}
+.review-grid{grid-template-columns:1fr}section{padding:3.8rem 0}.guarantee{flex-direction:column;text-align:center}
+.mobile-bar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;box-shadow:0 -8px 24px rgba(0,0,0,.2)}
+.mobile-bar a{flex:1;text-align:center;padding:1.05rem .5rem;font-weight:800;text-decoration:none;color:#fff}
+.mb-call{background:var(--ink)}.mb-book{background:linear-gradient(135deg,var(--brand2),var(--brand))}
+body{padding-bottom:58px}}
+</style></head><body>
+<header class="site"><div class="wrap navrow">
+<a class="brand" href="./"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lgC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dc2626"/><stop offset="1" stop-color="#7f1d1d"/></linearGradient></defs><path d="M32 3 56 11v20c0 15-10.5 25.5-24 30C18.5 56.5 8 46 8 31V11Z" fill="url(#lgC)"/><path d="M32 13l3.2 7.6 6.3-4.4-1.6 7.6 7.4-1-4.6 6.1 6.6 2.6-7.2 3 3.4 6.4-7.4-2.2-.8 8h-4.6l-.8-8-7.4 2.2 3.4-6.4-7.2-3 6.6-2.6-4.6-6.1 7.4 1-1.6-7.6 6.3 4.4Z" fill="#fff"/></svg><span class="wordmark">Maple<em>Shield</em><small>Pest Control · Ottawa</small></span></a>
+<nav class="mainnav"><a href="./" class="active">Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a></nav>
+<a class="btn btn-call" href="tel:+16135550333">Call (613) 555-0333</a>
+<button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</div><nav class="mobile-menu"><a href="./" class="active">Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a><a href="tel:+16135550333">Call (613) 555-0333</a></nav></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div class="rv"><span class="eyebrow">Pest Control · Ottawa, ON</span>
+<h1>Ottawa homes protected, <em>season after season.</em></h1>
+<p class="lead">MapleShield Pest Control handles carpenter ants, mice, wasps and spiders across Ottawa and Gatineau — bilingual service, humane wildlife options and winter-proof exclusion work.</p>
+<div class="hero-cta"><a class="btn" href="tel:+16135550333">Call (613) 555-0333</a>
+<a class="btn btn-ghost" href="services/">See Services & Prices</a></div>
+<div class="hero-points"><span><b>Bilingual EN/FR</b></span><span>Free estimates</span><span>2-year exclusion warranty</span></div></div>
+<div class="collage rv"><img class="main-img" src="https://images.unsplash.com/photo-1448630360428-65456885c650?q=80&w=1600&auto=format&fit=crop" alt="Ottawa home in winter light">
+<img class="sub-img" src="https://images.unsplash.com/photo-1477601263568-180e2c6d046e?q=80&w=1600&auto=format&fit=crop" alt="Snowy Ottawa neighbourhood">
+<div class="rating-card"><span class="stars">★★★★★</span><strong>Highly rated locally</strong><span>4.9 · 1,420 reviews in Ottawa, ON</span></div></div>
 </div></section>
-<footer><div class="wrap">
-<div class="footer-grid">
-<div class="footer-brand"><a href="#" class="logo"><span class="logo-badge"><svg width="24" height="24" viewBox="0 0 32 32" fill="#fff" aria-hidden="true"><path d="M16 3c4 5 8 7 8 12a8 8 0 1 1-16 0c0-5 4-7 8-12Z"/></svg></span>MapleShield Pest Control</a><p>Pest Control · Ottawa, ON — quality work, clear pricing and service Ottawa can count on.</p></div>
-<div class="footer-col"><h4>Services</h4><a href="#services">Seasonal Protection Plan</a><a href="#services">Carpenter Ant Treatment</a><a href="#services">Mouse Exclusion</a><a href="#services">Wasp &amp; Hornet Removal</a></div>
-<div class="footer-col"><h4>Contact</h4><a href="tel:+16135550333">(613) 555-0333</a><a href="#visit">1547 Bank Street, Ottawa, ON K1H 7Z3</a></div>
-</div>
-<div class="footer-bottom"><span>&copy; 2026 MapleShield Pest Control, Ottawa, ON. All rights reserved.</span>
-<span>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></span></div>
-</div></footer>
-</body>
-</html>
+<section class="stats"><div class="wrap stats-grid"><div class="stat rv"><strong><span data-count="7200">0</span>+</strong><span>homes protected</span></div><div class="stat rv"><strong><span data-count="10">0</span></strong><span>years in business</span></div><div class="stat rv"><strong><span data-count="4.9" data-dec="1">0</span>★</strong><span>average rating</span></div><div class="stat rv"><strong><span data-count="2">0</span> yr</strong><span>exclusion warranty</span></div></div></section>
+<section><div class="wrap"><div class="sec-head rv"><span class="eyebrow">Services & Pricing</span>
+<h2>Clear prices, quality work.</h2>
+<p>Every job starts with a free, no-obligation estimate. The price we quote is the price you pay.</p></div>
+<div class="price-table"><div class="price-row rv"><h3>Seasonal Protection Plan</h3><p>Spring, summer and fall visits timed to local pest cycles, with winter mouse checks.</p>
+<div class="amount">$54<small>per month</small></div><a class="book" href="contact/">Book →</a></div><div class="price-row rv"><h3>Carpenter Ant Treatment</h3><p>Nest location and targeted treatment, guaranteed for one full year.</p>
+<div class="amount">$329<small>starting</small></div><a class="book" href="contact/">Book →</a></div><div class="price-row rv"><h3>Mouse Exclusion</h3><p>Trapping plus steel-mesh sealing of every entry point, warranted for two years.</p>
+<div class="amount">$449<small>starting</small></div><a class="book" href="contact/">Book →</a></div><div class="price-row rv"><h3>Wasp & Hornet Removal</h3><p>Nests removed safely, same week in season — no ladders, no risk to your family.</p>
+<div class="amount">$179<small>starting</small></div><a class="book" href="contact/">Book →</a></div><div class="price-row rv"><h3>Bed Bug Treatment</h3><p>Heat treatment with preparation support and follow-up inspection included.</p>
+<div class="amount">$899<small>starting</small></div><a class="book" href="contact/">Book →</a></div><div class="price-row rv"><h3>Cottage Service</h3><p>Opening and closing treatments for Ottawa Valley cottages, timed to your season.</p>
+<div class="amount">$249<small>per visit</small></div><a class="book" href="contact/">Book →</a></div></div></div></section>
+<section class="band"><div class="wrap split">
+<img class="rv" src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?q=80&w=1600&auto=format&fit=crop" alt="Warm Ottawa home interior">
+<div class="rv"><span class="eyebrow">About Us</span><h2>Canadian-owned and winter-ready.</h2>
+<p style="color:var(--mut);font-size:1.12rem;margin-top:1rem">Our seasonal plans time treatments to Ottawa’s pest calendar, with sealing work guaranteed for two years. Bilingual technicians, humane wildlife options and winter-proof exclusion have made us the local choice for more than 7,200 homes.</p>
+<ul class="checklist"><li>Seasonal plans timed to Ottawa's pest calendar</li><li>Bilingual technicians EN/FR</li><li>Humane wildlife options</li></ul>
+<a class="btn btn-ghost" href="about/">Our story →</a></div></div></section>
+<section><div class="wrap"><div class="guarantee rv"><div class="seal">🍁</div>
+<div><h2>The MapleShield guarantee</h2>
+<p>Mouse exclusion warranted for two years. Carpenter ant treatment guaranteed for one. If pests return inside the warranty, so do we — free.</p></div>
+<a class="btn btn-ghost" href="contact/" style="flex:none">Get protected →</a></div></div></section>
+<section><div class="wrap"><div class="sec-head rv"><span class="eyebrow">Customer Reviews</span>
+<h2>Ottawa customers recommend us.</h2>
+<p><span class="stars">★★★★★</span> 4.9 average from 1,420 local reviews.</p></div>
+<div class="review-grid"><article class="review rv"><span class="stars">★★★★★</span><p>“Carpenter ants in our Glebe century home — gone after one treatment, guaranteed.”</p><footer><span class="avatar">CD</span><div><strong>Claire D.</strong><span>The Glebe · Carpenter Ant Treatment</span></div></footer></article><article class="review rv"><span class="stars">★★★★★</span><p>“They sealed our foundation before winter and the mice never came back. Bilingual and punctual.”</p><footer><span class="avatar">ML</span><div><strong>Marc L.</strong><span>Orléans · Mouse Exclusion</span></div></footer></article><article class="review rv"><span class="stars">★★★★★</span><p>“Wasp nest over the front door removed the same afternoon I called.”</p><footer><span class="avatar">SP</span><div><strong>Susan P.</strong><span>Kanata · Wasp & Hornet Removal</span></div></footer></article></div>
+<p style="margin-top:2.2rem" class="rv"><a class="btn btn-ghost" href="reviews/">Read all reviews →</a></p></div></section>
+<section class="band"><div class="wrap"><div class="sec-head rv"><span class="eyebrow">Questions</span>
+<h2>Before the season turns.</h2></div><div class="faq-list"><div class="faq rv"><button class="faq-q">Do you offer service in French?<span>+</span></button><div class="faq-a"><p>Yes — bilingual service EN/FR across Ottawa and Gatineau, from booking to the technician at your door.</p></div></div><div class="faq rv"><button class="faq-q">When should mouse exclusion be done?<span>+</span></button><div class="faq-a"><p>Late summer or early fall, before cold snaps drive mice indoors. Our sealing work is guaranteed for two years.</p></div></div><div class="faq rv"><button class="faq-q">How long does carpenter ant treatment take?<span>+</span></button><div class="faq-a"><p>Most homes are treated in a single visit once we locate the nest. The treatment is guaranteed for one year.</p></div></div><div class="faq rv"><button class="faq-q">Are treatments safe around children and pets?<span>+</span></button><div class="faq-a"><p>Yes. We use targeted applications and explain exactly when treated areas can be used again.</p></div></div><div class="faq rv"><button class="faq-q">Do you service cottages outside Ottawa?<span>+</span></button><div class="faq-a"><p>Yes — cottage opening and closing treatments across the Ottawa Valley, scheduled around your season.</p></div></div></div>
+<p style="margin-top:2rem;color:var(--mut)" class="rv"><strong>Service area:</strong> Ottawa, Gatineau, Kanata, Orléans, Barrhaven, Nepean, Gloucester and the Ottawa Valley.</p></div></section>
+<section class="cta"><div class="wrap rv"><h2>Pests moving in this season?</h2>
+<p>Call MapleShield Pest Control today for a free estimate and honest advice. We respond within one business day — estimates are always free, with no obligation.</p>
+<a class="btn" href="tel:+16135550333">Call (613) 555-0333</a> &nbsp; <a class="btn btn-ghost" href="services/">View Services</a></div></section></main>
+<footer class="site"><div class="wrap footgrid">
+<div class="foot-brand"><a class="brand" href="./"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lgC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dc2626"/><stop offset="1" stop-color="#7f1d1d"/></linearGradient></defs><path d="M32 3 56 11v20c0 15-10.5 25.5-24 30C18.5 56.5 8 46 8 31V11Z" fill="url(#lgC)"/><path d="M32 13l3.2 7.6 6.3-4.4-1.6 7.6 7.4-1-4.6 6.1 6.6 2.6-7.2 3 3.4 6.4-7.4-2.2-.8 8h-4.6l-.8-8-7.4 2.2 3.4-6.4-7.2-3 6.6-2.6-4.6-6.1 7.4 1-1.6-7.6 6.3 4.4Z" fill="#fff"/></svg><span class="wordmark">Maple<em>Shield</em><small>Pest Control · Ottawa</small></span></a>
+<p>Pest control in Ottawa, ON — quality work, clear pricing and service you can count on, season after season.</p>
+<p class="foot-rating"><span class="stars">★★★★★</span> <strong>4.9</strong> from 1,420 reviews</p></div>
+<div><h4>Pages</h4><ul><li><a href="./">Home</a></li><li><a href="about/">About</a></li><li><a href="services/">Services</a></li><li><a href="reviews/">Reviews</a></li><li><a href="contact/">Contact</a></li></ul></div>
+<div><h4>Services</h4><ul><li><a href="services/">Seasonal Protection Plan</a></li><li><a href="services/">Carpenter Ant Treatment</a></li><li><a href="services/">Mouse Exclusion</a></li><li><a href="services/">Wasp & Hornet Removal</a></li><li><a href="services/">Bed Bug Treatment</a></li></ul></div>
+<div><h4>Contact</h4><ul class="foot-contact">
+<li><a href="tel:+16135550333">(613) 555-0333</a></li>
+<li><a href="mailto:hello@mapleshieldpest.ca">hello@mapleshieldpest.ca</a></li>
+<li>1547 Bank Street, Ottawa, ON K1H 7Z3</li></ul>
+<h4 class="mt">Hours</h4><ul class="foot-hours"><li><span>Monday – Friday</span><span>8:00 AM – 6:00 PM</span></li><li><span>Saturday</span><span>9:00 AM – 4:00 PM</span></li><li><span>Sunday</span><span>Closed</span></li></ul></div>
+</div><div class="wrap foot-base"><span>© 2026 MapleShield Pest Control, Ottawa, ON. All rights reserved.</span><span>Serving Ottawa and surrounding communities</span></div>
+<div class="credit">Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></div></footer>
+<div class="mobile-bar"><a class="mb-call" href="tel:+16135550333">Call (613) 555-0333</a><a class="mb-book" href="contact/">Free Estimate</a></div>
+
+<script>
+const hdr=document.querySelector('header.site');
+addEventListener('scroll',()=>{hdr.classList.toggle('scrolled',scrollY>10)},{passive:true});
+const burger=document.querySelector('.burger'),menu=document.querySelector('.mobile-menu');
+if(burger){burger.addEventListener('click',()=>{menu.classList.toggle('open');burger.classList.toggle('x')});}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,end=parseFloat(el.dataset.count),dec=el.dataset.dec?1:0;let t0=null;
+const step=t=>{if(!t0)t0=t;const p=Math.min((t-t0)/1400,1);el.textContent=(end*(1-Math.pow(1-p,3))).toFixed(dec).replace(/\B(?=(\d{3})+(?!=\d))/g,',');if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step);cio.unobserve(el)}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+document.querySelectorAll('.faq-q').forEach(q=>q.addEventListener('click',()=>q.parentElement.classList.toggle('open')));
+const form=document.querySelector('form.lead');
+if(form){form.addEventListener('submit',e=>{e.preventDefault();form.innerHTML='<div class="thanks"><div class="thanks-ic">&#10003;</div><h3>Thank you — request received.</h3><p>We will call you back within one business day to confirm your free estimate.</p></div>';});}
+</script></body></html>

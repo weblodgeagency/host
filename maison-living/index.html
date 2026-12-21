@@ -1,312 +1,150 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Maison Living | Montreal, QC</title>
-<meta name="description" content="Maison Living in Montreal, QC. Maison Living curates Scandinavian and French furniture, lighting and objects on Rue Saint-Denis — quiet forms, natural materials and pieces made to b">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home — Maison Living, Montreal, QC</title>
+<meta name="description" content="Maison Living in Montreal, QC — home page. Call (514) 555-0342.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{--p:#8a7a5f;--dark:#26221c;--accent:#b39b6d;--soft:#f5f1ea;--ink:#2a2620;--muted:#77705f;--line:#e6ddcd;--radius:20px;--shadow:0 14px 34px rgba(0,0,0,.12)}
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{font-family:'Montserrat',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
-  h1,h2,h3{font-family:'Marcellus',serif;line-height:1.18;color:var(--dark)}
-  a{color:inherit;text-decoration:none}
-  img{display:block;max-width:100%}
-  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-  .section{padding:88px 0}
-  .eyebrow{display:inline-block;background:var(--soft);color:var(--p);padding:7px 16px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
-  .section-head{max-width:660px;margin-bottom:48px}
-  .section-head h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:12px}
-  .section-head p{color:var(--muted);font-size:17.5px}
-  .btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:700;font-size:16px;transition:.2s;border:2px solid transparent;text-align:center}
-  .btn-p{background:var(--p);color:#fff}
-  .btn-p:hover{background:var(--dark);transform:translateY(-1px)}
-  .btn-dark{background:var(--dark);color:#fff}
-  .btn-outline{background:#fff;color:var(--dark);border-color:var(--p)}
-  .btn-outline:hover{background:var(--soft)}
-  .nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-  .nav-inner{max-width:1120px;margin:0 auto;padding:0 24px;height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-  .logo{display:inline-flex;align-items:center;gap:11px;font-family:'Marcellus',serif;font-size:22px;font-weight:700;color:var(--dark)}
-  .logo span{color:var(--p)}
-  .nav-links{display:flex;gap:30px;list-style:none;font-weight:700;font-size:15px}
-  .nav-links a:hover{color:var(--p)}
-  .nav-cta{padding:11px 22px;font-size:15px}
-  .hero{background:linear-gradient(135deg,var(--soft),#fff 130%);border-radius:0 0 48px 48px}
-  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:80px 0 96px}
-  .hero h1{font-size:clamp(38px,5.4vw,56px);margin-bottom:18px}
-  .hero h1 em{font-style:normal;color:var(--p)}
-  .hero p.lead{font-size:18.5px;color:var(--muted);max-width:540px;margin-bottom:30px}
-  .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
-  .hero-note{margin-top:22px;font-size:14.5px;color:var(--muted);font-weight:600}
-  .hero-note strong{color:var(--p)}
-  .hero-img{position:relative}
-  .hero-img img{width:100%;height:480px;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}
-  .hero-card{position:absolute;left:-14px;bottom:28px;background:#fff;border-radius:16px;padding:16px 20px;box-shadow:var(--shadow)}
-  .hero-card b{font-family:'Marcellus',serif;color:var(--dark);display:block;font-size:15.5px}
-  .hero-card span{font-size:13px;color:var(--muted)}
-  .stars{color:#e8a020;font-size:15px;letter-spacing:2px}
-  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .service{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:var(--soft);transition:.2s}
-  .service:hover{transform:translateY(-4px);box-shadow:var(--shadow);background:#fff}
-  .service h3{font-size:20px;margin-bottom:8px}
-  .service p{color:var(--muted);font-size:15.5px;margin-bottom:16px}
-  .service-foot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding-top:14px}
-  .price{font-family:'Marcellus',serif;font-weight:700;font-size:20px;color:var(--p)}
-  .price small{font-family:'Montserrat',sans-serif;font-size:12px;color:var(--muted);font-weight:600}
-  .service-foot a{font-weight:700;font-size:14.5px;color:var(--dark)}
-  .about{background:var(--soft)}
-  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
-  .about h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:16px}
-  .about p{color:var(--muted);font-size:17px;margin-bottom:16px}
-  .about-imgs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-  .about-imgs img{width:100%;height:300px;object-fit:cover;border-radius:20px}
-  .about-imgs img:first-child{margin-top:32px}
-  .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .review{border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;background:#fff}
-  .review .stars{font-size:17px;margin-bottom:14px}
-  .review p{font-size:16px;margin-bottom:18px}
-  .review cite{font-style:normal;font-weight:700;color:var(--dark)}
-  .review cite span{display:block;font-weight:500;font-size:14px;color:var(--muted)}
-  .visit{background:var(--soft)}
-  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-  .visit-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 30px}
-  .visit-card h3{font-size:22px;margin-bottom:18px}
-  .hours{width:100%;border-collapse:collapse}
-  .hours td{padding:9px 0;border-bottom:1px solid var(--line)}
-  .hours td:last-child{text-align:right;font-weight:700;color:var(--dark)}
-  .hours tr:last-child td{border-bottom:none}
-  .contact-line{margin-bottom:16px;color:var(--muted)}
-  .contact-line strong{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--p);margin-bottom:3px}
-  .contact-line a{color:var(--dark);font-weight:700}
-  .cta{text-align:center}
-  .cta h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:14px}
-  .cta p{color:var(--muted);font-size:18px;max-width:600px;margin:0 auto 30px}
-  .cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-  footer{background:var(--dark);color:#cfc8bd;padding:48px 0 30px;font-size:14.5px}
-  .footer-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.16)}
-  .footer-brand{max-width:360px}
-  .footer-brand .logo{color:#fff}
-  .footer-brand p{margin-top:10px}
-  .footer-col h4{color:#fff;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
-  .footer-col a{display:block;margin-bottom:8px;color:#e6ded2}
-  .footer-col a:hover{color:#fff}
-  .footer-bottom{padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-  .footer-bottom a{color:#fff;font-weight:700}
-  .footer-bottom a:hover{text-decoration:underline}
-  @media (max-width:900px){
-    .hero-grid,.visit-grid,.about-grid{grid-template-columns:1fr;gap:36px}
-    .services-grid,.reviews-grid{grid-template-columns:repeat(2,1fr)}
-    .hero-img img{height:340px}
-    .section{padding:64px 0}
-    .hero{border-radius:0 0 32px 32px}
-  }
-  @media (max-width:620px){
-    .nav-links{display:none}
-    .services-grid,.reviews-grid{grid-template-columns:1fr}
-    .hero-card{left:12px;right:12px;bottom:12px}
-    .btn{width:100%}
-    .hero-actions .btn{width:auto;flex:1 1 auto}
-    .logo{font-size:18px}
-  }
-</style>
-</head>
-<body>
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Outfit',sans-serif;background:#f7f4ee;color:#2e2c28;line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;line-height:1.08;font-weight:600}
+h1{font-size:clamp(2.6rem,5.2vw,4.6rem)}h2{font-size:clamp(2rem,3.6vw,3.1rem);margin-bottom:1rem}
+h1 em,h2 em{color:#7d8471;font-style:italic}
+.wrap{width:min(94%,1680px);margin:0 auto}section{padding:clamp(4rem,7vw,7rem) 0}
+.eyebrow{display:inline-block;text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:700;color:#7d8471;background:#ece7dc;padding:.45rem 1rem;border-radius:999px;margin-bottom:1.2rem}
+.lead{font-size:clamp(1.05rem,1.4vw,1.25rem);color:#75706a;max-width:62ch}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(135deg,#b08d57,#7d8471);color:#fff;padding:1rem 1.9rem;border-radius:999px;font-weight:700;text-decoration:none;transition:.3s;box-shadow:0 12px 28px rgba(0,0,0,.18)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 18px 36px rgba(0,0,0,.22)}
+.btn.ghost{background:transparent;color:#2e2c28;border:2px solid #7d8471;box-shadow:none}
+.btn.ghost:hover{background:#7d8471;color:#fff}
+header{position:sticky;top:0;z-index:50;transition:.3s}
+header.scrolled{box-shadow:0 10px 34px rgba(0,0,0,.14)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:1rem 0}
+.logo{display:flex;align-items:center;gap:.8rem;text-decoration:none;color:inherit}
+.logo svg{width:48px;height:48px;flex:none}
+.logo b{font-family:'Cormorant Garamond',serif;font-size:1.45rem;display:block;line-height:1.05}
+.logo small{text-transform:uppercase;letter-spacing:.16em;font-size:.62rem;color:#75706a;font-weight:700}
+.menu{display:flex;gap:2.2rem;align-items:center}
+.menu a{text-decoration:none;color:inherit;font-weight:600;position:relative;padding:.3rem 0}
+.menu a.active{color:#7d8471}
+.menu a.active::after{content:'';position:absolute;left:0;right:0;bottom:-2px;height:3px;border-radius:3px;background:#b08d57}
+.callbtn{background:#2c2f2a;color:#fff!important;padding:.8rem 1.5rem!important;border-radius:999px}
+.burger{display:none;background:none;border:0;font-size:1.9rem;cursor:pointer;color:inherit}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+.stars{color:#e8a33d;letter-spacing:.15em}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.trust div{background:#fff;border:1px solid #ded8ca;border-radius:20px;padding:1.4rem;font-weight:600;transition:.3s}
+.trust div:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(0,0,0,.1)}
+.trust span{display:block;font-size:1.5rem;margin-bottom:.4rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.card{background:#fff;border:1px solid #ded8ca;border-radius:26px;padding:2.2rem;transition:.35s}
+.card:hover{transform:translateY(-8px);box-shadow:0 26px 50px rgba(0,0,0,.13)}
+.card h3{font-size:1.55rem;margin-bottom:.6rem}.card p{color:#75706a}
+.price{font-family:'Cormorant Garamond',serif;font-size:2.1rem;color:#7d8471;margin:1.1rem 0 .2rem}
+.price small{font-family:'Outfit',sans-serif;font-size:.85rem;color:#75706a;text-transform:uppercase;letter-spacing:.1em}
+.card a{font-weight:700;color:#7d8471;text-decoration:none}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.step{background:#2c2f2a;color:#f5efe4;border-radius:26px;padding:2.4rem}
+.step b{font-family:'Cormorant Garamond',serif;font-size:2.6rem;color:#b08d57;display:block}
+.step p{opacity:.85}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,5.5rem);align-items:center}
+.split img,.ph{width:100%;height:100%;min-height:420px;object-fit:cover;border-radius:30px}
+.badge{position:absolute;left:1.4rem;bottom:1.4rem;background:#fff;border-radius:20px;padding:1.1rem 1.4rem;box-shadow:0 20px 44px rgba(0,0,0,.2)}
+.imgwrap{position:relative}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center}
+.stats b{font-family:'Cormorant Garamond',serif;font-size:clamp(2.2rem,4vw,3.4rem);color:#7d8471;display:block}
+.stats span{color:#75706a;font-weight:600}
+.revgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.rev{background:#fff;border:1px solid #ded8ca;border-radius:26px;padding:2rem;transition:.3s}
+.rev:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(0,0,0,.11)}
+.who{display:flex;gap:.9rem;align-items:center;margin-top:1.3rem}
+.avatar{width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,#b08d57,#7d8471);color:#fff;display:grid;place-items:center;font-weight:800;font-size:1.15rem;flex:none}
+.who small{display:block;color:#75706a}
+.cta{background:linear-gradient(135deg,#2c2f2a,#7d8471);color:#fdf9f2;border-radius:36px;padding:clamp(2.6rem,5vw,4.5rem);text-align:center}
+.cta h2{color:#fff}.cta p{opacity:.88;max-width:60ch;margin:0 auto 2rem}
+footer{background:#2c2f2a;color:#efe8da;padding:4.5rem 0 2rem;margin-top:0}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2.5rem}
+footer a{color:#efe8da;text-decoration:none;display:block;margin:.45rem 0;opacity:.88}
+footer a:hover{opacity:1;color:#b08d57}
+footer h4{text-transform:uppercase;letter-spacing:.16em;font-size:.8rem;margin-bottom:1rem;color:#b08d57}
+.credit{border-top:1px solid rgba(255,255,255,.16);margin-top:3rem;padding-top:1.6rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.92rem}
+.credit a{display:inline;margin:0;font-weight:700}
+.mobilebar{display:none}
+.faq details{background:#fff;border:1px solid #ded8ca;border-radius:18px;padding:1.3rem 1.6rem;margin-bottom:1rem}
+.faq summary{font-weight:700;cursor:pointer;font-size:1.05rem}
+.faq p{color:#75706a;margin-top:.7rem}
+form label{display:block;font-weight:700;margin:1.1rem 0 .4rem}
+form input,form select,form textarea{width:100%;padding:1rem 1.1rem;border:1.5px solid #ded8ca;border-radius:14px;font:inherit;background:#fff}
+form button{margin-top:1.6rem;border:0;cursor:pointer;font:inherit}
+.thanks{display:none;background:#ece7dc;border-radius:18px;padding:1.6rem;font-weight:600;margin-top:1.4rem}
+.hours div,.det div{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px solid #ded8ca}
+@media(max-width:1000px){.cards,.revgrid,.steps{grid-template-columns:1fr 1fr}.trust,.stats{grid-template-columns:1fr 1fr}.fgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.split{grid-template-columns:1fr}.cards,.revgrid,.steps,.trust,.stats,.fgrid{grid-template-columns:1fr}
+.menu{display:none;position:absolute;top:100%;left:3%;right:3%;flex-direction:column;background:#fff;color:#2e2c28;border-radius:22px;padding:1.6rem;box-shadow:0 26px 50px rgba(0,0,0,.2);align-items:flex-start}
+.menu.open{display:flex}.burger{display:block}
+.mobilebar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#2c2f2a;padding:.7rem 3%;gap:.7rem}
+.mobilebar a{flex:1;text-align:center;color:#fff;text-decoration:none;font-weight:800;padding:.95rem;border-radius:999px;background:linear-gradient(135deg,#b08d57,#7d8471)}
+.mobilebar a:last-child{background:#fff;color:#2c2f2a}body{padding-bottom:74px}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
 
-<header class="nav">
-  <div class="nav-inner">
-    <a href="#" class="logo"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="3" y="3" width="26" height="26" rx="4" fill="#8a7a5f"/><path d="M8 23V10l8 8 8-8v13" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Maison <span>Living</span></a>
-    <nav aria-label="Main navigation">
-      <ul class="nav-links">
-        <li><a href="#services">Services</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#reviews">Reviews</a></li>
-        <li><a href="#visit">Visit</a></li>
-      </ul>
-    </nav>
-    <a href="tel:+15145550342" class="btn btn-p nav-cta">Call (514) 555-0342</a>
-  </div>
-</header>
-
-<section class="hero">
-  <div class="wrap">
-    <div class="hero-grid">
-      <div>
-        <p class="eyebrow">Furniture &amp; Interiors · Montreal, QC</p>
-        <h1>European calm, <em>Montreal soul.</em></h1>
-        <p class="lead">Maison Living curates Scandinavian and French furniture, lighting and objects on Rue Saint-Denis — quiet forms, natural materials and pieces made to be kept, not replaced.</p>
-        <div class="hero-actions">
-          <a href="tel:+15145550342" class="btn btn-p">Call (514) 555-0342</a>
-          <a href="#services" class="btn btn-outline">See Services &amp; Prices</a>
-        </div>
-        <p class="hero-note"><strong>Free</strong> Montreal delivery over $500 · <strong>Design advice</strong> in store</p>
-      </div>
-      <div class="hero-img">
-        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1400&q=80" alt="Serene living room with European furniture and natural light" loading="lazy">
-        <div class="hero-card">
-          <div class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-          <b>4.9 out of 5</b>
-          <span>from 470+ customer reviews</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="services" class="section">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Services &amp; Pricing</p>
-      <h2>What we offer, with honest prices.</h2>
-      <p>Clear pricing before you commit, and friendly advice on what is right for you — including what can wait. No pressure, no surprises.</p>
-    </div>
-    <div class="services-grid">
-      <article class="service">
-        <h3>Living Room</h3>
-        <p>Sofas, lounge chairs and low tables in oak, bouclé and full-grain leather from European makers.</p>
-        <div class="service-foot"><span class="price">$1,150 <small>sofas from</small></span><a href="tel:+15145550342">Enquire &rarr;</a></div>
-      </article>
-      <article class="service">
-        <h3>Dining</h3>
-        <p>Round and rectangular dining tables with sculptural chairs, sized for Plateau apartments and houses alike.</p>
-        <div class="service-foot"><span class="price">$780 <small>tables from</small></span><a href="tel:+15145550342">Enquire &rarr;</a></div>
-      </article>
-      <article class="service">
-        <h3>Bedroom</h3>
-        <p>Low platform beds, wardrobes and linen bedding in washed, natural tones.</p>
-        <div class="service-foot"><span class="price">$990 <small>beds from</small></span><a href="tel:+15145550342">Enquire &rarr;</a></div>
-      </article>
-      <article class="service">
-        <h3>Lighting</h3>
-        <p>Paper, brass and opal-glass lighting that makes a Montreal winter evening feel intentional.</p>
-        <div class="service-foot"><span class="price">$145 <small>from</small></span><a href="tel:+15145550342">Enquire &rarr;</a></div>
-      </article>
-      <article class="service">
-        <h3>Objects &amp; Textiles</h3>
-        <p>Ceramics, wool throws and cushions from small ateliers in Denmark, France and Quebec.</p>
-        <div class="service-foot"><span class="price">$38 <small>from</small></span><a href="tel:+15145550342">Enquire &rarr;</a></div>
-      </article>
-      <article class="service">
-        <h3>Interior Projects</h3>
-        <p>Full-room and whole-home furnishing with our in-house stylists, from plan to installation.</p>
-        <div class="service-foot"><span class="price">$350 <small>consultation</small></span><a href="tel:+15145550342">Enquire &rarr;</a></div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="about" class="section about">
-  <div class="wrap">
-    <div class="about-grid">
-      <div>
-        <p class="eyebrow">La Boutique</p>
-        <h2>A slower kind of furniture store.</h2>
-        <p>Maison Living began as a single room of Danish chairs in 2014. A decade on, we work directly with forty small European and Quebec makers, cutting out distributors so honest materials stay within reach.</p>
-        <p>Everything in the store is chosen to age gracefully — oiled oak that deepens, leather that softens, wool that outlasts trends.</p>
-      </div>
-      <div class="about-imgs">
-        <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=800&q=80" alt="Oak sideboard styled with ceramics and art" loading="lazy">
-        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" alt="Calm interior with low sofa and sculptural lighting" loading="lazy">
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="reviews" class="section">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Customer Reviews</p>
-      <h2>Loved by the people we serve.</h2>
-      <p>Rated 4.9 out of 5 from 470+ customer reviews.</p>
-    </div>
-    <div class="reviews-grid">
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p>&ldquo;Finally, a store where everything goes together. Our whole living room came from Maison and guests always ask where it is from.&rdquo;</p>
-        <cite>Isabelle G. <span>Le Plateau · Living room</span></cite>
-      </article>
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p>&ldquo;They furnished our condo from floor plan to final cushion while we were abroad. Impeccable taste, zero stress.&rdquo;</p>
-        <cite>David L. <span>Griffintown · Interior project</span></cite>
-      </article>
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p>&ldquo;The oak dining table has survived two toddlers and still looks like sculpture. Worth saving for.&rdquo;</p>
-        <cite>Marie-Claire D. <span>Outremont · Dining table</span></cite>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="visit" class="section visit">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Visit &amp; Contact</p>
-      <h2>Find us in Montreal.</h2>
-      <p>On Rue Saint-Denis near Rachel, steps from Mont-Royal metro. Delivery across Greater Montreal within the week.</p>
-    </div>
-    <div class="visit-grid">
-      <div class="visit-card">
-        <h3>Opening Hours</h3>
-        <table class="hours">
-          <tr><td>Monday – Wednesday</td><td>10:00 AM – 6:00 PM</td></tr>
-          <tr><td>Thursday – Friday</td><td>10:00 AM – 8:00 PM</td></tr>
-          <tr><td>Saturday – Sunday</td><td>10:00 AM – 5:00 PM</td></tr>
-        </table>
-      </div>
-      <div class="visit-card">
-        <h3>Location &amp; Contact</h3>
-        <p class="contact-line"><strong>Address</strong>4215 Rue Saint-Denis<br>Montreal, QC H2J 2K8</p>
-        <p class="contact-line"><strong>Phone</strong><a href="tel:+15145550342">(514) 555-0342</a></p>
-        <p class="contact-line" style="margin-bottom:0"><strong>Email</strong><a href="mailto:bonjour@maisonliving.ca">bonjour@maisonliving.ca</a></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section cta">
-  <div class="wrap">
-    <p class="eyebrow">Get in touch</p>
-    <h2>Visit the boutique.</h2>
-    <p>Take your time, sit in everything, and let our stylists help you build a room piece by piece.</p>
-    <div class="cta-actions">
-      <a href="tel:+15145550342" class="btn btn-p">Call (514) 555-0342</a>
-      <a href="mailto:bonjour@maisonliving.ca" class="btn btn-dark">Email Us</a>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a href="#" class="logo"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="3" y="3" width="26" height="26" rx="4" fill="#8a7a5f"/><path d="M8 23V10l8 8 8-8v13" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Maison <span>Living</span></a>
-        <p>Maison Living — serving Montreal, QC with care, craft and honest pricing.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Explore</h4>
-        <a href="#services">Services &amp; Pricing</a>
-        <a href="#about">About Us</a>
-        <a href="#reviews">Reviews</a>
-        <a href="#visit">Visit Us</a>
-      </div>
-      <div class="footer-col">
-        <h4>Contact</h4>
-        <a href="tel:+15145550342">(514) 555-0342</a>
-        <a href="mailto:bonjour@maisonliving.ca">bonjour@maisonliving.ca</a>
-        <a href="#visit">4215 Rue Saint-Denis, Montreal, QC H2J 2K8</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>&copy; 2026 Maison Living, Montreal, QC. All rights reserved.</span>
-      <span><a href="https://weblodge.agency" target="_blank" rel="noopener">Website designed &amp; built by Weblodge Agency</a></span>
-    </div>
-  </div>
-</footer>
-
-</body>
-</html>
+header{padding-top:1rem;background:transparent}
+.nav{background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border:1px solid #ded8ca;border-radius:999px;padding:.7rem 1.4rem;box-shadow:0 14px 36px rgba(0,0,0,.08)}
+.menu{background:#ece7dc;border-radius:999px;padding:.45rem .6rem;gap:.4rem}
+.menu a{padding:.5rem 1.05rem;border-radius:999px}
+.menu a.active{background:#2c2f2a;color:#fff}.menu a.active::after{display:none}
+.hero{padding:clamp(3rem,6vw,5.5rem) 0}
+.collage{position:relative}.collage .main{width:88%;height:600px;object-fit:cover;border-radius:36px}
+.collage .small{position:absolute;right:0;bottom:-2rem;width:46%;height:300px;object-fit:cover;border-radius:28px;border:8px solid #f7f4ee;box-shadow:0 26px 50px rgba(0,0,0,.18)}
+.hero .btns{display:flex;gap:1rem;flex-wrap:wrap;margin:2rem 0 1.4rem}
+.ptable{background:#fff;border:1px solid #ded8ca;border-radius:30px;padding:clamp(1.6rem,3vw,3rem)}
+.prow{display:flex;justify-content:space-between;gap:2rem;padding:1.5rem 0;border-bottom:1px dotted #b9b09c;align-items:baseline}
+.prow:last-child{border:0}.prow h3{font-size:1.5rem}.prow p{color:#75706a;max-width:64ch}
+.prow .pr{font-family:'Cormorant Garamond',serif;font-size:1.9rem;color:#7d8471;white-space:nowrap;text-align:right}
+.prow .pr small{display:block;font-family:'Outfit',sans-serif;font-size:.75rem;text-transform:uppercase;letter-spacing:.12em;color:#75706a}
+.timeline{border-left:3px solid #b08d57;padding-left:2.2rem;display:grid;gap:2.2rem}
+.timeline b{font-family:'Cormorant Garamond',serif;font-size:1.7rem;color:#7d8471}
+.check{list-style:none;display:grid;gap:.9rem}.check li{background:#fff;border:1px solid #ded8ca;border-radius:16px;padding:1.1rem 1.4rem;font-weight:600}
+.check li::before{content:'✓ ';color:#b08d57;font-weight:900}
+@media(max-width:760px){.nav{border-radius:28px}.menu{background:none}.collage .main{width:100%;height:420px}.prow{flex-direction:column;gap:.4rem}}
+</style></head><body>
+<header id="hdr"><div class="wrap nav">
+<a class="logo" href="./"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b08d57"/><stop offset="1" stop-color="#6f7a63"/></linearGradient></defs><circle cx="24" cy="24" r="22" fill="url(#lgC)"/><path d="M12 34V22l12-9 12 9v12" fill="none" stroke="#fdfaf3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34v-8h8v8" fill="none" stroke="#fdfaf3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Maison Living</b><small>Furniture &amp; Interiors · Montreal</small></span></a>
+<button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+<nav class="menu" id="menu"><a href="./" class="active">Home</a><a href="about/" class="">About</a><a href="services/" class="">Services</a><a href="reviews/" class="">Reviews</a><a href="contact/" class="">Contact</a><a class="callbtn" href="tel:+15145550342">Call (514) 555-0342</a></nav>
+</div></header><section class="hero"><div class="wrap split"><div class="rv"><span class="eyebrow">Furniture &amp; Interiors · Montreal, QC</span><h1>European calm,<br><em>Montreal soul.</em></h1>
+<p class="lead" style="margin-top:1.3rem">Maison Living curates Scandinavian and French furniture, lighting and objects on Rue Saint-Denis — quiet forms, natural materials and pieces made to be kept, not replaced.</p><div class="btns"><a class="btn" href="tel:+15145550342">Call (514) 555-0342 →</a><a class="btn ghost" href="services/">See Services &amp; Prices</a></div>
+<p><span class="stars">★★★★★</span> <b>4.9 out of 5</b> from 470+ customer reviews</p></div>
+<div class="collage rv"><img class="main" src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=1600&auto=format&fit=crop" alt="Maison Living in Montreal, QC"><img class="small" src="https://images.unsplash.com/photo-1618221118493-9cfa1a1c00da?q=80&w=900&auto=format&fit=crop" alt="Inside Maison Living"><div class="badge"><span class="stars">★★★★★</span><br><b>Highly rated locally</b><br><small>by customers across Montreal, QC</small></div></div></div></section><section style="padding-top:1rem"><div class="wrap"><div class="trust"><div class="rv"><span>✦</span>Free Montreal delivery over $500</div><div class="rv"><span>♡</span>Design advice in store</div><div class="rv"><span>✓</span>40 small European &amp; Quebec makers</div><div class="rv"><span>★</span>Natural materials, made to be kept</div></div></div></section>
+<section><div class="wrap"><span class="eyebrow">Services &amp; Pricing</span><h2>What we offer, with <em>honest prices.</em></h2>
+<p class="lead" style="margin-bottom:2.6rem">Clear pricing before you commit, and friendly advice on what is right for you — including what can wait. No pressure, no surprises.</p>
+<div class="cards"><article class="card rv"><h3>Living Room</h3><p>Sofas, lounge chairs and low tables in oak, bouclé and full-grain leather from European makers.</p><div class="price">$1,150 <small>sofas from</small></div><a href="services/">Enquire →</a></article><article class="card rv"><h3>Dining</h3><p>Round and rectangular dining tables with sculptural chairs, sized for Plateau apartments and houses alike.</p><div class="price">$780 <small>tables from</small></div><a href="services/">Enquire →</a></article><article class="card rv"><h3>Bedroom</h3><p>Low platform beds, wardrobes and linen bedding in washed, natural tones.</p><div class="price">$990 <small>beds from</small></div><a href="services/">Enquire →</a></article><article class="card rv"><h3>Lighting</h3><p>Paper, brass and opal-glass lighting that makes a Montreal winter evening feel intentional.</p><div class="price">$145 <small>from</small></div><a href="services/">Enquire →</a></article><article class="card rv"><h3>Objects &amp; Textiles</h3><p>Ceramics, wool throws and cushions from small ateliers in Denmark, France and Quebec.</p><div class="price">$38 <small>from</small></div><a href="services/">Enquire →</a></article><article class="card rv"><h3>Interior Projects</h3><p>Full-room and whole-home furnishing with our in-house stylists, from plan to installation.</p><div class="price">$350 <small>consultation</small></div><a href="services/">Enquire →</a></article></div></div></section>
+<section style="background:#ece7dc"><div class="wrap"><span class="eyebrow">How It Works</span><h2>Simple, from first visit to <em>final placement.</em></h2>
+<div class="steps" style="margin-top:2.4rem"><div class="step rv"><b>01</b><h3 style="margin:.6rem 0">Visit the boutique</h3><p>Take your time on Rue Saint-Denis — sit in everything, borrow swatches.</p></div><div class="step rv"><b>02</b><h3 style="margin:.6rem 0">Plan with a stylist</h3><p>Piece by piece or whole-home, we plan around your light and your life.</p></div><div class="step rv"><b>03</b><h3 style="margin:.6rem 0">Delivered within the week</h3><p>Free Greater Montreal delivery over $500, placed in the room for you.</p></div></div></div></section>
+<section><div class="wrap split"><div class="imgwrap rv"><img class="ph" src="https://images.unsplash.com/photo-1567767292278-a4f21aa2d36e?q=80&w=1600&auto=format&fit=crop" alt="Inside Maison Living"></div><div class="rv"><span class="eyebrow">About Us</span><h2>A slower kind of furniture store.</h2>
+<p class="lead">Maison Living began as a single room of Danish chairs in 2014. A decade on, we work directly with forty small European and Quebec makers, cutting out distributors so honest materials stay within reach.</p><p class="lead" style="margin:1.1rem 0 2rem">Everything in the store is chosen to age gracefully — oiled oak that deepens, leather that softens, wool that outlasts trends.</p>
+<a class="btn" href="about/">Our Story →</a></div></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="stats"><div class="rv"><b data-count="11">11</b><span>Years on Saint-Denis</span></div><div class="rv"><b data-count="40">40</b><span>Small makers</span></div><div class="rv"><b data-count="4.9">4.9</b><span>Average rating</span></div><div class="rv"><b data-count="470">470</b><span>Five-star reviews</span></div></div></div></section>
+<section style="background:#ece7dc"><div class="wrap"><span class="eyebrow">Customer Reviews</span><h2>Loved by the people <em>we serve.</em></h2>
+<p class="lead" style="margin-bottom:2.6rem">Rated 4.9 out of 5 from 470+ customer reviews.</p>
+<div class="revgrid"><article class="rev rv"><span class="stars">★★★★★</span><p style="margin-top:.8rem">“Finally, a store where everything goes together. Our whole living room came from Maison and guests always ask where it is from.”</p><div class="who"><span class="avatar">I</span><span><b>Isabelle G.</b><small>Le Plateau · Living room</small></span></div></article><article class="rev rv"><span class="stars">★★★★★</span><p style="margin-top:.8rem">“They furnished our condo from floor plan to final cushion while we were abroad. Impeccable taste, zero stress.”</p><div class="who"><span class="avatar">D</span><span><b>David L.</b><small>Griffintown · Interior project</small></span></div></article><article class="rev rv"><span class="stars">★★★★★</span><p style="margin-top:.8rem">“The oak dining table has survived two toddlers and still looks like sculpture. Worth saving for.”</p><div class="who"><span class="avatar">M</span><span><b>Marie-Claire D.</b><small>Outremont · Dining table</small></span></div></article></div><p style="margin-top:2.2rem"><a class="btn ghost" href="reviews/">Read All Reviews →</a></p></div></section>
+<section style="padding-bottom:0"><div class="wrap rv"><span class="eyebrow">Service Area</span><h2>Proudly serving <em>Montreal, QC.</em></h2><p class="lead">Le Plateau, Mile End, Outremont, Griffintown, Westmount and delivery across Greater Montreal within the week.</p></div></section>
+<section><div class="wrap"><div class="cta rv"><h2>Visit the boutique.</h2><p>Take your time, sit in everything, and let our stylists help you build a room piece by piece.</p>
+<a class="btn" href="tel:+15145550342">Call (514) 555-0342 →</a> <a class="btn ghost" style="color:#fff;border-color:#fff" href="contact/">Contact Us</a></div></div></section><footer><div class="wrap"><div class="fgrid">
+<div><a class="logo" href="./" style="color:#fff"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b08d57"/><stop offset="1" stop-color="#6f7a63"/></linearGradient></defs><circle cx="24" cy="24" r="22" fill="url(#lgC)"/><path d="M12 34V22l12-9 12 9v12" fill="none" stroke="#fdfaf3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34v-8h8v8" fill="none" stroke="#fdfaf3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Maison Living</b><small style="color:#cfc4ae">Furniture &amp; Interiors · Montreal</small></span></a>
+<p style="margin-top:1.2rem;opacity:.85">Maison Living — serving Montreal, QC with care, craft and honest pricing.</p>
+<p style="margin-top:1rem"><span class="stars">★★★★★</span> <b>4.9 out of 5</b> from 470+ customer reviews</p></div>
+<div><h4>Explore</h4><a href="./">Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a></div>
+<div><h4>Services</h4><a href="services/">Living Room</a><a href="services/">Dining</a><a href="services/">Bedroom</a><a href="services/">Lighting</a></div>
+<div><h4>Visit &amp; Contact</h4><p>4215 Rue Saint-Denis, Montreal, QC H2J 2K8</p><a href="tel:+15145550342">(514) 555-0342</a><a href="mailto:bonjour@maisonliving.ca">bonjour@maisonliving.ca</a><div>Monday – Wednesday<br><b>10:00 AM – 6:00 PM</b></div><div>Thursday – Friday<br><b>10:00 AM – 8:00 PM</b></div><div>Saturday – Sunday<br><b>10:00 AM – 5:00 PM</b></div></div>
+</div><div class="credit"><span>© 2026 Maison Living, Montreal, QC. All rights reserved.</span>
+<span>Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a></span></div></div></footer>
+<div class="mobilebar"><a href="tel:+15145550342">Call (514) 555-0342</a><a href="contact/">Book a Visit</a></div>
+<script>
+const hdr=document.getElementById('hdr');addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>30),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,end=parseFloat(el.dataset.count),dec=String(el.dataset.count).includes('.')?1:0;let t0=null;
+const tick=t=>{if(!t0)t0=t;const k=Math.min((t-t0)/1400,1);el.textContent=(end*k).toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec});if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick);cio.unobserve(el)}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+</script></body></html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Magnolia Electric Co., Jackson, MS</title>
+<meta name="description" content="Walter Hargrove started Magnolia Electric in 1987 with a pickup truck and a reputation for doing things right. Today his grandson runs the company the same way — licensed journeymen, honest quotes, and work we’re proud to put our name on.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:min(94%,1680px);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--head);line-height:1.12;letter-spacing:-.01em}
+h1{font-size:clamp(2.4rem,5.2vw,4rem);font-weight:800}
+h2{font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:800}
+h3{font-size:1.25rem;font-weight:700}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.lead{font-size:1.13rem;color:var(--muted);max-width:620px}
+section{padding:88px 0}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:#fff;font-weight:700;font-size:1rem;padding:16px 32px;border-radius:999px;transition:.25s;box-shadow:0 12px 28px var(--shadow)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 18px 36px var(--shadow)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+header{position:sticky;top:0;z-index:50;background:var(--headerbg);backdrop-filter:blur(12px);transition:box-shadow .3s}
+header.scrolled{box-shadow:0 10px 34px rgba(0,0,0,.14)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}
+.logo{display:flex;align-items:center;gap:11px;font-family:var(--head);font-weight:800;font-size:1.28rem}
+.logo svg{width:38px;height:38px;flex-shrink:0}
+.navlinks{display:flex;align-items:center;gap:30px;font-weight:600}
+.navlinks a{padding:6px 2px;border-bottom:3px solid transparent;transition:.2s}
+.navlinks a:hover{color:var(--accent)}
+.navlinks a.active{color:var(--accent);border-color:var(--accent)}
+.nav .btn{padding:12px 24px}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:8px}
+.burger span{display:block;width:26px;height:3px;background:var(--ink);margin:5px 0;border-radius:2px}
+.trust{display:flex;flex-wrap:wrap;gap:14px 38px;align-items:center;justify-content:center;padding:26px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-weight:700}
+.trust .stars{color:var(--accent);letter-spacing:2px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:34px 30px;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 48px var(--shadow)}
+.card .price{font-family:var(--head);font-size:1.7rem;font-weight:800;color:var(--accent);margin:14px 0 4px}
+.card p{color:var(--muted)}
+.card a.more{font-weight:700;color:var(--accent);display:inline-block;margin-top:16px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.step{padding:34px 30px;border-radius:20px;background:var(--soft)}
+.step .num{font-family:var(--head);font-size:2.4rem;font-weight:800;color:var(--accent)}
+.step p{color:var(--muted)}
+.review{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px 30px;transition:.3s}
+.review:hover{transform:translateY(-5px);box-shadow:0 22px 44px var(--shadow)}
+.review .stars{color:var(--accent);letter-spacing:3px;font-size:1.05rem}
+.review p{margin:14px 0 20px;font-size:1.02rem}
+.who{display:flex;align-items:center;gap:13px}
+.avatar{width:46px;height:46px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.1rem;flex-shrink:0}
+.who small{display:block;color:var(--muted)}
+.cta{background:var(--dark);color:#fff;border-radius:28px;padding:64px 48px;text-align:center}
+.cta p{color:rgba(255,255,255,.82);max-width:560px;margin:16px auto 30px}
+details.faq{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 26px;margin-bottom:14px}
+details.faq summary{font-weight:700;cursor:pointer;font-size:1.05rem;list-style:none}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";float:right;color:var(--accent);font-size:1.4rem;line-height:1}
+details.faq[open] summary::after{content:"–"}
+details.faq p{color:var(--muted);margin-top:12px}
+form.quote{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:38px 34px;box-shadow:0 24px 54px var(--shadow)}
+form.quote label{display:block;font-weight:700;margin:0 0 8px;font-size:.95rem}
+form.quote input,form.quote select,form.quote textarea{width:100%;font:inherit;padding:14px 16px;border:1.5px solid var(--line);border-radius:12px;margin-bottom:20px;background:var(--bg);color:var(--ink)}
+form.quote input:focus,form.quote select:focus,form.quote textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px var(--shadow)}
+.thanks{text-align:center;padding:30px 10px}
+footer{background:var(--dark);color:#fff;padding:72px 0 0;margin-top:0}
+.fgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:44px;padding-bottom:52px}
+footer h4{font-family:var(--head);font-size:1.05rem;margin-bottom:18px}
+footer p,footer li{color:rgba(255,255,255,.78)}
+footer ul{list-style:none}
+footer li{margin-bottom:10px}
+footer a:hover{color:var(--accent)}
+.fbottom{border-top:1px solid rgba(255,255,255,.16);padding:24px 0;display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between;color:rgba(255,255,255,.72);font-size:.93rem}
+.fbottom a{color:#fff;font-weight:700}
+.mobilebar{display:none}
+.pagehero{padding:76px 0 20px;text-align:center}
+.pagehero .lead{margin:18px auto 0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.split img{border-radius:24px;height:100%;min-height:380px;object-fit:cover;width:100%}
+.checks{list-style:none;margin-top:24px}
+.checks li{padding:10px 0 10px 36px;position:relative;font-weight:600}
+.checks li::before{content:"✓";position:absolute;left:0;top:8px;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:800}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;text-align:center}
+.stats b{font-family:var(--head);font-size:clamp(2rem,4vw,3rem);font-weight:800;color:var(--accent);display:block}
+.stats span{color:var(--muted);font-weight:600}
+@media(max-width:900px){
+ section{padding:60px 0}
+ .grid3,.steps{grid-template-columns:1fr}
+ .split{grid-template-columns:1fr;gap:34px}
+ .stats{grid-template-columns:repeat(2,1fr)}
+ .fgrid{grid-template-columns:1fr 1fr}
+ .navlinks{display:none;position:absolute;top:100%;left:0;right:0;background:var(--headerbg);flex-direction:column;align-items:flex-start;padding:18px 24px 26px;gap:16px;box-shadow:0 24px 40px rgba(0,0,0,.16)}
+ .navlinks.open{display:flex}
+ .burger{display:block}
+ .nav .btn{display:none}
+ .cta{padding:48px 26px}
+ body{padding-bottom:72px}
+ .mobilebar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--dark);padding:12px 16px;gap:12px}
+ .mobilebar a{flex:1;text-align:center;font-weight:800;padding:14px;border-radius:999px;background:var(--accent);color:#fff}
+ .mobilebar a.alt{background:transparent;border:2px solid rgba(255,255,255,.5)}
+}
+
+:root{--ink:#1d2b23;--muted:#55665c;--bg:#fbfaf6;--card:#ffffff;--soft:#eef2ea;--line:#dde4d8;--accent:#1e6b4a;--brass:#b98a2f;--dark:#16382a;--shadow:rgba(30,107,74,.26);--headerbg:rgba(251,250,246,.95);--head:'Playfair Display',serif;--body:'Source Sans 3',sans-serif}
+.navlinks{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:8px 22px}
+.navlinks a{border-bottom:0;border-radius:999px;padding:6px 12px}
+.navlinks a.active{background:var(--accent);color:#fff}
+.heroC{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:76px 0 70px}
+.heroC h1{font-size:clamp(2.7rem,5.6vw,4.4rem)}
+.collage{position:relative;min-height:520px}
+.collage img.main{position:absolute;right:0;top:0;width:82%;height:430px;object-fit:cover;border-radius:26px}
+.collage img.small{position:absolute;left:0;bottom:0;width:56%;height:280px;object-fit:cover;border-radius:22px;border:8px solid var(--bg)}
+.collage .badge{position:absolute;right:8px;bottom:36px;background:#fff;border-radius:18px;padding:16px 20px;box-shadow:0 24px 50px rgba(22,56,42,.22);font-weight:700}
+.collage .badge .stars{color:var(--brass);letter-spacing:2px}
+.collage .badge small{display:block;color:var(--muted);font-weight:600}
+.ptable{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.ptable td{padding:26px 30px;border-bottom:1px solid var(--line);vertical-align:top}
+.ptable tr:last-child td{border-bottom:0}
+.ptable .svc{font-family:var(--head);font-size:1.3rem;font-weight:700}
+.ptable p{color:var(--muted);margin-top:6px;max-width:640px}
+.ptable .pr{font-family:var(--head);font-size:1.6rem;font-weight:800;color:var(--accent);white-space:nowrap;text-align:right}
+.ptable .pr small{display:block;font-family:var(--body);font-size:.8rem;color:var(--muted);font-weight:600}
+.timeline{border-left:3px solid var(--line);margin-left:12px;padding-left:38px}
+.timeline .t{position:relative;padding-bottom:38px}
+.timeline .t::before{content:"";position:absolute;left:-49px;top:6px;width:19px;height:19px;border-radius:50%;background:var(--brass);border:4px solid var(--bg)}
+.timeline .yr{font-family:var(--head);font-size:1.5rem;font-weight:800;color:var(--accent)}
+@media(max-width:900px){.heroC{grid-template-columns:1fr}.collage{min-height:440px}.navlinks{background:var(--headerbg);border:0;border-radius:0;padding:18px 24px 26px}.ptable td{padding:20px}.ptable .pr{font-size:1.25rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="../"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#16382a"/><path d="M24 10c4 5 4 10 0 15-4-5-4-10 0-15zM12 18c6 1 10 5 11 11-6-1-10-5-11-11zM36 18c-6 1-10 5-11 11 6-1 10-5 11-11z" fill="#e9d9ae"/><path d="M24 27v11" stroke="#b98a2f" stroke-width="3" stroke-linecap="round"/></svg><span>Magnolia Electric</span></a>
+<nav class="navlinks"><a href="../">Home</a><a href="../about/" class=active>About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a></nav>
+<a class="btn" href="tel:+16015550187">Call (601) 555-0187</a>
+<button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></header>
+
+<main class="wrap"><div class="pagehero rv"><span class="eyebrow">About Magnolia Electric</span>
+<h1>Jackson electricians since 1987.</h1>
+<p class="lead">For three generations, the Magnolia Electric family has kept Jackson homes safe and bright — from rewiring historic houses to installing standby generators before storm season.</p></div></main>
+<div class="wrap"><div class="trust rv">
+<span><span class="stars">★★★★★</span> 4.9 · 700+ reviews</span>
+<span>Licensed &amp; Insured</span><span>Flat-Rate Written Quotes</span>
+<span>Same-Day Service</span><span>Serving Jackson, MS since 1987</span></div></div>
+<section><div class="wrap"><div class="split">
+<img class="rv" src="https://images.unsplash.com/photo-1576941089067-2de3c901e126?q=80&w=1600&auto=format&fit=crop" alt="Magnolia Electric Co. at work in Jackson, MS">
+<div class="rv"><span class="eyebrow">Our story</span><h2>Built on honest work.</h2>
+<p class="lead" style="margin-top:18px">Walter Hargrove started Magnolia Electric in 1987 with a pickup truck and a reputation for doing things right. Today his grandson runs the company the same way — licensed journeymen, honest quotes, and work we’re proud to put our name on.</p>
+<p class="lead" style="margin-top:16px">We specialize in the homes other electricians avoid: historic houses in Belhaven and Fondren, with plaster walls, old wiring, and details worth preserving. We rewire them carefully and leave them beautiful.</p></div>
+</div></div></section>
+<section><div class="wrap"><span class="eyebrow rv">Since 1987</span>
+<h2 class="rv" style="margin-bottom:48px">Three generations, one reputation.</h2>
+<div class="timeline">
+<div class="t rv"><div class="yr">1987</div><h3>Walter Hargrove starts Magnolia</h3><p class="lead">One pickup truck, a toolbox, and a reputation for doing things right across Jackson.</p></div>
+<div class="t rv"><div class="yr">2004</div><h3>Second generation joins</h3><p class="lead">The family grows the crew, adds standby generator installs, and becomes Belhaven’s go-to rewiring team.</p></div>
+<div class="t rv"><div class="yr">Today</div><h3>Grandson at the helm</h3><p class="lead">Licensed journeymen, honest quotes, and 11,000+ jobs completed — run exactly the way Walter ran it.</p></div>
+</div></div></section>
+<section style="background:var(--soft)"><div class="wrap">
+<div class="stats">
+<div><b data-count="39">0</b><span>Years in business</span></div>
+<div><b data-count="4.9">0</b><span>Average rating</span></div>
+<div><b data-count="700" data-suffix="+">0</b><span>Five-star reviews</span></div>
+<div><b>24/7</b><span>Emergency service</span></div></div></div></section>
+<section><div class="wrap"><div class="split">
+<div class="rv"><span class="eyebrow">How we work</span><h2>What you can expect on every job.</h2>
+<ul class="checks"><li>Licensed, background-checked electricians</li>
+<li>Flat-rate quote in writing before work starts</li>
+<li>Permits and inspections handled for you</li>
+<li>Clean work areas and respectful crews</li>
+<li>Written workmanship warranty on every install</li>
+<li>Same-day service across Jackson, Madison, Ridgeland, Flowood, Brandon, and Clinton</li></ul></div>
+<img class="rv" src="https://images.unsplash.com/photo-1615874959474-d609969a20ed?q=80&w=1600&auto=format&fit=crop" alt="Home powered by Magnolia Electric Co.">
+</div></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="cta rv">
+<span class="eyebrow" style="color:#fff;opacity:.85">Free estimates · Same-day service</span>
+<h2>Need an electrician in Jackson?</h2>
+<p>Call now or book online. Flat-rate written quotes, licensed crews, and work backed by warranty — serving Jackson, Madison, Ridgeland, Flowood, Brandon, and Clinton.</p>
+<div class="heroBtns" style="justify-content:center">
+<a class="btn" href="tel:+16015550187">Call (601) 555-0187</a>
+<a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.6)" href="../contact/">Book Online →</a></div>
+</div></div></section>
+<footer><div class="wrap">
+<div class="fgrid">
+<div><a class="logo" href="../"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#16382a"/><path d="M24 10c4 5 4 10 0 15-4-5-4-10 0-15zM12 18c6 1 10 5 11 11-6-1-10-5-11-11zM36 18c-6 1-10 5-11 11 6-1 10-5 11-11z" fill="#e9d9ae"/><path d="M24 27v11" stroke="#b98a2f" stroke-width="3" stroke-linecap="round"/></svg><span>Magnolia Electric</span></a>
+<p style="margin-top:18px">For three generations, the Magnolia Electric family has kept Jackson homes safe and bright — from rewiring historic houses to installing standby generators before storm season.</p></div>
+<div><h4>Pages</h4><ul><li><a href="../">Home</a></li><li><a href="../about/">About</a></li><li><a href="../services/">Services</a></li><li><a href="../reviews/">Reviews</a></li><li><a href="../contact/">Contact</a></li></ul></div>
+<div><h4>Services</h4><ul><li><a href="../services/">Whole-Home Rewiring</a></li><li><a href="../services/">Standby Generators</a></li><li><a href="../services/">Lighting Design & Install</a></li><li><a href="../services/">Panel Upgrades & Circuits</a></li></ul></div>
+<div><h4>Contact &amp; Hours</h4><ul>
+<li><a href="tel:+16015550187">(601) 555-0187</a></li>
+<li><a href="mailto:hello@magnoliaelectricms.com">hello@magnoliaelectricms.com</a></li>
+<li>1210 North State Street, Jackson, MS 39202</li><li>Monday – Friday: 7:30 AM – 5:30 PM</li><li>Saturday: 8:00 AM – 2:00 PM</li><li>Sunday: Emergency calls only</li>
+<li>Serving Jackson, Madison, Ridgeland, Flowood, Brandon, and Clinton</li></ul></div>
+</div>
+<div class="fbottom"><span>© 2026 Magnolia Electric Co., Jackson, MS. All rights reserved.</span>
+<span>MS Licensed Electrical Contractor #EC-0917 · Fully insured</span><span>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></span></div>
+</div></footer>
+<div class="mobilebar"><a href="tel:+16015550187">Call Now</a><a class="alt" href="../contact/">Book Online</a></div>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const hdr=document.querySelector('header');
+addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>10),{passive:true});
+document.querySelector('.burger').addEventListener('click',()=>document.querySelector('.navlinks').classList.toggle('open'));
+document.querySelectorAll('[data-count]').forEach(el=>{
+  const target=parseFloat(el.dataset.count),dec=el.dataset.count.includes('.')?1:0,suf=el.dataset.suffix||'';
+  const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.disconnect();
+    const t0=performance.now();const tick=t=>{const p=Math.min((t-t0)/1400,1);el.textContent=(target*(1-Math.pow(1-p,3))).toFixed(dec)+suf;if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}),{threshold:.4});
+  cio.observe(el)});
+document.querySelectorAll('details.faq').forEach(d=>d.addEventListener('toggle',()=>{
+  if(d.open)document.querySelectorAll('details.faq').forEach(o=>{if(o!==d)o.open=false})}));
+const form=document.querySelector('form.quote');
+if(form)form.addEventListener('submit',e=>{e.preventDefault();form.innerHTML='<div class="thanks"><h3>Thank you — request received.</h3><p>We will call you back within one business hour to confirm details and book your visit.</p></div>'});
+</script>
+</body>
+</html>

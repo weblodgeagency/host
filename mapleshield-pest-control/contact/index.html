@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — MapleShield Pest Control, Ottawa, ON</title><meta name="description" content="Contact MapleShield Pest Control in Ottawa, ON for a free pest control estimate. Call (613) 555-0333.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ink:#241114;--mut:#6e565b;--brand:#991b1b;--brand2:#dc2626;--cream:#fff8f6;--rose:#fee2e2;--line:#f3d9d7}
+html{scroll-behavior:smooth}body{font-family:'DM Sans',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.65;overflow-x:hidden}
+.wrap{width:min(94%,1680px);margin:0 auto}
+h1,h2,h3{font-family:'DM Serif Display',serif;line-height:1.06;font-weight:400}
+h1{font-size:clamp(3rem,6vw,5.4rem)}h1 em{color:var(--brand);font-style:italic}
+h2{font-size:clamp(2.1rem,3.8vw,3.3rem)}h3{font-size:1.45rem}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;font-weight:800;color:var(--brand);background:var(--rose);padding:.45rem 1rem;border-radius:99px;margin-bottom:1.2rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(135deg,var(--brand2),var(--brand));color:#fff;font-weight:800;padding:1rem 2.1rem;border-radius:99px;text-decoration:none;border:0;cursor:pointer;font-size:1rem;transition:.25s;box-shadow:0 12px 26px rgba(153,27,27,.3)}
+.btn:hover{transform:translateY(-3px)}
+.btn-ghost{background:#fff;color:var(--ink);border:2px solid var(--line);box-shadow:none}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn-big{width:100%;justify-content:center;padding:1.1rem}
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);transition:.25s}
+header.site.scrolled{box-shadow:0 8px 30px rgba(36,17,20,.12)}
+.navrow{display:flex;align-items:center;gap:2rem;padding:.9rem 0}
+.brand{display:flex;align-items:center;gap:.8rem;text-decoration:none;color:var(--ink);margin-right:auto}
+.logo-mark{width:50px;height:50px;flex:none}
+.wordmark{font-family:'DM Serif Display',serif;font-size:1.5rem;line-height:1.05}
+.wordmark em{color:var(--brand);font-style:normal}
+.wordmark small{display:block;font-family:'DM Sans',sans-serif;font-size:.66rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--mut)}
+.mainnav{display:flex;gap:.3rem;background:var(--cream);border:1px solid var(--line);border-radius:99px;padding:.35rem}
+.mainnav a{color:var(--ink);text-decoration:none;font-weight:700;padding:.55rem 1.15rem;border-radius:99px;transition:.2s}
+.mainnav a:hover{color:var(--brand)}
+.mainnav a.active{background:linear-gradient(135deg,var(--brand2),var(--brand));color:#fff}
+.btn-call{padding:.8rem 1.6rem}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:.5rem}
+.burger span{display:block;width:26px;height:3px;background:var(--ink);margin:5px 0;border-radius:3px}
+.mobile-menu{display:none;flex-direction:column;padding:0 3% 1.2rem}
+.mobile-menu a{padding:.85rem .4rem;text-decoration:none;color:var(--ink);font-weight:700;border-bottom:1px solid var(--line)}
+.mobile-menu.open{display:flex}
+section{padding:5.5rem 0}
+.hero{background:radial-gradient(900px 500px at 85% 0%,var(--rose),transparent),linear-gradient(180deg,var(--cream),#fff);padding:4rem 0 6rem;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:4rem;align-items:center}
+.hero p.lead{font-size:1.22rem;color:var(--mut);max-width:54ch;margin-top:1.4rem}
+.hero-cta{display:flex;gap:1rem;flex-wrap:wrap;margin:2.2rem 0 1.5rem}
+.hero-points{display:flex;gap:1.5rem;flex-wrap:wrap;font-weight:700;color:var(--mut)}
+.hero-points b{color:var(--brand)}
+.collage{position:relative;min-height:600px}
+.collage .main-img{position:absolute;right:0;top:0;width:78%;height:520px;object-fit:cover;border-radius:30px;box-shadow:0 30px 60px rgba(36,17,20,.22)}
+.collage .sub-img{position:absolute;left:0;bottom:0;width:52%;height:330px;object-fit:cover;border-radius:26px;border:8px solid #fff;box-shadow:0 24px 48px rgba(36,17,20,.2)}
+.rating-card{position:absolute;right:4%;bottom:6%;background:#fff;border-radius:18px;padding:1.1rem 1.4rem;box-shadow:0 18px 40px rgba(36,17,20,.18)}
+.rating-card strong{display:block}.rating-card span{color:var(--mut);font-size:.9rem}
+.stars{color:#f59e0b;letter-spacing:.15em}
+.stats{background:var(--ink);color:#fff;padding:3.6rem 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center}
+.stat strong{font-family:'DM Serif Display',serif;font-size:clamp(2.3rem,4.2vw,3.6rem);display:block;color:#fca5a5}
+.stat span{opacity:.85;font-weight:600}
+.sec-head{max-width:780px;margin-bottom:3rem}
+.sec-head p{color:var(--mut);font-size:1.12rem;margin-top:.9rem}
+.price-table{border:1px solid var(--line);border-radius:26px;overflow:hidden}
+.price-row{display:grid;grid-template-columns:1.2fr 2fr auto auto;gap:2rem;align-items:center;padding:1.7rem 2.2rem;background:#fff;transition:.25s}
+.price-row:nth-child(even){background:var(--cream)}
+.price-row:hover{background:var(--rose)}
+.price-row h3{font-size:1.3rem}.price-row p{color:var(--mut)}
+.price-row .amount{font-family:'DM Serif Display',serif;font-size:2rem;color:var(--brand);white-space:nowrap}
+.price-row .amount small{display:block;font-family:'DM Sans',sans-serif;font-size:.78rem;font-weight:700;color:var(--mut);text-align:right}
+.price-row a.book{font-weight:800;color:var(--brand);text-decoration:none;white-space:nowrap}
+.price-row a.book:hover{text-decoration:underline}
+.band{background:var(--cream)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:4.5rem;align-items:center}
+.split img{width:100%;height:520px;object-fit:cover;border-radius:26px;box-shadow:0 24px 50px rgba(36,17,20,.18)}
+.checklist{list-style:none;display:grid;gap:.8rem;font-weight:700;margin:1.4rem 0}
+.checklist li::before{content:'✓';color:#fff;background:var(--brand);border-radius:50%;width:1.4rem;height:1.4rem;display:inline-flex;align-items:center;justify-content:center;margin-right:.7rem;font-size:.8rem}
+.guarantee{background:linear-gradient(135deg,var(--brand2),var(--brand));color:#fff;border-radius:26px;padding:2.6rem;display:flex;gap:2rem;align-items:center}
+.guarantee .seal{font-size:3.4rem;flex:none}
+.guarantee p{color:#fee2e2;margin-top:.5rem}
+.timeline{display:grid;gap:0;max-width:900px}
+.tl-item{display:grid;grid-template-columns:130px 1fr;gap:2rem;padding:1.8rem 0;border-bottom:1px dashed var(--line)}
+.tl-item .yr{font-family:'DM Serif Display',serif;font-size:1.9rem;color:var(--brand)}
+.tl-item p{color:var(--mut);margin-top:.4rem}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.review{background:#fff;border:1px solid var(--line);border-radius:22px;padding:2.1rem;transition:.3s}
+.review:hover{transform:translateY(-5px);box-shadow:0 20px 40px rgba(36,17,20,.13)}
+.review p{margin:.9rem 0 1.4rem;font-size:1.05rem}
+.review footer{display:flex;gap:.9rem;align-items:center}
+.review footer span{display:block;color:var(--mut);font-size:.88rem}
+.avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--brand2),var(--brand));color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:800;flex:none}
+.rating-summary{text-align:center;margin-bottom:3rem}
+.rating-summary .big{font-family:'DM Serif Display',serif;font-size:4.6rem;color:var(--brand);line-height:1}
+.faq-list{display:grid;gap:1rem;max-width:980px}
+.faq{border:1px solid var(--line);border-radius:16px;background:#fff;overflow:hidden}
+.faq-q{width:100%;display:flex;justify-content:space-between;gap:1rem;text-align:left;background:none;border:0;padding:1.35rem 1.6rem;font-size:1.08rem;font-weight:800;font-family:'DM Sans',sans-serif;color:var(--ink);cursor:pointer}
+.faq-q span{color:var(--brand);font-size:1.4rem;line-height:1;transition:.25s}
+.faq.open .faq-q span{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s}
+.faq.open .faq-a{max-height:240px}
+.faq-a p{padding:0 1.6rem 1.4rem;color:var(--mut)}
+.cta{background:var(--ink);color:#fff;text-align:center}
+.cta p{color:#fecaca;margin:1rem auto 2.2rem;max-width:60ch;font-size:1.15rem}
+.page-hero{background:radial-gradient(800px 420px at 90% 0%,var(--rose),transparent),linear-gradient(180deg,var(--cream),#fff);padding:4.5rem 0 3.5rem}
+.page-hero p{color:var(--mut);font-size:1.18rem;max-width:64ch;margin-top:1rem}
+form.lead{background:#fff;border:1px solid var(--line);border-radius:24px;padding:2.4rem;box-shadow:0 20px 44px rgba(36,17,20,.1);display:grid;gap:1.2rem}
+form.lead label{font-weight:800;display:grid;gap:.45rem}
+form.lead input,form.lead select,form.lead textarea{font:inherit;padding:.95rem 1.1rem;border:2px solid var(--line);border-radius:14px;background:#fffafa;color:var(--ink)}
+form.lead input:focus,form.lead select:focus,form.lead textarea:focus{outline:none;border-color:var(--brand2)}
+.form-note{color:var(--mut);text-align:center;font-size:.92rem}
+.thanks{text-align:center;padding:2rem 0}.thanks-ic{width:70px;height:70px;margin:0 auto 1.2rem;border-radius:50%;background:linear-gradient(135deg,var(--brand2),var(--brand));color:#fff;font-size:2rem;display:flex;align-items:center;justify-content:center}
+.info-card{background:var(--cream);border:1px solid var(--line);border-radius:22px;padding:2.2rem}
+.info-card h3{margin-bottom:1rem}
+.info-rows{display:grid;gap:.9rem}
+.info-rows div{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px dashed var(--line);padding-bottom:.7rem}
+.info-rows a{color:var(--brand);font-weight:800;text-decoration:none}
+footer.site{background:#180a0c;color:#e8cdd0;padding:4.5rem 0 0}
+.footgrid{display:grid;grid-template-columns:1.6fr .8fr 1fr 1.2fr;gap:3rem;padding-bottom:3rem}
+footer.site .wordmark{color:#fff}footer.site h4{color:#fff;margin-bottom:1.1rem;font-size:1rem;letter-spacing:.06em;text-transform:uppercase}
+footer.site h4.mt{margin-top:1.8rem}
+footer.site ul{list-style:none;display:grid;gap:.6rem}
+footer.site a{color:#e8cdd0;text-decoration:none}footer.site a:hover{color:#fca5a5}
+.foot-brand p{margin:1.2rem 0;max-width:38ch}
+.foot-hours li{display:flex;justify-content:space-between;gap:1rem}
+.foot-base{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.14);padding:1.4rem 0;font-size:.92rem}
+.credit{text-align:center;padding:1.1rem;background:#100608;font-size:.95rem}
+.credit a{color:#fca5a5;font-weight:800}
+.mobile-bar{display:none}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media(max-width:1080px){.review-grid{grid-template-columns:repeat(2,1fr)}.stats-grid{grid-template-columns:repeat(2,1fr)}.footgrid{grid-template-columns:1fr 1fr}.price-row{grid-template-columns:1fr auto}.price-row p{grid-column:1/-1;order:3}}
+@media(max-width:900px){.mainnav,.btn-call{display:none}.burger{display:block}
+.hero-grid,.split{grid-template-columns:1fr;gap:2.5rem}.collage{min-height:460px}.collage .main-img{height:380px}.collage .sub-img{height:240px}
+.review-grid{grid-template-columns:1fr}section{padding:3.8rem 0}.guarantee{flex-direction:column;text-align:center}
+.mobile-bar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;box-shadow:0 -8px 24px rgba(0,0,0,.2)}
+.mobile-bar a{flex:1;text-align:center;padding:1.05rem .5rem;font-weight:800;text-decoration:none;color:#fff}
+.mb-call{background:var(--ink)}.mb-book{background:linear-gradient(135deg,var(--brand2),var(--brand))}
+body{padding-bottom:58px}}
+</style></head><body>
+<header class="site"><div class="wrap navrow">
+<a class="brand" href="../"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lgC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dc2626"/><stop offset="1" stop-color="#7f1d1d"/></linearGradient></defs><path d="M32 3 56 11v20c0 15-10.5 25.5-24 30C18.5 56.5 8 46 8 31V11Z" fill="url(#lgC)"/><path d="M32 13l3.2 7.6 6.3-4.4-1.6 7.6 7.4-1-4.6 6.1 6.6 2.6-7.2 3 3.4 6.4-7.4-2.2-.8 8h-4.6l-.8-8-7.4 2.2 3.4-6.4-7.2-3 6.6-2.6-4.6-6.1 7.4 1-1.6-7.6 6.3 4.4Z" fill="#fff"/></svg><span class="wordmark">Maple<em>Shield</em><small>Pest Control · Ottawa</small></span></a>
+<nav class="mainnav"><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/" class="active">Contact</a></nav>
+<a class="btn btn-call" href="tel:+16135550333">Call (613) 555-0333</a>
+<button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</div><nav class="mobile-menu"><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/" class="active">Contact</a><a href="tel:+16135550333">Call (613) 555-0333</a></nav></header>
+<main>
+<section class="page-hero"><div class="wrap rv"><span class="eyebrow">Contact</span>
+<h1>Find us in Ottawa.</h1><p>Call, email or send the form — estimates are always free, with no obligation.</p></div></section>
+<section><div class="wrap split" style="align-items:start">
+<form class="lead rv">
+<label>Your name<input type="text" name="name" required autocomplete="name"></label>
+<label>Phone or email<input type="text" name="contact" required autocomplete="tel"></label>
+<label>Service needed<select name="service"><option>Seasonal Protection Plan</option><option>Carpenter Ant Treatment</option><option>Mouse Exclusion</option><option>Wasp & Hornet Removal</option><option>Bed Bug Treatment</option><option>Cottage Service</option><option>Not sure — please advise</option></select></label>
+<label>Tell us about the problem<textarea name="message" rows="4"></textarea></label>
+<button class="btn btn-big" type="submit">Request my free estimate →</button>
+<p class="form-note">No obligation. We reply within one business day.</p></form>
+<div style="display:grid;gap:1.6rem">
+<img class="rv" src="https://images.unsplash.com/photo-1595526051245-4506e0005bd0?q=80&w=1600&auto=format&fit=crop" alt="Welcoming Ottawa, ON home" style="height:340px">
+<div class="info-card rv"><h3>Location & Contact</h3><div class="info-rows">
+<div><span>Phone</span><a href="tel:+16135550333">(613) 555-0333</a></div>
+<div><span>Email</span><a href="mailto:hello@mapleshieldpest.ca">hello@mapleshieldpest.ca</a></div>
+<div><span>Address</span><strong>1547 Bank Street, Ottawa, ON K1H 7Z3</strong></div>
+<div><span>Estimates</span><strong>Free, no obligation</strong></div></div></div>
+<div class="info-card rv"><h3>Business Hours</h3><div class="info-rows"><div><span>Monday – Friday</span><strong>8:00 AM – 6:00 PM</strong></div><div><span>Saturday</span><strong>9:00 AM – 4:00 PM</strong></div><div><span>Sunday</span><strong>Closed</strong></div></div>
+<p style="margin-top:1rem;color:var(--mut)">After-hours messages are returned the next business morning.</p></div>
+<div class="info-card rv"><h3>What happens next?</h3>
+<p style="color:var(--mut)">1. We call you back within one business day.<br>2. A technician inspects your home free of charge.<br>3. You get a written, fixed-price estimate — no pressure, ever.</p>
+<p style="margin-top:1rem;color:var(--mut)"><strong>Service area:</strong> Ottawa, Gatineau, Kanata, Orléans, Barrhaven, Nepean, Gloucester and the Ottawa Valley.</p></div>
+</div></div></section></main>
+<footer class="site"><div class="wrap footgrid">
+<div class="foot-brand"><a class="brand" href="../"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lgC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dc2626"/><stop offset="1" stop-color="#7f1d1d"/></linearGradient></defs><path d="M32 3 56 11v20c0 15-10.5 25.5-24 30C18.5 56.5 8 46 8 31V11Z" fill="url(#lgC)"/><path d="M32 13l3.2 7.6 6.3-4.4-1.6 7.6 7.4-1-4.6 6.1 6.6 2.6-7.2 3 3.4 6.4-7.4-2.2-.8 8h-4.6l-.8-8-7.4 2.2 3.4-6.4-7.2-3 6.6-2.6-4.6-6.1 7.4 1-1.6-7.6 6.3 4.4Z" fill="#fff"/></svg><span class="wordmark">Maple<em>Shield</em><small>Pest Control · Ottawa</small></span></a>
+<p>Pest control in Ottawa, ON — quality work, clear pricing and service you can count on, season after season.</p>
+<p class="foot-rating"><span class="stars">★★★★★</span> <strong>4.9</strong> from 1,420 reviews</p></div>
+<div><h4>Pages</h4><ul><li><a href="../">Home</a></li><li><a href="../about/">About</a></li><li><a href="../services/">Services</a></li><li><a href="../reviews/">Reviews</a></li><li><a href="../contact/">Contact</a></li></ul></div>
+<div><h4>Services</h4><ul><li><a href="../services/">Seasonal Protection Plan</a></li><li><a href="../services/">Carpenter Ant Treatment</a></li><li><a href="../services/">Mouse Exclusion</a></li><li><a href="../services/">Wasp & Hornet Removal</a></li><li><a href="../services/">Bed Bug Treatment</a></li></ul></div>
+<div><h4>Contact</h4><ul class="foot-contact">
+<li><a href="tel:+16135550333">(613) 555-0333</a></li>
+<li><a href="mailto:hello@mapleshieldpest.ca">hello@mapleshieldpest.ca</a></li>
+<li>1547 Bank Street, Ottawa, ON K1H 7Z3</li></ul>
+<h4 class="mt">Hours</h4><ul class="foot-hours"><li><span>Monday – Friday</span><span>8:00 AM – 6:00 PM</span></li><li><span>Saturday</span><span>9:00 AM – 4:00 PM</span></li><li><span>Sunday</span><span>Closed</span></li></ul></div>
+</div><div class="wrap foot-base"><span>© 2026 MapleShield Pest Control, Ottawa, ON. All rights reserved.</span><span>Serving Ottawa and surrounding communities</span></div>
+<div class="credit">Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></div></footer>
+<div class="mobile-bar"><a class="mb-call" href="tel:+16135550333">Call (613) 555-0333</a><a class="mb-book" href="../contact/">Free Estimate</a></div>
+
+<script>
+const hdr=document.querySelector('header.site');
+addEventListener('scroll',()=>{hdr.classList.toggle('scrolled',scrollY>10)},{passive:true});
+const burger=document.querySelector('.burger'),menu=document.querySelector('.mobile-menu');
+if(burger){burger.addEventListener('click',()=>{menu.classList.toggle('open');burger.classList.toggle('x')});}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,end=parseFloat(el.dataset.count),dec=el.dataset.dec?1:0;let t0=null;
+const step=t=>{if(!t0)t0=t;const p=Math.min((t-t0)/1400,1);el.textContent=(end*(1-Math.pow(1-p,3))).toFixed(dec).replace(/\B(?=(\d{3})+(?!=\d))/g,',');if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step);cio.unobserve(el)}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+document.querySelectorAll('.faq-q').forEach(q=>q.addEventListener('click',()=>q.parentElement.classList.toggle('open')));
+const form=document.querySelector('form.lead');
+if(form){form.addEventListener('submit',e=>{e.preventDefault();form.innerHTML='<div class="thanks"><div class="thanks-ic">&#10003;</div><h3>Thank you — request received.</h3><p>We will call you back within one business day to confirm your free estimate.</p></div>';});}
+</script></body></html>

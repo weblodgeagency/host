@@ -1,135 +1,104 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Linden House Hotel | Charleston, SC</title>
-<meta name="description" content="The Linden House Hotel in Charleston, SC. A 14-room boutique hotel in a restored 1892 Charleston home — wraparound porches, a quiet courtyard garden, and breakfast on the veranda every morning.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home — The Linden House Hotel, Charleston, SC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--primary:#166534;--dark:#052e16;--accent:#b45309;--soft:#f0fdf4;--ink:#22252a;--muted:#5f6b76;--line:#e7e2d9;--radius:20px;--shadow:0 16px 38px rgba(0,0,0,.13)}
 *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
-body{font-family:'Lato',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.16;color:var(--dark)}
-a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}.section{padding:88px 0}
-.eyebrow{display:inline-block;background:var(--soft);color:var(--primary);padding:7px 16px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
-.section-head{max-width:660px;margin-bottom:48px}.section-head h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:12px}.section-head p{color:var(--muted);font-size:17.5px}
-.btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:700;font-size:16px;transition:.2s;border:2px solid transparent;text-align:center}
-.btn-main{background:var(--primary);color:#fff}.btn-main:hover{background:var(--dark);transform:translateY(-1px)}
-.btn-dark{background:var(--dark);color:#fff}.btn-dark:hover{opacity:.88}
-.btn-outline{background:#fff;color:var(--dark);border-color:var(--primary)}.btn-outline:hover{background:var(--soft)}
-.nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.nav-inner{max-width:1120px;margin:0 auto;padding:0 24px;min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{display:inline-flex;align-items:center;gap:11px;font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:var(--dark)}
-.logo svg{flex-shrink:0}.nav-links{display:flex;gap:30px;list-style:none;font-weight:700;font-size:15px}
-.nav-links a{color:#3d454e}.nav-links a:hover{color:var(--primary)}.nav-cta{padding:11px 22px;font-size:15px;white-space:nowrap}
-.hero{background:linear-gradient(135deg,var(--soft) 0%,#fff 78%);border-radius:0 0 48px 48px}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:80px 0 96px}
-.hero h1{font-size:clamp(38px,5.4vw,56px);margin-bottom:18px}.hero h1 em{font-style:normal;color:var(--primary)}
-.hero p.lead{font-size:18.5px;color:var(--muted);max-width:530px;margin-bottom:30px}
-.hero-actions{display:flex;gap:14px;flex-wrap:wrap}.hero-note{margin-top:22px;font-size:14.5px;color:var(--muted);font-weight:600}
-.hero-note strong{color:var(--primary)}
-.hero-img{position:relative}.hero-img img{width:100%;height:480px;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}
-.hero-card{position:absolute;left:-14px;bottom:28px;background:#fff;border-radius:16px;padding:16px 20px;box-shadow:var(--shadow)}
-.hero-card b{font-family:'Playfair Display',serif;color:var(--dark);display:block;font-size:16px;line-height:1.3}
-.hero-card span{font-size:13px;color:var(--muted)}.stars{color:var(--accent);font-size:16px;letter-spacing:2px;margin-bottom:6px}
-.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.service{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:var(--soft);transition:.2s}
-.service:hover{transform:translateY(-4px);box-shadow:var(--shadow);background:#fff}
-.service-num{width:46px;height:46px;border-radius:14px;background:var(--primary);color:#fff;display:grid;place-items:center;font-family:'Playfair Display',serif;font-weight:700;font-size:18px;margin-bottom:18px}
-.service h3{font-size:20px;margin-bottom:8px}.service p{color:var(--muted);font-size:15.5px;margin-bottom:16px}
-.service-foot{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:14px}
-.price{font-family:'Playfair Display',serif;font-weight:700;font-size:20px;color:var(--primary)}.price small{font-family:'Lato',sans-serif;font-size:12px;color:var(--muted);font-weight:600}
-.service-foot a{font-weight:700;font-size:14.5px;color:var(--dark);white-space:nowrap}.service-foot a:hover{color:var(--primary)}
-.about{background:var(--soft)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-.about-img img{width:100%;height:460px;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}
-.about h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:16px}.about p.body{color:var(--muted);font-size:17px;margin-bottom:22px}
-.checks{list-style:none;margin-bottom:30px}.checks li{padding:8px 0 8px 32px;position:relative;font-weight:600}
-.checks li::before{content:"✓";position:absolute;left:0;top:7px;width:22px;height:22px;border-radius:50%;background:var(--primary);color:#fff;font-size:13px;display:grid;place-items:center}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.stat{background:#fff;border-radius:16px;padding:18px;text-align:center}
-.stat b{font-family:'Playfair Display',serif;font-size:24px;color:var(--primary);display:block}.stat span{font-size:13px;color:var(--muted);font-weight:600}
-.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.review{border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;background:#fff}
-.review p{font-size:16px;margin-bottom:18px}.review cite{font-style:normal;font-weight:700;color:var(--dark)}
-.review cite span{display:block;font-weight:500;font-size:14px;color:var(--muted)}
-.visit{background:var(--soft)}.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.visit-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 30px}
-.visit-card h3{font-size:22px;margin-bottom:18px}.hours{width:100%;border-collapse:collapse}
-.hours td{padding:9px 0;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right;font-weight:700;color:var(--dark)}
-.hours tr:last-child td{border-bottom:none}.visit-note{margin-top:18px;color:var(--muted);font-size:15px}
-.contact-line{margin-bottom:16px;color:var(--muted)}.contact-line strong{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--primary);margin-bottom:3px}
-.contact-line a{color:var(--dark);font-weight:700}.contact-line a:hover{color:var(--primary)}
-.cta{text-align:center}.cta h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:14px}
-.cta p{color:var(--muted);font-size:18px;max-width:580px;margin:0 auto 30px}
-.cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-footer{background:var(--dark);color:#cfd6cf;padding:48px 0 30px;font-size:14.5px}
-.footer-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.16)}
-.footer-brand{max-width:350px}.footer-brand .logo{color:#fff}.footer-brand p{margin-top:10px}
-.footer-col h4{color:#fff;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
-.footer-col a{display:block;margin-bottom:8px;color:#e3e8e3}.footer-col a:hover{color:#fff}
-.footer-bottom{padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-.footer-bottom a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
-@media(max-width:900px){.hero-grid,.about-grid,.visit-grid{grid-template-columns:1fr;gap:36px}.services-grid,.reviews-grid{grid-template-columns:repeat(2,1fr)}.hero-img img,.about-img img{height:340px}.section{padding:64px 0}.hero{border-radius:0 0 32px 32px}}
-@media(max-width:620px){.nav-links{display:none}.services-grid,.reviews-grid{grid-template-columns:1fr}.stats{gap:10px}.stat{padding:14px 8px}.hero-card{left:12px;right:12px;bottom:12px}.btn{width:100%}.hero-actions .btn{width:auto;flex:1 1 auto}.nav-cta{width:auto}}
-</style>
-</head>
-<body>
-<header class="nav"><div class="nav-inner">
-<a href="#" class="logo"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#166534"/><path d="M16 6c4 3.4 6 7 6 10.6A6 6 0 0 1 10 16.6C10 13 12 9.4 16 6Z" fill="#fff"/><path d="M16 11v13" stroke="#166534" stroke-width="2"/></svg>The Linden House Hotel</a>
-<nav aria-label="Main navigation"><ul class="nav-links">
-<li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#visit">Visit</a></li>
-</ul></nav>
-<a href="tel:+18435550319" class="btn btn-main nav-cta">(843) 555-0319</a>
-</div></header>
-<section class="hero"><div class="wrap"><div class="hero-grid">
-<div>
-<p class="eyebrow">Boutique Hotel · Charleston, SC</p>
-<h1>Charleston charm, <em>shaded by linden trees.</em></h1>
-<p class="lead">A 14-room boutique hotel in a restored 1892 Charleston home — wraparound porches, a quiet courtyard garden, and breakfast on the veranda every morning.</p>
-<div class="hero-actions"><a href="tel:+18435550319" class="btn btn-main">Call (843) 555-0319</a><a href="#services" class="btn btn-outline">See Services &amp; Prices</a></div>
-<p class="hero-note"><strong>Breakfast included</strong> · Free bicycles · 10-minute walk to King Street</p>
-</div>
-<div class="hero-img"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1600&q=80" alt="Elegant hotel exterior with pool and palm trees">
-<div class="hero-card"><div class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div><b>4.9 out of 5</b><span>from 920+ guest reviews</span></div></div>
-</div></div></section>
-<section id="services" class="section"><div class="wrap">
-<div class="section-head"><p class="eyebrow">Services &amp; Pricing</p><h2>Clear prices, no surprises.</h2><p>Everything below is priced up front. If your needs are different, call us and we will give you an honest quote before you commit to anything.</p></div>
-<div class="services-grid"><article class="service"><div class="service-num">1</div><h3>Garden King Room</h3><p>King bed, garden view and a marble walk-in shower.</p><div class="service-foot"><span class="price">from $289 <small>per night</small></span><a href="tel:+18435550319">Book now &rarr;</a></div></article><article class="service"><div class="service-num">2</div><h3>Veranda Queen Room</h3><p>Queen bed opening onto the shared wraparound porch.</p><div class="service-foot"><span class="price">from $249 <small>per night</small></span><a href="tel:+18435550319">Book now &rarr;</a></div></article><article class="service"><div class="service-num">3</div><h3>The Linden Suite</h3><p>Sitting room, soaking tub and private balcony over the courtyard.</p><div class="service-foot"><span class="price">from $429 <small>per night</small></span><a href="tel:+18435550319">Book now &rarr;</a></div></article><article class="service"><div class="service-num">4</div><h3>Afternoon Tea</h3><p>Lowcountry cakes, finger sandwiches and sweet tea in the parlour.</p><div class="service-foot"><span class="price">$38 <small>per guest</small></span><a href="tel:+18435550319">Book now &rarr;</a></div></article><article class="service"><div class="service-num">5</div><h3>Courtyard Dinner</h3><p>Private three-course dinner under the string lights, by reservation.</p><div class="service-foot"><span class="price">$145 <small>per couple</small></span><a href="tel:+18435550319">Book now &rarr;</a></div></article><article class="service"><div class="service-num">6</div><h3>Bicycle Hire</h3><p>Cruiser bikes with helmets, locks and a hand-drawn city map.</p><div class="service-foot"><span class="price">$35 <small>per day</small></span><a href="tel:+18435550319">Book now &rarr;</a></div></article></div>
-</div></section>
-<section id="about" class="section about"><div class="wrap"><div class="about-grid">
-<div class="about-img"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80" alt="Bright, elegant hotel bedroom with garden view" loading="lazy"></div>
-<div><p class="eyebrow">About Us</p><h2>A grand old house, run like a family home.</h2><p class="body">The Linden House has welcomed guests since 1998. Original heart-pine floors and tall windows meet modern bathrooms, fast Wi-Fi and a team that remembers how you take your coffee.</p>
-<ul class="checks"><li>Breakfast on the veranda daily</li><li>Courtyard garden and plunge pool</li><li>Complimentary bikes and beach towels</li></ul><div class="stats"><div class="stat"><b>14</b><span>Rooms &amp; suites</span></div><div class="stat"><b>1892</b><span>Year the house was built</span></div><div class="stat"><b>10 min</b><span>Walk to King Street</span></div></div></div>
-</div></div></section>
-<section id="reviews" class="section"><div class="wrap">
-<div class="section-head"><p class="eyebrow">Reviews</p><h2>What our customers say.</h2><p>Rated 4.9 out of 5 from 920+ guest reviews.</p></div>
-<div class="reviews-grid"><article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Breakfast on the veranda was the highlight of our trip. Staff remembered every detail.&rdquo;</p><cite>Emily &amp; Josh <span>Atlanta · Anniversary stay</span></cite></article><article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Quiet, beautiful and an easy walk everywhere. The courtyard at dusk is pure Charleston.&rdquo;</p><cite>Margaret H. <span>Chicago · Solo traveller</span></cite></article><article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Our suite felt like a private apartment. We rebooked for next spring before checkout.&rdquo;</p><cite>David &amp; Anne <span>Boston · Linden Suite</span></cite></article></div>
-</div></section>
-<section id="visit" class="section visit"><div class="wrap">
-<div class="section-head"><p class="eyebrow">Visit &amp; Contact</p><h2>Find us in Charleston.</h2><p>On Rutledge Avenue in Harleston Village, with private parking behind the house and the Battery a pleasant stroll away.</p></div>
-<div class="visit-grid">
-<div class="visit-card"><h3>Opening Hours</h3><table class="hours"><tr><td>Check-in</td><td>3:00 PM – 9:00 PM</td></tr><tr><td>Breakfast</td><td>7:30 AM – 10:00 AM</td></tr><tr><td>Front Desk</td><td>7:00 AM – 10:00 PM daily</td></tr></table><p class="visit-note">Holiday hours may vary — please call ahead on public holidays.</p></div>
-<div class="visit-card"><h3>Location &amp; Contact</h3>
-<p class="contact-line"><strong>Address</strong>124 Rutledge Avenue<br>Charleston, SC 29403</p>
-<p class="contact-line"><strong>Phone</strong><a href="tel:+18435550319">(843) 555-0319</a></p>
-<p class="contact-line" style="margin-bottom:0"><strong>Email</strong><a href="mailto:stay@lindenhousecharleston.com">stay@lindenhousecharleston.com</a></p>
-</div></div>
-</div></section>
-<section class="section cta"><div class="wrap">
-<p class="eyebrow">The Linden House Hotel · Charleston, SC</p><h2>Your Charleston porch is waiting.</h2><p>Book direct for the best rate, a welcome glass of sweet tea and first pick of veranda breakfast times.</p>
-<div class="cta-actions"><a href="tel:+18435550319" class="btn btn-main">Call (843) 555-0319</a><a href="mailto:stay@lindenhousecharleston.com" class="btn btn-dark">Email Us</a></div>
-</div></section>
-<footer><div class="wrap">
-<div class="footer-grid">
-<div class="footer-brand"><a href="#" class="logo"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#166534"/><path d="M16 6c4 3.4 6 7 6 10.6A6 6 0 0 1 10 16.6C10 13 12 9.4 16 6Z" fill="#fff"/><path d="M16 11v13" stroke="#166534" stroke-width="2"/></svg>The Linden House Hotel</a><p>A 14-room boutique hotel in a restored 1892 Charleston home — wraparound porches, a quiet courtyard garden, and breakfast on the veranda every morning.</p></div>
-<div class="footer-col"><h4>Explore</h4><a href="#services">Services &amp; Pricing</a><a href="#about">About Us</a><a href="#reviews">Reviews</a><a href="#visit">Visit &amp; Contact</a></div>
-<div class="footer-col"><h4>Contact</h4><a href="tel:+18435550319">(843) 555-0319</a><a href="mailto:stay@lindenhousecharleston.com">stay@lindenhousecharleston.com</a><a href="#visit">124 Rutledge Avenue, Charleston, SC 29403</a></div>
-</div>
-<div class="footer-bottom"><span>&copy; 2026 The Linden House Hotel, Charleston, SC. All rights reserved.</span>
-<span>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></span></div>
-</div></footer>
-</body>
-</html>
+body{font-family:'Inter',sans-serif;color:#22301f;background:#faf7ef;line-height:1.65;font-size:17px}
+h1,h2,h3{font-family:'Fraunces',serif;line-height:1.12;font-weight:600}
+.wrap{width:min(94%,1680px);margin:0 auto}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(135deg,#3e6b3a,#c9a24b);color:#fff;padding:.95rem 1.9rem;border-radius:999px;font-weight:600;transition:.3s;box-shadow:0 10px 26px rgba(0,0,0,.18)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(0,0,0,.24)}
+.btn.ghost{background:transparent;color:#22301f;border:2px solid #3e6b3a;box-shadow:none}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.78rem;font-weight:700;color:#3e6b3a}
+section{padding:6rem 0}h2{font-size:clamp(2rem,4vw,3.2rem);margin:.6rem 0 1rem}
+.lead{font-size:1.15rem;opacity:.85;max-width:60ch}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}.reveal.in{opacity:1;transform:none}
+.stars{color:#c9a24b;letter-spacing:.2em;font-size:1.05rem}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);transition:.3s}
+header.scrolled{box-shadow:0 8px 30px rgba(0,0,0,.12)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0}
+.logo{display:flex;align-items:center;gap:.7rem;font-family:'Fraunces',serif;font-size:1.35rem;font-weight:700}
+.logo svg{width:46px;height:46px;flex:none}
+.menu{display:flex;gap:2rem;font-weight:600}.menu a{padding:.4rem 0;border-bottom:3px solid transparent;transition:.25s}
+.menu a:hover,.menu a.active{border-color:#c9a24b;color:#3e6b3a}
+.burger{display:none;background:none;border:0;font-size:1.8rem;cursor:pointer;color:#22301f}
+.trust{display:flex;flex-wrap:wrap;gap:1rem 2.5rem;justify-content:center;padding:1.6rem 0;font-weight:600}
+.trust span::before{content:'✓ ';color:#c9a24b;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.8rem;margin-top:3rem}
+.card{background:#ffffff;border-radius:22px;padding:2.2rem;box-shadow:0 14px 40px rgba(0,0,0,.08);transition:.35s}
+.card:hover{transform:translateY(-8px);box-shadow:0 24px 50px rgba(0,0,0,.14)}
+.card h3{font-size:1.5rem;margin-bottom:.5rem}.price{font-family:'Fraunces',serif;font-size:1.9rem;color:#3e6b3a;margin-top:1rem}
+.price small{font-size:.95rem;opacity:.7;font-family:'Inter',sans-serif}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.8rem;margin-top:3rem}
+.step{background:#eef2e4;border-radius:22px;padding:2.2rem}.step b{font-family:'Fraunces',serif;font-size:2.4rem;color:#c9a24b}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem;text-align:center}
+.stats b{font-family:'Fraunces',serif;font-size:clamp(2.2rem,4vw,3.4rem);color:#3e6b3a;display:block}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.split img{border-radius:26px;box-shadow:0 24px 60px rgba(0,0,0,.18);width:100%;height:100%;object-fit:cover;min-height:380px}
+.checks{list-style:none;margin-top:1.4rem}.checks li{padding:.55rem 0 .55rem 2rem;position:relative;font-weight:600}
+.checks li::before{content:'✓';position:absolute;left:0;color:#fff;background:#3e6b3a;width:1.4rem;height:1.4rem;border-radius:50%;text-align:center;line-height:1.4rem;font-size:.8rem}
+.review .avatar{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#3e6b3a,#c9a24b);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-size:1.4rem;margin-bottom:1rem}
+.review p{font-size:1.08rem}.review footer{margin-top:1.1rem;font-weight:700}.review footer span{display:block;font-weight:500;opacity:.7;font-size:.92rem}
+.cta{background:linear-gradient(135deg,#3e6b3a,#22301f);color:#fff;text-align:center}
+.cta h2{color:#fff}.cta .lead{margin:0 auto 2rem;color:#fff}
+footer.site{background:#22301f;color:#fff;padding:4.5rem 0 2rem}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2.5rem}
+footer.site h4{font-family:'Fraunces',serif;font-size:1.2rem;margin-bottom:1rem}
+footer.site a{opacity:.85;display:block;padding:.3rem 0}footer.site a:hover{opacity:1;color:#c9a24b}
+.credit{border-top:1px solid rgba(255,255,255,.18);margin-top:3rem;padding-top:1.6rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;opacity:.9}
+.credit a{display:inline;color:#c9a24b;font-weight:700}
+form{display:grid;gap:1rem}label{font-weight:700}input,select,textarea{width:100%;padding:.95rem 1.1rem;border:2px solid #ddd;border-radius:14px;font:inherit;background:#fff}
+input:focus,select:focus,textarea:focus{outline:none;border-color:#3e6b3a}
+.faq{border-bottom:1px solid rgba(0,0,0,.12)}.faq button{width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;padding:1.3rem 0;cursor:pointer;display:flex;justify-content:space-between}
+.faq .ans{display:none;padding-bottom:1.3rem;opacity:.85}.faq.open .ans{display:block}
+.mobilebar{display:none}
+@media(max-width:900px){.split{grid-template-columns:1fr}.fgrid{grid-template-columns:1fr 1fr}
+.menu{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:1.2rem 3%;gap:.4rem;box-shadow:0 20px 40px rgba(0,0,0,.15)}
+.menu.open{display:flex}.burger{display:block}.nav .btn{display:none}section{padding:3.5rem 0}
+.mobilebar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;background:#22301f;padding:.7rem;gap:.7rem}
+.mobilebar a{flex:1;text-align:center;color:#fff;font-weight:700;padding:.85rem;border-radius:999px;background:linear-gradient(135deg,#3e6b3a,#c9a24b)}
+.mobilebar a.alt{background:rgba(255,255,255,.16)}body{padding-bottom:76px}}
+
+.utility{background:#22301f;color:#fff;font-size:.92rem;padding:.55rem 0}.utility .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.hero{padding:5rem 0 6rem;background:linear-gradient(180deg,#eef2e4,#faf7ef)}
+.hero .split img{min-height:560px}.hero h1{font-size:clamp(2.8rem,5.5vw,4.8rem);margin:1rem 0}
+.badge{background:#fff;border-radius:18px;padding:1.1rem 1.4rem;box-shadow:0 16px 40px rgba(0,0,0,.14);display:inline-block;margin-top:2rem}
+.heroimg{position:relative}.heroimg .badge{position:absolute;left:1.4rem;bottom:1.4rem;margin:0}
+</style></head><body>
+<div class="utility"><div class="wrap"><span>124 Rutledge Avenue, Charleston, SC 29403</span><span>Check-in 3:00 PM – 9:00 PM · <a href="tel:+18435550319">(843) 555-0319</a></span></div></div><header><div class="wrap nav"><a class="logo" href=""><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3e6b3a"/><stop offset="1" stop-color="#c9a24b"/></linearGradient></defs><rect x="2" y="2" width="44" height="44" rx="12" fill="url(#lg1)"/><path d="M24 36V22M24 22c-6 0-10-4-10-10 6 0 10 4 10 10zm0 0c6 0 10-4 10-10-6 0-10 4-10 10z" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 38h20" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg><span>Linden House</span></a>
+<nav class="menu"><a href="" class="active">Home</a><a href="about/" class="">About</a><a href="services/" class="">Services</a><a href="reviews/" class="">Reviews</a><a href="contact/" class="">Contact</a></nav><a class="btn" href="tel:+18435550319">Call (843) 555-0319</a><button class="burger" aria-label="Menu">☰</button></div></header>
+<section class="hero"><div class="wrap split"><div class="reveal"><p class="eyebrow">Boutique Hotel · Charleston, SC</p><h1>Charleston charm, shaded by linden trees.</h1><p class="lead">A 14-room boutique hotel in a restored 1892 Charleston home — wraparound porches, a quiet courtyard garden, and breakfast on the veranda every morning.</p>
+  <p style="margin-top:2rem"><a class="btn" href="contact/">Book Your Stay →</a> <a class="btn ghost" href="services/">Rooms &amp; Prices</a></p></div>
+  <div class="heroimg reveal"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1600&auto=format&fit=crop" alt="The Linden House Hotel"><div class="badge"><div class="stars">★★★★★</div><b>4.9 out of 5</b><br>from 920+ guest reviews</div></div></div><div class="wrap trust"><span>Breakfast included</span><span>Free bicycles</span><span>10-minute walk to King Street</span><span>Private parking</span></div></section>
+<section><div class="wrap reveal"><p class="eyebrow">Rooms &amp; Experiences</p><h2>Clear prices, no surprises.</h2>
+<p class="lead">Everything below is priced up front. Book direct for the best rate and our most flexible terms.</p><div class="grid"><article class="card reveal"><h3>Garden King Room</h3><p>King bed, garden view and a marble walk-in shower.</p><div class="price">from $289 <small>per night</small></div><p style="margin-top:1rem"><a href="contact/" style="font-weight:700;color:#3e6b3a">Book now →</a></p></article><article class="card reveal"><h3>Veranda Queen Room</h3><p>Queen bed opening onto the shared wraparound porch.</p><div class="price">from $249 <small>per night</small></div><p style="margin-top:1rem"><a href="contact/" style="font-weight:700;color:#3e6b3a">Book now →</a></p></article><article class="card reveal"><h3>The Linden Suite</h3><p>Sitting room, soaking tub and private balcony over the courtyard.</p><div class="price">from $429 <small>per night</small></div><p style="margin-top:1rem"><a href="contact/" style="font-weight:700;color:#3e6b3a">Book now →</a></p></article><article class="card reveal"><h3>Afternoon Tea</h3><p>Lowcountry cakes, finger sandwiches and sweet tea in the parlour.</p><div class="price">$38 <small>per guest</small></div><p style="margin-top:1rem"><a href="contact/" style="font-weight:700;color:#3e6b3a">Book now →</a></p></article><article class="card reveal"><h3>Courtyard Dinner</h3><p>Private three-course dinner under the string lights, by reservation.</p><div class="price">$145 <small>per couple</small></div><p style="margin-top:1rem"><a href="contact/" style="font-weight:700;color:#3e6b3a">Book now →</a></p></article><article class="card reveal"><h3>Bicycle Hire</h3><p>Cruiser bikes with helmets, locks and a hand-drawn city map.</p><div class="price">$35 <small>per day</small></div><p style="margin-top:1rem"><a href="contact/" style="font-weight:700;color:#3e6b3a">Book now →</a></p></article></div>
+<p style="margin-top:2rem"><a class="btn" href="services/">See All Rooms &amp; Prices →</a></p></div></section>
+<section style="background:#eef2e4"><div class="wrap"><p class="eyebrow">How It Works</p><h2>Three easy steps to a slower morning.</h2><div class="steps"><div class="step reveal"><b>1</b><h3>Book direct</h3><p>Call or send the booking form — best rate and flexible cancellation, always.</p></div><div class="step reveal"><b>2</b><h3>Arrive & unwind</h3><p>Check in from 3:00 PM, settle in, and let us look after the details.</p></div><div class="step reveal"><b>3</b><h3>Wake up well</h3><p>Breakfast, local tips and a slow morning before you head out to explore.</p></div></div></div></section>
+<section><div class="wrap split"><div class="reveal"><img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?q=80&w=1600&auto=format&fit=crop" alt="Inside The Linden House Hotel"></div>
+<div class="reveal"><p class="eyebrow">About Us</p><h2>A grand old house, run like a family home.</h2><p class="lead">The Linden House has welcomed guests since 1998. Original heart-pine floors and tall windows meet modern bathrooms, fast Wi-Fi and a team that remembers how you take your coffee.</p>
+<ul class="checks"><li>Breakfast on the veranda daily</li><li>Courtyard garden and plunge pool</li><li>Complimentary bikes and beach towels</li><li>Fast Wi-Fi and quiet work nooks</li></ul>
+<p style="margin-top:1.8rem"><a class="btn" href="about/">Our Story →</a></p></div></div>
+<div class="wrap" style="margin-top:4rem"><div class="stats"><div><b data-count="14">0</b>Rooms & suites</div><div><b data-count="1892">0</b>Year the house was built</div><div><b data-count="10">0</b>Minutes walk to King Street</div><div><b data-count="920">0</b>Guest reviews</div></div></div></section>
+<section style="background:#eef2e4"><div class="wrap"><p class="eyebrow">Guest Reviews</p><h2>Rated 4.9 out of 5 from 920+ guests.</h2><div class="grid"><article class="card review reveal"><div class="avatar">E</div><div class="stars">★★★★★</div><p>“Breakfast on the veranda was the highlight of our trip. Staff remembered every detail.”</p><footer>Emily & Josh<span>Atlanta · Anniversary stay</span></footer></article><article class="card review reveal"><div class="avatar">M</div><div class="stars">★★★★★</div><p>“Quiet, beautiful and an easy walk everywhere. The courtyard at dusk is pure Charleston.”</p><footer>Margaret H.<span>Chicago · Solo traveller</span></footer></article><article class="card review reveal"><div class="avatar">D</div><div class="stars">★★★★★</div><p>“Our suite felt like a private apartment. We rebooked for next spring before checkout.”</p><footer>David & Anne<span>Boston · Linden Suite</span></footer></article></div>
+<p style="margin-top:2rem"><a class="btn" href="reviews/">Read All Reviews →</a></p></div></section>
+<section><div class="wrap reveal"><p class="eyebrow">Find Us</p><h2>Harleston Village, Charleston.</h2><p class="lead">Harleston Village, Charleston — 10-minute walk to King Street, private parking behind the house. 124 Rutledge Avenue, Charleston, SC 29403.</p></div></section>
+<section class="cta"><div class="wrap reveal"><p class="eyebrow" style="color:#fff">The Linden House Hotel · Charleston, SC</p><h2>Your Charleston porch is waiting.</h2><p class="lead">Book direct for the best rate, a welcome glass of sweet tea and first pick of veranda breakfast times.</p>
+<a class="btn" href="tel:+18435550319">Call (843) 555-0319 →</a> <a class="btn ghost" style="color:#fff;border-color:#fff" href="contact/">Book a Stay</a></div></section>
+<footer class="site"><div class="wrap"><div class="fgrid">
+<div><a class="logo" href=""><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3e6b3a"/><stop offset="1" stop-color="#c9a24b"/></linearGradient></defs><rect x="2" y="2" width="44" height="44" rx="12" fill="url(#lg1)"/><path d="M24 36V22M24 22c-6 0-10-4-10-10 6 0 10 4 10 10zm0 0c6 0 10-4 10-10-6 0-10 4-10 10z" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 38h20" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg><span>Linden House</span></a><p style="margin-top:1rem;opacity:.85">A 14-room boutique hotel in a restored 1892 Charleston home — wraparound porches, a quiet courtyard garden, and breakfast on the veranda every morning.</p></div>
+<div><h4>Explore</h4><a href="">Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a></div><div><h4>Rooms &amp; More</h4><a href="services/">Garden King Room</a><a href="services/">Veranda Queen Room</a><a href="services/">The Linden Suite</a><a href="services/">Afternoon Tea</a></div>
+<div><h4>Contact</h4><a href="tel:+18435550319">(843) 555-0319</a><a href="mailto:stay@lindenhousecharleston.com">stay@lindenhousecharleston.com</a><p style="opacity:.85">124 Rutledge Avenue, Charleston, SC 29403<br>Check-in: 3:00 PM – 9:00 PM<br>Breakfast: 7:30 AM – 10:00 AM<br>Front Desk: 7:00 AM – 10:00 PM daily</p></div></div>
+<div class="credit"><span>© 2026 The Linden House Hotel, Charleston, SC. All rights reserved.</span>
+<span>Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a></span></div></div></footer>
+<div class="mobilebar"><a href="tel:+18435550319">Call Now</a><a class="alt" href="contact/">Book a Stay</a></div>
+<script>
+const h=document.querySelector('header');addEventListener('scroll',()=>h.classList.toggle('scrolled',scrollY>40));
+document.querySelector('.burger').onclick=()=>document.querySelector('.menu').classList.toggle('open');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,t=+el.dataset.count;let n=0;const step=Math.max(1,Math.round(t/60));const iv=setInterval(()=>{n+=step;if(n>=t){n=t;clearInterval(iv)}el.textContent=n.toLocaleString()+'+'},24);cio.unobserve(el)}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+document.querySelectorAll('.faq button').forEach(btn=>btn.onclick=()=>btn.parentElement.classList.toggle('open'));
+const f=document.querySelector('form');if(f)f.onsubmit=e=>{e.preventDefault();f.innerHTML='<h3>Thank you — request received.</h3><p>We will reply within one business day to confirm your stay. For anything urgent, please call us.</p>'};
+</script></body></html>
