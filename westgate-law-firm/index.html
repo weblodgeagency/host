@@ -1,379 +1,168 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Westgate Law Firm | Attorneys in Fort Worth, TX</title>
-<meta name="description" content="Westgate Law Firm is a trusted law firm in Fort Worth, Texas. Personal injury, criminal defense, family law, and wills — with a free consultation and honest, straight-talking counsel.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --green:#1f4033;
-    --green-2:#2a5543;
-    --green-dark:#142b22;
-    --cream:#faf7f0;
-    --cream-dark:#f0ead9;
-    --tan:#c8a96a;
-    --tan-dark:#a98a4e;
-    --ink:#242a26;
-    --muted:#66706a;
-    --white:#fff;
-    --line:#e6e0d0;
-    --radius:12px;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);line-height:1.7;background:#fff;-webkit-font-smoothing:antialiased}
-  h1,h2,h3{font-family:'Lora',Georgia,serif;line-height:1.18;font-weight:600}
-  a{color:inherit;text-decoration:none}
-  img{display:block;max-width:100%}
-  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-  .section{padding:88px 0}
-  .eyebrow{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--tan-dark);margin-bottom:12px}
-  .section-head{max-width:660px;margin-bottom:48px}
-  .section-head.center{margin-left:auto;margin-right:auto;text-align:center}
-  .section-head h2{font-size:clamp(30px,4.2vw,42px);color:var(--green);margin-bottom:12px}
-  .section-head p{color:var(--muted);font-size:17px}
-  .btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:700;font-size:15px;transition:.2s;border:2px solid transparent;cursor:pointer;text-align:center}
-  .btn-green{background:var(--green);color:#fff}
-  .btn-green:hover{background:var(--green-2)}
-  .btn-tan{background:var(--tan);color:#fff}
-  .btn-tan:hover{background:var(--tan-dark)}
-  .btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
-  .btn-outline:hover{background:rgba(255,255,255,.14)}
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Westgate Law Firm | Attorneys in Fort Worth, TX</title><meta name="description" content="Westgate Law Firm in Fort Worth, TX — personal injury, criminal defense, family law and wills. Free consultation, no fee unless we win on injury cases.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet"><style>:root{--bg:#faf6ef;--alt:#f0e7d8;--card:#fff;--ink:#26221c;--muted:#6b6257;--deep:#3d2c1e;--accent:#a8542a;--grad:linear-gradient(135deg,#a8542a,#c97b3f);--shadow:rgba(168,84,42,.35);--line:#e6dbc8;--headerbg:rgba(250,246,239,.97);--footerbg:#2a1f16;--footerink:#eadfcd;--rad:16px;--head:'Bitter',serif;--body:'Public Sans',sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block;border-radius:var(--rad)}
+a{color:inherit;text-decoration:none}.wrap{max-width:min(94%,1680px);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--head);line-height:1.12;color:var(--ink)}
+h1{font-size:clamp(2.4rem,5.4vw,4rem);font-weight:700}
+h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin-bottom:16px}
+.lead{font-size:1.18rem;color:var(--muted);max-width:640px}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:700;color:var(--accent);margin-bottom:14px}
+.section{padding:96px 0}.section.alt{background:var(--alt)}
+.btn{display:inline-block;background:var(--grad);color:#fff;padding:16px 32px;border-radius:999px;font-weight:700;transition:.3s;box-shadow:0 10px 26px var(--shadow)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 34px var(--shadow)}
+.btn-sm{padding:11px 22px}.btn-light{background:#fff;color:var(--deep)}
+.btn-ghost{background:transparent;border:2px solid rgba(255,255,255,.7);box-shadow:none}
+.btnrow{display:flex;gap:16px;flex-wrap:wrap;margin-top:32px}
+header{position:sticky;top:0;z-index:50;background:var(--headerbg);backdrop-filter:blur(12px);transition:.3s}
+header.scrolled{box-shadow:0 8px 30px rgba(0,0,0,.12)}
+.navrow{display:flex;align-items:center;justify-content:space-between;padding-top:16px;padding-bottom:16px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px}.logo svg{width:48px;height:48px;flex:none}
+.wordmark{font-family:var(--head);font-size:1.28rem;font-weight:700;line-height:1.1}
+.wordmark small{display:block;font-family:var(--body);font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.menu{display:flex;align-items:center;gap:30px;font-weight:600}
+.menu a{position:relative;padding:6px 0}.menu a.active{color:var(--accent)}
+.menu a:not(.btn):after{content:'';position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--accent);transition:.3s}
+.menu a:not(.btn):hover:after,.menu a.active:after{width:100%}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:10px}
+.burger span{display:block;width:26px;height:3px;background:var(--ink);margin:5px 0;border-radius:2px;transition:.3s}
+.stars{color:#f5a623;letter-spacing:3px}
+.ratingbadge{display:inline-flex;gap:10px;align-items:center;background:var(--card);padding:10px 20px;border-radius:999px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.10);margin-top:26px}
+.trust{display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:center;padding:26px 24px;font-weight:700;color:var(--deep)}
+.trust span:before{content:'✓ ';color:var(--accent)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.stats b{font-family:var(--head);font-size:clamp(2rem,4vw,3rem);color:var(--deep);display:block}
+.stats small{color:var(--muted);font-weight:600}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:26px;margin-top:44px}
+.scard{background:var(--card);border-radius:var(--rad);padding:36px 30px;box-shadow:0 6px 24px rgba(0,0,0,.06);transition:.35s;border-top:4px solid var(--accent)}
+.scard:hover{transform:translateY(-8px);box-shadow:0 22px 44px rgba(0,0,0,.13)}
+.scard h3{font-size:1.35rem;margin-bottom:10px}.scard p{color:var(--muted)}
+.price{margin-top:18px;font-weight:800;color:var(--accent)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px;margin-top:44px}
+.step{background:var(--card);border-radius:var(--rad);padding:32px 28px;box-shadow:0 6px 24px rgba(0,0,0,.06);transition:.35s}
+.step:hover{transform:translateY(-6px)}.step b{font-family:var(--head);font-size:2.2rem;color:var(--accent)}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px;margin-top:44px}
+.rcard{background:var(--card);border-radius:var(--rad);padding:34px 30px;box-shadow:0 6px 24px rgba(0,0,0,.06);transition:.35s}
+.rcard:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(0,0,0,.12)}
+.rcard p{margin:14px 0 22px;color:var(--ink)}
+.rwho{display:flex;gap:14px;align-items:center}.rwho small{display:block;color:var(--muted)}
+.avatar{width:48px;height:48px;border-radius:50%;background:var(--grad);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.15rem;flex:none}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.pagehero{padding:84px 0 20px}
+.ctaband{background:var(--deep);color:#fff;padding:88px 0;text-align:center}
+.ctaband h2{color:#fff}.ctaband p{color:rgba(255,255,255,.85);max-width:620px;margin:0 auto}
+.ctaband .btnrow{justify-content:center}
+.faq{background:var(--card);border-radius:14px;margin-bottom:14px;box-shadow:0 4px 16px rgba(0,0,0,.05);overflow:hidden}
+.faq button{width:100%;text-align:left;background:none;border:0;padding:22px 26px;font:inherit;font-weight:700;cursor:pointer;display:flex;justify-content:space-between;gap:16px;color:var(--ink)}
+.faq button span{color:var(--accent);font-size:1.3rem;transition:.3s}
+.faq.open button span{transform:rotate(45deg)}
+.faq .fa{max-height:0;overflow:hidden;transition:.4s}.faq.open .fa{max-height:260px}
+.faq .fa p{padding:0 26px 24px;color:var(--muted)}
+.card{background:var(--card);border-radius:var(--rad);padding:38px 34px;box-shadow:0 10px 34px rgba(0,0,0,.08)}
+.csplit{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:start}
+form.ct label{display:block;font-weight:700;margin:20px 0 6px}
+form.ct input,form.ct select,form.ct textarea{width:100%;padding:15px 18px;border:2px solid var(--line);border-radius:12px;font:inherit;margin-top:6px;background:var(--bg);color:var(--ink)}
+form.ct input:focus,form.ct select:focus,form.ct textarea:focus{outline:none;border-color:var(--accent)}
+form.ct .btn{margin-top:26px;border:0;cursor:pointer;font:inherit}
+.fine{color:var(--muted);font-size:.9rem;margin-top:14px}
+.thanks{padding:30px 0;text-align:center}
+.cdetails img{margin-bottom:26px;height:280px;width:100%;object-fit:cover}
+.cdetails h3{margin:22px 0 6px;font-size:1.1rem}.cdetails h3:first-child{margin-top:0}
+.bigphone{font-family:var(--head);font-size:1.7rem;font-weight:800;color:var(--accent)}
+footer{background:var(--footerbg);color:var(--footerink);padding:76px 0 0;margin-top:0}
+.fgrid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:44px;padding-bottom:54px}
+footer h4{margin-bottom:16px;font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+footer a{display:block;padding:5px 0;opacity:.88}footer a:hover{opacity:1;color:var(--accent)}
+footer .logo{margin-bottom:16px}.fabout{opacity:.8;max-width:340px}
+.fbottom{border-top:1px solid rgba(128,128,128,.25);padding:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.9rem;opacity:.9}
+.credit a{display:inline;color:var(--accent);font-weight:700}
+.mobilebar{display:none}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media(max-width:900px){.split,.csplit{grid-template-columns:1fr;gap:40px}.fgrid{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}}
+@media(max-width:720px){
+.menu{position:absolute;top:100%;left:0;right:0;background:var(--headerbg);flex-direction:column;align-items:stretch;padding:10px 24px 26px;gap:6px;display:none;box-shadow:0 24px 40px rgba(0,0,0,.14)}
+.menu.open{display:flex}.menu a{padding:13px 0;border-bottom:1px solid var(--line)}.menu .btn{text-align:center;margin-top:14px}
+.burger{display:block}.section{padding:64px 0}.fgrid{grid-template-columns:1fr}
+.mobilebar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;box-shadow:0 -6px 24px rgba(0,0,0,.18)}
+.mobilebar a{flex:1;text-align:center;padding:17px 8px;font-weight:800;color:#fff;background:var(--deep)}
+.mobilebar a:last-child{background:var(--grad)}body{padding-bottom:56px}}
 
-  /* Nav */
-  .nav{position:sticky;top:0;z-index:50;background:var(--green);box-shadow:0 2px 14px rgba(20,43,34,.25)}
-  .nav-inner{max-width:1120px;margin:0 auto;padding:0 24px;height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-  .logo{display:inline-flex;align-items:center;gap:11px;color:#fff;font-family:'Lora',Georgia,serif;font-size:25px;font-weight:700}
-  .logo span{color:var(--tan)}
-  .logo svg{flex-shrink:0}
-  .nav-links{display:flex;gap:30px;list-style:none;font-weight:600;font-size:15px}
-  .nav-links a{color:#dfe7e1}
-  .nav-links a:hover{color:#fff}
-  .nav-cta{padding:10px 20px;font-size:14px}
-
-  /* Hero */
-  .hero{position:relative;min-height:84vh;display:flex;align-items:center;color:#fff;background:var(--green-dark) url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=1800&auto=format&fit=crop') center/cover no-repeat}
-  .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,43,34,.92) 0%,rgba(20,43,34,.7) 55%,rgba(20,43,34,.4) 100%)}
-  .hero-inner{position:relative;max-width:1120px;margin:0 auto;padding:110px 24px;width:100%}
-  .hero-copy{max-width:640px}
-  .hero-copy .eyebrow{color:var(--tan)}
-  .hero-copy h1{font-size:clamp(40px,6vw,62px);margin-bottom:18px}
-  .hero-copy h1 em{font-style:italic;color:var(--tan)}
-  .hero-copy p{font-size:19px;color:#e6ece8;margin-bottom:32px;max-width:560px}
-  .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
-  .hero-trust{display:flex;gap:30px;flex-wrap:wrap;margin-top:40px;font-size:15px;color:#cdd8d2}
-  .hero-trust strong{color:#fff;display:block;font-family:'Lora',Georgia,serif;font-size:22px}
-
-  /* About */
-  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-  .about-grid img{border-radius:var(--radius);width:100%;height:440px;object-fit:cover}
-  .about-copy p{color:var(--muted);font-size:17px;margin-bottom:14px}
-  .about-quote{font-family:'Lora',Georgia,serif;font-size:23px;font-style:italic;color:var(--green);border-left:3px solid var(--tan);padding-left:20px;margin:24px 0}
-
-  /* Practice */
-  .practice{background:var(--cream)}
-  .practice-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
-  .area{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:0 4px 16px rgba(31,64,51,.06);display:flex;flex-direction:column}
-  .area img{width:100%;height:190px;object-fit:cover}
-  .area-body{padding:26px 26px 28px}
-  .area-body h3{font-size:24px;color:var(--green);margin-bottom:8px}
-  .area-body p{color:var(--muted);font-size:15px;margin-bottom:12px}
-  .area-fee{font-size:14px;font-weight:700;color:var(--tan-dark)}
-
-  /* Why us */
-  .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .why-card{border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;text-align:center}
-  .why-icon{width:56px;height:56px;border-radius:50%;background:var(--cream-dark);display:grid;place-items:center;margin:0 auto 16px}
-  .why-card h3{font-size:21px;color:var(--green);margin-bottom:8px}
-  .why-card p{color:var(--muted);font-size:15px}
-
-  /* Team */
-  .team{background:var(--cream)}
-  .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .member{background:#fff;border-radius:var(--radius);overflow:hidden;text-align:center;box-shadow:0 4px 16px rgba(31,64,51,.05)}
-  .member img{width:100%;height:320px;object-fit:cover}
-  .member-body{padding:24px 22px 28px}
-  .member-body h3{font-size:23px;color:var(--green);margin-bottom:4px}
-  .member-role{color:var(--tan-dark);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}
-  .member-body p{color:var(--muted);font-size:15px}
-
-  /* Reviews */
-  .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .review{border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px}
-  .stars{color:var(--tan);letter-spacing:3px;font-size:17px;margin-bottom:14px}
-  .review blockquote{font-family:'Lora',Georgia,serif;font-size:20px;line-height:1.45;color:var(--green);margin-bottom:18px}
-  .review cite{font-style:normal;font-weight:700;font-size:15px}
-  .review cite span{display:block;font-weight:400;font-size:14px;color:var(--muted)}
-
-  /* CTA band */
-  .cta-band{background:var(--green);color:#fff;text-align:center}
-  .cta-band h2{font-size:clamp(30px,4.2vw,44px);margin-bottom:12px}
-  .cta-band p{color:#cdd8d2;font-size:18px;max-width:600px;margin:0 auto 30px}
-
-  /* Visit */
-  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-  .visit-card{border:1px solid var(--line);border-radius:var(--radius);padding:32px 30px}
-  .visit-card h3{font-size:23px;color:var(--green);margin-bottom:16px}
-  .hours{width:100%;border-collapse:collapse}
-  .hours td{padding:9px 0;border-bottom:1px solid #f0ebdd}
-  .hours td:last-child{text-align:right;font-weight:600}
-  .hours tr:last-child td{border-bottom:none}
-  .contact-line{margin-bottom:16px;color:var(--muted)}
-  .contact-line strong{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--tan-dark);margin-bottom:2px}
-  .contact-line a{font-weight:700;color:var(--green)}
-
-  footer{background:var(--green-dark);color:#a8b8ae;padding:48px 0 28px;font-size:15px;text-align:center}
-  footer .logo{font-size:23px;margin-bottom:10px}
-  footer a{color:var(--tan);font-weight:600}
-  footer a:hover{text-decoration:underline}
-  .footer-bottom{margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);font-size:14px;color:#8fa398}
-
-  @media (max-width:900px){
-    .practice-grid,.why-grid,.team-grid,.reviews-grid{grid-template-columns:1fr 1fr}
-    .about-grid,.visit-grid{grid-template-columns:1fr}
-    .about-grid img{height:320px}
-    .section{padding:64px 0}
-  }
-  @media (max-width:640px){
-    .nav-links{display:none}
-    .practice-grid,.why-grid,.team-grid,.reviews-grid{grid-template-columns:1fr}
-    .hero-inner{padding:84px 24px}
-  }
-</style>
-</head>
-<body>
-
-<header class="nav">
-  <div class="nav-inner">
-    <a href="#" class="logo"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3l9 4v6c0 6.5-3.8 10.6-9 12-5.2-1.4-9-5.5-9-12V7l9-4z" fill="#c8a96a"/><path d="M16 8v14M11 12h10" stroke="#1f4033" stroke-width="2" stroke-linecap="round"/><path d="M16 22l-2.5 3h5L16 22z" fill="#1f4033"/></svg>Westgate <span>Law Firm</span></a>
-    <nav aria-label="Main navigation">
-      <ul class="nav-links">
-        <li><a href="#practice">Practice Areas</a></li>
-        <li><a href="#team">Attorneys</a></li>
-        <li><a href="#reviews">Reviews</a></li>
-        <li><a href="#visit">Contact</a></li>
-      </ul>
-    </nav>
-    <a href="#consult" class="btn btn-tan nav-cta">Free Consultation</a>
-  </div>
-</header>
-
-<section class="hero">
-  <div class="hero-inner">
-    <div class="hero-copy">
-      <p class="eyebrow">Law Firm — Fort Worth, Texas</p>
-      <h1>Straight talk. <em>Strong advocacy.</em> Texas values.</h1>
-      <p>Westgate Law Firm has stood beside Fort Worth families for over 20 years. When life throws you a legal problem, you deserve a lawyer who listens first, explains clearly, and fights hard.</p>
-      <div class="hero-actions">
-        <a href="#consult" class="btn btn-tan">Book a Free Consultation</a>
-        <a href="tel:+18175550205" class="btn btn-outline">Call (817) 555-0205</a>
-      </div>
-      <div class="hero-trust">
-        <div><strong>20+ years</strong><span>Serving Fort Worth</span></div>
-        <div><strong>$95M+</strong><span>Recovered for clients</span></div>
-        <div><strong>4.9 ★</strong><span>430+ client reviews</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <div class="about-grid">
-      <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1200&auto=format&fit=crop" alt="Westgate attorney meeting with a client" loading="lazy">
-      <div class="about-copy">
-        <p class="eyebrow">About Westgate</p>
-        <h2 style="font-size:clamp(30px,4vw,40px);color:var(--green);margin-bottom:16px">A Fort Worth firm built on handshake values.</h2>
-        <p>Westgate Law Firm was founded in 2004 by Tom Westgate, a Fort Worth native who believed legal help should feel like talking to a trusted neighbor — not a billing machine. That spirit still runs the firm today.</p>
-        <p class="about-quote">"We answer our own phones. We return calls the same day. And we never take a case we don't believe in."</p>
-        <p>From our office near Sundance Square, our team of seven attorneys serves families and small businesses across Tarrant County and beyond.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="practice" class="section practice">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Practice Areas</p>
-      <h2>Here when you need us most</h2>
-      <p>Your first consultation is free, and for injury cases you pay nothing unless we win.</p>
-    </div>
-    <div class="practice-grid">
-      <article class="area">
-        <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?q=80&w=1200&auto=format&fit=crop" alt="Driver on the road in Texas" loading="lazy">
-        <div class="area-body">
-          <h3>Personal Injury</h3>
-          <p>Car and truck accidents, motorcycle crashes, and slip-and-fall injuries. We deal with the insurance companies and fight for the full compensation you deserve.</p>
-          <p class="area-fee">No fee unless we win &middot; Free consultation</p>
-        </div>
-      </article>
-      <article class="area">
-        <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&w=1200&auto=format&fit=crop" alt="Courthouse columns" loading="lazy">
-        <div class="area-body">
-          <h3>Criminal Defense</h3>
-          <p>DWI, drug charges, theft, and assault cases. If you or a loved one is facing charges, call us right away — early action makes a real difference.</p>
-          <p class="area-fee">Free case review &middot; 24/7 jail calls answered</p>
-        </div>
-      </article>
-      <article class="area">
-        <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=1200&auto=format&fit=crop" alt="Family spending time together at home" loading="lazy">
-        <div class="area-body">
-          <h3>Family Law</h3>
-          <p>Divorce, child custody, and child support. We work to protect your family and keep things as calm and fair as possible — especially for the kids.</p>
-          <p class="area-fee">Flat-fee uncontested divorce from $1,100</p>
-        </div>
-      </article>
-      <article class="area">
-        <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=1200&auto=format&fit=crop" alt="Signing estate planning documents" loading="lazy">
-        <div class="area-body">
-          <h3>Wills &amp; Estate Planning</h3>
-          <p>Wills, powers of attorney, and simple trusts. Make sure your family is protected and your wishes are clear — it takes less time than you think.</p>
-          <p class="area-fee">Simple will from $300 &middot; Couples package $500</p>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <div class="section-head center">
-      <p class="eyebrow">Why Westgate</p>
-      <h2>The way a law firm should treat you</h2>
-    </div>
-    <div class="why-grid">
-      <div class="why-card">
-        <span class="why-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#a98a4e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
-        <h3>Real people answer</h3>
-        <p>A real person picks up the phone — not a call center, not a robot. And your attorney returns calls the same day.</p>
-      </div>
-      <div class="why-card">
-        <span class="why-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#a98a4e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg></span>
-        <h3>Written fees up front</h3>
-        <p>You get a clear, written fee agreement before any work begins. No hidden charges, no billing surprises.</p>
-      </div>
-      <div class="why-card">
-        <span class="why-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#a98a4e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg></span>
-        <h3>Local, through and through</h3>
-        <p>We live here, our kids go to school here, and we know the Tarrant County courts inside and out.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="team" class="section team">
-  <div class="wrap">
-    <div class="section-head center">
-      <p class="eyebrow">Meet the Attorneys</p>
-      <h2>People you'd trust with your family</h2>
-    </div>
-    <div class="team-grid">
-      <article class="member">
-        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=800&auto=format&fit=crop" alt="Portrait of Tom Westgate, founding partner" loading="lazy">
-        <div class="member-body">
-          <h3>Tom Westgate</h3>
-          <p class="member-role">Founding Partner · Personal Injury</p>
-          <p>A Fort Worth native and TCU graduate. Tom has spent 22 years fighting insurance companies for injured Texans.</p>
-        </div>
-      </article>
-      <article class="member">
-        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=800&auto=format&fit=crop" alt="Portrait of Karen Doyle, partner" loading="lazy">
-        <div class="member-body">
-          <h3>Karen Doyle</h3>
-          <p class="member-role">Partner · Family Law</p>
-          <p>Karen has guided hundreds of families through divorce and custody with patience, honesty, and a steady hand.</p>
-        </div>
-      </article>
-      <article class="member">
-        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=800&auto=format&fit=crop" alt="Portrait of Marcus Bell, partner" loading="lazy">
-        <div class="member-body">
-          <h3>Marcus Bell</h3>
-          <p class="member-role">Partner · Criminal Defense</p>
-          <p>A former prosecutor who now defends the accused. Marcus knows how the other side thinks — and uses it for you.</p>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="reviews" class="section">
-  <div class="wrap">
-    <div class="section-head center">
-      <p class="eyebrow">Client Reviews</p>
-      <h2>What Fort Worth says about Westgate</h2>
-      <p>Rated 4.9 out of 5 from more than 430 reviews on Google.</p>
-    </div>
-    <div class="reviews-grid">
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-        <blockquote>"After my truck accident, Tom handled everything — the insurance, the medical bills, all of it. I never had to worry about a thing, and the settlement was far more than I expected."</blockquote>
-        <cite>James <span>Personal injury client</span></cite>
-      </article>
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-        <blockquote>"Karen got me through the hardest year of my life. She was honest about what to expect, always available, and kept my kids at the center of everything."</blockquote>
-        <cite>Stephanie <span>Family law client</span></cite>
-      </article>
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-        <blockquote>"My son got in trouble and Marcus answered the phone at 10 PM on a Saturday. He had him out and a plan in place by Monday morning. I can't thank him enough."</blockquote>
-        <cite>Richard <span>Criminal defense client</span></cite>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="consult" class="section cta-band">
-  <div class="wrap">
-    <h2>Talk to a lawyer today — free.</h2>
-    <p>Your first consultation is free and confidential. Call now or send us a message, and we'll get back to you the same business day.</p>
-    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
-      <a href="tel:+18175550205" class="btn btn-tan">Call (817) 555-0205</a>
-      <a href="mailto:info@westgatelawfirm.com" class="btn btn-outline">Email the Firm</a>
-    </div>
-  </div>
-</section>
-
-<section id="visit" class="section">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Visit Us</p>
-      <h2>Near Sundance Square, downtown Fort Worth</h2>
-      <p>Free parking in the lot behind the building, and we're a short walk from the Sundance Square garages.</p>
-    </div>
-    <div class="visit-grid">
-      <div class="visit-card">
-        <h3>Office Hours</h3>
-        <table class="hours">
-          <tr><td>Monday – Friday</td><td>8:00 AM – 5:30 PM</td></tr>
-          <tr><td>Saturday</td><td>9:00 AM – 12:00 PM</td></tr>
-          <tr><td>Sunday</td><td>Closed</td></tr>
-        </table>
-        <p style="margin-top:16px;color:var(--muted);font-size:15px">Criminal defense emergencies: our phone line is answered 24 hours a day, 7 days a week.</p>
-      </div>
-      <div class="visit-card">
-        <h3>Location &amp; Contact</h3>
-        <p class="contact-line"><strong>Address</strong>309 West 7th Street, Suite 200<br>Fort Worth, TX 76102</p>
-        <p class="contact-line"><strong>Phone</strong><a href="tel:+18175550205">(817) 555-0205</a></p>
-        <p class="contact-line"><strong>Email</strong><a href="mailto:info@westgatelawfirm.com">info@westgatelawfirm.com</a></p>
-        <p class="contact-line" style="margin-bottom:0"><strong>Parking</strong>Free lot behind the building on 7th Street.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <span class="logo"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3l9 4v6c0 6.5-3.8 10.6-9 12-5.2-1.4-9-5.5-9-12V7l9-4z" fill="#c8a96a"/><path d="M16 8v14M11 12h10" stroke="#1f4033" stroke-width="2" stroke-linecap="round"/><path d="M16 22l-2.5 3h5L16 22z" fill="#1f4033"/></svg> Westgate <span>Law Firm</span></span>
-    <p>309 West 7th Street, Suite 200, Fort Worth, TX 76102 &middot; (817) 555-0205</p>
-    <p class="footer-bottom">&copy; 2026 Westgate Law Firm. All rights reserved. Attorney advertising. Prior results do not guarantee a similar outcome. &middot; Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></p>
-  </div>
-</footer>
-
-</body>
-</html>
+.menu a:not(.btn){padding:9px 18px;border-radius:999px}
+.menu a:not(.btn):after{display:none}
+.menu a.active{background:var(--deep);color:#fff}
+.menu a:not(.btn):hover{background:var(--alt)}
+.hero{padding:70px 0 100px}
+.collage{position:relative;min-height:520px}
+.collage .main{width:82%;height:470px;object-fit:cover}
+.collage .small{position:absolute;right:0;bottom:0;width:52%;height:290px;object-fit:cover;border:8px solid var(--bg)}
+.collage .ratingbadge{position:absolute;left:-8px;bottom:56px;margin:0}
+.ptable{background:var(--card);border-radius:var(--rad);box-shadow:0 10px 34px rgba(0,0,0,.08);overflow:hidden;margin-top:44px}
+.prow{display:flex;justify-content:space-between;gap:24px;padding:28px 34px;border-bottom:1px solid var(--line);transition:.3s}
+.prow:hover{background:var(--alt)}.prow:last-child{border-bottom:0}
+.prow h3{font-size:1.25rem;margin-bottom:6px}.prow p{color:var(--muted);max-width:640px}
+.prow .price{white-space:nowrap;font-size:1.1rem;margin:0}
+.timeline{border-left:3px solid var(--accent);margin:44px 0 0 10px;padding-left:40px}
+.timeline div{position:relative;padding-bottom:38px}
+.timeline div:before{content:'';position:absolute;left:-51px;top:6px;width:19px;height:19px;border-radius:50%;background:var(--grad);border:4px solid var(--bg)}
+.timeline b{font-family:var(--head);font-size:1.3rem;color:var(--accent)}
+.checklist{list-style:none;margin-top:18px}.checklist li{padding:8px 0 8px 34px;position:relative;font-weight:600}
+.checklist li:before{content:'✓';position:absolute;left:0;color:#fff;background:var(--accent);width:23px;height:23px;border-radius:50%;text-align:center;line-height:23px;font-size:.8rem}
+@media(max-width:720px){.collage{min-height:420px}.collage .main{height:360px}.prow{flex-direction:column;gap:8px}}
+</style></head>
+<body><header><div class="wrap navrow">
+<a class="logo" href=""><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lgw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c97b3f"/><stop offset="1" stop-color="#a8542a"/></linearGradient></defs><path d="M32 4l22 8v18c0 15-9.5 25.5-22 30C19.5 55.5 10 45 10 30V12z" fill="url(#lgw)"/><path d="M32 16v26M21 22h22M21 22l-4.5 9h9zM43 22l-4.5 9h9zM26 46h12" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none"/></svg><span class="wordmark">Westgate<small>Law Firm · Fort Worth, TX</small></span></a>
+<nav class="menu"><a href="" class=active>Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a><a class="btn btn-sm" href="tel:+18175550205">Call (817) 555-0205</a></nav>
+<button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></header><main><section class="hero"><div class="wrap split">
+<div class="rv"><p class="eyebrow">Law Firm — Fort Worth, Texas</p>
+<h1>Straight talk. Strong advocacy. Texas values.</h1>
+<p class="lead" style="margin-top:22px">Westgate Law Firm has stood beside Fort Worth families for over 20 years. When life throws you a legal problem, you deserve a lawyer who listens first, explains clearly, and fights hard.</p>
+<div class="btnrow"><a class="btn" href="contact/">Book a Free Consultation →</a><a class="btn" style="background:transparent;color:var(--deep);border:2px solid var(--deep);box-shadow:none" href="tel:+18175550205">Call (817) 555-0205</a></div>
+<p style="margin-top:22px;font-weight:700">No fee unless we win <span style="color:var(--muted);font-weight:600">on injury cases · Criminal defense answered 24/7</span></p></div>
+<div class="collage rv"><img class="main" src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=1200&auto=format&fit=crop" alt="Westgate Law Firm, Fort Worth">
+<img class="small" src="https://images.unsplash.com/photo-1479142506502-19b3a3b7ff33?q=80&w=900&auto=format&fit=crop" alt="Fort Worth, Texas">
+<div class="ratingbadge"><span class="stars">★★★★★</span> 4.9 · 430+ reviews</div></div>
+</div></section>
+<div class="trust wrap"><span>Real people answer the phone</span><span>Written fees up front</span><span>Free first consultation</span><span>Local Tarrant County attorneys</span></div>
+<section class="section alt"><div class="wrap"><div class="stats rv"><div><b data-count="20" data-prefix="" data-suffix="+">0+</b><small>Years serving Fort Worth</small></div><div><b data-count="95" data-prefix="$" data-suffix="M+">$0M+</b><small>Recovered for clients</small></div><div><b data-count="430" data-prefix="" data-suffix="+">0+</b><small>Client reviews</small></div><div><b data-count="7" data-prefix="" data-suffix="">0</b><small>Attorneys on your side</small></div></div></div></section>
+<section class="section"><div class="wrap"><p class="eyebrow rv">Practice Areas</p><h2 class="rv">Here when you need us most</h2>
+<p class="lead rv">Your first consultation is free, and for injury cases you pay nothing unless we win.</p>
+<div class="ptable"><div class="prow rv"><div><h3>Personal Injury</h3><p>Car and truck accidents, motorcycle crashes, and slip-and-fall injuries. We deal with the insurance companies and fight for the full compensation you deserve.</p></div><p class="price">No fee unless we win · Free consultation</p></div><div class="prow rv"><div><h3>Criminal Defense</h3><p>DWI, drug charges, theft, and assault cases. If you or a loved one is facing charges, call us right away — early action makes a real difference.</p></div><p class="price">Free case review · 24/7 jail calls answered</p></div><div class="prow rv"><div><h3>Family Law</h3><p>Divorce, child custody, and child support. We work to protect your family and keep things as calm and fair as possible — especially for the kids.</p></div><p class="price">Flat-fee uncontested divorce from $1,100</p></div><div class="prow rv"><div><h3>Wills & Estate Planning</h3><p>Wills, powers of attorney, and simple trusts. Make sure your family is protected and your wishes are clear — it takes less time than you think.</p></div><p class="price">Simple will from $300 · Couples package $500</p></div></div></div></section>
+<section class="section alt"><div class="wrap split">
+<div class="rv"><p class="eyebrow">Why Westgate</p><h2>The way a law firm should treat you</h2>
+<ul class="checklist"><li>Real people answer — not a call center, not a robot</li><li>Your attorney returns calls the same day</li><li>Clear written fee agreement before any work begins</li><li>We live here and know the Tarrant County courts</li></ul>
+<div class="btnrow"><a class="btn" href="about/">Our Story →</a></div></div>
+<img class="rv" src="https://images.unsplash.com/photo-1512314889357-e157c22f938d?q=80&w=1200&auto=format&fit=crop" alt="Westgate Law Firm, Fort Worth" style="height:440px;width:100%;object-fit:cover">
+</div></section>
+<section class="section"><div class="wrap"><p class="eyebrow rv">Client Reviews</p><h2 class="rv">What Fort Worth says about Westgate</h2>
+<div class="rgrid"><article class="rcard rv"><div class="stars">★★★★★</div><p>“After my truck accident, Tom handled everything — the insurance, the medical bills, all of it. I never had to worry about a thing, and the settlement was far more than I expected.”</p>
+<div class="rwho"><span class="avatar">J</span><div><strong>James R.</strong><small>Personal injury client · Fort Worth</small></div></div></article><article class="rcard rv"><div class="stars">★★★★★</div><p>“Karen got me through the hardest year of my life. She was honest about what to expect, always available, and kept my kids at the center of everything.”</p>
+<div class="rwho"><span class="avatar">S</span><div><strong>Stephanie W.</strong><small>Family law client · Keller</small></div></div></article><article class="rcard rv"><div class="stars">★★★★★</div><p>“My son got in trouble and Marcus answered the phone at 10 PM on a Saturday. He had him out and a plan in place by Monday morning. I can’t thank him enough.”</p>
+<div class="rwho"><span class="avatar">R</span><div><strong>Richard H.</strong><small>Criminal defense client · Arlington</small></div></div></article></div>
+<p class="rv" style="margin-top:36px;font-weight:700">Serving Fort Worth, Arlington, Keller, Burleson, Weatherford and families across Tarrant County.</p></div></section>
+<section class="ctaband rv"><div class="wrap"><h2>Talk to a lawyer today — free.</h2><p>Your first consultation is free and confidential. Call now or send us a message, and we will get back to you the same business day.</p>
+<div class="btnrow"><a class="btn btn-light" href="tel:+18175550205">Call (817) 555-0205 →</a>
+<a class="btn btn-ghost" href="contact/">Send a Message</a></div></div></section></main><footer><div class="wrap fgrid">
+<div><a class="logo" href=""><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lgw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c97b3f"/><stop offset="1" stop-color="#a8542a"/></linearGradient></defs><path d="M32 4l22 8v18c0 15-9.5 25.5-22 30C19.5 55.5 10 45 10 30V12z" fill="url(#lgw)"/><path d="M32 16v26M21 22h22M21 22l-4.5 9h9zM43 22l-4.5 9h9zM26 46h12" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none"/></svg><span class="wordmark">Westgate<small>Law Firm · Fort Worth, TX</small></span></a>
+<p class="fabout">A Fort Worth law firm built on handshake values — personal injury, criminal defense, family law, and wills & estate planning since 2004.</p></div>
+<div><h4>Pages</h4><a href="">Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a></div>
+<div><h4>Practice Areas</h4><a href="services/">Personal Injury</a><a href="services/">Criminal Defense</a><a href="services/">Family Law</a><a href="services/">Wills & Estate Planning</a></div>
+<div><h4>Contact</h4><a href="tel:+18175550205">(817) 555-0205</a><a href="mailto:info@westgatelawfirm.com">info@westgatelawfirm.com</a><p>309 West 7th Street, Suite 200, Fort Worth, TX 76102</p><p>Mon–Fri 8:00 AM – 5:30 PM · Sat 9 AM – 12 PM</p></div>
+</div><div class="wrap fbottom"><p>© 2026 Westgate Law Firm. All rights reserved. Attorney advertising. Prior results do not guarantee a similar outcome.</p><p class="credit">Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a></p></div></footer>
+<div class="mobilebar"><a href="tel:+18175550205">Call Now</a><a href="contact/">Free Consultation</a></div><script>
+var h=document.querySelector('header');addEventListener('scroll',function(){h.classList.toggle('scrolled',scrollY>10)},{passive:true});
+var b=document.querySelector('.burger'),m=document.querySelector('.menu');
+if(b)b.onclick=function(){m.classList.toggle('open');b.classList.toggle('x')};
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+document.querySelectorAll('[data-count]').forEach(function(el){var t=parseFloat(el.dataset.count),s=el.dataset.suffix||'',pre=el.dataset.prefix||'';
+var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){o.disconnect();var st=performance.now();
+(function tick(n){var p=Math.min((n-st)/1400,1);el.textContent=pre+Math.round(t*(1-Math.pow(1-p,3))).toLocaleString()+s;if(p<1)requestAnimationFrame(tick)})(st)}})});o.observe(el)});
+document.querySelectorAll('.faq button').forEach(function(btn){btn.onclick=function(){btn.parentElement.classList.toggle('open')}});
+var f=document.querySelector('form.ct');if(f)f.onsubmit=function(e){e.preventDefault();f.innerHTML='<div class="thanks"><h3>Thank you — message received.</h3><p>An attorney will get back to you within one business day. If your matter is urgent, please call us directly.</p></div>'};
+</script></body></html>

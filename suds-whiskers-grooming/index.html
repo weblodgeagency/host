@@ -1,391 +1,136 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Suds &amp; Whiskers — Pet Grooming in Salt Lake City, Utah</title>
-<meta name="description" content="Suds & Whiskers is a friendly neighborhood pet grooming salon in Salt Lake City. Baths, haircuts, nail trims and de-shedding for dogs and cats — gentle, affordable, and fun.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --teal:#0f766e;
-    --teal-dark:#0b4f49;
-    --teal-light:#e6f4f2;
-    --coral:#f26d4f;
-    --coral-dark:#d95436;
-    --sun:#ffc94d;
-    --cream:#fffdf8;
-    --ink:#26332f;
-    --muted:#64746f;
-    --line:#e4ecea;
-    --radius:20px;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{font-family:'Nunito',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
-  h1,h2,h3{font-family:'Baloo 2',system-ui,sans-serif;line-height:1.15;font-weight:700}
-  a{color:inherit;text-decoration:none}
-  img{display:block;max-width:100%}
-  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-  .section{padding:88px 0}
-  .eyebrow{font-size:13px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--coral-dark);margin-bottom:12px}
-  .section-title{font-size:clamp(31px,4.5vw,44px);color:var(--teal-dark);margin-bottom:14px}
-  .section-sub{color:var(--muted);max-width:640px;font-size:18px}
-  .btn{display:inline-block;padding:15px 30px;border-radius:999px;font-weight:800;font-size:16px;transition:.2s}
-  .btn:hover{transform:translateY(-2px)}
-  .btn-coral{background:var(--coral);color:#fff}
-  .btn-coral:hover{background:var(--coral-dark)}
-  .btn-teal{background:var(--teal);color:#fff}
-  .btn-teal:hover{background:var(--teal-dark)}
-  .btn-white{background:#fff;color:var(--teal-dark)}
-  .btn-white:hover{background:var(--teal-light)}
-
-  /* Nav */
-  .nav{position:sticky;top:0;z-index:100;background:#fff;box-shadow:0 2px 12px rgba(11,79,73,.08)}
-  .nav-inner{max-width:1120px;margin:0 auto;padding:0 24px;height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-  .logo{display:inline-flex;align-items:center;gap:10px;font-family:'Baloo 2',system-ui,sans-serif;font-size:26px;font-weight:800;color:var(--teal-dark)}
-  .logo span{color:var(--coral)}
-  .logo svg{flex-shrink:0}
-  .nav-links{display:flex;gap:30px;list-style:none;font-weight:700;font-size:15.5px;color:var(--ink)}
-  .nav-links a:hover{color:var(--teal)}
-  .nav-cta{padding:12px 24px;font-size:15px}
-
-  /* Hero */
-  .hero{background:var(--teal-light);position:relative;overflow:hidden}
-  .hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:rgba(255,201,77,.35)}
-  .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;max-width:1120px;margin:0 auto;padding:76px 24px;position:relative;z-index:1}
-  .hero h1{font-size:clamp(42px,5.5vw,62px);color:var(--teal-dark);margin-bottom:18px}
-  .hero h1 em{font-style:normal;color:var(--coral)}
-  .hero p{font-size:19px;color:var(--muted);margin-bottom:30px;max-width:500px}
-  .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
-  .hero-note{margin-top:26px;font-weight:700;color:var(--teal-dark);font-size:15.5px}
-  .hero-note span{color:var(--coral-dark)}
-  .hero-imgs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-  .hero-imgs img{width:100%;height:250px;object-fit:cover;border-radius:var(--radius)}
-  .hero-imgs img:first-child{grid-column:span 2;height:280px}
-
-  /* Services */
-  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
-  .service{background:#fff;border:2px solid var(--line);border-radius:var(--radius);padding:28px;transition:.2s}
-  .service:hover{border-color:var(--teal);transform:translateY(-4px);box-shadow:0 14px 30px rgba(15,118,110,.12)}
-  .service-icon{width:56px;height:56px;border-radius:16px;background:var(--teal-light);display:grid;place-items:center;margin-bottom:18px}
-  .service h3{font-size:22px;color:var(--teal-dark);margin-bottom:8px}
-  .service p{color:var(--muted);font-size:15.5px;margin-bottom:16px}
-  .service ul{list-style:none;font-size:14.5px;display:flex;flex-direction:column;gap:5px;margin-bottom:20px}
-  .service li::before{content:"\2713  ";color:var(--teal);font-weight:800}
-  .service-foot{display:flex;justify-content:space-between;align-items:baseline;border-top:2px dashed var(--line);padding-top:16px}
-  .price{font-family:'Baloo 2',system-ui,sans-serif;font-size:27px;font-weight:800;color:var(--coral-dark)}
-  .dur{font-size:13px;font-weight:800;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
-  .services-note{text-align:center;margin-top:28px;color:var(--muted)}
-  .services-note a{color:var(--teal);font-weight:800}
-
-  /* How it works */
-  .steps-section{background:var(--teal);color:#fff}
-  .steps-section .section-title{color:#fff}
-  .steps-section .eyebrow{color:var(--sun)}
-  .steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
-  .step{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:30px 26px;text-align:center}
-  .step-num{width:52px;height:52px;border-radius:50%;background:var(--sun);color:var(--teal-dark);font-family:'Baloo 2',system-ui,sans-serif;font-size:24px;font-weight:800;display:grid;place-items:center;margin:0 auto 18px}
-  .step h3{font-size:21px;margin-bottom:8px}
-  .step p{color:#d5ecea;font-size:15.5px}
-
-  /* About */
-  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-  .about-grid img{border-radius:var(--radius);width:100%;height:440px;object-fit:cover}
-  .about-copy p{color:var(--muted);margin-bottom:16px;font-size:18px}
-  .about-list{list-style:none;margin-top:24px;display:flex;flex-direction:column;gap:12px}
-  .about-list li{font-weight:700;font-size:16.5px;padding-left:34px;position:relative}
-  .about-list li::before{content:"\2713";position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--teal);color:#fff;font-size:14px;display:grid;place-items:center}
-
-  /* Reviews */
-  .reviews-section{background:var(--teal-light)}
-  .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
-  .review{background:#fff;border-radius:var(--radius);padding:30px 26px;box-shadow:0 4px 16px rgba(11,79,73,.06)}
-  .stars{color:var(--sun);letter-spacing:2px;font-size:19px;margin-bottom:14px;text-shadow:0 0 1px #d99e04}
-  .review p{font-size:16.5px;margin-bottom:18px}
-  .review cite{font-style:normal;font-weight:800;color:var(--teal-dark)}
-  .review cite span{display:block;font-weight:600;font-size:14px;color:var(--muted)}
-
-  /* Visit */
-  .visit-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;margin-top:48px}
-  .visit-card{background:#fff;border:2px solid var(--line);border-radius:var(--radius);padding:28px}
-  .visit-card h3{font-size:21px;color:var(--teal-dark);margin-bottom:12px}
-  .visit-card p{font-size:15.5px;color:var(--muted)}
-  .visit-card a{color:var(--coral-dark);font-weight:800}
-  .hours{width:100%;border-collapse:collapse}
-  .hours td{padding:8px 0;border-bottom:1px solid var(--line);color:var(--muted)}
-  .hours td:last-child{text-align:right;color:var(--teal-dark);font-weight:700}
-
-  /* CTA */
-  .cta{background:var(--coral);color:#fff;text-align:center}
-  .cta h2{font-size:clamp(31px,4.5vw,44px);margin-bottom:14px}
-  .cta p{color:#ffe9e2;font-size:18px;max-width:560px;margin:0 auto 30px}
-  .cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-  .cta small{display:block;margin-top:20px;color:#ffd9cf}
-
-  footer{background:var(--teal-dark);color:#a8cfcb;padding:48px 0 30px;font-size:15px}
-  .footer-inner{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.12)}
-  .footer-brand .logo{color:#fff}
-  .footer-brand p{margin-top:10px;max-width:340px}
-  .footer-col h4{color:#fff;font-family:'Nunito',sans-serif;font-size:13px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:12px}
-  .footer-col a{display:block;margin-bottom:8px}
-  .footer-col a:hover{color:var(--sun)}
-  .footer-bottom{padding-top:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-  .footer-bottom a{color:var(--sun);font-weight:700}
-
-  @media (max-width:900px){
-    .hero-grid,.about-grid{grid-template-columns:1fr;gap:36px}
-    .hero-imgs img{height:220px}
-    .hero-imgs img:first-child{height:260px}
-    .services-grid,.steps-grid,.reviews-grid,.visit-grid{grid-template-columns:1fr 1fr}
-    .about-grid img{height:320px}
-    .section{padding:66px 0}
-  }
-  @media (max-width:640px){
-    .nav-links{display:none}
-    .services-grid,.steps-grid,.reviews-grid,.visit-grid{grid-template-columns:1fr}
-    .hero-imgs{grid-template-columns:1fr}
-    .hero-imgs img:first-child{grid-column:span 1}
-  }
-</style>
-</head>
-<body>
-
-<header class="nav">
-  <div class="nav-inner">
-    <a href="#" class="logo"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="5" fill="#0f766e" opacity=".25"/><circle cx="21" cy="9" r="3.5" fill="#0f766e" opacity=".35"/><circle cx="24" cy="18" r="2.5" fill="#f26d4f" opacity=".6"/><ellipse cx="16" cy="22" rx="7" ry="5.5" fill="#0f766e"/><circle cx="10" cy="17" r="2.4" fill="#f26d4f"/><circle cx="16" cy="14.5" r="2.4" fill="#f26d4f"/><circle cx="22" cy="17" r="2.4" fill="#f26d4f"/></svg>Suds <span>&amp;</span> Whiskers</a>
-    <nav aria-label="Main navigation">
-      <ul class="nav-links">
-        <li><a href="#services">Services</a></li>
-        <li><a href="#how">How It Works</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#reviews">Reviews</a></li>
-        <li><a href="#visit">Visit</a></li>
-      </ul>
-    </nav>
-    <a href="#book" class="btn btn-coral nav-cta">Book a Bath</a>
-  </div>
-</header>
-
-<main>
-
-<section class="hero">
-  <div class="hero-grid">
-    <div>
-      <p class="eyebrow">Pet Grooming &middot; Sugar House, Salt Lake City</p>
-      <h1>Happy pets, <em>fresh coats,</em> wagging tails.</h1>
-      <p>A friendly neighborhood grooming salon in Sugar House. Warm baths, gentle hands, and cuts that keep your best friend looking — and feeling — their best.</p>
-      <div class="hero-actions">
-        <a href="#services" class="btn btn-teal">View Services</a>
-        <a href="#book" class="btn btn-coral">Book an Appointment</a>
-      </div>
-      <p class="hero-note">4.9 stars from 400+ reviews &middot; <span>Walk-in nail trims welcome</span></p>
-    </div>
-    <div class="hero-imgs">
-      <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?q=80&w=1200&auto=format&fit=crop" alt="A happy dog smiling after a bath at Suds and Whiskers">
-      <img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?q=80&w=600&auto=format&fit=crop" alt="A cat enjoying a gentle grooming session" loading="lazy">
-      <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?q=80&w=600&auto=format&fit=crop" alt="A freshly groomed pug" loading="lazy">
-    </div>
-  </div>
-</section>
-
-<section id="services" class="section">
-  <div class="wrap">
-    <p class="eyebrow">Services &amp; Pricing</p>
-    <h2 class="section-title">Simple prices, happy pets.</h2>
-    <p class="section-sub">Prices are starting rates for small dogs. Your groomer confirms the exact price before we begin, based on size, coat, and temperament.</p>
-    <div class="services-grid">
-      <article class="service">
-        <div class="service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round"><path d="M12 2.7s6 6.6 6 11a6 6 0 0 1-12 0c0-4.4 6-11 6-11z"/></svg></div>
-        <h3>Full Groom</h3>
-        <p>The whole works: warm bath, haircut, nails, ears, and a finishing spritz.</p>
-        <ul><li>Warm bath &amp; blow-dry</li><li>Breed cut or custom style</li><li>Nail trim &amp; ear cleaning</li></ul>
-        <div class="service-foot"><span class="price">$68</span><span class="dur">from &middot; 2 hrs</span></div>
-      </article>
-      <article class="service">
-        <div class="service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg></div>
-        <h3>Bath &amp; Brush</h3>
-        <p>A deep wash and brush-out for pets who don't need a cut — great between grooms.</p>
-        <ul><li>Oatmeal shampoo &amp; rinse</li><li>Full brush-out</li><li>Nail trim included</li></ul>
-        <div class="service-foot"><span class="price">$42</span><span class="dur">from &middot; 1 hr</span></div>
-      </article>
-      <article class="service">
-        <div class="service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c2-1 3-3 4-6l3-7 3 5 2-3 4 6v5H4z"/></svg></div>
-        <h3>De-Shedding Treatment</h3>
-        <p>A de-shedding bath and blow-out that cuts loose fur around your home by up to 80%.</p>
-        <ul><li>De-shedding shampoo</li><li>Undercoat removal</li><li>Perfect for heavy shedders</li></ul>
-        <div class="service-foot"><span class="price">$52</span><span class="dur">from &middot; 1.5 hrs</span></div>
-      </article>
-      <article class="service">
-        <div class="service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2 5 5 .5-3.8 3.4 1.1 5.1L12 14.5 7.7 17l1.1-5.1L5 8.5 10 8l2-5z"/></svg></div>
-        <h3>Puppy's First Groom</h3>
-        <p>A slow, gentle first visit for puppies under 6 months — treats, praise, and no pressure.</p>
-        <ul><li>Warm bath &amp; gentle dry</li><li>Face, feet &amp; tail tidy</li><li>Nail trim &amp; ear check</li></ul>
-        <div class="service-foot"><span class="price">$38</span><span class="dur">flat &middot; 1 hr</span></div>
-      </article>
-      <article class="service">
-        <div class="service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l4-8 4 5 3-4 3 4 4-6"/><path d="M3 21h18"/></svg></div>
-        <h3>Cat Grooming</h3>
-        <p>Calm, patient grooming for cats in a quiet room — bath, brush, nails, and de-matting.</p>
-        <ul><li>Low-stress handling</li><li>Bath &amp; brush-out</li><li>Nail trim &amp; sanitary trim</li></ul>
-        <div class="service-foot"><span class="price">$62</span><span class="dur">from &middot; 1.5 hrs</span></div>
-      </article>
-      <article class="service">
-        <div class="service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
-        <h3>Nail Trim &amp; Grind</h3>
-        <p>Quick and careful — trim plus a smooth grind finish. Walk-ins welcome, in and out in 15 minutes.</p>
-        <ul><li>Trim &amp; smooth grind</li><li>Paw balm finish</li><li>Walk-ins welcome</li></ul>
-        <div class="service-foot"><span class="price">$18</span><span class="dur">flat &middot; 15 min</span></div>
-      </article>
-    </div>
-    <p class="services-note">Large breeds and long coats may cost a little more — <a href="tel:+18015550124">call (801) 555-0124</a> for an exact quote.</p>
-  </div>
-</section>
-
-<section id="how" class="section steps-section">
-  <div class="wrap">
-    <p class="eyebrow">How It Works</p>
-    <h2 class="section-title">Easy as one, two, three.</h2>
-    <div class="steps-grid">
-      <div class="step">
-        <div class="step-num">1</div>
-        <h3>Book in a minute</h3>
-        <p>Call, text, or email us. Tell us about your pet — size, coat, and any quirks — and we'll find a time that works.</p>
-      </div>
-      <div class="step">
-        <div class="step-num">2</div>
-        <h3>Drop off &amp; relax</h3>
-        <p>Drop your pet off and go enjoy Sugar House. We'll text you a photo mid-groom so you can see how they're doing.</p>
-      </div>
-      <div class="step">
-        <div class="step-num">3</div>
-        <h3>Pick up a happy pet</h3>
-        <p>We text you the moment your pet is ready. Pick up a fresh, fluffy, very good dog — or cat.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="about" class="section">
-  <div class="wrap">
-    <div class="about-grid">
-      <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?q=80&w=1200&auto=format&fit=crop" alt="A dog cuddling with its owner after a visit to Suds and Whiskers" loading="lazy">
-      <div class="about-copy">
-        <p class="eyebrow">Our Salon</p>
-        <h2 class="section-title">Your neighborhood groomer.</h2>
-        <p>Suds &amp; Whiskers started in 2020 as a two-person shop in Sugar House, and we've grown the old-fashioned way: one happy pet at a time. We know most of our regulars by name — the pets and the people.</p>
-        <p>Our groomers are certified, patient, and genuinely love animals. We take extra time with nervous pets, senior dogs, and cats with strong opinions. No pet is ever rushed through.</p>
-        <ul class="about-list">
-          <li>Certified groomers, pet first-aid trained</li>
-          <li>Gentle, hypoallergenic products</li>
-          <li>Photo text updates during every groom</li>
-          <li>Loyalty card — every 10th groom is free</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="reviews" class="section reviews-section">
-  <div class="wrap">
-    <p class="eyebrow">Pet Parent Reviews</p>
-    <h2 class="section-title">Salt Lake City's pets approve.</h2>
-    <div class="reviews-grid">
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p>&ldquo;Our corgi used to hate bath time. Now he drags us to the door at Suds &amp; Whiskers. The groomers are so kind with him — and the photo updates are the best.&rdquo;</p>
-        <cite>Emily <span>Biscuit the corgi &middot; Sugar House</span></cite>
-      </article>
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p>&ldquo;Fair prices, no upselling, and my husky comes home looking amazing. The de-shedding treatment cut the fur in our house in half. Highly recommend.&rdquo;</p>
-        <cite>Josh <span>Willow the husky &middot; Millcreek</span></cite>
-      </article>
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p>&ldquo;They groomed my very grumpy senior cat with so much patience. She came home relaxed and beautiful — and I got a cute photo of her mid-bath.&rdquo;</p>
-        <cite>Rachel <span>Pepper the cat &middot; Holladay</span></cite>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="visit" class="section">
-  <div class="wrap">
-    <p class="eyebrow">Visit Us</p>
-    <h2 class="section-title">Find us in Sugar House.</h2>
-    <div class="visit-grid">
-      <div class="visit-card">
-        <h3>Location</h3>
-        <p>Suds &amp; Whiskers<br>2148 S 1100 East<br>Salt Lake City, UT 84106<br><br>Free parking in the lot out front.</p>
-      </div>
-      <div class="visit-card">
-        <h3>Contact</h3>
-        <p><a href="tel:+18015550124">(801) 555-0124</a><br><a href="mailto:hello@sudsandwhiskers.com">hello@sudsandwhiskers.com</a></p>
-        <p style="margin-top:12px">Text us a photo of your pet for a quick price estimate — we reply within the hour during open hours.</p>
-      </div>
-      <div class="visit-card">
-        <h3>Opening Hours</h3>
-        <table class="hours">
-          <tr><td>Monday – Friday</td><td>8:00 AM – 6:00 PM</td></tr>
-          <tr><td>Saturday</td><td>9:00 AM – 5:00 PM</td></tr>
-          <tr><td>Sunday</td><td>Closed</td></tr>
-        </table>
-        <p style="margin-top:12px">Nail trims are walk-in only, no appointment needed.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="book" class="section cta">
-  <div class="wrap">
-    <h2>Time for a bath day?</h2>
-    <p>Book by phone, text, or email — we'll find a time that suits your pet. First-time clients get a free nail trim with any full groom.</p>
-    <div class="cta-actions">
-      <a href="tel:+18015550124" class="btn btn-white">Call (801) 555-0124</a>
-      <a href="mailto:hello@sudsandwhiskers.com" class="btn btn-teal">Email to Book</a>
-    </div>
-    <small>Please bring vaccination records for your pet's first visit. We groom dogs and cats of all sizes and temperaments.</small>
-  </div>
-</section>
-
-</main>
-
-<footer>
-  <div class="wrap">
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <span class="logo"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="5" fill="#ffc94d" opacity=".5"/><circle cx="21" cy="9" r="3.5" fill="#ffc94d" opacity=".6"/><circle cx="24" cy="18" r="2.5" fill="#f26d4f" opacity=".7"/><ellipse cx="16" cy="22" rx="7" ry="5.5" fill="#ffc94d"/><circle cx="10" cy="17" r="2.4" fill="#f26d4f"/><circle cx="16" cy="14.5" r="2.4" fill="#f26d4f"/><circle cx="22" cy="17" r="2.4" fill="#f26d4f"/></svg>Suds <span>&amp;</span> Whiskers</span>
-        <p>A friendly neighborhood pet grooming salon in Sugar House, Salt Lake City. Happy pets, fresh coats, wagging tails.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Explore</h4>
-        <a href="#services">Services</a>
-        <a href="#how">How It Works</a>
-        <a href="#about">About</a>
-        <a href="#reviews">Reviews</a>
-      </div>
-      <div class="footer-col">
-        <h4>Contact</h4>
-        <a href="tel:+18015550124">(801) 555-0124</a>
-        <a href="mailto:hello@sudsandwhiskers.com">hello@sudsandwhiskers.com</a>
-        <a href="#visit">2148 S 1100 E, Salt Lake City, UT 84106</a>
-      </div>
-      <div class="footer-col">
-        <h4>Hours</h4>
-        <a href="#visit">Mon – Fri: 8 AM – 6 PM</a>
-        <a href="#visit">Saturday: 9 AM – 5 PM</a>
-        <a href="#visit">Sunday: Closed</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>&copy; 2026 Suds &amp; Whiskers Pet Grooming, Salt Lake City UT. All rights reserved.</span>
-      <span>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></span>
-    </div>
-  </div>
-</footer>
-
-</body>
-</html>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Suds &amp; Whiskers — Pet Grooming in Salt Lake City, Utah</title><meta name="description" content="Suds &amp; Whiskers — friendly pet grooming in Sugar House, Salt Lake City. 4.9 stars from 400+ reviews. Call (801) 555-0124.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:'DM Sans',system-ui,sans-serif;color:#33302b;background:#fffaf4;line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:'DM Serif Display',serif;line-height:1.1;color:#173f3a;font-weight:400}h1{font-size:clamp(2.9rem,7vw,5.2rem)}h2{font-size:clamp(2.1rem,4.5vw,3.1rem);margin:.4rem 0 1rem}h3{font-size:1.45rem}
+.wrap{max-width:min(94%,1680px);margin:0 auto;padding:0 24px}.eyebrow{text-transform:uppercase;letter-spacing:.2em;font-size:.78rem;font-weight:700;color:#e0643c}
+.btn{display:inline-block;background:linear-gradient(135deg,#f07a52,#e0643c);color:#fff;padding:16px 32px;border-radius:999px;font-weight:700;text-decoration:none;transition:.3s;box-shadow:0 12px 28px rgba(224,100,60,.35);border:0;cursor:pointer;font-size:1rem}
+.btn:hover{transform:translateY(-3px);box-shadow:0 18px 36px rgba(224,100,60,.45)}.btn.teal{background:linear-gradient(135deg,#1f6a61,#173f3a);box-shadow:0 12px 28px rgba(23,63,58,.3)}
+header{position:sticky;top:0;z-index:50;background:rgba(255,250,244,.95);backdrop-filter:blur(8px);transition:.3s}header.scrolled{box-shadow:0 8px 30px rgba(23,63,58,.14)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:min(94%,1680px);margin:0 auto;gap:16px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}.logo svg{width:52px;height:52px;flex:none}
+.wordmark{font-family:'DM Serif Display',serif;font-size:1.5rem;color:#173f3a;line-height:1}.wordmark small{display:block;font-family:'DM Sans',sans-serif;font-size:.62rem;letter-spacing:.28em;text-transform:uppercase;color:#e0643c;margin-top:4px;font-weight:700}
+.pill-nav{display:flex;background:#fff;border:2px solid #f3e4d3;border-radius:999px;padding:5px;gap:2px}
+.pill-nav a{padding:9px 20px;border-radius:999px;color:#33302b;text-decoration:none;font-weight:600;transition:.25s}
+.pill-nav a:hover{background:#fdf0e4}.pill-nav a.active{background:#173f3a;color:#fff}
+.nav .btn{padding:12px 26px}
+.burger{display:none;background:none;border:0;font-size:1.8rem;color:#173f3a;cursor:pointer}
+.mobile-menu{display:none;flex-direction:column;background:#fff;padding:12px 24px 20px;box-shadow:0 20px 40px rgba(0,0,0,.12)}
+.mobile-menu.open{display:flex}.mobile-menu a{padding:13px 0;border-bottom:1px solid #f3e4d3;color:#173f3a;text-decoration:none;font-weight:700;font-size:1.05rem}
+.hero{padding:70px 0 90px;position:relative;overflow:hidden}
+.hero:before{content:'';position:absolute;width:560px;height:560px;border-radius:50%;background:#fdeadd;top:-220px;right:-160px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center;position:relative}
+.hero p.lead{font-size:1.22rem;color:#5c574e;margin:24px 0 34px;max-width:33rem}
+.hero-ctas{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.hero-rating{display:flex;gap:12px;align-items:center;margin-top:30px;font-weight:600;color:#173f3a}.stars{color:#f0a13c;letter-spacing:2px}
+.collage{position:relative;height:560px}
+.collage img.main{width:82%;height:470px;object-fit:cover;border-radius:30px;box-shadow:0 30px 60px rgba(23,63,58,.25)}
+.collage img.small{position:absolute;right:0;bottom:0;width:52%;height:300px;object-fit:cover;border-radius:24px;border:8px solid #fffaf4;box-shadow:0 24px 48px rgba(23,63,58,.28)}
+.float-card{position:absolute;left:-14px;bottom:56px;background:#fff;border-radius:18px;padding:16px 22px;box-shadow:0 18px 40px rgba(0,0,0,.15)}
+.float-card strong{font-family:'DM Serif Display',serif;font-size:1.9rem;color:#173f3a;display:block;line-height:1}.float-card small{color:#8a8478;font-weight:600}
+section{padding:86px 0}.section-head{max-width:44rem;margin-bottom:48px}.section-head p{color:#5c574e;font-size:1.08rem}
+.trust{background:#173f3a;color:#e6f0ec}.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-top:30px;padding-bottom:30px;text-align:center}
+.trust div{font-weight:700}.trust span{display:block;font-size:1.5rem;margin-bottom:6px;color:#f5b18f}
+.price-table{background:#fff;border-radius:26px;box-shadow:0 16px 44px rgba(23,63,58,.1);padding:14px 40px}
+.price-row{display:grid;grid-template-columns:1fr auto;gap:8px 24px;padding:26px 0;border-bottom:2px dotted #ecd9c4;align-items:baseline}
+.price-row:last-child{border-bottom:0}.price-row h3{font-size:1.4rem}
+.price-row .dots{border-bottom:2px dotted #d8c3a5;height:1px}
+.price-row .price{font-family:'DM Serif Display',serif;font-size:2rem;color:#e0643c;white-space:nowrap}
+.price-row p{grid-column:1/-1;color:#5c574e;max-width:44rem}.price-row ul{grid-column:1/-1;list-style:none;display:flex;flex-wrap:wrap;gap:8px 26px}
+.price-row li{padding-left:24px;position:relative;font-weight:500}.price-row li:before{content:'✓';position:absolute;left:0;color:#1f6a61;font-weight:700}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}.step{background:#fff;border-radius:24px;padding:38px;box-shadow:0 10px 30px rgba(23,63,58,.08);transition:.35s}
+.step:hover{transform:translateY(-7px)}.step-num{width:58px;height:58px;border-radius:50%;background:linear-gradient(135deg,#f07a52,#e0643c);color:#fff;font-family:'DM Serif Display',serif;font-size:1.6rem;display:flex;align-items:center;justify-content:center}
+.step h3{margin:20px 0 10px}.step p{color:#5c574e}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}.split img{width:100%;height:480px;object-fit:cover;border-radius:28px;box-shadow:0 26px 54px rgba(23,63,58,.22)}
+.split p{color:#5c574e;margin-bottom:18px;font-size:1.07rem}
+.checklist{list-style:none;margin:22px 0}.checklist li{padding:9px 0 9px 34px;position:relative;font-weight:500}
+.checklist li:before{content:'✓';position:absolute;left:0;top:8px;width:23px;height:23px;border-radius:50%;background:#1f6a61;color:#fff;font-size:.8rem;display:flex;align-items:center;justify-content:center}
+.stats{background:#fdeadd}.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.stat strong{font-family:'DM Serif Display',serif;font-size:3rem;color:#173f3a;display:block}.stat span{color:#8a6f5c;font-weight:600}
+.timeline{position:relative;max-width:760px;margin:0 auto;padding-left:38px}
+.timeline:before{content:'';position:absolute;left:11px;top:8px;bottom:8px;width:3px;background:linear-gradient(#f07a52,#1f6a61);border-radius:3px}
+.t-item{position:relative;padding-bottom:40px}.t-item:before{content:'';position:absolute;left:-38px;top:6px;width:25px;height:25px;border-radius:50%;background:#fff;border:6px solid #e0643c}
+.t-item h3{margin-bottom:8px}.t-item p{color:#5c574e}.t-year{font-weight:700;color:#e0643c;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.review{background:#fff;border-radius:24px;padding:34px;box-shadow:0 10px 30px rgba(23,63,58,.08);transition:.35s}.review:hover{transform:translateY(-6px)}
+.review p{color:#4c473f;margin:16px 0 24px}.reviewer{display:flex;gap:14px;align-items:center}
+.avatar{width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,#f07a52,#1f6a61);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'DM Serif Display',serif;font-size:1.3rem;flex:none}
+.reviewer small{display:block;color:#9a948a}
+.faq-item{background:#fff;border-radius:16px;margin-bottom:14px;box-shadow:0 8px 24px rgba(23,63,58,.07);overflow:hidden}
+.faq-q{width:100%;background:none;border:0;padding:22px 26px;font-size:1.06rem;font-weight:700;color:#173f3a;display:flex;justify-content:space-between;cursor:pointer;text-align:left;font-family:'DM Sans',sans-serif}
+.faq-q span{color:#e0643c;font-size:1.4rem;transition:.3s}.faq-item.open .faq-q span{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s}.faq-item.open .faq-a{max-height:220px}.faq-a p{padding:0 26px 24px;color:#5c574e}
+.cta{background:linear-gradient(135deg,#1f6a61,#173f3a);color:#fff;text-align:center;border-radius:32px;padding:76px 32px}
+.cta h2{color:#fff}.cta p{color:#cfe2dc;max-width:38rem;margin:0 auto 34px;font-size:1.12rem}
+.page-hero{padding:74px 0 16px}.page-hero p{color:#5c574e;font-size:1.16rem;max-width:42rem;margin-top:16px}
+form.book{background:#fff;border-radius:26px;padding:40px;box-shadow:0 16px 44px rgba(23,63,58,.13)}
+form.book label{display:block;font-weight:700;color:#173f3a;margin-bottom:20px}
+form.book input,form.book select,form.book textarea{width:100%;margin-top:8px;padding:15px 18px;border:2px solid #f3e4d3;border-radius:14px;font-size:1rem;font-family:'DM Sans',sans-serif;background:#fffaf4;transition:.25s}
+form.book input:focus,form.book select:focus,form.book textarea:focus{outline:0;border-color:#e0643c;background:#fff}
+.form-note{margin-top:18px;color:#8a8478}.form-note a{color:#173f3a;font-weight:700}.thanks{text-align:center;padding:30px 10px}.thanks p{color:#5c574e;margin-top:12px}
+.details h3{margin:28px 0 10px}.details h3:first-child{margin-top:0}.details p{color:#5c574e;margin-bottom:10px}
+.big-phone{font-family:'DM Serif Display',serif;font-size:2rem;color:#173f3a;text-decoration:none}
+.hours{list-style:none}.hours li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #f3e4d3;max-width:26rem}
+.guarantee{background:#fff;border:2px dashed #f0b795;border-radius:24px;padding:34px;text-align:center}
+.guarantee h3{margin-bottom:10px}.guarantee p{color:#5c574e;max-width:36rem;margin:0 auto}
+footer{background:#102e2a;color:#bcd2cb;padding:74px 0 0}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:46px;padding-bottom:52px}
+footer h4{color:#fff;font-family:'DM Serif Display',serif;font-size:1.2rem;margin-bottom:18px;font-weight:400}
+footer a{color:#bcd2cb;text-decoration:none;display:block;padding:5px 0}footer a:hover{color:#f5b18f}
+.foot-logo .wordmark{color:#fff}.foot-tag{margin-top:18px;color:#8fb0a6;max-width:22rem}.foot-area{margin-top:12px;color:#8fb0a6}
+.foot-base{border-top:1px solid rgba(255,255,255,.12);padding-top:24px;padding-bottom:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.94rem}
+.foot-base a{display:inline;color:#f5b18f;font-weight:700}
+.mobile-bar{display:none}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){.pill-nav{display:none}.burger{display:block}.hero-grid,.split{grid-template-columns:1fr}.collage{height:440px}.collage img.main{height:360px}.collage img.small{height:230px}
+.steps,.review-grid{grid-template-columns:1fr}.trust .wrap,.stats .wrap{grid-template-columns:repeat(2,1fr)}.foot-grid{grid-template-columns:1fr 1fr}
+section{padding:62px 0}.price-table{padding:8px 24px}.mobile-bar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;background:#173f3a;padding:12px;gap:12px}
+.mobile-bar a{flex:1;text-align:center;color:#fff;text-decoration:none;font-weight:700;padding:14px;border-radius:999px;border:2px solid rgba(255,255,255,.35)}
+.mobile-bar .mb-book{background:linear-gradient(135deg,#f07a52,#e0643c);border:0}body{padding-bottom:76px}}</style></head><body>
+<header><div class="nav"><a class="logo" href="./"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="swg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f07a52"/><stop offset="1" stop-color="#1f6a61"/></linearGradient></defs><rect x="3" y="3" width="58" height="58" rx="17" fill="url(#swg)"/><g fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><circle cx="21" cy="17" r="4.4"/><circle cx="33" cy="12.5" r="3.2"/><circle cx="44" cy="17" r="4.8"/></g><g fill="#fff"><path d="M18 30l-3.4-8.6c-.4-1 .7-1.9 1.6-1.3L23 24zM46 30l3.4-8.6c.4-1-.7-1.9-1.6-1.3L41 24z"/><ellipse cx="32" cy="39" rx="14.5" ry="12"/></g><g fill="#173f3a"><circle cx="26.5" cy="37" r="2.1"/><circle cx="37.5" cy="37" r="2.1"/><path d="M30 42.5h4l-2 2.6z"/></g><g stroke="#173f3a" stroke-width="1.7" stroke-linecap="round"><path d="M14 40l7 1.4M14.8 45l6.6-1M50 40l-7 1.4M49.2 45l-6.6-1"/></g></svg><span class="wordmark">Suds &amp; Whiskers<small>Pet Grooming · Sugar House</small></span></a><nav class="pill-nav"><a href="./" class=active>Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a></nav><a class="btn" href="contact/">Book a Bath</a>
+<button class="burger" aria-label="Menu">&#9776;</button></div><nav class="mobile-menu"><a href="./">Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a><a href="contact/">Book a Bath</a></nav></header>
+<section class="hero"><div class="wrap hero-grid"><div>
+<p class="eyebrow">Pet Grooming · Sugar House, Salt Lake City</p><h1>Happy pets, fresh coats, wagging tails.</h1><p class="lead">A friendly neighborhood grooming salon in Sugar House. Warm baths, gentle hands, and cuts that keep your best friend looking — and feeling — their best.</p>
+<div class="hero-ctas"><a class="btn" href="contact/">Book an Appointment &rarr;</a><a class="btn teal" href="services/">View Services</a></div>
+<div class="hero-rating"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>4.9 from 400+ reviews · Walk-in nail trims welcome</span></div></div>
+<div class="collage"><img class="main" src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?q=80&w=1600&auto=format&fit=crop" alt="A freshly groomed happy dog at Suds &amp; Whiskers">
+<img class="small" src="https://images.unsplash.com/photo-1561037404-61cd46aa615b?q=80&w=1600&auto=format&fit=crop" alt="A puppy enjoying its first groom">
+<div class="float-card"><strong>4.9 &#9733;</strong><small>400+ happy reviews</small></div></div></div></section>
+<div class="trust"><div class="wrap"><div><span>&#10003;</span>Walk-in nail trims</div><div><span>&#10003;</span>Certified groomers</div><div><span>&#10003;</span>Photo text updates</div><div><span>&#10003;</span>Loyalty card — 10th free</div></div></div>
+<section><div class="wrap"><div class="section-head reveal"><p class="eyebrow">Services &amp; Pricing</p><h2>Simple prices, happy pets.</h2>
+<p>Prices are starting rates for small dogs. Your groomer confirms the exact price before we begin, based on size, coat, and temperament.</p></div>
+<div class="price-table"><div class="price-row reveal"><h3>Full Groom</h3><span class="price">$68</span><p>The whole works: warm bath, haircut, nails, ears, and a finishing spritz.</p><ul><li>Warm bath &amp; blow-dry</li><li>Breed cut or custom style</li><li>Nail trim &amp; ear cleaning</li></ul></div><div class="price-row reveal"><h3>Bath &amp; Brush</h3><span class="price">$42</span><p>A deep wash and brush-out for pets who don&rsquo;t need a cut — great between grooms.</p><ul><li>Oatmeal shampoo &amp; rinse</li><li>Full brush-out</li><li>Nail trim included</li></ul></div><div class="price-row reveal"><h3>De-Shedding Treatment</h3><span class="price">$52</span><p>A de-shedding bath and blow-out that cuts loose fur around your home by up to 80%.</p><ul><li>De-shedding shampoo</li><li>Undercoat removal</li><li>Perfect for heavy shedders</li></ul></div><div class="price-row reveal"><h3>Puppy&rsquo;s First Groom</h3><span class="price">$38</span><p>A slow, gentle first visit for puppies under 6 months — treats, praise, and no pressure.</p><ul><li>Warm bath &amp; gentle dry</li><li>Face, feet &amp; tail tidy</li><li>Nail trim &amp; ear check</li></ul></div><div class="price-row reveal"><h3>Cat Grooming</h3><span class="price">$62</span><p>Calm, patient grooming for cats in a quiet room — bath, brush, nails, and de-matting.</p><ul><li>Low-stress handling</li><li>Bath &amp; brush-out</li><li>Nail trim &amp; sanitary trim</li></ul></div><div class="price-row reveal"><h3>Nail Trim &amp; Grind</h3><span class="price">$18</span><p>Quick and careful — trim plus a smooth grind finish. Walk-ins welcome, in and out in 15 minutes.</p><ul><li>Trim &amp; smooth grind</li><li>Paw balm finish</li><li>Walk-ins welcome</li></ul></div></div>
+<p style="margin-top:30px" class="reveal">Large breeds and long coats may cost a little more — call <a href="tel:+18015550124"><strong>(801) 555-0124</strong></a> for an exact quote.</p></div></section>
+<section style="background:#fff"><div class="wrap"><div class="section-head reveal"><p class="eyebrow">How It Works</p><h2>Easy as one, two, three.</h2></div>
+<div class="steps"><div class="step reveal"><div class="step-num">1</div><h3>Book in a minute</h3><p>Call, text, or email us. Tell us about your pet — size, coat, and any quirks — and we will find a time that works.</p></div>
+<div class="step reveal"><div class="step-num">2</div><h3>Drop off &amp; relax</h3><p>Drop your pet off and go enjoy Sugar House. We will text you a photo mid-groom so you can see how they are doing.</p></div>
+<div class="step reveal"><div class="step-num">3</div><h3>Pick up a happy pet</h3><p>We text you the moment your pet is ready. Pick up a fresh, fluffy, very good dog — or cat.</p></div></div></div></section>
+<section><div class="wrap split"><img class="reveal" src="https://images.unsplash.com/photo-1570824104453-508955ab713e?q=80&w=1600&auto=format&fit=crop" alt="A happy dog fresh from a gentle groom">
+<div class="reveal"><p class="eyebrow">Our Salon</p><h2>Your neighborhood groomer.</h2><p>Suds &amp; Whiskers started in 2020 as a two-person shop in Sugar House, and we&rsquo;ve grown the old-fashioned way: one happy pet at a time. We know most of our regulars by name — the pets and the people.</p>
+<ul class="checklist"><li>Certified groomers, pet first-aid trained</li><li>Gentle, hypoallergenic products</li><li>Photo text updates during every groom</li><li>Loyalty card — every 10th groom is free</li></ul>
+<a class="btn" href="about/">Meet the Salon &rarr;</a></div></div></section>
+<section class="stats" style="padding:64px 0"><div class="wrap"><div class="stat reveal"><strong data-count="5" data-suffix="">0</strong><span>years in Sugar House</span></div><div class="stat reveal"><strong data-count="400" data-suffix="+">0</strong><span>five-star reviews</span></div><div class="stat reveal"><strong data-count="4.9" data-suffix="">0</strong><span>average rating</span></div><div class="stat reveal"><strong>10th</strong><span>groom free, every time</span></div></div></section>
+<section><div class="wrap"><div class="section-head reveal"><p class="eyebrow">Pet Parent Reviews</p><h2>Salt Lake City&rsquo;s pets approve.</h2></div>
+<div class="review-grid"><article class="review reveal"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Our corgi used to hate bath time. Now he drags us to the door at Suds &amp; Whiskers. The groomers are so kind with him — and the photo updates are the best.&rdquo;</p><div class="reviewer"><span class="avatar">E</span><span><strong>Emily T.</strong><small>Biscuit the corgi · Sugar House</small></span></div></article><article class="review reveal"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Fair prices, no upselling, and my husky comes home looking amazing. The de-shedding treatment cut the fur in our house in half. Highly recommend.&rdquo;</p><div class="reviewer"><span class="avatar">J</span><span><strong>Josh P.</strong><small>Willow the husky · Millcreek</small></span></div></article><article class="review reveal"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;They groomed my very grumpy senior cat with so much patience. She came home relaxed and beautiful — and I got a cute photo of her mid-bath.&rdquo;</p><div class="reviewer"><span class="avatar">R</span><span><strong>Rachel M.</strong><small>Pepper the cat · Holladay</small></span></div></article></div>
+<p style="margin-top:36px" class="reveal"><a class="btn teal" href="reviews/">Read All Reviews &rarr;</a></p></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="cta reveal"><h2>Time for a bath day?</h2>
+<p>Loyalty card: every 10th groom is free. Serving Sugar House, Millcreek, Holladay, East Millcreek, Liberty Wells, 9th &amp; 9th, The Avenues, Murray.</p><a class="btn" href="tel:+18015550124">Call (801) 555-0124</a></div></div></section>
+<footer><div class="wrap foot-grid">
+<div><a class="logo foot-logo" href="./"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="swg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f07a52"/><stop offset="1" stop-color="#1f6a61"/></linearGradient></defs><rect x="3" y="3" width="58" height="58" rx="17" fill="url(#swg)"/><g fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><circle cx="21" cy="17" r="4.4"/><circle cx="33" cy="12.5" r="3.2"/><circle cx="44" cy="17" r="4.8"/></g><g fill="#fff"><path d="M18 30l-3.4-8.6c-.4-1 .7-1.9 1.6-1.3L23 24zM46 30l3.4-8.6c.4-1-.7-1.9-1.6-1.3L41 24z"/><ellipse cx="32" cy="39" rx="14.5" ry="12"/></g><g fill="#173f3a"><circle cx="26.5" cy="37" r="2.1"/><circle cx="37.5" cy="37" r="2.1"/><path d="M30 42.5h4l-2 2.6z"/></g><g stroke="#173f3a" stroke-width="1.7" stroke-linecap="round"><path d="M14 40l7 1.4M14.8 45l6.6-1M50 40l-7 1.4M49.2 45l-6.6-1"/></g></svg><span class="wordmark">Suds &amp; Whiskers<small>Pet Grooming · Sugar House</small></span></a><p class="foot-tag">A friendly neighborhood grooming salon in Sugar House. Warm baths, gentle hands, and cuts that keep your best friend looking — and feeling — their best.</p></div>
+<div><h4>Explore</h4><a href="./">Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a></div>
+<div><h4>Contact</h4><a href="tel:+18015550124">(801) 555-0124</a><a href="mailto:hello@sudsandwhiskers.com">hello@sudsandwhiskers.com</a><p>2148 S 1100 East, Salt Lake City, UT 84106</p></div>
+<div><h4>Hours</h4><p>Monday – Friday: 8:00 AM – 6:00 PM<br>Saturday: 9:00 AM – 5:00 PM<br>Sunday: Closed</p><p class="foot-area">Serving Sugar House, Millcreek, Holladay, East Millcreek &amp; nearby.</p></div>
+</div><div class="wrap foot-base"><span>&copy; 2026 Suds &amp; Whiskers, Salt Lake City. All rights reserved.</span>
+<span>Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a></span></div></footer>
+<div class="mobile-bar"><a href="tel:+18015550124">Call (801) 555-0124</a><a class="mb-book" href="contact/">Book a Groom</a></div>
+<script>
+var hdr=document.querySelector('header');addEventListener('scroll',function(){hdr.classList.toggle('scrolled',scrollY>10)},{passive:true});
+var burger=document.querySelector('.burger'),menu=document.querySelector('.mobile-menu');
+if(burger){burger.addEventListener('click',function(){menu.classList.toggle('open')})}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);var el=e.target,end=parseFloat(el.dataset.count),dec=(el.dataset.count.split('.')[1]||'').length,suf=el.dataset.suffix||'',t0=null;function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1400,1);el.textContent=(end*(1-Math.pow(1-p,3))).toFixed(dec)+suf;if(p<1)requestAnimationFrame(step)}requestAnimationFrame(step)})},{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(function(el){cio.observe(el)});
+document.querySelectorAll('.faq-q').forEach(function(q){q.addEventListener('click',function(){q.parentElement.classList.toggle('open')})});
+var form=document.querySelector('form.book');if(form){form.addEventListener('submit',function(ev){ev.preventDefault();form.innerHTML='<div class="thanks"><h3>Thank you!</h3><p>Your request is in. We will call or text you shortly during open hours to confirm your pet&rsquo;s appointment.</p></div>'})}
+</script></body></html>

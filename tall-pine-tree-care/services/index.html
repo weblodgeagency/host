@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services — Tall Pine Tree Care, Denver, CO</title>
+<meta name="description" content="Tall Pine Tree Care — tree service in Denver, CO. Tall Pine Tree Care prunes, removes and protects Front Range trees — from storm-damaged cottonwoods to prized blue spruce — safely, cleanly and fully insured.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+.wrap{width:min(94%,1680px);margin:0 auto}
+h1,h2,h3{font-family:var(--head);line-height:1.12;font-weight:600}
+h1{font-size:clamp(2.6rem,5.2vw,4.6rem)}h2{font-size:clamp(2rem,3.6vw,3.1rem)}h3{font-size:1.35rem}
+.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:.78rem;font-weight:700;color:var(--acc)}
+.btn{display:inline-flex;align-items:center;gap:.55rem;background:var(--btn);color:#fff;padding:1rem 1.9rem;border-radius:999px;font-weight:700;transition:.3s;box-shadow:0 12px 28px -10px var(--btn)}
+.btn:hover{transform:translateY(-3px);filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.stars{color:#f2a81d;letter-spacing:.15em}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+header{position:sticky;top:0;z-index:60;transition:.3s}
+header.scrolled{box-shadow:0 10px 34px -14px rgba(0,0,0,.35)}
+.logo{display:flex;align-items:center;gap:.8rem;font-family:var(--head);font-size:1.3rem;font-weight:700}
+.logo svg{width:46px;height:46px;flex:none}
+nav.main{display:flex;gap:2.2rem;font-weight:600}
+nav.main a{padding:.4rem 0;position:relative}
+nav.main a.active{color:var(--acc)}
+nav.main a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--acc);transition:.3s}
+nav.main a:hover::after,nav.main a.active::after{width:100%}
+.burger{display:none;background:none;border:0;font-size:1.7rem;cursor:pointer;color:inherit}
+.mnav{display:none}
+section{padding:clamp(4rem,7vw,7rem) 0}
+.sec-head{max-width:820px;margin-bottom:3rem}.sec-head p{margin-top:1rem;font-size:1.12rem;color:var(--mut)}
+.grid{display:grid;gap:1.6rem}
+.card{background:#fff;border-radius:20px;padding:2.2rem;transition:.35s;border:1px solid rgba(0,0,0,.05)}
+.card:hover{transform:translateY(-6px);box-shadow:0 26px 44px -22px rgba(0,0,0,.28)}
+.price{font-family:var(--head);font-size:2rem;color:var(--acc)}
+.price small{font-size:.85rem;color:var(--mut);font-family:var(--body)}
+.trust{display:flex;flex-wrap:wrap;gap:1rem 3rem;justify-content:space-between;font-weight:700}
+.trust span{display:flex;gap:.6rem;align-items:center}.trust i{color:var(--acc);font-style:normal}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.step{background:var(--soft);border-radius:20px;padding:2.2rem}
+.step b{font-family:var(--head);font-size:2.6rem;color:var(--acc);display:block}
+.rev-card{background:#fff;border-radius:20px;padding:2rem;border:1px solid rgba(0,0,0,.05);transition:.35s}
+.rev-card:hover{transform:translateY(-5px);box-shadow:0 24px 40px -22px rgba(0,0,0,.25)}
+.who{display:flex;gap:.9rem;align-items:center;margin-top:1.3rem}
+.avatar{width:48px;height:48px;border-radius:50%;background:var(--btn);color:#fff;display:grid;place-items:center;font-weight:800;flex:none}
+.who small{display:block;color:var(--mut)}
+.cta{background:var(--deep);color:#fff;border-radius:28px;padding:clamp(2.6rem,5vw,4.5rem);display:flex;flex-wrap:wrap;gap:2rem;align-items:center;justify-content:space-between}
+.faq{border-bottom:1px solid rgba(0,0,0,.1)}
+.faq button{width:100%;background:none;border:0;text-align:left;font:inherit;font-weight:700;font-size:1.12rem;padding:1.3rem 0;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink)}
+.faq .ans{max-height:0;overflow:hidden;transition:max-height .45s ease;color:var(--mut)}
+.faq.open .ans{max-height:260px;padding-bottom:1.3rem}
+footer{background:var(--deep);color:#e8f0ea;padding:4.5rem 0 0}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:2.6rem}
+footer h4{font-family:var(--head);margin-bottom:1.1rem;color:#fff}
+footer li{list-style:none;margin:.55rem 0}footer a:hover{color:var(--acc2)}
+.credit{border-top:1px solid rgba(255,255,255,.14);margin-top:3.2rem;padding:1.4rem 0;display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:space-between;font-size:.92rem}
+.credit a{color:var(--acc2);font-weight:700}
+.mbar{display:none}
+form.cform{display:grid;gap:1.1rem}
+form.cform label{font-weight:700;font-size:.95rem;display:grid;gap:.45rem}
+form.cform input,form.cform select,form.cform textarea{font:inherit;padding:.95rem 1.1rem;border:1.5px solid rgba(0,0,0,.16);border-radius:14px;background:#fff;width:100%}
+form.cform input:focus,form.cform select:focus,form.cform textarea:focus{outline:2px solid var(--acc);border-color:transparent}
+.thanks{background:var(--soft);border-radius:18px;padding:2.2rem}
+.pagehero{padding:clamp(3.5rem,6vw,6rem) 0 clamp(2.5rem,4vw,4rem)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem;text-align:center}
+.stats b{font-family:var(--head);font-size:clamp(2.2rem,4vw,3.4rem);display:block;color:var(--acc)}
+.check li{list-style:none;padding:.7rem 0 .7rem 2.2rem;position:relative;font-size:1.06rem}
+.check li::before{content:"✓";position:absolute;left:0;top:.55rem;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--btn);color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800}
+@media(max-width:900px){
+ nav.main{display:none}.burger{display:block}
+ .mnav{display:none;flex-direction:column;gap:0;padding:1rem 3%;background:var(--bg)}
+ .mnav.open{display:flex}.mnav a{padding:.95rem 0;border-bottom:1px solid rgba(0,0,0,.08);font-weight:700}
+ .steps,.stats{grid-template-columns:1fr 1fr}.fgrid{grid-template-columns:1fr 1fr}
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;background:var(--deep);padding:.7rem 3%;gap:.8rem}
+ .mbar a{flex:1;text-align:center;padding:.85rem;border-radius:999px;font-weight:800;background:var(--btn);color:#fff}
+ .mbar a:last-child{background:#fff;color:var(--deep)}
+ body{padding-bottom:74px}
+}
+@media(max-width:560px){.steps,.stats,.fgrid{grid-template-columns:1fr}.trust{justify-content:flex-start}}
+:root{--head:'Fraunces',serif;--body:'Inter',sans-serif;--ink:#17301f;--mut:#5a6f5e;--bg:#fbf8f1;--soft:#eef3e6;--deep:#0d3b28;--acc:#b07d1e;--acc2:#f4c95d;--btn:linear-gradient(135deg,#1d6a4a,#0d3b28)}
+.utility{background:var(--deep);color:#dcead9;font-size:.92rem;padding:.55rem 0}
+.utility .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+header{background:rgba(251,248,241,.96);backdrop-filter:blur(8px)}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:2rem;padding:1.05rem 0}
+.hero{padding:clamp(3rem,6vw,6rem) 0}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.hero p.lead{font-size:1.22rem;color:var(--mut);margin:1.5rem 0 2.2rem;max-width:34rem}
+.hero .btns{display:flex;gap:1rem;flex-wrap:wrap}
+.hero figure{position:relative}
+.hero figure img{border-radius:28px;height:min(72vh,640px);width:100%;object-fit:cover}
+.badge{position:absolute;left:-1.4rem;bottom:2rem;background:#fff;border-radius:18px;padding:1.1rem 1.4rem;box-shadow:0 24px 44px -18px rgba(0,0,0,.35)}
+.badge b{font-family:var(--head);font-size:1.5rem}
+.trustband{background:var(--soft);padding:1.6rem 0}
+.svc-grid{grid-template-columns:repeat(3,1fr)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.split img{border-radius:26px;height:100%;min-height:420px;width:100%;object-fit:cover}
+.rev-grid{grid-template-columns:repeat(3,1fr)}
+@media(max-width:1000px){.hero .wrap,.split{grid-template-columns:1fr}.svc-grid,.rev-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.svc-grid,.rev-grid{grid-template-columns:1fr}.badge{left:1rem}}
+</style></head><body>
+<div class="utility"><div class="wrap"><span>Mon–Sat · 7 AM – 7 PM · Emergency service 24/7</span><span>Licensed &amp; insured · Free estimates</span></div></div><header><div class="wrap hbar">
+<a class="logo" href="../"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d6a4a"/><stop offset="1" stop-color="#0d3b28"/></linearGradient></defs><rect width="48" height="48" rx="13" fill="url(#lgA)"/><path d="M24 7 L33 20 H28.5 L36 30 H27.5 V39 H20.5 V30 H12 L19.5 20 H15 Z" fill="#f4c95d"/></svg><span>Tall Pine Tree Care</span></a>
+<nav class="main"><a href="../">Home</a><a href="../about/">About</a><a href="../services/" class=active>Services</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a></nav>
+<a class="btn" href="tel:+17205550355">Call (720) 555-0355</a>
+<button class="burger" aria-label="Menu">☰</button></div>
+<nav class="mnav"><a href="../">Home</a><a href="../about/">About</a><a href="../services/" class=active>Services</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a><a href="tel:+17205550355">Call (720) 555-0355</a></nav></header><div class="pagehero"><div class="wrap"><p class="eyebrow">Services & Pricing</p><h1 style="margin-top:.8rem">Clear prices, agreed before we start.</h1><p style="color:var(--mut);max-width:46rem;margin-top:1.1rem;font-size:1.15rem">Every job begins with a free, no-obligation estimate. The price we quote is the price you pay — no surprises on the invoice.</p></div></div><section style="padding-top:1rem"><div class="wrap"><div class="grid svc-grid"><article class="card rv"><h3>Tree Pruning</h3><p style="color:var(--mut);margin:.8rem 0 1.2rem">Structural and health pruning that keeps trees strong in Colorado wind.</p><p class="price"><small>from</small> $249</p><p style="margin-top:1.1rem"><a href="../contact/" style="font-weight:800;color:var(--acc)">Book now →</a></p></article><article class="card rv"><h3>Tree Removal</h3><p style="color:var(--mut);margin:.8rem 0 1.2rem">Safe sectional removal over homes, fences and tight Denver lots.</p><p class="price"><small>from</small> $649</p><p style="margin-top:1.1rem"><a href="../contact/" style="font-weight:800;color:var(--acc)">Book now →</a></p></article><article class="card rv"><h3>Stump Grinding</h3><p style="color:var(--mut);margin:.8rem 0 1.2rem">Stumps ground below grade and the area left ready for planting.</p><p class="price"><small>from</small> $179</p><p style="margin-top:1.1rem"><a href="../contact/" style="font-weight:800;color:var(--acc)">Book now →</a></p></article><article class="card rv"><h3>Emergency Storm Work</h3><p style="color:var(--mut);margin:.8rem 0 1.2rem">24/7 response for fallen limbs and storm-damaged trees.</p><p class="price"><small>from</small> $399</p><p style="margin-top:1.1rem"><a href="../contact/" style="font-weight:800;color:var(--acc)">Book now →</a></p></article><article class="card rv"><h3>Tree Health Care</h3><p style="color:var(--mut);margin:.8rem 0 1.2rem">Diagnosis, deep-root feeding and treatment for ash and pine issues.</p><p class="price"><small>from</small> $149</p><p style="margin-top:1.1rem"><a href="../contact/" style="font-weight:800;color:var(--acc)">Book now →</a></p></article><article class="card rv"><h3>Fire Mitigation</h3><p style="color:var(--mut);margin:.8rem 0 1.2rem">Defensible-space clearing for foothills and mountain properties.</p><p class="price"><small>from</small> $899</p><p style="margin-top:1.1rem"><a href="../contact/" style="font-weight:800;color:var(--acc)">Book now →</a></p></article></div>
+<div class="split" style="margin-top:4.5rem">
+<img class="rv" src="https://images.unsplash.com/photo-1503435980610-a51f3ddfee50?q=80&w=1600&auto=format&fit=crop" alt="Tree care in Denver, CO">
+<div class="rv"><p class="eyebrow">What’s Included</p><h2 style="margin:.7rem 0 1.1rem">Every job, start to spotless.</h2>
+<ul class="check"><li>Free arborist assessment and written estimate</li>
+<li>Permits, protection of lawns and gardens included</li>
+<li>Full cleanup and debris haul-away</li>
+<li>Workmanship guaranteed in writing</li></ul></div></div></div></section><section style="background:var(--soft)"><div class="wrap">
+<div class="sec-head rv"><p class="eyebrow">How It Works</p><h2 style="margin-top:.7rem">Simple, safe, spotless.</h2></div>
+<div class="steps"><div class="step rv"><b>1</b><h3>Free arborist visit</h3><p style="color:var(--mut);margin-top:.6rem">We assess your trees on site and leave a written, itemised estimate — no pressure.</p></div><div class="step rv"><b>2</b><h3>Agreed price, scheduled</h3><p style="color:var(--mut);margin-top:.6rem">The price we quote is the price you pay. We schedule around you and handle any permits.</p></div><div class="step rv"><b>3</b><h3>Clean, guaranteed work</h3><p style="color:var(--mut);margin-top:.6rem">Certified crews, full cleanup and haul-away, and workmanship guaranteed in writing.</p></div></div></div></section>
+<section><div class="wrap" style="max-width:1100px">
+<div class="sec-head rv"><p class="eyebrow">Questions</p><h2 style="margin-top:.7rem">Frequently asked questions.</h2></div>
+<div class="rv"><div class="faq"><button>Are estimates really free?<span>+</span></button><div class="ans"><p>Yes. An ISA-certified arborist visits, assesses your trees and leaves a written, itemised estimate. No pressure and no obligation.</p></div></div><div class="faq"><button>Are you licensed and insured?<span>+</span></button><div class="ans"><p>Fully. We carry $2M liability cover and workers’ compensation on every crew member, and certificates are available on request.</p></div></div><div class="faq"><button>Will you top my tree to make it smaller?<span>+</span></button><div class="ans"><p>No — topping destroys structure and invites decay. We use reduction pruning that keeps the tree healthy and naturally shaped.</p></div></div><div class="faq"><button>How fast can you come for storm damage?<span>+</span></button><div class="ans"><p>Emergency crews run 24/7 across the metro. Call any time and we will make the tree safe first, then quote cleanup in writing.</p></div></div><div class="faq"><button>Do you haul away the debris?<span>+</span></button><div class="ans"><p>Yes, every job includes full cleanup and haul-away unless you would like the chips left as mulch.</p></div></div></div></div></section><section style="padding-top:0"><div class="wrap"><div class="cta rv">
+<div><p class="eyebrow" style="color:var(--acc2)">Free estimates</p>
+<h2 style="margin-top:.6rem">Ready when you are.</h2>
+<p style="margin-top:.8rem;color:#d7e4d8;max-width:34rem">Call Tall Pine Tree Care today for a free estimate and honest advice — no pressure, no obligation.</p></div>
+<div style="display:flex;gap:1rem;flex-wrap:wrap"><a class="btn" href="tel:+17205550355">Call (720) 555-0355</a>
+<a class="btn ghost" style="color:#fff;box-shadow:inset 0 0 0 2px #fff" href="../contact/">Request estimate →</a></div>
+</div></div></section><footer><div class="wrap"><div class="fgrid">
+<div><a class="logo" href="../" style="color:#fff"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d6a4a"/><stop offset="1" stop-color="#0d3b28"/></linearGradient></defs><rect width="48" height="48" rx="13" fill="url(#lgA)"/><path d="M24 7 L33 20 H28.5 L36 30 H27.5 V39 H20.5 V30 H12 L19.5 20 H15 Z" fill="#f4c95d"/></svg><span>Tall Pine Tree Care</span></a>
+<p style="margin-top:1.2rem;color:#c4d6c8">Tall Pine Tree Care prunes, removes and protects Front Range trees — from storm-damaged cottonwoods to prized blue spruce — safely, cleanly and fully insured.</p>
+<p style="margin-top:1rem"><span class="stars">★★★★★</span> <b>4.9</b> from 520+ reviews</p></div>
+<div><h4>Pages</h4><ul><li><a href="../">Home</a></li><li><a href="../about/">About</a></li><li><a href="../services/">Services</a></li><li><a href="../reviews/">Reviews</a></li><li><a href="../contact/">Contact</a></li></ul></div>
+<div><h4>Services</h4><ul><li><a href="../services/">Tree Pruning</a></li><li><a href="../services/">Tree Removal</a></li><li><a href="../services/">Stump Grinding</a></li><li><a href="../services/">Emergency Storm Work</a></li></ul></div>
+<div><h4>Contact</h4><ul>
+<li><a href="tel:+17205550355">(720) 555-0355</a></li>
+<li><a href="mailto:hello@tallpinetreecare.com">hello@tallpinetreecare.com</a></li>
+<li>2890 S Colorado Boulevard<br>Denver, CO 80222</li><li>Mon–Sat · 7 AM – 7 PM</li></ul></div></div>
+<div class="credit"><span>© 2026 Tall Pine Tree Care, Denver, CO. All rights reserved.</span>
+<span>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></span></div></div></footer>
+<div class="mbar"><a href="tel:+17205550355">Call now</a><a href="../contact/">Free estimate</a></div><script>
+var hd=document.querySelector('header');addEventListener('scroll',function(){hd.classList.toggle('scrolled',scrollY>10)},{passive:true});
+var bg=document.querySelector('.burger'),mn=document.querySelector('.mnav');
+if(bg){bg.addEventListener('click',function(){mn.classList.toggle('open')})}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);var el=e.target,end=parseFloat(el.dataset.n),dec=(el.dataset.n.split('.')[1]||'').length,t0=null;
+function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1400,1);el.textContent=(end*p).toFixed(dec).replace(/\B(?=(\d{3})+(?!=\d))/g,',');if(p<1)requestAnimationFrame(step)}requestAnimationFrame(step)})},{threshold:.4});
+document.querySelectorAll('[data-n]').forEach(function(el){cio.observe(el)});
+document.querySelectorAll('.faq button').forEach(function(b){b.addEventListener('click',function(){var f=b.parentElement,o=f.classList.contains('open');document.querySelectorAll('.faq.open').forEach(function(x){x.classList.remove('open')});if(!o)f.classList.add('open')})});
+var fm=document.querySelector('form.cform');if(fm){fm.addEventListener('submit',function(e){e.preventDefault();fm.innerHTML='<div class="thanks"><h3>Thank you — request received.</h3><p>We reply the same business day, usually much faster. For anything urgent, call us now.</p></div>'})}
+</script></body></html>

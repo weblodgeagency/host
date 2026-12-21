@@ -1,0 +1,99 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reviews — The Wrenwood Inn, Asheville, NC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Jost',sans-serif;color:#1d2b26;background:#f7f4ec;line-height:1.65;font-size:17px}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;line-height:1.12;font-weight:600}
+.wrap{width:min(94%,1680px);margin:0 auto}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(135deg,#2f5d50,#d99a4e);color:#fff;padding:.95rem 1.9rem;border-radius:999px;font-weight:600;transition:.3s;box-shadow:0 10px 26px rgba(0,0,0,.18)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(0,0,0,.24)}
+.btn.ghost{background:transparent;color:#1d2b26;border:2px solid #2f5d50;box-shadow:none}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.78rem;font-weight:700;color:#2f5d50}
+section{padding:6rem 0}h2{font-size:clamp(2rem,4vw,3.2rem);margin:.6rem 0 1rem}
+.lead{font-size:1.15rem;opacity:.85;max-width:60ch}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}.reveal.in{opacity:1;transform:none}
+.stars{color:#d99a4e;letter-spacing:.2em;font-size:1.05rem}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);transition:.3s}
+header.scrolled{box-shadow:0 8px 30px rgba(0,0,0,.12)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0}
+.logo{display:flex;align-items:center;gap:.7rem;font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-weight:700}
+.logo svg{width:46px;height:46px;flex:none}
+.menu{display:flex;gap:2rem;font-weight:600}.menu a{padding:.4rem 0;border-bottom:3px solid transparent;transition:.25s}
+.menu a:hover,.menu a.active{border-color:#d99a4e;color:#2f5d50}
+.burger{display:none;background:none;border:0;font-size:1.8rem;cursor:pointer;color:#1d2b26}
+.trust{display:flex;flex-wrap:wrap;gap:1rem 2.5rem;justify-content:center;padding:1.6rem 0;font-weight:600}
+.trust span::before{content:'✓ ';color:#d99a4e;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.8rem;margin-top:3rem}
+.card{background:#ffffff;border-radius:22px;padding:2.2rem;box-shadow:0 14px 40px rgba(0,0,0,.08);transition:.35s}
+.card:hover{transform:translateY(-8px);box-shadow:0 24px 50px rgba(0,0,0,.14)}
+.card h3{font-size:1.5rem;margin-bottom:.5rem}.price{font-family:'Cormorant Garamond',serif;font-size:1.9rem;color:#2f5d50;margin-top:1rem}
+.price small{font-size:.95rem;opacity:.7;font-family:'Jost',sans-serif}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.8rem;margin-top:3rem}
+.step{background:#e8efe9;border-radius:22px;padding:2.2rem}.step b{font-family:'Cormorant Garamond',serif;font-size:2.4rem;color:#d99a4e}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem;text-align:center}
+.stats b{font-family:'Cormorant Garamond',serif;font-size:clamp(2.2rem,4vw,3.4rem);color:#2f5d50;display:block}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.split img{border-radius:26px;box-shadow:0 24px 60px rgba(0,0,0,.18);width:100%;height:100%;object-fit:cover;min-height:380px}
+.checks{list-style:none;margin-top:1.4rem}.checks li{padding:.55rem 0 .55rem 2rem;position:relative;font-weight:600}
+.checks li::before{content:'✓';position:absolute;left:0;color:#fff;background:#2f5d50;width:1.4rem;height:1.4rem;border-radius:50%;text-align:center;line-height:1.4rem;font-size:.8rem}
+.review .avatar{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#2f5d50,#d99a4e);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:1.4rem;margin-bottom:1rem}
+.review p{font-size:1.08rem}.review footer{margin-top:1.1rem;font-weight:700}.review footer span{display:block;font-weight:500;opacity:.7;font-size:.92rem}
+.cta{background:linear-gradient(135deg,#2f5d50,#1d2b26);color:#fff;text-align:center}
+.cta h2{color:#fff}.cta .lead{margin:0 auto 2rem;color:#fff}
+footer.site{background:#1d2b26;color:#fff;padding:4.5rem 0 2rem}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2.5rem}
+footer.site h4{font-family:'Cormorant Garamond',serif;font-size:1.2rem;margin-bottom:1rem}
+footer.site a{opacity:.85;display:block;padding:.3rem 0}footer.site a:hover{opacity:1;color:#d99a4e}
+.credit{border-top:1px solid rgba(255,255,255,.18);margin-top:3rem;padding-top:1.6rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;opacity:.9}
+.credit a{display:inline;color:#d99a4e;font-weight:700}
+form{display:grid;gap:1rem}label{font-weight:700}input,select,textarea{width:100%;padding:.95rem 1.1rem;border:2px solid #ddd;border-radius:14px;font:inherit;background:#fff}
+input:focus,select:focus,textarea:focus{outline:none;border-color:#2f5d50}
+.faq{border-bottom:1px solid rgba(0,0,0,.12)}.faq button{width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;padding:1.3rem 0;cursor:pointer;display:flex;justify-content:space-between}
+.faq .ans{display:none;padding-bottom:1.3rem;opacity:.85}.faq.open .ans{display:block}
+.mobilebar{display:none}
+@media(max-width:900px){.split{grid-template-columns:1fr}.fgrid{grid-template-columns:1fr 1fr}
+.menu{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:1.2rem 3%;gap:.4rem;box-shadow:0 20px 40px rgba(0,0,0,.15)}
+.menu.open{display:flex}.burger{display:block}.nav .btn{display:none}section{padding:3.5rem 0}
+.mobilebar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;background:#1d2b26;padding:.7rem;gap:.7rem}
+.mobilebar a{flex:1;text-align:center;color:#fff;font-weight:700;padding:.85rem;border-radius:999px;background:linear-gradient(135deg,#2f5d50,#d99a4e)}
+.mobilebar a.alt{background:rgba(255,255,255,.16)}body{padding-bottom:76px}}
+
+header{position:fixed;left:0;right:0;background:transparent;color:#fff}header.scrolled{background:rgba(20,32,28,.94)}
+header .menu a:hover,header .menu a.active{color:#d99a4e}
+.hero{min-height:100vh;display:flex;align-items:center;text-align:center;color:#fff;background-size:cover;background-position:center;position:relative;padding:9rem 0 7rem}
+.hero::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,16,.55),rgba(10,20,16,.72))}
+.hero .wrap{position:relative}.hero h1{font-size:clamp(3rem,7vw,6rem);margin:1rem auto;max-width:16ch}
+.hero .lead{margin:0 auto 2.2rem;color:#fff}.hero .eyebrow{color:#d99a4e}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;margin-top:4rem}
+.row img{border-radius:26px;box-shadow:0 24px 60px rgba(0,0,0,.18);width:100%;height:460px;object-fit:cover}
+.row.rev>div:first-child{order:2}
+.pagehero{padding:10rem 0 5rem;color:#fff;background:linear-gradient(135deg,#2f5d50,#1d2b26)}
+.pagehero h1{font-size:clamp(2.6rem,5vw,4.4rem)}.pagehero .eyebrow{color:#d99a4e}
+@media(max-width:900px){.row{grid-template-columns:1fr}.row.rev>div:first-child{order:0}.menu{background:rgba(20,32,28,.97)}}
+</style></head><body>
+<header><div class="wrap nav"><a class="logo" href="../"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f5d50"/><stop offset="1" stop-color="#d99a4e"/></linearGradient></defs><circle cx="24" cy="24" r="22" fill="url(#lg2)"/><path d="M14 30c6 1 12-2 15-8l5-3-2 5c1 7-4 13-11 14l-7-8z" fill="#fff"/><circle cx="30" cy="21" r="1.8" fill="#2f5d50"/><path d="M13 36c7 3 15 3 22 0" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg><span>Wrenwood Inn</span></a>
+<nav class="menu"><a href="../" class="">Home</a><a href="../about/" class="">About</a><a href="../services/" class="">Services</a><a href="../reviews/" class="active">Reviews</a><a href="../contact/" class="">Contact</a></nav><a class="btn" href="tel:+18285550320">Call (828) 555-0320</a><button class="burger" aria-label="Menu">☰</button></div></header>
+<section class="pagehero"><div class="wrap reveal"><p class="eyebrow">Guest Reviews</p><h1>Rated 5.0 out of 5.</h1><p class="lead" style="color:#fff">From 540+ verified guest reviews — here is what a stay at Wrenwood Inn really feels like.</p></div></section>
+<section><div class="wrap"><div class="badge" style="background:#e8efe9;border-radius:18px;padding:1.4rem 1.8rem;display:inline-block">
+<span class="stars">★★★★★</span> <b>5.0 / 5</b> · 540+ guest reviews</div><div class="grid"><article class="card review reveal"><div class="avatar">R</div><div class="stars">★★★★★</div><p>“The biscuits alone are worth the drive. Tom mapped us a waterfall hike we would never have found.”</p><footer>Rachel D.<span>Charlotte · Weekend stay</span></footer></article><article class="card review reveal"><div class="avatar">S</div><div class="stars">★★★★★</div><p>“Peaceful, spotless and so personal. Breakfast on the porch felt like visiting family.”</p><footer>Steve & Carol<span>Nashville · Blue Ridge Suite</span></footer></article><article class="card review reveal"><div class="avatar">M</div><div class="stars">★★★★★</div><p>“We came for one night and stayed for three. The garden cottage is a little sanctuary.”</p><footer>Maya P.<span>Atlanta · Garden Cottage</span></footer></article><article class="card review reveal"><div class="avatar">J</div><div class="stars">★★★★★</div><p>“Wrens at dawn, biscuits at eight, trailhead by nine. Exactly the reset we needed.”</p><footer>Jonah K.<span>Durham · Wren Room</span></footer></article><article class="card review reveal"><div class="avatar">A</div><div class="stars">★★★★★</div><p>“Ellie remembered our coffee order on day two. Small inn, enormous heart.”</p><footer>Alison F.<span>Greenville · Anniversary</span></footer></article><article class="card review reveal"><div class="avatar">M</div><div class="stars">★★★★★</div><p>“Packed breakfast at 5 AM before our sunrise hike — thoughtful beyond measure.”</p><footer>Marcus T.<span>Knoxville · Hiker breakfast</span></footer></article></div></div></section>
+<section class="cta"><div class="wrap reveal"><p class="eyebrow" style="color:#fff">The Wrenwood Inn · Asheville, NC</p><h2>Come rest in the mountains.</h2><p class="lead">Book direct for homemade breakfast, free parking and our best flexible cancellation terms.</p>
+<a class="btn" href="tel:+18285550320">Call (828) 555-0320 →</a> <a class="btn ghost" style="color:#fff;border-color:#fff" href="../contact/">Book a Stay</a></div></section>
+<footer class="site"><div class="wrap"><div class="fgrid">
+<div><a class="logo" href="../"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f5d50"/><stop offset="1" stop-color="#d99a4e"/></linearGradient></defs><circle cx="24" cy="24" r="22" fill="url(#lg2)"/><path d="M14 30c6 1 12-2 15-8l5-3-2 5c1 7-4 13-11 14l-7-8z" fill="#fff"/><circle cx="30" cy="21" r="1.8" fill="#2f5d50"/><path d="M13 36c7 3 15 3 22 0" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg><span>Wrenwood Inn</span></a><p style="margin-top:1rem;opacity:.85">A nine-room inn on a quiet hillside street near downtown Asheville — homemade breakfasts, a wraparound porch, and gardens that hum with wrens from April to October.</p></div>
+<div><h4>Explore</h4><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a></div><div><h4>Rooms &amp; More</h4><a href="../services/">Wren Room</a><a href="../services/">Blue Ridge Suite</a><a href="../services/">Garden Cottage</a><a href="../services/">Picnic Basket</a></div>
+<div><h4>Contact</h4><a href="tel:+18285550320">(828) 555-0320</a><a href="mailto:hello@wrenwoodinn.com">hello@wrenwoodinn.com</a><p style="opacity:.85">47 Hillside Street, Asheville, NC 28801<br>Check-in: 3:00 PM – 8:00 PM<br>Breakfast: 8:00 AM – 9:30 AM<br>Quiet Hours: 10:00 PM – 7:00 AM</p></div></div>
+<div class="credit"><span>© 2026 The Wrenwood Inn, Asheville, NC. All rights reserved.</span>
+<span>Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a></span></div></div></footer>
+<div class="mobilebar"><a href="tel:+18285550320">Call Now</a><a class="alt" href="../contact/">Book a Stay</a></div>
+<script>
+const h=document.querySelector('header');addEventListener('scroll',()=>h.classList.toggle('scrolled',scrollY>40));
+document.querySelector('.burger').onclick=()=>document.querySelector('.menu').classList.toggle('open');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,t=+el.dataset.count;let n=0;const step=Math.max(1,Math.round(t/60));const iv=setInterval(()=>{n+=step;if(n>=t){n=t;clearInterval(iv)}el.textContent=n.toLocaleString()+'+'},24);cio.unobserve(el)}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+document.querySelectorAll('.faq button').forEach(btn=>btn.onclick=()=>btn.parentElement.classList.toggle('open'));
+const f=document.querySelector('form');if(f)f.onsubmit=e=>{e.preventDefault();f.innerHTML='<h3>Thank you — request received.</h3><p>We will reply within one business day to confirm your stay. For anything urgent, please call us.</p>'};
+</script></body></html>
