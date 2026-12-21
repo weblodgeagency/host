@@ -172,28 +172,19 @@
     .pricing{padding:40px 24px}
   }
 </style>
-<style>html,body{overflow-x:clip!important}</style></head>
+<style>html,body{overflow-x:clip!important}</style><style>/*header-cat-picker*/
+header .cat-picker{flex:1;max-width:520px;margin:0 auto}
+header .cat-select{padding:12px 52px 12px 22px}
+@media(max-width:760px){header .cat-picker{order:3;flex-basis:100%;max-width:none}}
+</style></head>
 <body>
 
 <header>
   <div class="wrap">
     <div class="brand">
       <a class="logo" href="https://weblodge.agency" target="_blank" rel="noopener" aria-label="Weblodge Agency"><span class="logo-anim-wrap"><dotlottie-player class="logo-anim logo-anim-default" src="assets/Weblodge_full_logo_3D_rotation.json" background="transparent" speed="1" loop autoplay aria-hidden="true"></dotlottie-player><dotlottie-player class="logo-anim logo-anim-hover" src="assets/Weblodge_full_logo_3D_rotation_for_hover.json" background="transparent" speed="1" loop autoplay aria-hidden="true"></dotlottie-player></span></a>
-      <div class="brand-links">
-        <a class="wa" href="https://wa.me/8801712799493" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#25D366"/><path fill="#fff" transform="translate(3,3) scale(0.75)" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>WhatsApp</a>
-      </div>
-    </div>
-  </div>
-</header>
-
-<main class="wrap">
-  <section class="hero">
-    <div class="hero-text">
-      <span class="eyebrow">Selected work · Weblodge Agency</span>
-      <h1>Websites we've built for <span class="hl">local businesses.</span></h1>
-      <p>Every website below was <strong>designed and built by Weblodge Agency</strong> for a real local business — <strong>menus, prices, bookings, reviews, and contact details</strong>, all in one page.</p>
       <div class="cat-picker">
-        <label for="cat-select">Find websites for your business</label>
+        
         <div class="cat-select-wrap">
           <select class="cat-select" id="cat-select" aria-label="See your business category">
           <option value="" selected>See your business category</option>
@@ -240,6 +231,20 @@
           </select>
         </div>
       </div>
+      <div class="brand-links">
+        <a class="wa" href="https://wa.me/8801712799493" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#25D366"/><path fill="#fff" transform="translate(3,3) scale(0.75)" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="hero-text">
+      <span class="eyebrow">Selected work · Weblodge Agency</span>
+      <h1>Websites we've built for <span class="hl">local businesses.</span></h1>
+      <p>Every website below was <strong>designed and built by Weblodge Agency</strong> for a real local business — <strong>menus, prices, bookings, reviews, and contact details</strong>, all in one page.</p>
+      
     </div>
     <img class="hero-img" src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=1600&auto=format&fit=crop" alt="A business owner shaking hands on a deal with Weblodge Agency">
   </section>
