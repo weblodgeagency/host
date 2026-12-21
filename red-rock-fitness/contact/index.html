@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — Red Rock Fitness Co., San Antonio TX</title><meta name="description" content="Visit Red Rock Fitness at 5210 Broadway Street, San Antonio. Call (210) 555-0202 to book a free first visit.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:'Nunito Sans',sans-serif;color:#2b1a12;background:#fdf6ee;line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:'Fraunces',serif;line-height:1.1;letter-spacing:-.01em}
+img{max-width:100%;display:block}a{text-decoration:none;color:inherit}
+.wrap{max-width:min(94%,1680px);margin:0 auto;padding:0 24px}
+header{position:sticky;top:14px;z-index:50;padding:0 18px}
+.nav{max-width:min(94%,1680px);margin:0 auto;background:rgba(255,252,247,.95);backdrop-filter:blur(10px);border:1px solid #f0ddc9;border-radius:999px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:10px 12px 10px 22px;transition:box-shadow .3s}
+header.scrolled .nav{box-shadow:0 16px 38px rgba(124,45,22,.18)}
+.brand{display:flex;align-items:center;gap:11px}
+.wordmark{font-family:'Fraunces';font-weight:700;font-size:1.32rem;line-height:1}
+.wordmark span{display:block;font-family:'Nunito Sans';font-size:.66rem;letter-spacing:.34em;color:#c24e2a;font-weight:800;text-transform:uppercase}
+.menu{display:flex;gap:6px;align-items:center;font-weight:700}
+.menu a{padding:9px 17px;border-radius:999px;transition:.25s}
+.menu a:hover{background:#f7e7d6}
+.menu a.active{background:#a63a1e;color:#fff}
+.btn{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,#e2603c,#a63a1e);color:#fff;font-weight:800;padding:15px 30px;border-radius:999px;box-shadow:0 12px 26px rgba(166,58,30,.34);transition:.25s;border:0;cursor:pointer;font-size:1rem;font-family:inherit}
+.btn:hover{transform:translateY(-3px);box-shadow:0 18px 34px rgba(166,58,30,.42)}
+.btn.ghost{background:#fff;color:#2b1a12;box-shadow:inset 0 0 0 2px #ecd7bf}
+.btn.sm{padding:11px 22px}
+.burger{display:none;background:none;border:0;font-size:1.6rem;cursor:pointer;color:#2b1a12;padding-right:10px}
+.hero{padding:84px 0 96px;background:radial-gradient(860px 460px at 8% -10%,#fbe3c8,transparent),#fdf6ee}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.eyebrow{text-transform:uppercase;letter-spacing:.3em;font-size:.76rem;font-weight:800;color:#c24e2a;margin-bottom:18px}
+h1{font-size:clamp(2.8rem,5.8vw,4.5rem);font-weight:700}
+h1 em{font-style:italic;color:#c24e2a}
+.lead{font-size:1.18rem;color:#6b4a38;margin:22px 0 32px;max-width:34rem}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.pills span{background:#fff;border:1px solid #f0ddc9;border-radius:999px;padding:8px 17px;font-weight:700;font-size:.92rem}
+.collage{position:relative;padding-bottom:70px}
+.collage .main{border-radius:30px;height:500px;width:88%;object-fit:cover;box-shadow:0 32px 64px rgba(124,45,22,.28)}
+.collage .small{position:absolute;right:0;bottom:0;width:52%;height:250px;object-fit:cover;border-radius:24px;border:8px solid #fdf6ee;box-shadow:0 24px 48px rgba(124,45,22,.3)}
+.badge{position:absolute;left:-14px;top:26px;background:#fff;border-radius:18px;padding:14px 20px;box-shadow:0 16px 38px rgba(124,45,22,.2)}
+.badge b{font-family:'Fraunces';font-size:1.45rem}.stars{color:#f2a03d;letter-spacing:2px}
+.badge small{display:block;color:#93755f}
+section{padding:92px 0}
+h2{font-size:clamp(2rem,4vw,3rem);font-weight:700;margin-bottom:16px}
+.sub{color:#6b4a38;font-size:1.1rem;max-width:44rem;margin-bottom:48px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{background:#fff;border-radius:24px;padding:36px 32px;box-shadow:0 12px 32px rgba(124,45,22,.09);border:1px solid #f3e2cf;transition:.3s}
+.card:hover{transform:translateY(-7px);box-shadow:0 26px 50px rgba(124,45,22,.17)}
+.card h3{font-size:1.4rem;margin-bottom:10px}.card p{color:#6b4a38}
+.meta{margin-top:18px;font-weight:800;color:#c24e2a;font-size:.93rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.stat b{font-family:'Fraunces';font-size:clamp(2.2rem,4vw,3.2rem);color:#c24e2a;display:block}
+.stat span{color:#93755f;font-weight:700}
+.pricetable{background:#fff;border-radius:28px;padding:20px 44px;box-shadow:0 18px 44px rgba(124,45,22,.12);border:1px solid #f3e2cf}
+.prow{display:flex;justify-content:space-between;align-items:baseline;gap:22px;padding:26px 0;border-bottom:1px dashed #e8d2b8}
+.prow:last-child{border-bottom:0}
+.prow h3{font-size:1.35rem}.prow p{color:#6b4a38;max-width:34rem}
+.prow .amt{font-family:'Fraunces';font-size:2rem;font-weight:700;color:#c24e2a;white-space:nowrap}
+.prow .amt small{font-size:.95rem;color:#93755f}
+.pop-tag{background:#a63a1e;color:#fff;border-radius:999px;padding:3px 13px;font-size:.74rem;font-weight:800;letter-spacing:.05em;vertical-align:middle;margin-left:10px;font-family:'Nunito Sans'}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.split img{border-radius:28px;height:470px;width:100%;object-fit:cover;box-shadow:0 28px 56px rgba(124,45,22,.24)}
+.check{list-style:none;margin:22px 0 30px}
+.check li{padding:9px 0 9px 38px;position:relative;font-weight:700}
+.check li:before{content:"✓";position:absolute;left:0;top:7px;width:26px;height:26px;border-radius:50%;background:#e2603c;color:#fff;display:flex;align-items:center;justify-content:center;font-size:.85rem}
+.timeline{border-left:3px solid #f0c9a8;margin-left:10px;padding-left:38px}
+.tl{position:relative;padding-bottom:38px}
+.tl:before{content:"";position:absolute;left:-49px;top:6px;width:19px;height:19px;border-radius:50%;background:#e2603c;border:4px solid #fdf6ee;box-shadow:0 0 0 2px #f0c9a8}
+.tl b{font-family:'Fraunces';color:#c24e2a;font-size:1.15rem}
+.tl h3{font-size:1.4rem;margin:4px 0 8px}.tl p{color:#6b4a38;max-width:40rem}
+.guarantee{background:linear-gradient(135deg,#a63a1e,#7c2d16);color:#fbe9d8;border-radius:30px;padding:54px;display:grid;grid-template-columns:1.2fr .8fr;gap:44px;align-items:center;box-shadow:0 30px 60px rgba(124,45,22,.36)}
+.guarantee h2{color:#fff}.guarantee p{font-size:1.1rem}
+.guarantee .btn{background:#fff;color:#7c2d16}
+.review{background:#fff;border-radius:24px;padding:36px 32px;box-shadow:0 12px 32px rgba(124,45,22,.09);border:1px solid #f3e2cf;transition:.3s}
+.review:hover{transform:translateY(-6px)}
+.review p{color:#4a3226;margin:14px 0 22px;font-size:1.05rem}
+.who{display:flex;align-items:center;gap:13px}
+.avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#e2603c,#a63a1e);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-family:'Fraunces'}
+.who small{display:block;color:#93755f}
+.pagehero{padding:80px 0 56px;background:radial-gradient(800px 420px at 92% -20%,#fbe3c8,transparent),#fdf6ee}
+.faq{border-bottom:1px solid #ecd7bf}
+.faq button{width:100%;text-align:left;background:none;border:0;padding:22px 4px;font-size:1.14rem;font-weight:700;font-family:'Fraunces';cursor:pointer;display:flex;justify-content:space-between;gap:16px;color:#2b1a12}
+.faq .ans{display:none;padding:0 4px 24px;color:#6b4a38;max-width:46rem}
+.faq.open .ans{display:block}
+.form{background:#fff;border-radius:28px;padding:44px;box-shadow:0 22px 52px rgba(124,45,22,.15);border:1px solid #f3e2cf}
+.form label{font-weight:800;display:block;margin:18px 0 7px}
+.form input,.form select,.form textarea{width:100%;padding:15px 17px;border:2px solid #ecd7bf;border-radius:14px;font:inherit;background:#fdf6ee}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:#e2603c}
+.form .btn{width:100%;justify-content:center;margin-top:26px}
+.thanks{display:none;text-align:center;padding:30px 0}.thanks b{font-family:'Fraunces';font-size:1.6rem;display:block;margin-bottom:10px}
+.info-card{background:#3a2013;color:#ecd7bf;border-radius:28px;padding:44px}
+.info-card h3{color:#fff;margin-bottom:18px;font-size:1.45rem}
+.info-card p{margin-bottom:14px}.info-card a{color:#f2a03d;font-weight:800}
+footer{background:#2a170d;color:#c9a98c;padding:78px 0 0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:44px;padding-bottom:54px}
+footer h4{color:#fff;font-family:'Fraunces';margin-bottom:18px}
+footer a{display:block;padding:5px 0;transition:.2s}footer a:hover{color:#f2a03d}
+footer .wordmark{color:#fff}
+.credit{border-top:1px solid #452a19;padding:24px 0;text-align:center;font-size:.94rem}
+.credit a{display:inline;color:#f2a03d;font-weight:800}
+.mobilebar{display:none}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+.menu{display:none;position:absolute;top:calc(100% + 10px);left:18px;right:18px;background:#fffdf8;border:1px solid #f0ddc9;border-radius:24px;flex-direction:column;align-items:stretch;padding:16px;gap:6px;box-shadow:0 24px 44px rgba(124,45,22,.2)}
+.menu.open{display:flex}.burger{display:block}.nav .btn{display:none}
+.hero-grid,.split,.guarantee{grid-template-columns:1fr}
+.collage .main{height:360px;width:100%}.collage .small{height:190px}
+.grid3{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}
+.foot-grid{grid-template-columns:1fr 1fr}section{padding:64px 0}
+.pricetable{padding:10px 24px}.prow{flex-direction:column;gap:6px}
+.guarantee{padding:42px 28px}
+.mobilebar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#2a170d;padding:12px 16px;gap:12px}
+.mobilebar a{flex:1;text-align:center;padding:14px;border-radius:999px;font-weight:800}
+.mobilebar .call{background:#fff;color:#2a170d}.mobilebar .book{background:linear-gradient(135deg,#e2603c,#a63a1e);color:#fff}
+body{padding-bottom:76px}
+}
+</style></head><body>
+<header><div class="nav">
+<a class="brand" href="../"><svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="rlg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2603c"/><stop offset="1" stop-color="#a63a1e"/></linearGradient></defs><path d="M6 40 L18 14 L26 28 L31 19 L42 40 Z" fill="url(#rlg)"/><circle cx="36" cy="12" r="5" fill="#f2a03d"/><path d="M6 40 h36" stroke="#7c2d16" stroke-width="3" stroke-linecap="round"/></svg><span class="wordmark">Red Rock<span>Fitness Co.</span></span></a>
+<nav class="menu"><a href="../" class="">Home</a><a href="../about/" class="">About</a><a href="../services/" class="">Services</a><a href="../reviews/" class="">Reviews</a><a href="../contact/" class="active">Contact</a></nav>
+<a class="btn sm" href="../contact/">First Visit Free →</a>
+<button class="burger" aria-label="Menu">☰</button>
+</div></header>
+
+<div class="pagehero"><div class="wrap"><p class="eyebrow">Visit Us</p><h1>Come see us in<br><em>Alamo Heights.</em></h1>
+<p class="lead">Free parking in front, right on the bus line from downtown. Book your free first visit below — bring the family.</p></div></div>
+<section style="padding-top:24px"><div class="wrap split" style="align-items:start">
+<div class="form reveal">
+<form class="lead">
+<label for="n">Your name</label><input id="n" required autocomplete="name">
+<label for="p">Phone or email</label><input id="p" required autocomplete="email">
+<label for="s">I am interested in</label><select id="s"><option>Free first visit</option><option>Basic — $29/month</option><option>Plus — $49/month</option><option>Family — $89/month</option><option>Personal Training — from $55/session</option><option>Day pass — $12</option></select>
+<label for="m">Message</label><textarea id="m" rows="4"></textarea>
+<button class="btn" type="submit">Book My Free Visit →</button>
+</form>
+<div class="thanks"><b>Welcome to the family! 🧡</b><p>Thanks for reaching out — we will contact you today to set up your free visit. Want it faster? Call <a href="tel:+12105550202" style="color:#c24e2a;font-weight:800">(210) 555-0202</a>.</p></div>
+</div>
+<div>
+<div class="info-card reveal"><h3>Location &amp; Contact</h3>
+<p><b style="color:#fff">Address</b><br>5210 Broadway Street<br>San Antonio, TX 78209</p>
+<p><b style="color:#fff">Phone</b><br><a href="tel:+12105550202">(210) 555-0202</a></p>
+<p><b style="color:#fff">Email</b><br><a href="mailto:hello@redrockfitnesssa.com">hello@redrockfitnesssa.com</a></p>
+<p><b style="color:#fff">Hours</b><br>Mon–Fri 5:00 AM – 10:00 PM<br>Saturday 7:00 AM – 8:00 PM<br>Sunday 8:00 AM – 6:00 PM</p>
+<p>Kids' Club: Mon–Fri 8 AM – 12 PM &amp; 4 PM – 8 PM, Sat 8 AM – 12 PM.</p>
+<p>Serving Alamo Heights, Olmos Park, Terrell Hills &amp; Monte Vista. Free parking in front.</p>
+<p><b style="color:#fff">What happens next?</b><br>We reply the same day and book your free visit — tour, class, and Kids' Club included.</p></div>
+<img class="reveal" src="https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?q=80&w=1400&auto=format&fit=crop" alt="Member training at Red Rock Fitness" style="border-radius:28px;height:340px;width:100%;object-fit:cover;margin-top:26px">
+</div></div></section>
+<footer><div class="wrap"><div class="foot-grid">
+<div><a class="brand" href="../"><svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="rlg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2603c"/><stop offset="1" stop-color="#a63a1e"/></linearGradient></defs><path d="M6 40 L18 14 L26 28 L31 19 L42 40 Z" fill="url(#rlg)"/><circle cx="36" cy="12" r="5" fill="#f2a03d"/><path d="M6 40 h36" stroke="#7c2d16" stroke-width="3" stroke-linecap="round"/></svg><span class="wordmark">Red Rock<span>Fitness Co.</span></span></a>
+<p style="margin-top:18px">A warm, welcoming family gym in Alamo Heights, San Antonio — where everybody belongs.</p></div>
+<div><h4>Explore</h4><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a></div>
+<div><h4>Visit Us</h4><p>5210 Broadway Street<br>San Antonio, TX 78209</p><a href="tel:+12105550202">(210) 555-0202</a><a href="mailto:hello@redrockfitnesssa.com">hello@redrockfitnesssa.com</a></div>
+<div><h4>Hours</h4><p>Mon–Fri · 5 AM – 10 PM<br>Saturday · 7 AM – 8 PM<br>Sunday · 8 AM – 6 PM</p><p>Serving Alamo Heights, Olmos Park, Terrell Hills &amp; Monte Vista.</p></div>
+</div><div class="credit">© 2026 Red Rock Fitness Co. All rights reserved. · Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a></div></div></footer>
+<div class="mobilebar"><a class="call" href="tel:+12105550202">Call Now</a><a class="book" href="../contact/">Free Visit</a></div>
+
+<script>
+var h=document.querySelector('header');addEventListener('scroll',function(){h.classList.toggle('scrolled',scrollY>10)});
+document.querySelector('.burger').addEventListener('click',function(){document.querySelector('.menu').classList.toggle('open')});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);var el=e.target,end=parseFloat(el.dataset.count),suf=el.dataset.suffix||'',t0=null;function tick(t){if(!t0)t0=t;var p=Math.min((t-t0)/1400,1);el.textContent=Math.round(end*p).toLocaleString()+suf;if(p<1)requestAnimationFrame(tick)}requestAnimationFrame(tick)})},{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(function(el){cio.observe(el)});
+document.querySelectorAll('.faq button').forEach(function(b){b.addEventListener('click',function(){b.parentElement.classList.toggle('open')})});
+var f=document.querySelector('form.lead');if(f){f.addEventListener('submit',function(ev){ev.preventDefault();f.style.display='none';document.querySelector('.thanks').style.display='block'})}
+</script></body></html>

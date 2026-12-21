@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — The Velvet Strand, Dallas, TX</title>
+<meta name="description" content="Meet the stylists behind The Velvet Strand, Uptown Dallas — Maya, Jordan and Sofia. A calm chair, a careful cut, honest pricing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#16130f;--soft:#3d382f;--muted:#756c5e;--cream:#faf6ef;--sand:#f2e9da;--gold:#c19a5b;--gold-d:#a37f42;--line:#e7dcc9;--radius:18px;--shadow:0 18px 44px rgba(22,19,15,.12)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.12;font-weight:600}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.wrap{max-width:min(94%,1680px);margin:0 auto;padding:0 24px}
+.eyebrow{text-transform:uppercase;letter-spacing:.2em;font-size:.78rem;font-weight:700;color:var(--gold-d);margin-bottom:14px}
+.section{padding:96px 0}.section-head{max-width:700px;margin:0 auto 54px;text-align:center}
+.section-head h2{font-size:clamp(2rem,4vw,2.8rem);margin-bottom:14px}
+.section-head p{color:var(--muted);font-size:1.08rem}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:15px 30px;border-radius:999px;font-weight:600;font-size:1rem;transition:.25s;border:1px solid transparent;cursor:pointer}
+.btn-primary{background:linear-gradient(135deg,var(--gold),var(--gold-d));color:#fff;box-shadow:0 10px 26px rgba(163,127,66,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(163,127,66,.45)}
+.btn-dark{background:var(--ink);color:#fff}.btn-dark:hover{background:var(--gold-d);transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:var(--ink);color:var(--ink)}.btn-ghost:hover{background:var(--ink);color:#fff;transform:translateY(-2px)}
+.btn-arrow::after{content:"\2192";transition:transform .25s}.btn-arrow:hover::after{transform:translateX(4px)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.stars{color:var(--gold);letter-spacing:.18em}
+.utility{background:var(--ink);color:rgba(255,255,255,.85);font-size:.88rem}
+.utility .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+.utility a{font-weight:700;color:#e8c88f}
+.site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);transition:box-shadow .3s}
+.site-header.scrolled{box-shadow:0 10px 34px rgba(22,19,15,.14)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:18px;padding-bottom:18px}
+.logo{display:inline-flex;align-items:center;gap:10px;font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700}
+.logo span{color:var(--gold-d);font-style:italic}
+.nav-links{display:flex;gap:32px;list-style:none;font-weight:500;color:var(--soft)}
+.nav-links a{padding:6px 2px;border-bottom:2px solid transparent;transition:.2s}
+.nav-links a:hover{color:var(--gold-d)}
+.nav-links a.active{color:var(--gold-d);border-bottom-color:var(--gold)}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:10px}
+.burger span{display:block;width:26px;height:2px;background:var(--ink);margin:6px 0;transition:.3s}
+.hero{background:var(--cream);padding:84px 0 96px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.hero h1{font-size:clamp(2.7rem,5.6vw,4.3rem);margin-bottom:20px}
+.hero h1 em{font-style:italic;color:var(--gold-d)}
+.hero p.lead{font-size:1.18rem;color:var(--muted);max-width:520px;margin-bottom:34px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+.rating-badge{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 18px;font-weight:600;font-size:.95rem;box-shadow:0 8px 22px rgba(22,19,15,.08);margin-bottom:24px}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;height:560px;object-fit:cover;border-radius:24px;box-shadow:var(--shadow)}
+.hero-photo .float-card{position:absolute;left:-26px;bottom:34px;background:#fff;border-radius:16px;padding:18px 22px;box-shadow:var(--shadow);max-width:250px}
+.float-card b{font-family:'Playfair Display',serif;font-size:1.5rem;display:block}
+.float-card span{color:var(--muted);font-size:.92rem}
+.trust{background:var(--ink);color:#fff;padding:34px 0}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;text-align:center}
+.trust b{font-family:'Playfair Display',serif;font-size:2rem;display:block;color:#e8c88f}
+.trust span{color:rgba(255,255,255,.75);font-size:.94rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.split img{width:100%;height:480px;object-fit:cover;border-radius:24px;box-shadow:var(--shadow)}
+.split h2{font-size:clamp(2rem,3.6vw,2.7rem);margin-bottom:16px}
+.split p{color:var(--muted);margin-bottom:14px;font-size:1.05rem}
+.ticks{display:grid;grid-template-columns:1fr 1fr;gap:12px 22px;margin:24px 0 30px;font-weight:500}
+.ticks span::before{content:"\2713  ";color:var(--gold-d);font-weight:800}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px;background:#fff;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--gold)}
+.card h3{font-size:1.45rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.98rem;margin-bottom:18px}
+.card .row{display:flex;justify-content:space-between;align-items:baseline}
+.price{font-family:'Playfair Display',serif;font-size:1.7rem;font-weight:700;color:var(--gold-d)}
+.dur{font-size:.85rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.step{background:var(--cream);border-radius:var(--radius);padding:36px 30px;transition:.3s}
+.step:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.step .num{font-family:'Playfair Display',serif;font-size:2.6rem;color:var(--gold);font-weight:700}
+.step h3{font-size:1.35rem;margin:10px 0 8px}.step p{color:var(--muted)}
+.review-card{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px;transition:.3s}
+.review-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.avatar{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold-d));color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:700;margin-bottom:16px}
+.review-card p{color:var(--soft);margin:12px 0 18px}
+.reviewer{font-weight:700}.reviewer small{display:block;color:var(--muted);font-weight:500}
+.cta-band{background:linear-gradient(135deg,#221c12,#16130f);color:#fff;text-align:center;padding:88px 0}
+.cta-band h2{font-size:clamp(2.1rem,4.4vw,3.2rem);margin-bottom:14px}
+.cta-band p{color:rgba(255,255,255,.8);max-width:620px;margin:0 auto 32px;font-size:1.08rem}
+.page-hero{background:var(--cream);padding:76px 0 64px;text-align:center}
+.page-hero h1{font-size:clamp(2.5rem,5vw,3.9rem);margin-bottom:14px}
+.page-hero p{color:var(--muted);font-size:1.12rem;max-width:640px;margin:0 auto}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.member{text-align:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:40px 28px;transition:.3s}
+.member:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.member .avatar{margin:0 auto 18px;width:76px;height:76px;font-size:2rem}
+.member h3{font-size:1.55rem}.role{color:var(--gold-d);font-weight:700;font-size:.83rem;letter-spacing:.12em;text-transform:uppercase;margin:6px 0 12px}
+.member p{color:var(--muted)}
+.faq-list{max-width:820px;margin:0 auto}
+.faq-item{border:1px solid var(--line);border-radius:14px;margin-bottom:14px;background:#fff;overflow:hidden}
+.faq-q{width:100%;background:none;border:0;cursor:pointer;text-align:left;font:inherit;font-weight:600;font-size:1.05rem;padding:22px 26px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq-icon{color:var(--gold-d);font-size:1.4rem;transition:transform .3s}
+.faq-item.open .faq-icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.faq-item.open .faq-a{max-height:240px}
+.faq-a p{padding:0 26px 24px;color:var(--muted)}
+.summary{display:flex;gap:18px;align-items:center;justify-content:center;flex-wrap:wrap;margin-bottom:50px}
+.summary .big{font-family:'Playfair Display',serif;font-size:3.4rem;font-weight:700}
+.contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:start}
+.book-form{background:var(--cream);border:1px solid var(--line);border-radius:24px;padding:38px 34px}
+.book-form label{display:block;font-weight:600;margin-bottom:18px;font-size:.96rem}
+.book-form input,.book-form select,.book-form textarea{width:100%;margin-top:7px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;font:inherit;background:#fff;transition:.2s}
+.book-form input:focus,.book-form select:focus,.book-form textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 4px rgba(193,154,91,.18)}
+.form-note{color:var(--muted);font-size:.9rem;margin-top:14px}
+.thanks{text-align:center;padding:30px 10px}.thanks h3{font-size:1.8rem;margin-bottom:10px}.thanks p{color:var(--muted)}
+.info-card{border:1px solid var(--line);border-radius:24px;padding:34px 32px;margin-bottom:24px;background:#fff}
+.info-card h3{font-size:1.5rem;margin-bottom:16px}
+.hours{width:100%;border-collapse:collapse}.hours td{padding:10px 0;border-bottom:1px solid #f0e8d8}
+.hours td:last-child{text-align:right;font-weight:600}.hours tr:last-child td{border-bottom:none}
+.contact-line{margin-bottom:16px;color:var(--soft)}
+.contact-line strong{display:block;font-size:.8rem;letter-spacing:.13em;text-transform:uppercase;color:var(--gold-d);margin-bottom:2px}
+.contact-img{width:100%;height:300px;object-fit:cover;border-radius:24px;box-shadow:var(--shadow)}
+.site-footer{background:#111;color:rgba(255,255,255,.78);padding:72px 0 0;font-size:.97rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr .7fr .9fr .9fr;gap:40px;padding-bottom:48px}
+.footer-brand .logo{color:#fff}.footer-brand p{margin-top:12px;color:rgba(255,255,255,.62)}
+.footer-rating{margin-top:16px;color:#fff;font-weight:600}
+.footer-col h4{color:#fff;font-size:.84rem;letter-spacing:.15em;text-transform:uppercase;margin-bottom:16px}
+.footer-col a,.footer-col span{display:block;margin-bottom:9px;color:rgba(255,255,255,.72)}
+.footer-col a:hover{color:#e8c88f}.footer-area{margin-top:14px;color:#e8c88f!important}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.13);padding-top:24px;padding-bottom:96px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:rgba(255,255,255,.58);font-size:.92rem}
+.footer-bottom a{color:#e8c88f;font-weight:600;text-decoration:underline}
+.mobile-bar{display:none}
+@media(max-width:900px){
+ .hero-grid,.split,.contact-grid{grid-template-columns:1fr}
+ .cards,.steps,.team{grid-template-columns:repeat(2,1fr)}
+ .trust .wrap{grid-template-columns:repeat(2,1fr)}
+ .footer-grid{grid-template-columns:1fr 1fr}
+ .hero-photo img{height:420px}.split img{height:380px}
+ .section{padding:72px 0}
+}
+@media(max-width:640px){
+ .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:10px 24px 20px;box-shadow:0 24px 40px rgba(22,19,15,.14)}
+ .nav-links.open{display:flex}.nav-links li{border-top:1px solid var(--line)}
+ .nav-links a{display:block;padding:14px 2px}
+ .burger{display:block}.nav-cta{display:none}
+ .cards,.steps,.team{grid-template-columns:1fr}
+ .ticks{grid-template-columns:1fr}
+ .hero{padding:56px 0 64px}.hero-photo .float-card{left:14px}
+ .utility .wrap{justify-content:center;text-align:center}
+ .mobile-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;box-shadow:0 -8px 28px rgba(22,19,15,.22)}
+ .mobile-bar a{flex:1;text-align:center;padding:17px 8px;font-weight:700;font-size:1rem}
+ .mb-call{background:#fff;color:var(--ink)}.mb-book{background:linear-gradient(135deg,var(--gold),var(--gold-d));color:#fff}
+ body{padding-bottom:56px}
+}
+</style>
+</head>
+<body>
+
+<div class="utility"><div class="wrap"><span>4123 McKinney Avenue, Dallas, TX 75204</span><span>Mon–Sat · Walk-ins welcome · <a href="tel:+12145550148">(214) 555-0148</a></span></div></div>
+<header class="site-header"><div class="wrap nav-inner">
+  <a class="logo" href="../"><svg width="42" height="42" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="vg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9b878"/><stop offset="1" stop-color="#a37f42"/></linearGradient></defs><circle cx="24" cy="24" r="22" fill="url(#vg)"/><circle cx="24" cy="24" r="18.5" fill="none" stroke="rgba(255,255,255,.65)" stroke-width="1"/><g transform="translate(12,12)" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88"/><path d="M14.47 14.48 20 20"/><path d="M8.12 8.12 12 12"/></g></svg>The Velvet <span>Strand</span></a>
+  <nav aria-label="Main navigation"><ul class="nav-links"><li><a href="../">Home</a></li><li><a href="../about/" class="active">About</a></li><li><a href="../services/">Services</a></li><li><a href="../reviews/">Reviews</a></li><li><a href="../contact/">Contact</a></li></ul></nav>
+  <a class="btn btn-dark nav-cta" href="../contact/" style="padding:12px 24px">Book Now</a>
+  <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></header>
+
+<main>
+<section class="page-hero"><div class="wrap reveal">
+  <p class="eyebrow">Our Story</p><h1>A neighborhood salon,<br><em style="color:var(--gold-d)">done properly.</em></h1>
+  <p>The Velvet Strand is a salon and barbershop in the heart of Uptown Dallas — small team, real experience, and hair you love living with.</p>
+</div></section>
+<section class="section"><div class="wrap split">
+  <div class="reveal">
+    <p class="eyebrow">How We Work</p>
+    <h2>Listen first. Cut second.</h2>
+    <p>Too many salons rush the chair and upsell the shelf. We built The Velvet Strand the other way: longer appointments, honest pricing confirmed before we begin, and stylists who ask how you actually wear your hair at home.</p>
+    <p>From lived-in balayage to clean fades and hot-towel beard trims, every service ends with a finished style and simple advice for keeping it fresh.</p>
+    <div class="ticks"><span>Consultation before every cut</span><span>Premium, ammonia-free color</span><span>No rushed chairs</span><span>No surprises at checkout</span></div>
+  </div>
+  <img class="reveal" src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?q=80&w=1600&auto=format&fit=crop" alt="Stylist finishing a client's hair at The Velvet Strand" loading="lazy">
+</div></section>
+<section class="trust"><div class="wrap">
+  <div class="reveal"><b><span data-count="4.9" data-dec="1">0</span></b><span>average rating</span></div>
+  <div class="reveal"><b><span data-count="600">0</span>+</b><span>reviews</span></div>
+  <div class="reveal"><b><span data-count="3">0</span></b><span>master stylists &amp; barbers</span></div>
+  <div class="reveal"><b><span data-count="7">0</span> days</b><span>open every week</span></div>
+</div></section>
+<section class="section"><div class="wrap">
+  <div class="section-head reveal"><p class="eyebrow">Meet the Team</p><h2>Stylists who know your hair</h2>
+  <p>Every stylist here has spent years behind the chair — and it shows.</p></div>
+  <div class="team"><article class="member reveal"><div class="avatar">M</div><h3>Maya</h3>
+      <p class="role">Master Stylist · Balayage</p><p>Ten years in the chair and a true eye for dimension. Maya is the one to ask for lived-in color and soft, natural layers.</p></article><article class="member reveal"><div class="avatar">J</div><h3>Jordan</h3>
+      <p class="role">Barber · Fades & Beards</p><p>Sharp fades, clean line-ups, and beard work with a steady hand. Jordan keeps the barbershop side running like clockwork.</p></article><article class="member reveal"><div class="avatar">S</div><h3>Sofia</h3>
+      <p class="role">Color Specialist · Styling</p><p>From rich brunettes to bright blondes, Sofia builds color that suits your skin tone — and teaches you how to keep it fresh.</p></article></div>
+</div></section>
+<section class="section" style="background:var(--cream)"><div class="wrap split">
+  <img class="reveal" src="https://images.unsplash.com/photo-1618077360395-f3068be8e001?q=80&w=1600&auto=format&fit=crop" alt="Color work in progress at The Velvet Strand" loading="lazy">
+  <div class="reveal">
+    <p class="eyebrow">Our Promise</p>
+    <h2>Honest work, every visit.</h2>
+    <p>If we think a style will not suit your hair or your routine, we will tell you — and suggest what will. If you are ever not happy with your cut, come back within two weeks and we will make it right, free.</p>
+    <p>That is how a neighborhood salon earns 600+ five-star reviews: one careful appointment at a time.</p>
+    <a class="btn btn-primary btn-arrow" href="../contact/">Book Your Chair</a>
+  </div>
+</div></section>
+<section class="cta-band"><div class="wrap reveal">
+  <p class="eyebrow" style="color:#e8c88f">Ready when you are</p>
+  <h2>Your chair is waiting.</h2>
+  <p>Book online in under a minute, or call us and we will find a time that works. Same-day appointments are often available — walk-ins are always welcome.</p>
+  <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+    <a class="btn btn-primary btn-arrow" href="../contact/">Book an Appointment</a>
+    <a class="btn btn-ghost" style="border-color:#fff;color:#fff" href="tel:+12145550148">Call (214) 555-0148</a>
+  </div></div></section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="logo" href="../"><svg width="42" height="42" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="vg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9b878"/><stop offset="1" stop-color="#a37f42"/></linearGradient></defs><circle cx="24" cy="24" r="22" fill="url(#vg)"/><circle cx="24" cy="24" r="18.5" fill="none" stroke="rgba(255,255,255,.65)" stroke-width="1"/><g transform="translate(12,12)" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88"/><path d="M14.47 14.48 20 20"/><path d="M8.12 8.12 12 12"/></g></svg>The Velvet <span>Strand</span></a>
+      <p>A modern salon and barbershop in Uptown Dallas. Precision cuts, beautiful color, and a chair that feels like yours.</p>
+      <p class="footer-rating"><span class="stars">★★★★★</span> 4.9 from 600+ reviews</p>
+    </div>
+    <div class="footer-col"><h4>Explore</h4>
+      <a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a>
+      <a href="../reviews/">Reviews</a><a href="../contact/">Contact</a>
+    </div>
+    <div class="footer-col"><h4>Contact</h4>
+      <a href="tel:+12145550148">(214) 555-0148</a>
+      <a href="mailto:hello@thevelvetstrand.com">hello@thevelvetstrand.com</a>
+      <span>4123 McKinney Avenue, Dallas, TX 75204</span>
+    </div>
+    <div class="footer-col"><h4>Hours</h4><span>Mon – Fri: 9 AM – 7 PM</span><span>Saturday: 9 AM – 6 PM</span><span>Sunday: 11 AM – 5 PM</span>
+      <span class="footer-area">Serving Uptown, Oak Lawn, Deep Ellum and greater Dallas</span>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>&copy; 2026 The Velvet Strand, Dallas, TX. All rights reserved.</span>
+    <span>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></span>
+  </div>
+</footer>
+<div class="mobile-bar">
+  <a class="mb-call" href="tel:+12145550148">Call (214) 555-0148</a>
+  <a class="mb-book" href="../contact/">Book Now</a>
+</div>
+
+<script>
+(function(){
+  var btn=document.querySelector('.burger'),links=document.querySelector('.nav-links');
+  if(btn&&links){btn.addEventListener('click',function(){links.classList.toggle('open');btn.classList.toggle('x');});}
+  var hdr=document.querySelector('.site-header');
+  function onScroll(){if(hdr)hdr.classList.toggle('scrolled',window.scrollY>10);}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  var cio=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting)return;cio.unobserve(e.target);
+    var el=e.target,end=parseFloat(el.getAttribute('data-count')),dec=(el.getAttribute('data-dec')==='1'),t0=null;
+    function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1400,1);var v=end*(1-Math.pow(1-p,3));
+      el.textContent=dec?v.toFixed(1):Math.round(v).toLocaleString();if(p<1)requestAnimationFrame(step);}
+    requestAnimationFrame(step);
+  });},{threshold:.4});
+  document.querySelectorAll('[data-count]').forEach(function(el){cio.observe(el);});
+  document.querySelectorAll('.faq-q').forEach(function(q){q.addEventListener('click',function(){
+    var item=q.parentElement,open=item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(function(i){i.classList.remove('open');});
+    if(!open)item.classList.add('open');
+  });});
+  var form=document.querySelector('.book-form');
+  if(form){form.addEventListener('submit',function(ev){ev.preventDefault();
+    form.innerHTML='<div class="thanks"><h3>Thank you — request received.</h3><p>We will call or email you shortly to confirm your appointment. Need us sooner? Tap the call button below.</p></div>';
+  });}
+})();
+</script>
+</body></html>

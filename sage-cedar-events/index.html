@@ -1,387 +1,266 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sage &amp; Cedar Events — Wedding &amp; Event Planning in Tucson, Arizona</title>
-<meta name="description" content="Sage & Cedar Events is a Tucson wedding and event planning studio. Thoughtful, nature-inspired weddings, celebrations and gatherings across Southern Arizona.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --sage:#6b7f5e;
-    --sage-dark:#4a5a40;
-    --sage-light:#eef2e8;
-    --cedar:#a97a4f;
-    --cedar-dark:#8a5f39;
-    --cream:#faf7f1;
-    --sand:#f2ecdf;
-    --ink:#33382f;
-    --muted:#6f7568;
-    --line:#e4ddd0;
-    --radius:16px;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{font-family:'Outfit',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
-  h1,h2,h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;line-height:1.15}
-  a{color:inherit;text-decoration:none}
-  img{display:block;max-width:100%}
-  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-  .section{padding:90px 0}
-  .eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--cedar-dark);margin-bottom:12px}
-  .section-title{font-size:clamp(31px,4.5vw,45px);color:var(--sage-dark);margin-bottom:14px}
-  .section-sub{color:var(--muted);max-width:640px;font-size:18px}
-  .center{text-align:center}
-  .center .section-sub{margin-left:auto;margin-right:auto}
-  .btn{display:inline-block;padding:14px 30px;border-radius:999px;font-weight:600;font-size:16px;transition:.2s}
-  .btn:hover{transform:translateY(-2px)}
-  .btn-sage{background:var(--sage-dark);color:#fff}
-  .btn-sage:hover{background:#3c4c35}
-  .btn-cedar{background:var(--cedar);color:#fff}
-  .btn-cedar:hover{background:var(--cedar-dark)}
-  .btn-outline{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.85)}
-  .btn-outline:hover{background:rgba(255,255,255,.15)}
-  .btn-white{background:#fff;color:var(--sage-dark)}
-  .btn-white:hover{background:var(--sage-light)}
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sage &amp; Cedar Events — Wedding &amp; Event Planning in Tucson, Arizona</title><meta name="description" content="Sage & Cedar Events plans nature-inspired weddings and gatherings in Tucson, Arizona. Free consultation — call (520) 555-0129.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Outfit:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>:root{--head:"Cormorant Garamond",serif;--body:"Outfit",sans-serif;--ink:#2c3327;--bg:#fbf9f2;--alt:#eef1e4;--accent:#5f7350;--accent2:#d9c9a3;--gold:#b98a35;--btn:linear-gradient(135deg,#6d8460,#4c5f40);--dark:#2e3828;--navbg:#fbf9f2}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(94%,1680px);margin:0 auto}
+.narrow{max-width:920px}
+.center{text-align:center}
+h1,h2,h3{font-family:var(--head);line-height:1.12;font-weight:600}
+h1{font-size:clamp(2.6rem,5.2vw,4.6rem)}
+h2{font-size:clamp(2rem,3.6vw,3.1rem);margin-bottom:1rem}
+h3{font-size:1.35rem}
+p{margin-bottom:1rem}
+.lead{font-size:clamp(1.1rem,1.6vw,1.3rem);max-width:760px}
+.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:.78rem;font-weight:700;color:var(--accent);margin-bottom:.9rem}
+.eyebrow-light{color:var(--accent2)}
+.section{padding:clamp(4rem,8vw,7.5rem) 0}
+.section.alt{background:var(--alt)}
+.btn{display:inline-block;background:var(--btn);color:#fff;padding:.95rem 2rem;border-radius:999px;font-weight:600;transition:.3s;border:2px solid transparent;cursor:pointer;font-size:1rem}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.18)}
+.btn-sm{padding:.6rem 1.4rem}
+.btn-lg{width:100%;font-size:1.05rem;padding:1.1rem}
+.btn-light{background:#fff;color:var(--ink)}
+.btn-outline{background:transparent;border-color:var(--ink);color:var(--ink)}
+.btn-outline-light{background:transparent;border-color:#fff;color:#fff}
+.stars{color:var(--gold);letter-spacing:.15em;font-size:1.05rem}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+.site-header{position:sticky;top:0;z-index:50;background:var(--navbg);transition:.3s}
+.site-header.scrolled{box-shadow:0 8px 30px rgba(0,0,0,.12)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:1rem 0}
+.logo{display:flex;align-items:center;gap:.7rem;font-family:var(--head);font-size:1.45rem;font-weight:700;line-height:1.05}
+.logo small{display:block;font-family:var(--body);font-size:.62rem;letter-spacing:.28em;text-transform:uppercase;font-weight:600;opacity:.75}
+.nav-links{display:flex;gap:2.2rem;font-weight:600}
+.nav-links a{position:relative;padding:.3rem 0}
+.nav-links a::after{content:'';position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--accent);transition:.3s}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.nav-links a.active{color:var(--accent)}
+.nav-cta{display:flex;align-items:center;gap:1.2rem}
+.nav-phone{font-weight:700;white-space:nowrap}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:.4rem}
+.burger span{display:block;width:26px;height:3px;background:currentColor;margin:5px 0;border-radius:2px;transition:.3s}
+.page-hero{padding:clamp(4rem,8vw,7rem) 0 clamp(2.5rem,5vw,4rem);background:var(--alt)}
+.rating-summary{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:1.2rem;font-size:1.1rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.split-img{border-radius:24px;height:100%;min-height:420px;object-fit:cover;width:100%}
+.stats-row{display:flex;gap:2.5rem;flex-wrap:wrap;margin:2rem 0}
+.stat small{display:block;text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;font-weight:700;opacity:.7}
+.stat-num{font-family:var(--head);font-size:2.6rem;font-weight:700}
+.stat-suf{font-family:var(--head);font-size:1.4rem;font-weight:700}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.svc-card{background:#fff;border-radius:24px;padding:2.4rem;box-shadow:0 10px 40px rgba(0,0,0,.07);transition:.35s;position:relative;display:flex;flex-direction:column}
+.svc-card:hover{transform:translateY(-8px);box-shadow:0 24px 50px rgba(0,0,0,.13)}
+.svc-card.featured{outline:2px solid var(--accent)}
+.pop-badge{position:absolute;top:-14px;left:2rem;background:var(--btn);color:#fff;padding:.3rem 1rem;border-radius:999px;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.svc-price{font-family:var(--head);font-size:2.6rem;font-weight:700;color:var(--accent);margin:.6rem 0 0}
+.svc-sub{opacity:.75;margin-bottom:1.2rem}
+.svc-card ul{list-style:none;margin-bottom:1.8rem;flex:1}
+.svc-card li{padding:.45rem 0 .45rem 1.7rem;position:relative;border-bottom:1px solid rgba(0,0,0,.06)}
+.svc-card li::before{content:'✓';position:absolute;left:0;color:var(--accent);font-weight:800}
+.custom-note{text-align:center;margin-top:2.5rem;font-size:1.1rem}
+.custom-note a{font-weight:700;color:var(--accent)}
+.check-list{list-style:none;margin:1.2rem 0 2rem}
+.check-list li{padding:.5rem 0 .5rem 2rem;position:relative;font-size:1.05rem}
+.check-list li::before{content:'✓';position:absolute;left:0;top:.45rem;width:1.4rem;height:1.4rem;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:800}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;margin-top:3rem}
+.step{background:#fff;border-radius:20px;padding:2rem;box-shadow:0 10px 35px rgba(0,0,0,.06);transition:.35s}
+.step:hover{transform:translateY(-6px)}
+.step-num{font-family:var(--head);font-size:2.4rem;font-weight:700;color:var(--accent);opacity:.85}
+.values{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;margin-top:3rem}
+.value{background:#fff;border-radius:20px;padding:2rem;box-shadow:0 10px 35px rgba(0,0,0,.06)}
+.value h3{margin-bottom:.6rem;color:var(--accent)}
+.about-photos{display:grid;gap:1.5rem}
+.about-photos img{border-radius:24px;height:320px;width:100%;object-fit:cover}
+.area-line{font-weight:600;letter-spacing:.02em}
+.faq{margin-top:2.5rem}
+.faq-item{background:#fff;border-radius:16px;margin-bottom:1rem;box-shadow:0 6px 25px rgba(0,0,0,.05);overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1.3rem 1.6rem;font-size:1.08rem;font-weight:700;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:var(--body);color:var(--ink)}
+.faq-ic{color:var(--accent);font-size:1.4rem;transition:.3s}
+.faq-item.open .faq-ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .45s ease}
+.faq-item.open .faq-a{max-height:320px}
+.faq-a p{padding:0 1.6rem 1.4rem}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.rev-card{background:#fff;border-radius:22px;padding:2.2rem;box-shadow:0 10px 35px rgba(0,0,0,.06);transition:.35s;display:flex;flex-direction:column}
+.rev-card:hover{transform:translateY(-6px);box-shadow:0 22px 45px rgba(0,0,0,.12)}
+.rev-card p{flex:1;margin:1rem 0 1.4rem;font-size:1.05rem}
+.rev-who{display:flex;align-items:center;gap:.9rem}
+.rev-who strong{display:block;line-height:1.25}
+.rev-who small{opacity:.7}
+.avatar{width:52px;height:52px;border-radius:50%;background:var(--btn);color:#fff;display:grid;place-items:center;font-weight:800;letter-spacing:.05em;flex:none}
+.cta-band{background:var(--dark);color:#fff;padding:clamp(4.5rem,8vw,7rem) 0;text-align:center}
+.cta-inner{max-width:860px}
+.cta-inner p{opacity:.88;font-size:1.12rem}
+.cta-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin:2rem 0 1rem}
+.contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.contact-form{background:#fff;border-radius:26px;padding:2.6rem;box-shadow:0 16px 50px rgba(0,0,0,.09);display:grid;gap:1.3rem}
+.contact-form label{font-weight:700;display:grid;gap:.5rem}
+.contact-form input,.contact-form select,.contact-form textarea{font:inherit;padding:.95rem 1.1rem;border:2px solid rgba(0,0,0,.12);border-radius:14px;background:var(--bg);width:100%}
+.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{outline:none;border-color:var(--accent)}
+.contact-form small{text-align:center;opacity:.7}
+.thanks{text-align:center;padding:2.5rem 1rem}
+.thanks-ic{display:grid;place-items:center;width:72px;height:72px;margin:0 auto 1.2rem;border-radius:50%;background:var(--accent);color:#fff;font-size:2rem;font-weight:800}
+.contact-side img{border-radius:26px;height:340px;width:100%;object-fit:cover;margin-bottom:1.6rem}
+.contact-card{background:#fff;border-radius:26px;padding:2.4rem;box-shadow:0 16px 50px rgba(0,0,0,.08)}
+.contact-card h3{margin:1.4rem 0 .6rem;color:var(--accent)}
+.contact-card h3:first-child{margin-top:0}
+.big-phone{font-family:var(--head);font-size:1.7rem;font-weight:700}
+.hour-row{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;border-bottom:1px solid rgba(0,0,0,.07)}
+.site-footer{background:var(--dark);color:#fff;padding:4.5rem 0 0}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1.2fr 1.4fr;gap:2.5rem;padding-bottom:3rem}
+.site-footer h4{text-transform:uppercase;letter-spacing:.18em;font-size:.8rem;margin-bottom:1.1rem;color:var(--accent2)}
+.site-footer a{display:block;padding:.28rem 0;opacity:.9}
+.site-footer a:hover{opacity:1;color:var(--accent2)}
+.foot-brand p{opacity:.85;max-width:420px}
+.logo-light{color:#fff;margin-bottom:1rem}
+.foot-base{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.16);padding:1.4rem 0 5.5rem;font-size:.92rem;opacity:.92}
+.foot-base a{display:inline;font-weight:700;color:var(--accent2)}
+.mobile-bar{display:none}
+@media(max-width:1020px){
+.svc-grid,.rev-grid{grid-template-columns:1fr 1fr}
+.steps,.values{grid-template-columns:1fr 1fr}
+.foot-grid{grid-template-columns:1fr 1fr}
+.nav-phone{display:none}}
+@media(max-width:760px){
+.split,.contact-grid{grid-template-columns:1fr}
+.svc-grid,.rev-grid,.steps,.values,.foot-grid{grid-template-columns:1fr}
+.nav-links{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--navbg);padding:0 3%;max-height:0;overflow:hidden;transition:max-height .4s;box-shadow:0 20px 40px rgba(0,0,0,.14)}
+.nav-links.open{max-height:420px}
+.nav-links a{padding:1rem 0;border-bottom:1px solid rgba(0,0,0,.07)}
+.burger{display:block}
+.nav-cta .btn{display:none}
+.mobile-bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:60;box-shadow:0 -8px 30px rgba(0,0,0,.2)}
+.mobile-bar a{padding:1rem .5rem;text-align:center;font-weight:800;color:#fff;background:var(--dark)}
+.mobile-bar a:last-child{background:var(--btn)}
+.split-img{min-height:300px}
+.contact-form{padding:1.8rem}}
 
-  /* Nav */
-  .nav{position:sticky;top:0;z-index:100;background:#fff;box-shadow:0 2px 12px rgba(74,90,64,.08)}
-  .nav-inner{max-width:1120px;margin:0 auto;padding:0 24px;height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-  .logo{display:inline-flex;align-items:center;gap:11px;font-family:'DM Serif Display',Georgia,serif;font-size:25px;color:var(--sage-dark)}
-  .logo em{font-style:italic;color:var(--cedar)}
-  .logo svg{flex-shrink:0}
-  .nav-links{display:flex;gap:30px;list-style:none;font-weight:600;font-size:15px;color:var(--ink)}
-  .nav-links a:hover{color:var(--sage-dark)}
-  .nav-cta{padding:11px 22px;font-size:15px}
-
-  /* Hero — split */
-  .hero{background:var(--sage-light)}
-  .hero-grid{display:grid;grid-template-columns:1fr 1fr;min-height:640px;align-items:stretch}
-  .hero-copy{display:flex;flex-direction:column;justify-content:center;padding:72px 48px 72px max(24px,calc((100vw - 1120px)/2 + 24px))}
-  .hero-copy h1{font-size:clamp(42px,5.5vw,64px);color:var(--sage-dark);margin-bottom:18px}
-  .hero-copy h1 em{font-style:italic;color:var(--cedar)}
-  .hero-copy p{font-size:19px;color:var(--muted);margin-bottom:30px;max-width:480px}
-  .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
-  .hero-tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:32px}
-  .hero-tags span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;color:var(--sage-dark)}
-  .hero-img{position:relative;overflow:hidden}
-  .hero-img img{width:100%;height:100%;min-height:420px;object-fit:cover}
-
-  /* About */
-  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-  .about-grid img{border-radius:var(--radius);width:100%;height:440px;object-fit:cover}
-  .about-copy p{color:var(--muted);margin-bottom:16px;font-size:18px}
-  .values{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
-  .value{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
-  .value b{display:block;color:var(--sage-dark);margin-bottom:4px}
-  .value span{color:var(--muted);font-size:15px}
-
-  /* Services */
-  .services-section{background:var(--sand)}
-  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
-  .service{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:0 4px 16px rgba(74,90,64,.06);transition:.2s;display:flex;flex-direction:column}
-  .service:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(74,90,64,.12)}
-  .service img{width:100%;height:190px;object-fit:cover}
-  .service-body{padding:26px;display:flex;flex-direction:column;flex:1}
-  .service-body h3{font-size:24px;color:var(--sage-dark);margin-bottom:6px}
-  .price{font-family:'DM Serif Display',Georgia,serif;font-size:32px;color:var(--cedar-dark);margin-bottom:4px}
-  .price-note{font-size:13.5px;color:var(--muted);margin-bottom:16px}
-  .service-body p{color:var(--muted);font-size:15.5px;margin-bottom:16px}
-  .service-body ul{list-style:none;font-size:14.5px;display:flex;flex-direction:column;gap:6px;margin-bottom:24px}
-  .service-body li::before{content:"\2713  ";color:var(--sage);font-weight:700}
-  .service-body .btn{margin-top:auto;text-align:center}
-  .services-note{text-align:center;margin-top:28px;color:var(--muted)}
-  .services-note a{color:var(--cedar-dark);font-weight:700}
-
-  /* Gallery */
-  .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:48px}
-  .gallery-grid img{width:100%;height:230px;object-fit:cover;border-radius:12px}
-  .gallery-grid img:first-child{grid-column:span 2;grid-row:span 2;height:474px}
-
-  /* Reviews */
-  .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
-  .review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px}
-  .stars{color:var(--cedar);letter-spacing:2px;font-size:17px;margin-bottom:14px}
-  .review p{font-size:16.5px;margin-bottom:18px}
-  .review cite{font-style:normal;font-weight:700;color:var(--sage-dark)}
-  .review cite span{display:block;font-weight:400;font-size:14px;color:var(--muted)}
-
-  /* Visit */
-  .visit-section{background:var(--sage-dark);color:#dbe4d2}
-  .visit-section .section-title{color:#fff}
-  .visit-section .eyebrow{color:#d8c39a}
-  .visit-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;margin-top:48px}
-  .visit-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:28px}
-  .visit-card h3{font-size:21px;color:#fff;margin-bottom:12px}
-  .visit-card p{font-size:15.5px;color:#ccd8c2}
-  .visit-card a{color:#d8c39a;font-weight:600}
-  .hours{width:100%;border-collapse:collapse}
-  .hours td{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.14);color:#ccd8c2}
-  .hours td:last-child{text-align:right;color:#fff;font-weight:600}
-
-  /* CTA */
-  .cta{text-align:center}
-  .cta h2{font-size:clamp(31px,4.5vw,45px);color:var(--sage-dark);margin-bottom:14px}
-  .cta p{color:var(--muted);font-size:18px;max-width:580px;margin:0 auto 30px}
-  .cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-  .cta small{display:block;margin-top:20px;color:var(--muted)}
-
-  footer{background:#38432f;color:#a9b89e;padding:48px 0 30px;font-size:15px}
-  .footer-inner{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.12)}
-  .footer-brand .logo{color:#fff}
-  .footer-brand p{margin-top:10px;max-width:340px}
-  .footer-col h4{color:#fff;font-family:'Outfit',sans-serif;font-size:13px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:12px}
-  .footer-col a{display:block;margin-bottom:8px}
-  .footer-col a:hover{color:#d8c39a}
-  .footer-bottom{padding-top:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-  .footer-bottom a{color:#d8c39a;font-weight:600}
-
-  @media (max-width:900px){
-    .hero-grid{grid-template-columns:1fr}
-    .hero-copy{padding:56px 24px}
-    .hero-img img{min-height:320px}
-    .about-grid{grid-template-columns:1fr;gap:36px}
-    .about-grid img{height:320px}
-    .services-grid,.reviews-grid,.visit-grid{grid-template-columns:1fr 1fr}
-    .gallery-grid{grid-template-columns:1fr 1fr}
-    .gallery-grid img:first-child{grid-column:span 2;height:300px}
-    .section{padding:66px 0}
-  }
-  @media (max-width:640px){
-    .nav-links{display:none}
-    .services-grid,.reviews-grid,.visit-grid{grid-template-columns:1fr}
-    .values{grid-template-columns:1fr}
-  }
-</style>
-</head>
-<body>
-
-<header class="nav">
-  <div class="nav-inner">
-    <a href="#" class="logo"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3c-2 4-6 6-6 11a6 6 0 0 0 12 0c0-5-4-7-6-11z" fill="#6b7f5e"/><path d="M16 14v6" stroke="#4a5a40" stroke-width="2" stroke-linecap="round"/><path d="M8 24c2.5-1.5 5.5-1.5 8 0s5.5 1.5 8 0" stroke="#a97a4f" stroke-width="2" stroke-linecap="round"/><path d="M8 28.5c2.5-1.5 5.5-1.5 8 0s5.5 1.5 8 0" stroke="#a97a4f" stroke-width="2" stroke-linecap="round" opacity=".6"/></svg>Sage <em>&amp;</em> Cedar</a>
-    <nav aria-label="Main navigation">
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#gallery">Events</a></li>
-        <li><a href="#reviews">Reviews</a></li>
-        <li><a href="#visit">Contact</a></li>
-      </ul>
-    </nav>
-    <a href="#book" class="btn btn-sage nav-cta">Plan My Event</a>
-  </div>
-</header>
-
-<main>
-
-<section class="hero">
-  <div class="hero-grid">
-    <div class="hero-copy">
-      <p class="eyebrow">Wedding &amp; Event Planning &middot; Tucson, Arizona</p>
-      <h1>Gatherings that feel <em>like you.</em></h1>
-      <p>Sage &amp; Cedar is a Tucson event planning studio for thoughtful, nature-inspired celebrations — desert weddings, garden parties, and gatherings that feel warm, personal, and completely unforced.</p>
-      <div class="hero-actions">
-        <a href="#services" class="btn btn-sage">View Services</a>
-        <a href="#book" class="btn btn-cedar">Book a Consultation</a>
-      </div>
-      <div class="hero-tags">
-        <span>Weddings</span>
-        <span>Elopements</span>
-        <span>Garden parties</span>
-        <span>Corporate retreats</span>
-      </div>
-    </div>
-    <div class="hero-img">
-      <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?q=80&w=1400&auto=format&fit=crop" alt="Outdoor dinner event with string lights planned by Sage and Cedar Events">
-    </div>
-  </div>
-</section>
-
-<section id="about" class="section">
-  <div class="wrap">
-    <div class="about-grid">
-      <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=1200&auto=format&fit=crop" alt="A beautifully styled event table with natural decor" loading="lazy">
-      <div class="about-copy">
-        <p class="eyebrow">Our Studio</p>
-        <h2 class="section-title">Thoughtful planning, rooted in nature.</h2>
-        <p>Sage &amp; Cedar was founded in 2018 by Megan Torres, a Tucson planner who loves desert light, wildflowers, and celebrations that feel like the people throwing them. We plan weddings and events across Southern Arizona — from Saguaro National Park to historic downtown venues.</p>
-        <p>We believe the best events aren't the most expensive ones. They're the ones where every detail feels considered, every guest feels welcome, and the hosts actually get to enjoy themselves.</p>
-        <div class="values">
-          <div class="value"><b>One dedicated planner</b><span>The same person from first call to last dance.</span></div>
-          <div class="value"><b>Local vendors first</b><span>We work with Tucson's best florists, caterers &amp; venues.</span></div>
-          <div class="value"><b>Sustainable choices</b><span>Reusable decor, local flowers, and low-waste events.</span></div>
-          <div class="value"><b>Honest budgets</b><span>Clear pricing and no surprise fees, ever.</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="services" class="section services-section">
-  <div class="wrap">
-    <div class="center">
-      <p class="eyebrow">Services &amp; Pricing</p>
-      <h2 class="section-title">Three ways to work with us.</h2>
-      <p class="section-sub">Every package starts with a free consultation. Custom packages are available for multi-day events and destination weddings.</p>
-    </div>
-    <div class="services-grid">
-      <article class="service">
-        <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=800&auto=format&fit=crop" alt="Wedding table with floral arrangements" loading="lazy">
-        <div class="service-body">
-          <h3>Day-of Coordination</h3>
-          <div class="price">$950</div>
-          <p class="price-note">For couples who planned it all — and want to enjoy it</p>
-          <p>You've done the planning; we make sure the day runs beautifully.</p>
-          <ul><li>Planning handoff 4 weeks before</li><li>Vendor confirmation &amp; timeline</li><li>Rehearsal attendance</li><li>Full day-of management (up to 10 hrs)</li></ul>
-          <a href="#book" class="btn btn-sage">Enquire Now</a>
-        </div>
-      </article>
-      <article class="service">
-        <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?q=80&w=800&auto=format&fit=crop" alt="Elegant wedding reception setup" loading="lazy">
-        <div class="service-body">
-          <h3>Full-Service Planning</h3>
-          <div class="price">$3,800</div>
-          <p class="price-note">Our most popular package — start to finish</p>
-          <p>We handle everything, from the first venue visit to the last dance.</p>
-          <ul><li>Everything in Day-of Coordination</li><li>Venue scouting &amp; vendor selection</li><li>Budget management &amp; contracts</li><li>Design concept &amp; styling</li><li>Unlimited planning meetings</li></ul>
-          <a href="#book" class="btn btn-cedar">Enquire Now</a>
-        </div>
-      </article>
-      <article class="service">
-        <img src="https://images.unsplash.com/photo-1478146896981-b80fe463b330?q=80&w=800&auto=format&fit=crop" alt="Beautifully decorated event table" loading="lazy">
-        <div class="service-body">
-          <h3>Design &amp; Styling</h3>
-          <div class="price">$2,200</div>
-          <p class="price-note">For events that need a beautiful look</p>
-          <p>A complete design vision, brought to life on the day.</p>
-          <ul><li>Full design concept &amp; mood boards</li><li>Florals, tablescapes &amp; lighting</li><li>Rentals &amp; decor sourcing</li><li>On-site styling &amp; installation</li></ul>
-          <a href="#book" class="btn btn-sage">Enquire Now</a>
-        </div>
-      </article>
-    </div>
-    <p class="services-note">Elopements, corporate events, and multi-day celebrations quoted individually — <a href="tel:+15205550129">call (520) 555-0129</a> for a custom quote.</p>
-  </div>
-</section>
-
-<section id="gallery" class="section">
-  <div class="wrap">
-    <div class="center">
-      <p class="eyebrow">Recent Events</p>
-      <h2 class="section-title">Celebrations we're proud of.</h2>
-      <p class="section-sub">A look at a few recent weddings and gatherings we've planned around Tucson and Southern Arizona.</p>
-    </div>
-    <div class="gallery-grid">
-      <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200&auto=format&fit=crop" alt="Bride and groom celebrating at their desert wedding" loading="lazy">
-      <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=600&auto=format&fit=crop" alt="Evening celebration with warm lights" loading="lazy">
-      <img src="https://images.unsplash.com/photo-1478146896981-b80fe463b330?q=80&w=600&auto=format&fit=crop" alt="Decorated wedding table with candles" loading="lazy">
-      <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?q=80&w=600&auto=format&fit=crop" alt="Guests enjoying a lively party" loading="lazy">
-      <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?q=80&w=600&auto=format&fit=crop" alt="Wedding celebration with sparklers at dusk" loading="lazy">
-    </div>
-  </div>
-</section>
-
-<section id="reviews" class="section" style="padding-top:0">
-  <div class="wrap">
-    <div class="center">
-      <p class="eyebrow">Client Reviews</p>
-      <h2 class="section-title">Kind words from happy hosts.</h2>
-    </div>
-    <div class="reviews-grid">
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p>&ldquo;Megan planned our desert wedding and it felt so us — wildflowers, warm light, and not a single stiff moment. Our guests are still talking about it a year later.&rdquo;</p>
-        <cite>Emma &amp; Luke <span>Wedding &middot; Saguaro National Park</span></cite>
-      </article>
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p>&ldquo;We hired Sage &amp; Cedar for day-of coordination and it was the best decision we made. Calm, organized, and invisible in the best way — everything just worked.&rdquo;</p>
-        <cite>Rosa &amp; Miguel <span>Wedding &middot; Downtown Tucson</span></cite>
-      </article>
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p>&ldquo;They styled our company's retreat dinner and it was stunning — natural, warm, and so much more beautiful than we imagined. Professional from start to finish.&rdquo;</p>
-        <cite>Caroline <span>Corporate retreat &middot; Oro Valley</span></cite>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="visit" class="section visit-section">
-  <div class="wrap">
-    <p class="eyebrow">Studio &amp; Contact</p>
-    <h2 class="section-title">Let's plan your celebration.</h2>
-    <div class="visit-grid">
-      <div class="visit-card">
-        <h3>Studio</h3>
-        <p>Sage &amp; Cedar Events<br>63 E Congress Street, Suite 210<br>Tucson, AZ 85701<br><br>Downtown Tucson — free parking validation for consultation appointments.</p>
-      </div>
-      <div class="visit-card">
-        <h3>Contact</h3>
-        <p><a href="tel:+15205550129">(520) 555-0129</a><br><a href="mailto:hello@sageandcedarevents.com">hello@sageandcedarevents.com</a></p>
-        <p style="margin-top:12px">Every inquiry gets a personal reply within one business day.</p>
-      </div>
-      <div class="visit-card">
-        <h3>Studio Hours</h3>
-        <table class="hours">
-          <tr><td>Monday – Friday</td><td>9:00 AM – 5:00 PM</td></tr>
-          <tr><td>Saturday</td><td>By appointment</td></tr>
-          <tr><td>Sunday</td><td>Closed</td></tr>
-        </table>
-        <p style="margin-top:12px">Consultations are free and last about an hour — in person or by video call.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="book" class="section cta">
-  <div class="wrap">
-    <h2>Let's make it beautiful.</h2>
-    <p>Wedding dates book 9–12 months ahead, and spring weekends go first. Reach out today for a free consultation — no obligation, just a conversation about your celebration.</p>
-    <div class="cta-actions">
-      <a href="tel:+15205550129" class="btn btn-sage">Call (520) 555-0129</a>
-      <a href="mailto:hello@sageandcedarevents.com" class="btn btn-cedar">Email to Book</a>
-    </div>
-    <small>Every inquiry gets a personal reply within one business day.</small>
-  </div>
-</section>
-
-</main>
-
-<footer>
-  <div class="wrap">
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <span class="logo"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3c-2 4-6 6-6 11a6 6 0 0 0 12 0c0-5-4-7-6-11z" fill="#a9b89e"/><path d="M16 14v6" stroke="#faf7f1" stroke-width="2" stroke-linecap="round"/><path d="M8 24c2.5-1.5 5.5-1.5 8 0s5.5 1.5 8 0" stroke="#d8c39a" stroke-width="2" stroke-linecap="round"/><path d="M8 28.5c2.5-1.5 5.5-1.5 8 0s5.5 1.5 8 0" stroke="#d8c39a" stroke-width="2" stroke-linecap="round" opacity=".6"/></svg>Sage <em>&amp;</em> Cedar</span>
-        <p>Wedding and event planning in Tucson, Arizona. Thoughtful, nature-inspired celebrations across Southern Arizona.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Explore</h4>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#gallery">Events</a>
-        <a href="#reviews">Reviews</a>
-      </div>
-      <div class="footer-col">
-        <h4>Contact</h4>
-        <a href="tel:+15205550129">(520) 555-0129</a>
-        <a href="mailto:hello@sageandcedarevents.com">hello@sageandcedarevents.com</a>
-        <a href="#visit">63 E Congress St, Tucson, AZ 85701</a>
-      </div>
-      <div class="footer-col">
-        <h4>Hours</h4>
-        <a href="#visit">Mon – Fri: 9 AM – 5 PM</a>
-        <a href="#visit">Saturday: By appointment</a>
-        <a href="#visit">Sunday: Closed</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>&copy; 2026 Sage &amp; Cedar Events, Tucson AZ. All rights reserved.</span>
-      <span>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></span>
-    </div>
-  </div>
-</footer>
-
-</body>
-</html>
+.site-header{position:fixed;left:0;right:0;background:transparent;color:#fff}
+.site-header.scrolled{background:rgba(46,56,40,.96);box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.site-header .nav-links a.active{color:var(--accent2)}
+body.sub .site-header{background:rgba(46,56,40,.97);position:sticky}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;color:#fff;background-size:cover;background-position:center;position:relative;padding:9rem 0 6rem}
+.hero::before{content:'';position:absolute;inset:0;background:linear-gradient(rgba(30,38,26,.45),rgba(30,38,26,.62))}
+.hero .wrap{position:relative;max-width:1100px}
+.hero h1{font-size:clamp(3rem,7vw,6rem)}
+.hero h1 em{color:var(--accent2)}
+.hero .lead{margin:1.4rem auto 0}
+.hero-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:2.4rem}
+.hero-tags{margin-top:2.2rem;letter-spacing:.2em;text-transform:uppercase;font-size:.8rem;font-weight:700}
+.hero-tags span{margin:0 .8rem}
+.stats-band{background:var(--dark);color:#fff;padding:3rem 0}
+.stats-band .wrap{display:flex;justify-content:center;gap:clamp(2.5rem,8vw,7rem);flex-wrap:wrap;text-align:center}
+.alt-row{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center;margin-bottom:clamp(3rem,6vw,5.5rem)}
+.alt-row:last-child{margin-bottom:0}
+.alt-row img{border-radius:26px;height:480px;width:100%;object-fit:cover;box-shadow:0 24px 55px rgba(60,75,50,.22)}
+.alt-row.flip img{order:2}
+.price-line{font-family:var(--head);font-size:1.9rem;font-weight:700;color:var(--accent)}
+@media(max-width:860px){.alt-row{grid-template-columns:1fr}.alt-row.flip img{order:0}.alt-row img{height:340px}}
+</style></head><body>
+<header class="site-header "><div class="wrap nav-wrap">
+<a class="logo" href="./"><svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><defs><linearGradient id="sc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7d9470"/><stop offset="1" stop-color="#42543a"/></linearGradient></defs><circle cx="26" cy="26" r="24" fill="url(#sc)"/><path d="M26 40V16" stroke="#f2ecd9" stroke-width="2.6" stroke-linecap="round"/><path d="M26 22c-5 0-8.5-3-9.5-8 5 .5 8.5 3.2 9.5 8zM26 28c5 0 8.5-3 9.5-8-5 .5-8.5 3.2-9.5 8zM26 34c-5 0-8.5-3-9.5-8 5 .5 8.5 3.2 9.5 8z" fill="#e9dfc2"/><circle cx="26" cy="12" r="2.6" fill="#d9c9a3"/></svg><span>Sage <em style="color:var(--accent2)">&amp;</em> Cedar<small>Events · Tucson</small></span></a>
+<nav class="nav-links"><a href="./" class="active">Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a></nav>
+<div class="nav-cta"><a class="nav-phone" href="tel:+15205550129">(520) 555-0129</a>
+<a class="btn btn-sm" href="contact/">Plan My Event</a>
+<button class="burger" type="button" aria-label="Menu"><span></span><span></span><span></span></button></div>
+</div></header>
+<section class="hero" style="background-image:url('https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?q=80&w=1600&auto=format&fit=crop')"><div class="wrap reveal in">
+<p class="eyebrow eyebrow-light">Wedding &amp; Event Planning · Tucson, Arizona</p><h1>Gatherings that feel<br><em>like you.</em></h1>
+<p class="lead">Sage &amp; Cedar is a Tucson event planning studio for thoughtful, nature-inspired celebrations — desert weddings, garden parties, and gatherings that feel warm, personal, and completely unforced.</p>
+<div class="hero-btns"><a class="btn" href="contact/">Book a Consultation →</a>
+<a class="btn btn-outline-light" href="services/">View Services</a></div>
+<p class="hero-tags"><span>Weddings</span><span>Elopements</span><span>Garden Parties</span><span>Corporate Retreats</span></p>
+<p style="margin-top:1.6rem"><span class="stars" aria-label="5 star rating">★★★★★</span> <strong>5.0</strong> from 140+ celebrations</p>
+</div></section>
+<div class="stats-band"><div class="wrap"><div class="stat"><span class="stat-num" data-count="220">0</span><span class="stat-suf">+</span><small>events planned</small></div>
+<div class="stat"><span class="stat-num" data-count="7">0</span><span class="stat-suf"> yrs</span><small>in Tucson</small></div>
+<div class="stat"><span class="stat-num" data-count="5.0" data-dec="1">0</span><span class="stat-suf"></span><small>average rating</small></div></div></div>
+<section class="section"><div class="wrap"><div class="alt-row"><img class="reveal" src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?q=80&w=1600&auto=format&fit=crop" alt="Full-Service Planning by Sage &amp; Cedar Events in Tucson" loading="lazy">
+<div class="reveal"><p class="eyebrow">Full-Service Planning</p><h2>Full-service planning, rooted in the desert</h2><p>From the first venue visit to the last dance, we handle venues, vendors, budgets, and design — with local Tucson partners and sustainable choices at every step.</p>
+<p class="price-line">from $3,800</p><a class="btn" href="services/">Explore Full-Service Planning →</a></div></div><div class="alt-row flip"><img class="reveal" src="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=1600&auto=format&fit=crop" alt="Day-of Coordination by Sage &amp; Cedar Events in Tucson" loading="lazy">
+<div class="reveal"><p class="eyebrow">Day-of Coordination</p><h2>Day-of coordination, calm and invisible</h2><p>You planned it; we make sure it unfolds beautifully. Timeline, vendor wrangling, rehearsal, and full day-of management so you can actually be present.</p>
+<p class="price-line">from $950</p><a class="btn" href="services/">Explore Day-of Coordination →</a></div></div><div class="alt-row"><img class="reveal" src="https://images.unsplash.com/photo-1566964423430-3e52903303a5?q=80&w=1600&auto=format&fit=crop" alt="Design &amp; Styling by Sage &amp; Cedar Events in Tucson" loading="lazy">
+<div class="reveal"><p class="eyebrow">Design &amp; Styling</p><h2>Design &amp; styling with a natural hand</h2><p>Wildflowers, warm light, honest materials. A complete design vision — florals, tablescapes, lighting, rentals — installed and styled on the day.</p>
+<p class="price-line">from $2,200</p><a class="btn" href="services/">Explore Design &amp; Styling →</a></div></div></div></section>
+<section class="section alt"><div class="wrap split">
+<div class="reveal"><p class="eyebrow">Our Studio</p><h2>Thoughtful planning, rooted in nature.</h2>
+<p>Sage &amp; Cedar was founded in 2018 by Megan Torres, a Tucson planner who loves desert light, wildflowers, and celebrations that feel like the people throwing them. We plan weddings and events across Southern Arizona — from Saguaro National Park to historic downtown venues.</p><p>We believe the best events aren't the most expensive ones. They're the ones where every detail feels considered, every guest feels welcome, and the hosts actually get to enjoy themselves.</p>
+<a class="btn" href="about/">Meet Megan →</a></div>
+<img class="split-img reveal" src="https://images.unsplash.com/photo-1595407753234-0882f1e77954?q=80&w=1600&auto=format&fit=crop" alt="Desert wedding celebration in Tucson" loading="lazy">
+</div></section>
+<section class="section"><div class="wrap"><p class="eyebrow center">Client Reviews</p>
+<h2 class="center">Kind words from happy hosts.</h2>
+<div class="rev-grid" style="margin-top:3rem"><article class="rev-card reveal"><span class="stars" aria-label="5 star rating">★★★★★</span>
+<p>“Megan planned our desert wedding and it felt so us — wildflowers, warm light, and not a single stiff moment. Our guests are still talking about it a year later.”</p>
+<div class="rev-who"><span class="avatar">EL</span><span><strong>Emma &amp; Luke</strong><small>Wedding · Saguaro National Park</small></span></div></article>
+<article class="rev-card reveal"><span class="stars" aria-label="5 star rating">★★★★★</span>
+<p>“We hired Sage &amp; Cedar for day-of coordination and it was the best decision we made. Calm, organized, and invisible in the best way — everything just worked.”</p>
+<div class="rev-who"><span class="avatar">RM</span><span><strong>Rosa &amp; Miguel</strong><small>Wedding · Downtown Tucson</small></span></div></article>
+<article class="rev-card reveal"><span class="stars" aria-label="5 star rating">★★★★★</span>
+<p>“They styled our company's retreat dinner and it was stunning — natural, warm, and so much more beautiful than we imagined. Professional from start to finish.”</p>
+<div class="rev-who"><span class="avatar">CW</span><span><strong>Caroline W.</strong><small>Corporate retreat · Oro Valley</small></span></div></article>
+<article class="rev-card reveal"><span class="stars" aria-label="5 star rating">★★★★★</span>
+<p>“Just the two of us, a sunset, and Megan handling every permit and petal. It was intimate, easy, and perfect.”</p>
+<div class="rev-who"><span class="avatar">HB</span><span><strong>Hannah &amp; Ben</strong><small>Elopement · Gates Pass</small></span></div></article>
+<article class="rev-card reveal"><span class="stars" aria-label="5 star rating">★★★★★</span>
+<p>“Our anniversary garden party looked like it grew there naturally. Local flowers, borrowed linens, zero waste — and zero stress for us.”</p>
+<div class="rev-who"><span class="avatar">TO</span><span><strong>The Okafors</strong><small>Garden party · Sam Hughes</small></span></div></article>
+<article class="rev-card reveal"><span class="stars" aria-label="5 star rating">★★★★★</span>
+<p>“Honest budgets, honest advice, and a day that felt handmade in the best way. Megan is the planner Tucson couples deserve.”</p>
+<div class="rev-who"><span class="avatar">JS</span><span><strong>Julia &amp; Sam</strong><small>Wedding · Barrio Viejo</small></span></div></article></div>
+<p class="center" style="margin-top:2.5rem"><a class="btn btn-outline" href="reviews/">Read All Reviews →</a></p></div></section>
+<section class="section alt"><div class="wrap narrow"><p class="eyebrow center">Questions</p>
+<h2 class="center">Before you ask…</h2><div class="faq"><div class="faq-item reveal"><button class="faq-q" type="button">How far ahead should we book?<span class="faq-ic">+</span></button><div class="faq-a"><p>Wedding dates typically book 9–12 months ahead, and peak-season weekends go first. That said, reach out anyway — day-of coordination can often be arranged with a few months' notice, and we will always tell you honestly if your date is open.</p></div></div>
+<div class="faq-item reveal"><button class="faq-q" type="button">What does the free consultation include?<span class="faq-ic">+</span></button><div class="faq-a"><p>About an hour together — in person at our studio or by video call. We talk through your vision, guest count, budget, and the package that fits. You leave with a clear plan and a written quote, with no obligation to book.</p></div></div>
+<div class="faq-item reveal"><button class="faq-q" type="button">Can you work with vendors we have already booked?<span class="faq-ic">+</span></button><div class="faq-a"><p>Absolutely. Many clients come to us with a venue or photographer already secured. We coordinate with your existing team, fill the gaps, and make sure every contract and timeline lines up.</p></div></div>
+<div class="faq-item reveal"><button class="faq-q" type="button">How do payments work?<span class="faq-ic">+</span></button><div class="faq-a"><p>A signed agreement and a deposit reserve your date. The balance is split into milestones tied to planning stages, with the final payment due shortly before the event. Every figure is in writing before you commit — no surprise fees, ever.</p></div></div>
+<div class="faq-item reveal"><button class="faq-q" type="button">Do you travel for events?<span class="faq-ic">+</span></button><div class="faq-a"><p>Yes. We regularly plan celebrations beyond our home city, and destination events are quoted individually including travel. Tell us where you are dreaming of and we will map out what it takes.</p></div></div>
+<div class="faq-item reveal"><button class="faq-q" type="button">What if something goes wrong on the day?<span class="faq-ic">+</span></button><div class="faq-a"><p>That is exactly what we are there for. Your planner carries a full emergency kit, backup vendor contacts, and a minute-by-minute timeline — most hiccups are solved before you ever hear about them.</p></div></div></div>
+<p class="center area-line" style="margin-top:2.5rem">Serving Tucson · Oro Valley · Marana · Saguaro National Park · Barrio Viejo · Sam Hughes · Gates Pass · Southern Arizona</p></div></section>
+<section class="cta-band"><div class="wrap cta-inner reveal">
+<p class="eyebrow eyebrow-light">Free consultation</p><h2>Let's make it beautiful.</h2><p>Wedding dates book 9–12 months ahead, and spring weekends go first. Reach out today for a free consultation — no obligation, just a conversation about your celebration.</p>
+<div class="cta-btns"><a class="btn btn-light" href="tel:+15205550129">Call (520) 555-0129</a>
+<a class="btn btn-outline-light" href="contact/">Book a Consultation →</a></div>
+<small>Every inquiry gets a personal reply within one business day.</small></div></section>
+<footer class="site-footer"><div class="wrap foot-grid">
+<div class="foot-brand"><a class="logo logo-light" href="./"><svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><defs><linearGradient id="sc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7d9470"/><stop offset="1" stop-color="#42543a"/></linearGradient></defs><circle cx="26" cy="26" r="24" fill="url(#sc)"/><path d="M26 40V16" stroke="#f2ecd9" stroke-width="2.6" stroke-linecap="round"/><path d="M26 22c-5 0-8.5-3-9.5-8 5 .5 8.5 3.2 9.5 8zM26 28c5 0 8.5-3 9.5-8-5 .5-8.5 3.2-9.5 8zM26 34c-5 0-8.5-3-9.5-8 5 .5 8.5 3.2 9.5 8z" fill="#e9dfc2"/><circle cx="26" cy="12" r="2.6" fill="#d9c9a3"/></svg><span>Sage <em style="color:var(--accent2)">&amp;</em> Cedar<small>Events · Tucson</small></span></a>
+<p>Wedding &amp; Event Planning in Tucson, Arizona. Planning thoughtful celebrations across Tucson and Southern Arizona.</p>
+<p class="foot-rating"><span class="stars" aria-label="5 star rating">★★★★★</span> 5.0 from 140+ reviews</p></div>
+<div><h4>Explore</h4><a href="./">Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a></div>
+<div><h4>Contact</h4><a href="tel:+15205550129">(520) 555-0129</a><a href="mailto:hello@sageandcedarevents.com">hello@sageandcedarevents.com</a><p>63 E Congress St, Tucson, AZ 85701</p></div>
+<div><h4>Studio Hours</h4><p>Monday – Friday: 9:00 AM – 5:00 PM<br>Saturday: By appointment<br>Sunday: Closed</p><p>Tucson · Oro Valley · Marana · Saguaro National Park · Barrio Viejo · Sam Hughes · Gates Pass · Southern Arizona</p></div>
+</div><div class="wrap foot-base">
+<span>© 2026 Sage &amp; Cedar Events, Tucson Arizona. All rights reserved.</span>
+<span>Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a></span>
+</div></footer>
+<div class="mobile-bar"><a href="tel:+15205550129">Call (520) 555-0129</a><a href="contact/">Plan My Event</a></div>
+<script>
+var hdr=document.querySelector('.site-header');
+addEventListener('scroll',function(){hdr.classList.toggle('scrolled',scrollY>10)},{passive:true});
+var burger=document.querySelector('.burger'),menu=document.querySelector('.nav-links');
+burger.addEventListener('click',function(){menu.classList.toggle('open');burger.classList.toggle('x')});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);
+var el=e.target,end=parseFloat(el.dataset.count),dec=el.dataset.dec,t0=null;
+function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1400,1);var v=end*(1-Math.pow(1-p,3));
+el.textContent=dec?v.toFixed(1):Math.round(v);if(p<1)requestAnimationFrame(step)}
+requestAnimationFrame(step)})},{threshold:.4});
+document.querySelectorAll('.stat-num').forEach(function(el){cio.observe(el)});
+document.querySelectorAll('.faq-q').forEach(function(btn){btn.addEventListener('click',function(){
+var item=btn.parentElement,open=item.classList.contains('open');
+document.querySelectorAll('.faq-item.open').forEach(function(i){i.classList.remove('open')});
+if(!open)item.classList.add('open')})});
+var form=document.querySelector('.contact-form');
+if(form){form.addEventListener('submit',function(ev){ev.preventDefault();
+form.innerHTML='<div class="thanks"><span class="thanks-ic">✓</span><h3>Thank you — we have your message.</h3><p>Every inquiry gets a personal reply within one business day. If your date is soon, call us and we will talk right away.</p></div>'})}
+</script>
+</body></html>

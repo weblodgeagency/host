@@ -1,180 +1,309 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Stillwater Spa | Bath, UK</title>
-<meta name="description" content="The Stillwater Spa in Bath, UK. A tranquil day spa in the heart of Bath — thermal-inspired treatments, candlelit rooms, and afternoon tea in the relaxation lounge.">
+<title>Home — The Stillwater Spa, Bath</title>
+<meta name="description" content="The Stillwater Spa, Bath: tranquil day spa since 2012. Thermal-inspired treatments, candlelit rooms, afternoon tea above the rooftops. Spa days from £85. Call 01225 496309.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root{--brand:#4f7d8c;--brand2:#3b6170;--dark:#223f49;--soft:#ecf3f5;--ink:#2b2b2b;--muted:#6b6b6b;--line:rgba(0,0,0,.09);--radius:20px;--shadow:0 14px 34px rgba(0,0,0,.10)}
-  *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
-  body{font-family:'Karla',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
-  h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.18;color:var(--dark)}
-  a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
-  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}.section{padding:88px 0}
-  .eyebrow{display:inline-block;background:var(--soft);color:var(--brand2);padding:7px 16px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
-  .section-head{max-width:640px;margin-bottom:48px}.section-head h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:12px}.section-head p{color:var(--muted);font-size:17.5px}
-  .btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:700;font-size:16px;transition:.2s;border:2px solid transparent;text-align:center}
-  .btn-brand{background:var(--brand);color:#fff}.btn-brand:hover{background:var(--brand2);transform:translateY(-1px)}
-  .btn-dark{background:var(--dark);color:#fff}.btn-outline{background:#fff;color:var(--dark);border-color:var(--brand)}.btn-outline:hover{background:var(--soft)}
-  .nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-  .nav-inner{max-width:1120px;margin:0 auto;padding:0 24px;height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-  .logo{display:inline-flex;align-items:center;gap:11px;font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:var(--dark)}
-  .logo-mark{width:38px;height:38px;border-radius:50%;background:var(--brand);display:grid;place-items:center;flex-shrink:0}
-  .nav-links{display:flex;gap:30px;list-style:none;font-weight:700;font-size:15px}.nav-links a:hover{color:var(--brand)}
-  .nav-cta{padding:11px 22px;font-size:15px}
-  .hero{background:linear-gradient(135deg,var(--soft),#fff 130%);border-radius:0 0 48px 48px}
-  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:80px 0 96px}
-  .hero h1{font-size:clamp(38px,5.4vw,56px);margin-bottom:18px}.hero h1 em{font-style:normal;color:var(--brand)}
-  .hero p{font-size:18.5px;color:var(--muted);max-width:520px;margin-bottom:30px}
-  .hero-actions{display:flex;gap:14px;flex-wrap:wrap}.hero-note{margin-top:22px;font-size:14.5px;color:var(--muted);font-weight:600}.hero-note strong{color:var(--brand2)}
-  .hero-img{position:relative}.hero-img img{width:100%;height:480px;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}
-  .hero-card{position:absolute;left:-14px;bottom:28px;background:#fff;border-radius:16px;padding:16px 20px;box-shadow:var(--shadow)}
-  .hero-card b{font-family:'Playfair Display',serif;color:var(--dark);display:block;font-size:15.5px}.hero-card span{font-size:13px;color:var(--muted)}
-  .stars{color:#e8a33d;font-size:15px;letter-spacing:2px}
-  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .service{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:var(--soft);transition:.2s}
-  .service:hover{transform:translateY(-4px);box-shadow:var(--shadow);background:#fff}
-  .service h3{font-size:20px;margin-bottom:8px}.service p{color:var(--muted);font-size:15.5px;margin-bottom:16px}
-  .service-foot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding-top:14px}
-  .price{font-family:'Playfair Display',serif;font-weight:700;font-size:20px;color:var(--brand2)}.price small{font-size:12px;color:var(--muted);font-weight:600}
-  .service-foot a{font-weight:700;font-size:14.5px;color:var(--dark)}.service-foot a:hover{color:var(--brand)}
-  .about{background:var(--soft)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-  .about-imgs{display:grid;grid-template-columns:1fr 1fr;gap:16px}.about-imgs img{width:100%;height:320px;object-fit:cover;border-radius:22px}
-  .about-imgs img:last-child{margin-top:36px}
-  .about h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:16px}.about p{color:var(--muted);font-size:17px;margin-bottom:16px}
-  .about ul{list-style:none;margin-top:8px}.about li{padding:8px 0 8px 30px;position:relative;font-weight:600;color:var(--dark)}
-  .about li:before{content:"✓";position:absolute;left:0;color:var(--brand);font-weight:800}
-  .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .review{border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;background:#fff}
-  .review .stars{font-size:17px;margin-bottom:14px}.review p{font-size:16px;margin-bottom:18px}
-  .review cite{font-style:normal;font-weight:700;color:var(--dark)}.review cite span{display:block;font-weight:500;font-size:14px;color:var(--muted)}
-  .visit{background:var(--soft)}.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-  .visit-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 30px}
-  .visit-card h3{font-size:22px;margin-bottom:18px}.hours{width:100%;border-collapse:collapse}
-  .hours td{padding:9px 0;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right;font-weight:700;color:var(--dark)}
-  .hours tr:last-child td{border-bottom:none}
-  .contact-line{margin-bottom:16px;color:var(--muted)}.contact-line strong{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--brand);margin-bottom:3px}
-  .contact-line a{color:var(--dark);font-weight:700}.contact-line a:hover{color:var(--brand)}
-  .cta{text-align:center}.cta h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:14px}
-  .cta p{color:var(--muted);font-size:18px;max-width:580px;margin:0 auto 30px}
-  .cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}.cta small{display:block;margin-top:20px;color:var(--muted)}
-  footer{background:var(--dark);color:rgba(255,255,255,.72);padding:48px 0 30px;font-size:14.5px}
-  .footer-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.14)}
-  .footer-brand{max-width:340px}.footer-brand .logo{color:#fff}.footer-brand p{margin-top:10px}
-  .footer-col h4{color:#fff;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
-  .footer-col a{display:block;margin-bottom:8px;color:rgba(255,255,255,.82)}.footer-col a:hover{color:#fff}
-  .footer-bottom{padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-  .footer-bottom a{color:#fff;font-weight:700}.footer-bottom a:hover{text-decoration:underline}
-  @media (max-width:900px){.hero-grid,.visit-grid,.about-grid{grid-template-columns:1fr;gap:36px}.services-grid,.reviews-grid{grid-template-columns:repeat(2,1fr)}.hero-img img{height:340px}.section{padding:64px 0}.hero{border-radius:0 0 32px 32px}}
-  @media (max-width:620px){.nav-links{display:none}.services-grid,.reviews-grid{grid-template-columns:1fr}.hero-card{left:12px;right:12px;bottom:12px}.about-imgs img{height:220px}}
+:root{--cream:#f7f3ec;--stone:#ece5d8;--mist:#e3ebe7;--teal:#173f3d;--teal2:#1f5450;--teal3:#2a6b64;--brass:#b08a4f;--brass2:#c9a468;--ink:#22302e;--muted:#5d6d69;--white:#fffdf9;--line:#ddd3c2;--radius:22px;--shadow:0 24px 60px rgba(23,63,61,.14)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;font-size:17px;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(94%,1680px);margin:0 auto}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.05;color:var(--teal)}
+h1{font-size:clamp(3rem,7.2vw,6.8rem);letter-spacing:-.01em}
+h2{font-size:clamp(2.3rem,4.6vw,4.2rem)}
+h3{font-size:clamp(1.5rem,2.2vw,2rem)}
+p.lead{font-size:clamp(1.08rem,1.5vw,1.3rem);color:var(--muted);max-width:62ch}
+.eyebrow{display:inline-flex;align-items:center;gap:.7rem;text-transform:uppercase;letter-spacing:.28em;font-size:.74rem;font-weight:600;color:var(--brass)}
+.eyebrow::before{content:"";width:42px;height:1px;background:var(--brass)}
+section{padding:clamp(4.5rem,8vw,8rem) 0}
+.btn{display:inline-flex;align-items:center;gap:.6rem;background:linear-gradient(135deg,var(--teal2),var(--teal));color:#fff;padding:1rem 2rem;border-radius:999px;font-weight:600;letter-spacing:.04em;transition:.35s;box-shadow:0 14px 30px rgba(23,63,61,.25);border:1px solid transparent;cursor:pointer;font-family:inherit;font-size:1rem}
+.btn:hover{transform:translateY(-3px);box-shadow:0 20px 38px rgba(23,63,61,.32)}
+.btn .arr{transition:.35s}.btn:hover .arr{transform:translateX(4px)}
+.btn.brass{background:linear-gradient(135deg,var(--brass2),var(--brass));color:#fff}
+.btn.ghost{background:transparent;color:var(--teal);border-color:var(--teal);box-shadow:none}
+.btn.ghost:hover{background:var(--teal);color:#fff}
+.btn.light{background:var(--cream);color:var(--teal)}
+/* header */
+header{position:sticky;top:0;z-index:100;background:rgba(247,243,236,.92);backdrop-filter:blur(14px);transition:.35s}
+header.scrolled{box-shadow:0 10px 36px rgba(23,63,61,.14)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.85rem;flex-shrink:0}
+.logo svg{width:52px;height:52px;flex-shrink:0}
+.wordmark{line-height:1.05}
+.wordmark b{font-family:'Cormorant Garamond',serif;font-size:1.55rem;font-weight:700;color:var(--teal);display:block;letter-spacing:.01em}
+.wordmark span{font-size:.66rem;letter-spacing:.34em;text-transform:uppercase;color:var(--brass);font-weight:600}
+.pillmenu{display:flex;gap:.25rem;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:.35rem;box-shadow:0 8px 24px rgba(23,63,61,.07)}
+.pillmenu a{padding:.55rem 1.25rem;border-radius:999px;font-weight:500;transition:.3s;color:var(--ink)}
+.pillmenu a:hover{background:var(--mist);color:var(--teal)}
+.pillmenu a.active{background:var(--teal);color:#fff}
+.nav-cta{display:flex;align-items:center;gap:1rem}
+.nav-phone{font-weight:600;color:var(--teal);white-space:nowrap}
+.nav .btn{padding:.75rem 1.6rem}
+.burger{display:none;background:var(--teal);color:#fff;border:0;width:48px;height:48px;border-radius:50%;font-size:1.3rem;cursor:pointer}
+.mobilemenu{display:none;background:var(--white);border-top:1px solid var(--line);padding:1rem 0 1.4rem}
+.mobilemenu.open{display:block}
+.mobilemenu a{display:block;padding:.85rem 0;font-size:1.15rem;border-bottom:1px solid var(--stone);font-weight:500}
+.mobilemenu a.active{color:var(--brass)}
+/* hero asymmetric */
+.hero{padding:clamp(3rem,6vw,6rem) 0 clamp(4rem,7vw,7rem);background:radial-gradient(900px 500px at 88% -10%,#dfe9e2 0,transparent 60%),radial-gradient(700px 420px at -10% 90%,#efe4d2 0,transparent 55%),var(--cream);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.hero h1 em{font-style:italic;color:var(--brass)}
+.hero .lead{margin:1.6rem 0 2.2rem}
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap;align-items:center}
+.rating-badge{display:inline-flex;align-items:center;gap:.8rem;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:.55rem 1.3rem .55rem .7rem;margin-bottom:1.8rem;box-shadow:0 10px 26px rgba(23,63,61,.08);font-weight:500}
+.rating-badge .score{background:var(--teal);color:#fff;border-radius:999px;padding:.25rem .8rem;font-weight:700}
+.stars{color:var(--brass);letter-spacing:.12em}
+.collage{position:relative;min-height:560px}
+.collage .main{position:absolute;right:0;top:0;width:82%;height:78%;object-fit:cover;border-radius:180px 180px 26px 26px;box-shadow:var(--shadow)}
+.collage .second{position:absolute;left:0;bottom:0;width:52%;height:52%;object-fit:cover;border-radius:26px;border:8px solid var(--cream);box-shadow:var(--shadow)}
+.collage .floatcard{position:absolute;right:4%;bottom:6%;background:var(--white);border-radius:18px;padding:1.1rem 1.4rem;box-shadow:var(--shadow);max-width:270px}
+.floatcard b{font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:var(--teal);display:block;line-height:1.15}
+.floatcard span{color:var(--muted);font-size:.95rem}
+.floatcard .price{color:var(--brass);font-weight:700;font-size:1.15rem}
+/* trust strip */
+.trust{background:var(--teal);color:#e9f0ec;padding:2.2rem 0}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem}
+.trust-item{display:flex;gap:1rem;align-items:flex-start}
+.trust-item .ic{width:50px;height:50px;flex-shrink:0;border:1px solid rgba(201,164,104,.55);border-radius:50%;display:grid;place-items:center;color:var(--brass2);font-size:1.25rem}
+.trust-item b{display:block;color:#fff;font-weight:600}
+.trust-item span{color:#b9cdc6;font-size:.95rem;line-height:1.45;display:block}
+/* price table */
+.split-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:3.2rem}
+.split-head p{color:var(--muted);max-width:46ch}
+.price-table{background:var(--white);border:1px solid var(--line);border-radius:28px;padding:clamp(1.6rem,4vw,3.4rem);box-shadow:0 18px 46px rgba(23,63,61,.07)}
+.price-row{display:flex;align-items:baseline;gap:1rem;padding:1.35rem 0;border-bottom:1px solid var(--stone);transition:.3s}
+.price-row:last-child{border-bottom:0}
+.price-row:hover{padding-left:.6rem}
+.price-row .name{font-family:'Cormorant Garamond',serif;font-size:clamp(1.4rem,2.2vw,1.9rem);font-weight:600;color:var(--teal)}
+.price-row .desc{display:block;font-family:'Jost',sans-serif;font-size:.98rem;color:var(--muted);font-weight:400;max-width:58ch}
+.price-row .dots{flex:1;border-bottom:2px dotted #c9b896;transform:translateY(-6px);min-width:30px}
+.price-row .amt{font-family:'Cormorant Garamond',serif;font-size:clamp(1.5rem,2.4vw,2.1rem);font-weight:700;color:var(--brass);white-space:nowrap;text-align:right}
+.price-row .amt small{display:block;font-family:'Jost',sans-serif;font-size:.8rem;color:var(--muted);font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+/* cards / grids */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:2.2rem;transition:.4s}
+.card:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
+.card .ic{width:58px;height:58px;border-radius:50%;background:var(--mist);display:grid;place-items:center;font-size:1.5rem;color:var(--teal2);margin-bottom:1.2rem}
+.card p{color:var(--muted)}
+.img-round{border-radius:28px;box-shadow:var(--shadow);width:100%;height:100%;object-fit:cover;min-height:420px}
+.img-arch{border-radius:170px 170px 28px 28px;box-shadow:var(--shadow);width:100%;height:100%;object-fit:cover;min-height:460px}
+.checklist{list-style:none;margin:1.6rem 0;display:grid;gap:.9rem}
+.checklist li{display:flex;gap:.9rem;align-items:flex-start}
+.checklist .tick{width:28px;height:28px;flex-shrink:0;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:.85rem;margin-top:.15rem}
+.checklist b{color:var(--teal)}
+/* stats */
+.stats{background:linear-gradient(135deg,var(--teal),var(--teal2));color:#fff;padding:4.5rem 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center}
+.stat .num{font-family:'Cormorant Garamond',serif;font-size:clamp(2.8rem,5vw,4.4rem);font-weight:700;color:#fff;line-height:1}
+.stat .num em{color:var(--brass2);font-style:normal}
+.stat span{color:#b9cdc6;text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:600}
+/* reviews */
+.review{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:2.2rem;transition:.4s;display:flex;flex-direction:column;gap:1rem}
+.review:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
+.review p{font-family:'Cormorant Garamond',serif;font-size:1.35rem;line-height:1.4;color:var(--ink);flex:1}
+.reviewer{display:flex;align-items:center;gap:.9rem}
+.avatar{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--teal3),var(--teal));color:#fff;display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:700;flex-shrink:0}
+.avatar.brass{background:linear-gradient(135deg,var(--brass2),var(--brass))}
+.reviewer b{color:var(--teal);display:block;line-height:1.2}
+.reviewer span{color:var(--muted);font-size:.92rem}
+/* steps / timeline */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;counter-reset:step}
+.step{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:2.4rem;position:relative;transition:.4s}
+.step:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
+.step .n{font-family:'Cormorant Garamond',serif;font-size:4rem;color:var(--stone);font-weight:700;line-height:1}
+.step p{color:var(--muted)}
+.timeline{position:relative;margin-top:1rem;padding-left:2.4rem}
+.timeline::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--brass),var(--teal3))}
+.tl-item{position:relative;padding:0 0 2.6rem}
+.tl-item::before{content:"";position:absolute;left:-2.4rem;top:8px;width:20px;height:20px;border-radius:50%;background:var(--cream);border:3px solid var(--brass)}
+.tl-item .year{font-weight:700;color:var(--brass);letter-spacing:.14em;text-transform:uppercase;font-size:.85rem}
+.tl-item p{color:var(--muted);max-width:60ch}
+/* guarantee */
+.guarantee{background:var(--mist);border-radius:32px;padding:clamp(2.2rem,5vw,4rem);display:grid;grid-template-columns:auto 1fr;gap:2.4rem;align-items:center}
+.guarantee .seal{width:130px;height:130px;border-radius:50%;border:2px solid var(--brass);display:grid;place-items:center;text-align:center;color:var(--teal);font-family:'Cormorant Garamond',serif;font-weight:700;font-size:1.15rem;line-height:1.2;padding:1rem;background:var(--white)}
+.guarantee p{color:var(--muted);max-width:68ch}
+/* faq */
+.faq details{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:1.4rem 1.8rem;margin-bottom:1rem;transition:.3s}
+.faq details:hover{border-color:var(--brass2)}
+.faq summary{cursor:pointer;font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:600;color:var(--teal);list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::after{content:"+";color:var(--brass);font-size:1.6rem;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--muted);margin-top:.8rem;max-width:72ch}
+/* cta */
+.cta{background:radial-gradient(800px 400px at 90% 0%,rgba(201,164,104,.28),transparent 60%),linear-gradient(135deg,var(--teal),var(--teal2));color:#fff;text-align:center}
+.cta h2{color:#fff}.cta p{color:#c4d6cf;max-width:60ch;margin:1.2rem auto 2.2rem}
+.cta .actions{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+/* page hero */
+.page-hero{background:radial-gradient(900px 480px at 90% -20%,#dfe9e2 0,transparent 60%),var(--cream);padding:clamp(3.5rem,7vw,6.5rem) 0 clamp(2.5rem,5vw,4rem);text-align:center}
+.page-hero h1{font-size:clamp(2.8rem,6vw,5.4rem)}
+.page-hero h1 em{font-style:italic;color:var(--brass)}
+.page-hero .lead{margin:1.4rem auto 0}
+.page-hero .eyebrow::after{content:"";width:42px;height:1px;background:var(--brass)}
+/* form */
+.form-card{background:var(--white);border:1px solid var(--line);border-radius:28px;padding:clamp(1.8rem,4vw,3rem);box-shadow:0 18px 46px rgba(23,63,61,.08)}
+.field{margin-bottom:1.4rem}
+label{display:block;font-weight:600;color:var(--teal);margin-bottom:.45rem}
+input,select,textarea{width:100%;padding:1rem 1.15rem;border:1.5px solid var(--line);border-radius:14px;font-family:inherit;font-size:1rem;background:var(--cream);color:var(--ink);transition:.3s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--teal3);background:#fff;box-shadow:0 0 0 4px rgba(42,107,100,.12)}
+.thanks{display:none;background:var(--mist);border:1px solid var(--teal3);border-radius:18px;padding:1.6rem;text-align:center}
+.thanks.show{display:block}
+.detail-row{display:flex;gap:1.1rem;padding:1.25rem 0;border-bottom:1px solid var(--line);align-items:flex-start}
+.detail-row .ic{width:50px;height:50px;flex-shrink:0;border-radius:50%;background:var(--mist);display:grid;place-items:center;color:var(--teal2);font-size:1.2rem}
+.detail-row b{color:var(--teal);display:block}
+.detail-row span,.detail-row a{color:var(--muted)}
+.detail-row a:hover{color:var(--brass)}
+.pills{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.6rem}
+.pills span{background:var(--white);border:1px solid var(--line);border-radius:999px;padding:.4rem 1.05rem;font-size:.95rem;color:var(--teal);font-weight:500}
+/* footer */
+footer{background:var(--teal);color:#c4d6cf;padding:5rem 0 0}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1.2fr 1fr;gap:3rem;padding-bottom:3.5rem}
+footer .wordmark b{color:#fff}
+footer h4{color:#fff;font-family:'Cormorant Garamond',serif;font-size:1.4rem;margin-bottom:1.1rem}
+footer a{display:block;padding:.32rem 0;transition:.3s}
+footer a:hover{color:var(--brass2);padding-left:.35rem}
+footer p{max-width:38ch}
+.credit{border-top:1px solid rgba(255,255,255,.14);padding:1.6rem 0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.95rem}
+.credit a{display:inline;color:var(--brass2);font-weight:600;padding:0}
+.credit a:hover{padding:0;text-decoration:underline}
+/* reveal */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+/* mobile bar */
+.mobile-bar{display:none}
+@media(max-width:1100px){.pillmenu{display:none}.nav-phone{display:none}.burger{display:grid;place-items:center}.trust-grid,.stats-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){
+ .hero-grid,.grid2{grid-template-columns:1fr}
+ .grid3,.steps{grid-template-columns:1fr}
+ .collage{min-height:440px}
+ .guarantee{grid-template-columns:1fr;text-align:center;justify-items:center}
+ body{padding-bottom:74px}
+ .mobile-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:120;background:var(--teal);padding:.7rem .9rem calc(.7rem + env(safe-area-inset-bottom));gap:.7rem;box-shadow:0 -10px 30px rgba(23,63,61,.3)}
+ .mobile-bar a{flex:1;text-align:center;padding:.9rem;border-radius:999px;font-weight:700}
+ .mobile-bar .call{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.4)}
+ .mobile-bar .book{background:linear-gradient(135deg,var(--brass2),var(--brass));color:#fff}
+ .nav .btn{display:none}
+ .price-row{flex-wrap:wrap}.price-row .dots{display:none}.price-row .amt{margin-left:auto}
+}
+@media(max-width:520px){.trust-grid,.stats-grid,.footer-grid{grid-template-columns:1fr}.collage{min-height:380px}.wordmark b{font-size:1.25rem}.logo svg{width:44px;height:44px}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header class="nav"><div class="nav-inner">
-  <a href="#" class="logo"><span class="logo-mark"><svg width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 5c4 5.5 7 9.3 7 13a7 7 0 1 1-14 0c0-3.7 3-7.5 7-13Z" fill="#fff"/><path d="M12.5 19a3.5 3.5 0 0 0 3.5 3.5" stroke="#4f7d8c" stroke-width="2" fill="none" stroke-linecap="round"/></svg></span>The Stillwater Spa</a>
-  <nav aria-label="Main navigation"><ul class="nav-links">
-    <li><a href="#services">Services</a></li><li><a href="#about">About</a></li>
-    <li><a href="#reviews">Reviews</a></li><li><a href="#visit">Visit</a></li>
-  </ul></nav>
-  <a href="tel:+441225496309" class="btn btn-brand nav-cta">Book A Spa Day 01225 496309</a>
-</div></header>
-<section class="hero"><div class="wrap"><div class="hero-grid">
-  <div>
-    <p class="eyebrow">Day Spa · Bath</p>
-    <h1>Still water, <em>slower hours.</em></h1>
-    <p>A tranquil day spa in the heart of Bath — thermal-inspired treatments, candlelit rooms, and afternoon tea in the relaxation lounge.</p>
-    <div class="hero-actions">
-      <a href="tel:+441225496309" class="btn btn-brand">Call 01225 496309</a>
-      <a href="#services" class="btn btn-outline">See Services &amp; Prices</a>
-    </div>
-    <p class="hero-note"><strong>Spa days</strong> from £85 · <strong>Gift vouchers</strong> available</p>
-  </div>
-  <div class="hero-img">
-    <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1200&q=80" alt="Candlelit spa bath with towels" loading="lazy">
-    <div class="hero-card"><div class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-    <b>4.9 out of 5</b><span>from 720+ customer reviews</span></div>
-  </div>
+<header id="siteHeader"><div class="wrap nav"><a class="logo" href="./" aria-label="The Stillwater Spa home"><svg viewBox="0 0 64 64" role="img" aria-label="The Stillwater Spa logo"><defs><linearGradient id="lgh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a6b64"/><stop offset="1" stop-color="#173f3d"/></linearGradient><linearGradient id="lbh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9bc85"/><stop offset="1" stop-color="#b08a4f"/></linearGradient></defs><circle cx="32" cy="32" r="30" fill="url(#lgh)"/><circle cx="32" cy="32" r="30" fill="none" stroke="#b08a4f" stroke-width="1.6"/><circle cx="32" cy="32" r="25.5" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1"/><path d="M32 13c5.2 6.4 8 10.6 8 14.6a8 8 0 1 1-16 0C24 23.6 26.8 19.4 32 13z" fill="url(#lbh)"/><path d="M17 42c4-3 8-3 12 0s8 3 12 0 6-2.4 6-2.4" fill="none" stroke="#e9f0ec" stroke-width="2.2" stroke-linecap="round"/><path d="M20 48c3.4-2.5 6.8-2.5 10.2 0s6.8 2.5 10.2 0" fill="none" stroke="rgba(201,164,104,.9)" stroke-width="2" stroke-linecap="round"/></svg><span class="wordmark"><b>The Stillwater Spa</b><span>Bath &middot; Est. 2012</span></span></a>
+<nav class="pillmenu" aria-label="Main navigation"><a href="./" class="active">Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a></nav>
+<div class="nav-cta"><a class="nav-phone" href="tel:+441225496309">&#9742; 01225 496309</a><a class="btn brass" href="contact/">Book now <span class="arr">&rarr;</span></a>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">&#9776;</button></div></div>
+<div class="mobilemenu" id="mobileMenu"><div class="wrap"><a href="./" class="active">Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a><a href="tel:+441225496309">Call 01225 496309</a></div></div></header>
+
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div class="reveal in">
+<div class="rating-badge"><span class="score">4.9</span><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>720+ guest reviews</span></div>
+<span class="eyebrow">Tranquil day spa &middot; Bath</span>
+<h1 style="margin-top:1.1rem">Still water,<br><em>quiet mind,</em><br>in the heart of Bath.</h1>
+<p class="lead">Since 2012, our candlelit rooms on Quiet Street have been Bath&rsquo;s place to slow down: thermal-inspired treatments, unhurried therapists, and afternoon tea in a relaxation lounge overlooking the old-city rooftops.</p>
+<div class="hero-actions"><a class="btn" href="contact/">Book a treatment <span class="arr">&rarr;</span></a>
+<a class="btn ghost" href="services/">See treatments &amp; prices</a></div>
+<p style="margin-top:1.6rem;color:var(--muted)">Spa days from <b style="color:var(--teal)">&pound;85</b> &middot; robes &amp; slippers included &middot; two minutes from the Abbey</p>
+</div>
+<div class="collage reveal d1">
+<img class="main" src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?q=80&w=1600&auto=format&fit=crop" alt="A guest relaxing during a treatment at The Stillwater Spa in Bath">
+<img class="second" src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?q=80&w=1600&auto=format&fit=crop" alt="Calm, still water reflecting soft light">
+<div class="floatcard"><span class="price">From &pound;85</span><b>Spa days &amp; treatments</b><span>Arrive from 9:30 AM. Robes, slippers and herbal tea included.</span></div>
+</div>
+</div></section>
+<div class="trust"><div class="wrap trust-grid">
+<div class="trust-item reveal"><span class="ic">&#9733;</span><div><b>4.9 from 720+ reviews</b><span>Rated by guests across Bath and beyond</span></div></div>
+<div class="trust-item reveal d1"><span class="ic">&#10047;</span><div><b>Robes &amp; slippers included</b><span>With every spa day, at no extra cost</span></div></div>
+<div class="trust-item reveal d2"><span class="ic">&#9993;</span><div><b>Gift vouchers same day</b><span>Posted or emailed the day you order</span></div></div>
+<div class="trust-item reveal d3"><span class="ic">&#9873;</span><div><b>Two minutes from the Abbey</b><span>7 Quiet Street &middot; park at SouthGate</span></div></div>
+</div></div>
+
+<section><div class="wrap">
+<div class="split-head reveal"><div><span class="eyebrow">Treatments &amp; prices</span><h2 style="margin-top:.9rem">Chosen slowly,<br>priced clearly.</h2></div>
+<p>No surprises and no hard sell. Every price below is the price you pay, and every visit begins with time to arrive, change and breathe.</p></div>
+<div class="price-table reveal"><div class="price-row"><div><span class="name">Signature Stillwater Massage</span><span class="desc">Slow, flowing pressure with warm oils, tailored to where you carry your tension. Our most-loved treatment since 2012.</span></div><span class="dots"></span><span class="amt">&pound;85<small>60 minutes</small></span></div><div class="price-row"><div><span class="name">Radiance Facial</span><span class="desc">A brightening, deeply hydrating facial for tired city skin, finished with a scalp and shoulder massage.</span></div><span class="dots"></span><span class="amt">&pound;78<small>60 minutes</small></span></div><div class="price-row"><div><span class="name">Thermal Body Ritual</span><span class="desc">Warm mineral wrap, gentle exfoliation and a full-body massage inspired by Bath&rsquo;s famous thermal waters.</span></div><span class="dots"></span><span class="amt">&pound;110<small>90 minutes</small></span></div><div class="price-row"><div><span class="name">Spa Day With Afternoon Tea</span><span class="desc">A full day of calm: treatment of your choice, relaxation lounge, robes and slippers, and afternoon tea above the rooftops.</span></div><span class="dots"></span><span class="amt">&pound;145<small>per person</small></span></div>
+<div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap"><a class="btn" href="services/">Full treatment list <span class="arr">&rarr;</span></a><a class="btn ghost" href="contact/">Book now</a></div>
 </div></div></section>
-<section id="services" class="section"><div class="wrap">
-  <div class="section-head"><p class="eyebrow">Services &amp; Pricing</p>
-  <h2>What we do best.</h2><p>Clear prices, no surprises — and a warm welcome whether it is your first visit or your fiftieth.</p></div>
-  <div class="services-grid">
-      <article class="service"><h3>Signature Stillwater Massage</h3><p>Slow, rhythmic full-body massage with warm oils blended in-house. 60 or 90 minutes.</p><div class="service-foot"><span class="price">£85 <small>60 min</small></span><a href="tel:+441225496309">Book now &rarr;</a></div></article>
-      <article class="service"><h3>Radiance Facial</h3><p>Deep cleanse, gentle peel, and lymphatic massage for a lit-from-within glow.</p><div class="service-foot"><span class="price">£78 <small></small></span><a href="tel:+441225496309">Book now &rarr;</a></div></article>
-      <article class="service"><h3>Thermal Body Ritual</h3><p>Warm mineral scrub, clay wrap, and scalp massage — our nod to Bath's waters.</p><div class="service-foot"><span class="price">£110 <small></small></span><a href="tel:+441225496309">Book now &rarr;</a></div></article>
-      <article class="service"><h3>Spa Day With Afternoon Tea</h3><p>Two treatments, lounge access, and a full afternoon tea. Robes and slippers included.</p><div class="service-foot"><span class="price">£145 <small>per person</small></span><a href="tel:+441225496309">Book now &rarr;</a></div></article>
-      <article class="service"><h3>Couples Sanctuary</h3><p>Private suite, side-by-side massages, and tea for two in the lounge after.</p><div class="service-foot"><span class="price">£170 <small>for two</small></span><a href="tel:+441225496309">Book now &rarr;</a></div></article>
-      <article class="service"><h3>Manicure &amp; Pedicure</h3><p>Soak, shape, massage, and polish with British-made, vegan lacquers.</p><div class="service-foot"><span class="price">£55 <small>combo</small></span><a href="tel:+441225496309">Book now &rarr;</a></div></article>
-  </div>
-</div></section>
-<section id="about" class="section about"><div class="wrap"><div class="about-grid">
-  <div class="about-imgs">
-    <img src="https://images.unsplash.com/photo-1596178060671-7a80dc8059ea?auto=format&fit=crop&w=800&q=80" alt="Relaxing facial treatment at a spa" loading="lazy">
-    <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80" alt="Gentle facial treatment in progress" loading="lazy">
-  </div>
-  <div>
-    <p class="eyebrow">About Us</p><h2>Bath's quietest address.</h2>
-    <p>Tucked on Quiet Street — yes, really — The Stillwater Spa has been Bath's place to exhale since 2012. Candlelit treatment rooms, hushed corridors, and therapists who never rush you off the table.</p><p>Many guests combine a treatment with afternoon tea in our lounge, overlooking the rooftops of the old city.</p>
-    <ul>
-          <li>Candlelit rooms, robes and slippers included</li>
-          <li>Afternoon tea served in the relaxation lounge</li>
-          <li>Gift vouchers posted or emailed same day</li>
-    </ul>
-  </div>
+
+<section style="background:var(--white);border-block:1px solid var(--line)"><div class="wrap">
+<div class="split-head reveal"><div><span class="eyebrow">How it works</span><h2 style="margin-top:.9rem">From booking<br>to floating out.</h2></div>
+<p>Three gentle steps. We handle the robes, the towels, the tea and the timing &mdash; you simply arrive.</p></div>
+<div class="steps">
+<div class="step reveal"><div class="n">01</div><h3>Book in a minute</h3><p>Call <a href="tel:+441225496309" style="color:var(--brass);font-weight:600">01225 496309</a> or send the booking form. We confirm your treatment, therapist and arrival time straight away.</p></div>
+<div class="step reveal d1"><div class="n">02</div><h3>Arrive &amp; unwind</h3><p>Spa days arrive from 9:30 AM. Change into your robe and slippers, sip herbal tea in the lounge, and let the city fall away.</p></div>
+<div class="step reveal d2"><div class="n">03</div><h3>Linger a little longer</h3><p>After your treatment there is no rush. Rest in the relaxation lounge, enjoy afternoon tea, and leave when you are ready.</p></div>
 </div></div></section>
-<section id="reviews" class="section"><div class="wrap">
-  <div class="section-head"><p class="eyebrow">Customer Reviews</p>
-  <h2>Loved by locals.</h2><p>Rated 4.9 out of 5 from more than 720+ reviews.</p></div>
-  <div class="reviews-grid">
-      <article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Booked the spa day for my sister's birthday. We floated out. The afternoon tea was superb.&rdquo;</p><cite>Charlotte E. <span>Bathwick</span></cite></article>
-      <article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;The signature massage is the best I have had in the UK. Book the 90 minutes.&rdquo;</p><cite>James H. <span>Larkhall</span></cite></article>
-      <article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;So peaceful you forget you are in the city centre. Staff are warm without being intrusive.&rdquo;</p><cite>Priya N. <span>Widcombe</span></cite></article>
-  </div>
+
+<section><div class="wrap grid2">
+<div class="reveal"><img class="img-arch" src="https://images.unsplash.com/photo-1594631252845-29fc4cc8cde9?q=80&w=1600&auto=format&fit=crop" alt="Herbal tea being poured in the relaxation lounge"></div>
+<div class="reveal d1"><span class="eyebrow">Our story</span>
+<h2 style="margin:1rem 0 1.3rem">A quiet street,<br>a calmer hour.</h2>
+<p class="lead">We opened on Quiet Street in 2012 with one belief: a spa in the middle of a busy city should feel like stepping out of it. Candlelit rooms, thermal-inspired rituals and therapists who never rush you.</p>
+<ul class="checklist">
+<li><span class="tick">&#10003;</span><span><b>Thermal-inspired treatments</b> &mdash; a nod to Bath&rsquo;s famous waters, in every ritual.</span></li>
+<li><span class="tick">&#10003;</span><span><b>Afternoon tea above the rooftops</b> &mdash; served in our relaxation lounge.</span></li>
+<li><span class="tick">&#10003;</span><span><b>Gift vouchers same day</b> &mdash; posted or emailed, ready to give.</span></li>
+</ul>
+<a class="btn ghost" href="about/">Read our story <span class="arr">&rarr;</span></a></div>
 </div></section>
-<section id="visit" class="section visit"><div class="wrap">
-  <div class="section-head"><p class="eyebrow">Visit &amp; Contact</p>
-  <h2>Come and see us.</h2><p>On Quiet Street, two minutes from the Abbey. Park at SouthGate and stroll through the old city.</p></div>
-  <div class="visit-grid">
-    <div class="visit-card"><h3>Opening Hours</h3><table class="hours">
-          <tr><td>Monday – Saturday</td><td>9:00 AM – 7:00 PM</td></tr>
-          <tr><td>Sunday</td><td>10:00 AM – 5:00 PM</td></tr>
-          <tr><td>Spa Days</td><td>Arrive from 9:30 AM</td></tr>
-    </table></div>
-    <div class="visit-card"><h3>Location &amp; Contact</h3>
-      <p class="contact-line"><strong>Address</strong>7 Quiet Street<br>Bath BA1 2JS</p>
-      <p class="contact-line"><strong>Phone</strong><a href="tel:+441225496309">01225 496309</a></p>
-      <p class="contact-line" style="margin-bottom:0"><strong>Email</strong><a href="mailto:book@thestillwaterspa.co.uk">book@thestillwaterspa.co.uk</a></p>
-    </div>
-  </div>
+
+<div class="stats"><div class="wrap stats-grid">
+<div class="stat reveal"><div class="num"><span data-count="4.9" data-dec="1">0</span><em>&#9733;</em></div><span>Guest rating</span></div>
+<div class="stat reveal d1"><div class="num"><span data-count="720">0</span><em>+</em></div><span>Reviews</span></div>
+<div class="stat reveal d2"><div class="num"><span data-count="2012">0</span></div><span>Welcoming guests since</span></div>
+<div class="stat reveal d3"><div class="num"><span data-count="85">0</span><em>&pound;+</em></div><span>Spa days from</span></div>
+</div></div>
+
+<section><div class="wrap">
+<div class="split-head reveal"><div><span class="eyebrow">Guest reviews</span><h2 style="margin-top:.9rem">4.9 stars,<br>720+ quiet hours.</h2></div>
+<p>Guests from Bathwick to Larkhall tell the same story: they arrived frazzled and floated out.</p></div>
+<div class="grid3"><article class="review reveal "><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>&ldquo;Booked the spa day for my sister&rsquo;s birthday. We floated out. The afternoon tea was superb.&rdquo;</p><div class="reviewer"><span class="avatar">C</span><span><b>Charlotte E.</b><span>Bathwick &middot; Spa Day with Afternoon Tea</span></span></div></article><article class="review reveal d1"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>&ldquo;The signature massage is the best I have had in the UK. Book the 90 minutes.&rdquo;</p><div class="reviewer"><span class="avatar brass">J</span><span><b>James H.</b><span>Larkhall &middot; Signature Stillwater Massage</span></span></div></article><article class="review reveal d2"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>&ldquo;So peaceful you forget you are in the city centre. Staff are warm without being intrusive.&rdquo;</p><div class="reviewer"><span class="avatar">P</span><span><b>Priya N.</b><span>Widcombe &middot; Radiance Facial</span></span></div></article></div>
+<div style="text-align:center;margin-top:2.6rem" class="reveal"><a class="btn" href="reviews/">Read more reviews <span class="arr">&rarr;</span></a></div>
 </div></section>
-<section class="section cta"><div class="wrap">
-  <p class="eyebrow">Visit Us</p><h2>Come and be still awhile.</h2><p>Book treatments or a full spa day by phone — weekend spa days book out two to three weeks ahead.</p>
-  <div class="cta-actions">
-    <a href="tel:+441225496309" class="btn btn-brand">Call 01225 496309</a>
-    <a href="mailto:book@thestillwaterspa.co.uk" class="btn btn-dark">Email Us</a>
-  </div>
-  <small>7 Quiet Street, Bath BA1 2JS</small>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="guarantee reveal"><div class="seal">The Stillwater<br>Promise</div>
+<div><span class="eyebrow">Our guarantee</span><h3 style="margin:.7rem 0">If your hour was not restful, tell us &mdash; we will make it right.</h3>
+<p>Every treatment is tailored on the day, every therapist is fully qualified, and if anything falls short of calm we will invite you back on us. Welcoming guests from Bath city centre, Bathwick, Larkhall, Widcombe and Combe Down &mdash; park at SouthGate, two minutes from the Abbey.</p></div></div>
 </div></section>
-<footer><div class="wrap">
-  <div class="footer-grid">
-    <div class="footer-brand"><a href="#" class="logo"><span class="logo-mark"><svg width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 5c4 5.5 7 9.3 7 13a7 7 0 1 1-14 0c0-3.7 3-7.5 7-13Z" fill="#fff"/><path d="M12.5 19a3.5 3.5 0 0 0 3.5 3.5" stroke="#4f7d8c" stroke-width="2" fill="none" stroke-linecap="round"/></svg></span>The Stillwater Spa</a>
-    <p>A tranquil day spa in the heart of Bath — thermal-inspired treatments, candlelit rooms, and afternoon tea in the relaxation lounge.</p></div>
-    <div class="footer-col"><h4>Explore</h4>
-      <a href="#services">Services &amp; Prices</a><a href="#about">About Us</a>
-      <a href="#reviews">Reviews</a><a href="#visit">Visit &amp; Hours</a></div>
-    <div class="footer-col"><h4>Contact</h4>
-      <a href="tel:+441225496309">01225 496309</a>
-      <a href="mailto:book@thestillwaterspa.co.uk">book@thestillwaterspa.co.uk</a>
-      <a href="#visit">7 Quiet Street, Bath BA1 2JS</a></div>
-  </div>
-  <div class="footer-bottom">
-    <span>&copy; 2026 The Stillwater Spa, Bath, UK. All rights reserved.</span>
-    <span>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></span>
-  </div>
-</div></footer>
+<section class="cta"><div class="wrap reveal"><span class="eyebrow" style="color:var(--brass2)">The Stillwater Spa &middot; Bath</span>
+<h2 style="margin-top:1rem">Your quiet hour is waiting.</h2><p>Book a treatment, plan a spa day with afternoon tea, or send a gift voucher today &mdash; posted or emailed the same day.</p>
+<div class="actions"><a class="btn brass" href="contact/">Book your visit <span class="arr">&rarr;</span></a>
+<a class="btn light" href="tel:+441225496309">&#9742; 01225 496309</a></div></div></section>
+</main>
+
+<footer><div class="wrap"><div class="footer-grid">
+<div><a class="logo" href="./" aria-label="The Stillwater Spa home"><svg viewBox="0 0 64 64" role="img" aria-label="The Stillwater Spa logo"><defs><linearGradient id="lgf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a6b64"/><stop offset="1" stop-color="#173f3d"/></linearGradient><linearGradient id="lbf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9bc85"/><stop offset="1" stop-color="#b08a4f"/></linearGradient></defs><circle cx="32" cy="32" r="30" fill="url(#lgf)"/><circle cx="32" cy="32" r="30" fill="none" stroke="#b08a4f" stroke-width="1.6"/><circle cx="32" cy="32" r="25.5" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1"/><path d="M32 13c5.2 6.4 8 10.6 8 14.6a8 8 0 1 1-16 0C24 23.6 26.8 19.4 32 13z" fill="url(#lbf)"/><path d="M17 42c4-3 8-3 12 0s8 3 12 0 6-2.4 6-2.4" fill="none" stroke="#e9f0ec" stroke-width="2.2" stroke-linecap="round"/><path d="M20 48c3.4-2.5 6.8-2.5 10.2 0s6.8 2.5 10.2 0" fill="none" stroke="rgba(201,164,104,.9)" stroke-width="2" stroke-linecap="round"/></svg><span class="wordmark"><b>The Stillwater Spa</b><span>Bath &middot; Est. 2012</span></span></a><p style="margin-top:1.2rem">A tranquil day spa in the heart of Bath since 2012. Thermal-inspired treatments, candlelit rooms and afternoon tea above the old-city rooftops.</p>
+<p style="margin-top:1rem"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <b style="color:#fff">4.9</b> from 720+ reviews</p></div>
+<div><h4>Explore</h4><a href="./">Home</a><a href="about/">About us</a><a href="services/">Treatments &amp; prices</a><a href="reviews/">Guest reviews</a><a href="contact/">Book a visit</a></div>
+<div><h4>Visit us</h4><p>7 Quiet Street<br>Bath BA1 2JS</p><p style="margin-top:.8rem"><a href="tel:+441225496309">01225 496309</a><a href="mailto:book@thestillwaterspa.co.uk">book@thestillwaterspa.co.uk</a></p><p style="margin-top:.8rem">Two minutes from the Abbey. Park at SouthGate.</p></div>
+<div><h4>Opening hours</h4><p>Mon&ndash;Sat: 9:00 AM&ndash;7:00 PM<br>Sun: 10:00 AM&ndash;5:00 PM</p><p style="margin-top:.8rem">Spa days arrive from 9:30 AM.</p><p style="margin-top:.8rem">Welcoming guests from Bath city centre, Bathwick, Larkhall, Widcombe and Combe Down.</p></div>
+</div><div class="credit"><span>&copy; The Stillwater Spa, Bath. All rights reserved.</span><span><a href="https://weblodge.agency">Website designed &amp; built by Weblodge Agency</a></span></div></div></footer>
+<div class="mobile-bar"><a class="call" href="tel:+441225496309">&#9742; Call us</a><a class="book" href="contact/">Book now &rarr;</a></div>
+<script>
+var h=document.getElementById('siteHeader');
+addEventListener('scroll',function(){h.classList.toggle('scrolled',scrollY>10)},{passive:true});
+var b=document.getElementById('burger'),m=document.getElementById('mobileMenu');
+b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o);b.innerHTML=o?'&times;':'&#9776;';});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);
+var el=e.target,end=parseFloat(el.dataset.count),dec=el.dataset.dec?1:0,t0=null;
+function tick(t){if(!t0)t0=t;var p=Math.min((t-t0)/1600,1);var v=end*(1-Math.pow(1-p,3));
+el.textContent=dec?v.toFixed(1):Math.round(v).toLocaleString('en-GB');if(p<1)requestAnimationFrame(tick);}
+requestAnimationFrame(tick);})},{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(function(el){cio.observe(el)});
+</script>
 </body>
 </html>

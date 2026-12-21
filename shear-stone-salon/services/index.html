@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services & Pricing — Shear & Stone, Portland, OR</title>
+<meta name="description" content="Signature cuts $55, cut & color $140, balayage $165, blowouts, treatments and kids cuts in Portland. Gender-neutral pricing, free consultation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#26221d;--soft:#4a443b;--muted:#7d7466;--stone:#f4f0e9;--clay:#b56545;--clay-d:#96543a;--sage:#7d8471;--line:#e3dccf;--radius:20px;--shadow:0 20px 48px rgba(38,34,29,.14)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Outfit',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;line-height:1.1;font-weight:600}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.wrap{max-width:min(94%,1680px);margin:0 auto;padding:0 24px}
+.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:.76rem;font-weight:700;color:var(--clay);margin-bottom:14px}
+.section{padding:100px 0}.section-head{max-width:720px;margin:0 auto 56px;text-align:center}
+.section-head h2{font-size:clamp(2.2rem,4.4vw,3.2rem);margin-bottom:14px}
+.section-head p{color:var(--muted);font-size:1.08rem}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:15px 32px;border-radius:999px;font-weight:600;font-size:1rem;transition:.25s;border:1px solid transparent;cursor:pointer}
+.btn-primary{background:linear-gradient(135deg,var(--clay),var(--clay-d));color:#fff;box-shadow:0 12px 28px rgba(150,84,58,.38)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 36px rgba(150,84,58,.48)}
+.btn-white{background:#fff;color:var(--ink)}.btn-white:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(0,0,0,.25)}
+.btn-outline{background:transparent;border-color:rgba(255,255,255,.9);color:#fff}.btn-outline:hover{background:#fff;color:var(--ink);transform:translateY(-2px)}
+.btn-dark{background:var(--ink);color:#fff}.btn-dark:hover{background:var(--clay-d);transform:translateY(-2px)}
+.btn-arrow::after{content:"\2192";transition:transform .25s}.btn-arrow:hover::after{transform:translateX(4px)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .75s ease,transform .75s ease}
+.reveal.in{opacity:1;transform:none}
+.stars{color:#d99a3d;letter-spacing:.18em}
+.site-header{position:fixed;top:0;left:0;right:0;z-index:60;transition:.3s;color:#fff}
+.site-header.scrolled{background:rgba(255,255,255,.96);color:var(--ink);box-shadow:0 12px 36px rgba(38,34,29,.14);backdrop-filter:blur(10px)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:20px;padding-bottom:20px}
+.logo{display:inline-flex;align-items:center;gap:10px;font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-weight:700}
+.logo em{color:var(--clay);font-style:italic}
+.nav-links{display:flex;gap:34px;list-style:none;font-weight:500}
+.nav-links a{padding:6px 2px;border-bottom:2px solid transparent;transition:.2s}
+.nav-links a:hover{color:var(--clay)}
+.nav-links a.active{color:var(--clay);border-bottom-color:var(--clay)}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:10px}
+.burger span{display:block;width:26px;height:2px;background:currentColor;margin:6px 0}
+.hero-full{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;position:relative;
+ background:linear-gradient(rgba(24,20,16,.55),rgba(24,20,16,.45)),url('https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;padding:150px 24px 110px}
+.hero-full h1{font-size:clamp(3rem,7.5vw,5.6rem);max-width:min(94%,1680px);margin:0 auto 22px}
+.hero-full h1 em{font-style:italic;color:#f0c9ae}
+.hero-full p.lead{font-size:1.22rem;color:rgba(255,255,255,.92);max-width:640px;margin:0 auto 36px}
+.hero-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.rating-badge{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);backdrop-filter:blur(6px);border-radius:999px;padding:9px 20px;font-weight:600;margin-bottom:26px}
+.page-hero{color:#fff;text-align:center;padding:190px 24px 110px;background:linear-gradient(rgba(24,20,16,.62),rgba(24,20,16,.55)),url('https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat}
+.page-hero h1{font-size:clamp(2.8rem,6vw,4.6rem);margin-bottom:14px}
+.page-hero h1 em{font-style:italic;color:#f0c9ae}
+.page-hero p{color:rgba(255,255,255,.9);font-size:1.14rem;max-width:640px;margin:0 auto}
+.stats{background:var(--stone);padding:52px 0}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;text-align:center}
+.stats b{font-family:'Cormorant Garamond',serif;font-size:2.7rem;display:block;color:var(--clay-d)}
+.stats span{color:var(--muted);font-size:.95rem}
+.alt-row{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding:44px 0}
+.alt-row img{width:100%;height:460px;object-fit:cover;border-radius:26px;box-shadow:var(--shadow)}
+.alt-row h2{font-size:clamp(2rem,3.8vw,2.9rem);margin-bottom:14px}
+.alt-row p{color:var(--muted);margin-bottom:14px;font-size:1.05rem}
+.alt-row .price-line{display:flex;gap:22px;align-items:baseline;margin:20px 0 26px}
+.price{font-family:'Cormorant Garamond',serif;font-size:2.1rem;font-weight:700;color:var(--clay-d)}
+.dur{font-size:.85rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.price-list{max-width:860px;margin:0 auto}
+.price-row{display:grid;grid-template-columns:1fr auto;gap:6px 26px;padding:28px 8px;border-bottom:1px solid var(--line);transition:.25s}
+.price-row:hover{background:var(--stone);border-radius:14px;padding-left:20px;padding-right:20px}
+.price-row h3{font-size:1.65rem}.price-row p{color:var(--muted);grid-column:1}
+.price-row .price{grid-row:1}.price-row .dur{grid-column:2;text-align:right}
+.feature-list{list-style:none;margin:22px 0 30px;display:grid;gap:12px;font-weight:500}
+.feature-list li::before{content:"\2713  ";color:var(--clay);font-weight:800}
+.review-wall{columns:3;column-gap:26px}
+.review-card{break-inside:avoid;background:var(--stone);border-radius:var(--radius);padding:32px 28px;margin-bottom:26px;transition:.3s}
+.review-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.avatar{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--clay),var(--sage));color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;margin-bottom:16px}
+.review-card p{color:var(--soft);margin:12px 0 18px}
+.reviewer{font-weight:700}.reviewer small{display:block;color:var(--muted);font-weight:500}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.member{text-align:center;background:var(--stone);border-radius:var(--radius);padding:44px 30px;transition:.3s}
+.member:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.member .avatar{margin:0 auto 18px;width:80px;height:80px;font-size:2.1rem}
+.member h3{font-size:1.8rem}.role{color:var(--clay-d);font-weight:700;font-size:.82rem;letter-spacing:.13em;text-transform:uppercase;margin:6px 0 12px}
+.member p{color:var(--muted)}
+.faq-list{max-width:840px;margin:0 auto}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{width:100%;background:none;border:0;cursor:pointer;text-align:left;font:inherit;font-weight:600;font-size:1.1rem;padding:26px 6px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq-icon{color:var(--clay);font-size:1.5rem;transition:transform .3s}
+.faq-item.open .faq-icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.faq-item.open .faq-a{max-height:240px}
+.faq-a p{padding:0 6px 26px;color:var(--muted)}
+.cta-band{background:linear-gradient(135deg,var(--clay-d),#6e3d28);color:#fff;text-align:center;padding:96px 0}
+.cta-band h2{font-size:clamp(2.4rem,5vw,3.6rem);margin-bottom:14px}
+.cta-band p{color:rgba(255,255,255,.88);max-width:620px;margin:0 auto 34px;font-size:1.1rem}
+.summary{display:flex;gap:18px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.summary .big{font-family:'Cormorant Garamond',serif;font-size:3.6rem;font-weight:700}
+.contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:start}
+.book-form{background:var(--stone);border-radius:26px;padding:42px 38px}
+.book-form label{display:block;font-weight:600;margin-bottom:18px;font-size:.96rem}
+.book-form input,.book-form select,.book-form textarea{width:100%;margin-top:7px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;font:inherit;background:#fff;transition:.2s}
+.book-form input:focus,.book-form select:focus,.book-form textarea:focus{outline:none;border-color:var(--clay);box-shadow:0 0 0 4px rgba(181,101,69,.16)}
+.form-note{color:var(--muted);font-size:.9rem;margin-top:14px}
+.thanks{text-align:center;padding:30px 10px}.thanks h3{font-size:2rem;margin-bottom:10px}.thanks p{color:var(--muted)}
+.info-card{border:1px solid var(--line);border-radius:26px;padding:36px 34px;margin-bottom:24px;background:#fff}
+.info-card h3{font-size:1.8rem;margin-bottom:16px}
+.hours{width:100%;border-collapse:collapse}.hours td{padding:10px 0;border-bottom:1px solid #efe9dc}
+.hours td:last-child{text-align:right;font-weight:600}.hours tr:last-child td{border-bottom:none}
+.contact-line{margin-bottom:16px;color:var(--soft)}
+.contact-line strong{display:block;font-size:.8rem;letter-spacing:.13em;text-transform:uppercase;color:var(--clay-d);margin-bottom:2px}
+.contact-img{width:100%;height:300px;object-fit:cover;border-radius:26px;box-shadow:var(--shadow)}
+.site-footer{background:#211d18;color:rgba(255,255,255,.78);padding:76px 0 0;font-size:.97rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr .7fr .9fr .9fr;gap:42px;padding-bottom:50px}
+.footer-brand .logo{color:#fff}.footer-brand p{margin-top:12px;color:rgba(255,255,255,.62)}
+.footer-rating{margin-top:16px;color:#fff;font-weight:600}
+.footer-col h4{color:#fff;font-size:.84rem;letter-spacing:.15em;text-transform:uppercase;margin-bottom:16px}
+.footer-col a,.footer-col span{display:block;margin-bottom:9px;color:rgba(255,255,255,.72)}
+.footer-col a:hover{color:#f0c9ae}.footer-area{margin-top:14px;color:#f0c9ae!important}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.13);padding-top:24px;padding-bottom:96px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:rgba(255,255,255,.58);font-size:.92rem}
+.footer-bottom a{color:#f0c9ae;font-weight:600;text-decoration:underline}
+.mobile-bar{display:none}
+@media(max-width:900px){
+ .alt-row,.contact-grid{grid-template-columns:1fr}
+ .alt-row img{height:380px}
+ .team{grid-template-columns:1fr}
+ .review-wall{columns:2}
+ .stats .wrap{grid-template-columns:repeat(2,1fr)}
+ .footer-grid{grid-template-columns:1fr 1fr}
+ .section{padding:76px 0}
+}
+@media(max-width:640px){
+ .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;color:var(--ink);flex-direction:column;gap:0;padding:10px 24px 20px;box-shadow:0 24px 40px rgba(38,34,29,.16)}
+ .nav-links.open{display:flex}.nav-links li{border-top:1px solid var(--line)}
+ .nav-links a{display:block;padding:14px 2px}
+ .burger{display:block}.nav-cta{display:none}
+ .review-wall{columns:1}
+ .mobile-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;box-shadow:0 -8px 28px rgba(38,34,29,.24)}
+ .mobile-bar a{flex:1;text-align:center;padding:17px 8px;font-weight:700;font-size:1rem}
+ .mb-call{background:#fff;color:var(--ink)}.mb-book{background:linear-gradient(135deg,var(--clay),var(--clay-d));color:#fff}
+ body{padding-bottom:56px}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header"><div class="wrap nav-inner">
+  <a class="logo" href="../"><svg width="40" height="44" viewBox="0 0 44 48" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c97a56"/><stop offset="1" stop-color="#96543a"/></linearGradient></defs><path d="M4 46V22C4 10 12 2 22 2s18 8 18 20v24z" fill="url(#sg)"/><path d="M8.5 42V22C8.5 12.5 14.5 6 22 6s13.5 6.5 13.5 16v20" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="1"/><g transform="translate(10,14)" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88"/><path d="M14.47 14.48 20 20"/><path d="M8.12 8.12 12 12"/></g></svg>Shear <em>&amp;</em> Stone</a>
+  <nav aria-label="Main navigation"><ul class="nav-links"><li><a href="../">Home</a></li><li><a href="../about/">About</a></li><li><a href="../services/" class="active">Services</a></li><li><a href="../reviews/">Reviews</a></li><li><a href="../contact/">Contact</a></li></ul></nav>
+  <a class="btn btn-primary nav-cta" href="../contact/" style="padding:12px 26px">Book Now</a>
+  <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></header>
+
+<main>
+<section class="page-hero"><div class="reveal">
+  <p class="eyebrow" style="color:#f0c9ae">Services &amp; Pricing</p>
+  <h1>Clear prices,<br><em>no surprises.</em></h1>
+  <p>Every cut includes a wash, a consultation, and a style you can repeat at home. Prices are starting rates — confirmed before we begin.</p>
+</div></section>
+<section class="section"><div class="wrap">
+  <div class="price-list"><div class="price-row reveal"><h3>Signature Cut</h3><span class="price">$55</span>
+      <p>A tailored cut for any length or texture, with a wash, scalp massage, and a finished style.</p><span class="dur">60 min</span></div><div class="price-row reveal"><h3>Cut & Color</h3><span class="price">$140</span>
+      <p>Full color or root touch-up paired with a cut and gloss finish, matched to your skin tone.</p><span class="dur">2 hrs</span></div><div class="price-row reveal"><h3>Balayage & Highlights</h3><span class="price">$165</span>
+      <p>Hand-painted dimension that grows out softly — sun-kissed, natural, and low maintenance.</p><span class="dur">2.5 hrs</span></div><div class="price-row reveal"><h3>Blowout & Style</h3><span class="price">$45</span>
+      <p>A smooth, bouncy blowout with a wash and light finish — perfect for a night out or a big day.</p><span class="dur">45 min</span></div><div class="price-row reveal"><h3>Deep Conditioning Treatment</h3><span class="price">$35</span>
+      <p>A restorative mask and steam treatment that brings dry or color-treated hair back to life.</p><span class="dur">30 min</span></div><div class="price-row reveal"><h3>Kids Cut (12 & under)</h3><span class="price">$32</span>
+      <p>A patient, gentle cut for kids — first haircuts included, with a keepsake lock of hair.</p><span class="dur">30 min</span></div></div>
+  <p style="text-align:center;color:var(--muted);margin-top:36px" class="reveal">Not sure what you need? <a href="tel:+15035550120" style="color:var(--clay-d);font-weight:700">Call (503) 555-0120</a> and we will help you pick the right service.</p>
+</div></section>
+<section class="section" style="background:var(--stone)"><div class="wrap">
+  <div class="alt-row" style="padding:0">
+    <img class="reveal" src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?q=80&w=1600&auto=format&fit=crop" alt="Styling finish at Shear and Stone" loading="lazy">
+    <div class="reveal"><p class="eyebrow">Every Visit Includes</p><h2>More than a haircut.</h2>
+    <p>Your appointment is a consultation, a wash, the service itself, and honest advice for keeping it fresh at home — with ammonia-free, cruelty-free products throughout.</p>
+    <ul class="feature-list"><li>Free 15-minute consultation</li><li>Wash &amp; finished style</li><li>Gender-neutral pricing</li><li>Home-care plan</li></ul>
+    <a class="btn btn-primary btn-arrow" href="../contact/">Book a Service</a></div>
+  </div>
+</div></section>
+<section class="section"><div class="wrap">
+  <div class="section-head reveal"><p class="eyebrow">Questions</p><h2>Before you book</h2></div>
+  <div class="faq-list"><div class="faq-item reveal"><button class="faq-q" type="button">Is the consultation really free?<span class="faq-icon">+</span></button>
+      <div class="faq-a"><p>Yes — every service starts with a free 15-minute consultation. We talk about your hair, your routine, and what you want to walk out with before any scissors come out.</p></div></div><div class="faq-item reveal"><button class="faq-q" type="button">What does gender-neutral pricing mean?<span class="faq-icon">+</span></button>
+      <div class="faq-a"><p>You pay for the service and the time it takes, not for who you are. A signature cut is $55 for everyone.</p></div></div><div class="faq-item reveal"><button class="faq-q" type="button">Are your products cruelty-free?<span class="faq-icon">+</span></button>
+      <div class="faq-a"><p>Yes. We use ammonia-free color and cruelty-free care products, chosen to be gentle on your hair and the planet.</p></div></div><div class="faq-item reveal"><button class="faq-q" type="button">Can I book same-day?<span class="faq-icon">+</span></button>
+      <div class="faq-a"><p>Often, yes — online booking shows live availability, including same-day slots. Saturdays fill first, so book those ahead.</p></div></div><div class="faq-item reveal"><button class="faq-q" type="button">Where do I park?<span class="faq-icon">+</span></button>
+      <div class="faq-a"><p>Street parking is available on Alberta Street and NE 19th Avenue. We are two doors down from the Alberta Street Fair mural wall.</p></div></div><div class="faq-item reveal"><button class="faq-q" type="button">How often should I come in for balayage?<span class="faq-icon">+</span></button>
+      <div class="faq-a"><p>Most clients refresh balayage every 3–4 months, with a gloss or toner in between if they want extra shine. Your stylist will map out a plan with you.</p></div></div></div>
+</div></section>
+<section class="cta-band"><div class="wrap reveal">
+  <p class="eyebrow" style="color:#f0c9ae">Ready when you are</p>
+  <h2>Your chair is waiting.</h2>
+  <p>Book online in under a minute, or call us and we will find a time that works. Same-day appointments are often available — walk-ins are always welcome.</p>
+  <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+    <a class="btn btn-white btn-arrow" href="../contact/">Book an Appointment</a>
+    <a class="btn btn-outline" href="tel:+15035550120">Call (503) 555-0120</a>
+  </div></div></section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="logo" href="../"><svg width="40" height="44" viewBox="0 0 44 48" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c97a56"/><stop offset="1" stop-color="#96543a"/></linearGradient></defs><path d="M4 46V22C4 10 12 2 22 2s18 8 18 20v24z" fill="url(#sg)"/><path d="M8.5 42V22C8.5 12.5 14.5 6 22 6s13.5 6.5 13.5 16v20" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="1"/><g transform="translate(10,14)" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88"/><path d="M14.47 14.48 20 20"/><path d="M8.12 8.12 12 12"/></g></svg>Shear <em>&amp;</em> Stone</a>
+      <p>A calm, modern hair salon in Portland's Alberta Arts District. Honest hair, beautifully done.</p>
+      <p class="footer-rating"><span class="stars">★★★★★</span> 4.9 from 480+ reviews</p>
+    </div>
+    <div class="footer-col"><h4>Explore</h4>
+      <a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a>
+      <a href="../reviews/">Reviews</a><a href="../contact/">Contact</a>
+    </div>
+    <div class="footer-col"><h4>Contact</h4>
+      <a href="tel:+15035550120">(503) 555-0120</a>
+      <a href="mailto:hello@shearandstone.com">hello@shearandstone.com</a>
+      <span>1827 NE Alberta Street, Portland, OR 97211</span>
+    </div>
+    <div class="footer-col"><h4>Hours</h4><span>Tue – Fri: 9 AM – 7 PM</span><span>Saturday: 9 AM – 6 PM</span><span>Sunday: 11 AM – 5 PM</span>
+      <span class="footer-area">Serving Alberta Arts, Laurelhurst, Concordia and Northeast Portland</span>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>&copy; 2026 Shear & Stone, Portland, OR. All rights reserved.</span>
+    <span>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></span>
+  </div>
+</footer>
+<div class="mobile-bar">
+  <a class="mb-call" href="tel:+15035550120">Call (503) 555-0120</a>
+  <a class="mb-book" href="../contact/">Book Now</a>
+</div>
+
+<script>
+(function(){
+  var btn=document.querySelector('.burger'),links=document.querySelector('.nav-links');
+  if(btn&&links){btn.addEventListener('click',function(){links.classList.toggle('open');btn.classList.toggle('x');});}
+  var hdr=document.querySelector('.site-header');
+  function onScroll(){if(hdr)hdr.classList.toggle('scrolled',window.scrollY>10);}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  var cio=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting)return;cio.unobserve(e.target);
+    var el=e.target,end=parseFloat(el.getAttribute('data-count')),dec=(el.getAttribute('data-dec')==='1'),t0=null;
+    function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1400,1);var v=end*(1-Math.pow(1-p,3));
+      el.textContent=dec?v.toFixed(1):Math.round(v).toLocaleString();if(p<1)requestAnimationFrame(step);}
+    requestAnimationFrame(step);
+  });},{threshold:.4});
+  document.querySelectorAll('[data-count]').forEach(function(el){cio.observe(el);});
+  document.querySelectorAll('.faq-q').forEach(function(q){q.addEventListener('click',function(){
+    var item=q.parentElement,open=item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(function(i){i.classList.remove('open');});
+    if(!open)item.classList.add('open');
+  });});
+  var form=document.querySelector('.book-form');
+  if(form){form.addEventListener('submit',function(ev){ev.preventDefault();
+    form.innerHTML='<div class="thanks"><h3>Thank you — request received.</h3><p>We will call or email you shortly to confirm your appointment. Need us sooner? Tap the call button below.</p></div>';
+  });}
+})();
+</script>
+</body></html>

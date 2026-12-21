@@ -1,135 +1,198 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Restore Motion Physio | Denver, CO</title>
-<meta name="description" content="Restore Motion Physio in Denver, CO. One-to-one physiotherapy in Denver for runners, skiers, lifters and desk workers alike. We find the real cause of your pain and build a plan around your goals — not a generic sheet of exercises.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restore Motion Physio | Physiotherapy in Denver, CO</title><meta name="description" content="One-to-one physiotherapy in Denver for runners, skiers, lifters and desk workers alike. We find the real cause of your pain and build a plan around your goals — not a generic sheet of exercises.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--primary:#ea580c;--dark:#431407;--accent:#0f766e;--soft:#fff7ed;--ink:#22252a;--muted:#5f6b76;--line:#e7e2d9;--radius:20px;--shadow:0 16px 38px rgba(0,0,0,.13)}
 *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
-body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:'Archivo',serif;line-height:1.16;color:var(--dark)}
-a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}.section{padding:88px 0}
-.eyebrow{display:inline-block;background:var(--soft);color:var(--primary);padding:7px 16px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
-.section-head{max-width:660px;margin-bottom:48px}.section-head h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:12px}.section-head p{color:var(--muted);font-size:17.5px}
-.btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:700;font-size:16px;transition:.2s;border:2px solid transparent;text-align:center}
-.btn-main{background:var(--primary);color:#fff}.btn-main:hover{background:var(--dark);transform:translateY(-1px)}
-.btn-dark{background:var(--dark);color:#fff}.btn-dark:hover{opacity:.88}
-.btn-outline{background:#fff;color:var(--dark);border-color:var(--primary)}.btn-outline:hover{background:var(--soft)}
-.nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.nav-inner{max-width:1120px;margin:0 auto;padding:0 24px;min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{display:inline-flex;align-items:center;gap:11px;font-family:'Archivo',serif;font-size:22px;font-weight:700;color:var(--dark)}
-.logo svg{flex-shrink:0}.nav-links{display:flex;gap:30px;list-style:none;font-weight:700;font-size:15px}
-.nav-links a{color:#3d454e}.nav-links a:hover{color:var(--primary)}.nav-cta{padding:11px 22px;font-size:15px;white-space:nowrap}
-.hero{background:linear-gradient(135deg,var(--soft) 0%,#fff 78%);border-radius:0 0 48px 48px}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:80px 0 96px}
-.hero h1{font-size:clamp(38px,5.4vw,56px);margin-bottom:18px}.hero h1 em{font-style:normal;color:var(--primary)}
-.hero p.lead{font-size:18.5px;color:var(--muted);max-width:530px;margin-bottom:30px}
-.hero-actions{display:flex;gap:14px;flex-wrap:wrap}.hero-note{margin-top:22px;font-size:14.5px;color:var(--muted);font-weight:600}
-.hero-note strong{color:var(--primary)}
-.hero-img{position:relative}.hero-img img{width:100%;height:480px;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}
-.hero-card{position:absolute;left:-14px;bottom:28px;background:#fff;border-radius:16px;padding:16px 20px;box-shadow:var(--shadow)}
-.hero-card b{font-family:'Archivo',serif;color:var(--dark);display:block;font-size:16px;line-height:1.3}
-.hero-card span{font-size:13px;color:var(--muted)}.stars{color:var(--accent);font-size:16px;letter-spacing:2px;margin-bottom:6px}
-.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.service{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:var(--soft);transition:.2s}
-.service:hover{transform:translateY(-4px);box-shadow:var(--shadow);background:#fff}
-.service-num{width:46px;height:46px;border-radius:14px;background:var(--primary);color:#fff;display:grid;place-items:center;font-family:'Archivo',serif;font-weight:700;font-size:18px;margin-bottom:18px}
-.service h3{font-size:20px;margin-bottom:8px}.service p{color:var(--muted);font-size:15.5px;margin-bottom:16px}
-.service-foot{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:14px}
-.price{font-family:'Archivo',serif;font-weight:700;font-size:20px;color:var(--primary)}.price small{font-family:'Inter',sans-serif;font-size:12px;color:var(--muted);font-weight:600}
-.service-foot a{font-weight:700;font-size:14.5px;color:var(--dark);white-space:nowrap}.service-foot a:hover{color:var(--primary)}
-.about{background:var(--soft)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-.about-img img{width:100%;height:460px;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}
-.about h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:16px}.about p.body{color:var(--muted);font-size:17px;margin-bottom:22px}
-.checks{list-style:none;margin-bottom:30px}.checks li{padding:8px 0 8px 32px;position:relative;font-weight:600}
-.checks li::before{content:"✓";position:absolute;left:0;top:7px;width:22px;height:22px;border-radius:50%;background:var(--primary);color:#fff;font-size:13px;display:grid;place-items:center}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.stat{background:#fff;border-radius:16px;padding:18px;text-align:center}
-.stat b{font-family:'Archivo',serif;font-size:24px;color:var(--primary);display:block}.stat span{font-size:13px;color:var(--muted);font-weight:600}
-.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.review{border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;background:#fff}
-.review p{font-size:16px;margin-bottom:18px}.review cite{font-style:normal;font-weight:700;color:var(--dark)}
-.review cite span{display:block;font-weight:500;font-size:14px;color:var(--muted)}
-.visit{background:var(--soft)}.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.visit-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 30px}
-.visit-card h3{font-size:22px;margin-bottom:18px}.hours{width:100%;border-collapse:collapse}
-.hours td{padding:9px 0;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right;font-weight:700;color:var(--dark)}
-.hours tr:last-child td{border-bottom:none}.visit-note{margin-top:18px;color:var(--muted);font-size:15px}
-.contact-line{margin-bottom:16px;color:var(--muted)}.contact-line strong{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--primary);margin-bottom:3px}
-.contact-line a{color:var(--dark);font-weight:700}.contact-line a:hover{color:var(--primary)}
-.cta{text-align:center}.cta h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:14px}
-.cta p{color:var(--muted);font-size:18px;max-width:580px;margin:0 auto 30px}
-.cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-footer{background:var(--dark);color:#cfd6cf;padding:48px 0 30px;font-size:14.5px}
-.footer-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.16)}
-.footer-brand{max-width:350px}.footer-brand .logo{color:#fff}.footer-brand p{margin-top:10px}
-.footer-col h4{color:#fff;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
-.footer-col a{display:block;margin-bottom:8px;color:#e3e8e3}.footer-col a:hover{color:#fff}
-.footer-bottom{padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-.footer-bottom a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
-@media(max-width:900px){.hero-grid,.about-grid,.visit-grid{grid-template-columns:1fr;gap:36px}.services-grid,.reviews-grid{grid-template-columns:repeat(2,1fr)}.hero-img img,.about-img img{height:340px}.section{padding:64px 0}.hero{border-radius:0 0 32px 32px}}
-@media(max-width:620px){.nav-links{display:none}.services-grid,.reviews-grid{grid-template-columns:1fr}.stats{gap:10px}.stat{padding:14px 8px}.hero-card{left:12px;right:12px;bottom:12px}.btn{width:100%}.hero-actions .btn{width:auto;flex:1 1 auto}.nav-cta{width:auto}}
-</style>
-</head>
-<body>
-<header class="nav"><div class="nav-inner">
-<a href="#" class="logo"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="8" fill="#ea580c"/><path d="M7 21c5-9 9-12 18-13-1 8-5 13-13 15" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/><circle cx="9" cy="10" r="2.6" fill="#fff"/></svg>Restore Motion Physio</a>
-<nav aria-label="Main navigation"><ul class="nav-links">
-<li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#visit">Visit</a></li>
-</ul></nav>
-<a href="tel:+17205550316" class="btn btn-main nav-cta">(720) 555-0316</a>
+body{font-family:Inter,system-ui,sans-serif;color:#16303d;background:#f7fafb;line-height:1.65;overflow-x:hidden}
+.wrap{width:min(94%,1680px);margin-inline:auto}
+h1,h2,h3{font-family:Archivo,sans-serif;line-height:1.08;color:#0b2e3d}
+h1{font-size:clamp(2.6rem,5.2vw,4.6rem);font-weight:900;letter-spacing:-.02em}
+h1 em{font-style:normal;color:#f97316}
+h2{font-size:clamp(2rem,3.6vw,3.1rem);font-weight:800;letter-spacing:-.015em}
+h3{font-size:1.25rem;font-weight:700}
+p{color:#45606e}.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.8rem;font-weight:700;color:#f97316;margin-bottom:1rem}
+.eyebrow.light{color:#ffb27a}.stars{color:#f59e0b;letter-spacing:.15em}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:1rem 1.9rem;border-radius:999px;font-weight:700;text-decoration:none;transition:.25s;border:2px solid transparent;cursor:pointer;font-size:1rem}
+.btn-main{background:linear-gradient(135deg,#0e5a74,#12809f);color:#fff;box-shadow:0 12px 28px rgba(14,90,116,.3)}
+.btn-main:hover{transform:translateY(-3px);box-shadow:0 18px 34px rgba(14,90,116,.38)}
+.btn-alt{background:#fff;color:#0b2e3d;border-color:#cfe0e7}.btn-alt:hover{border-color:#f97316;color:#f97316;transform:translateY(-3px)}
+.btn-call{background:#f97316;color:#fff;padding:.8rem 1.5rem}.btn-call:hover{background:#ea580c;transform:translateY(-2px)}
+.btn-light{background:#fff;color:#0b2e3d}.btn-light:hover{transform:translateY(-3px)}
+.btn-ghostlight{border-color:rgba(255,255,255,.6);color:#fff}.btn-ghostlight:hover{background:rgba(255,255,255,.14)}
+.btnrow{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2rem}
+.utility{background:#0b2e3d;color:#cfe6ee;font-size:.9rem;padding:.55rem 0}
+.utility .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.utility a{color:#ffb27a;text-decoration:none;font-weight:700}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);transition:.25s}
+header.scrolled{box-shadow:0 10px 30px rgba(11,46,61,.14)}
+.navrow{display:flex;align-items:center;gap:2.2rem;padding:1rem 0}
+.logo{display:flex;align-items:center;gap:.8rem;text-decoration:none}
+.mark{width:52px;height:52px;flex:none}
+.wordmark{font-family:Archivo;font-weight:800;font-size:1.3rem;color:#0b2e3d;line-height:1.1;display:flex;flex-direction:column}
+.wordmark small{font-family:Inter;font-weight:600;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:#f97316}
+.menu{display:flex;gap:2rem;margin-left:auto}
+.menu a{text-decoration:none;color:#16303d;font-weight:600;padding:.4rem 0;border-bottom:3px solid transparent;transition:.2s}
+.menu a:hover,.menu a.active{color:#f97316;border-color:#f97316}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:.6rem;margin-left:auto}
+.burger span{display:block;width:26px;height:3px;background:#0b2e3d;margin:5px 0;border-radius:2px}
+.hero{padding:5.5rem 0 5rem;background:linear-gradient(120deg,#eef6f8 0%,#fdf3ea 100%)}
+.herogrid{display:grid;grid-template-columns:1.05fr .95fr;gap:4rem;align-items:center}
+.hero p.lead{font-size:1.22rem;margin-top:1.4rem;max-width:36rem}
+.herophoto{position:relative}.herophoto img{width:100%;height:620px;object-fit:cover;border-radius:28px;box-shadow:0 30px 60px rgba(11,46,61,.25)}
+.ratebadge{position:absolute;left:-2rem;bottom:2rem;background:#fff;border-radius:18px;padding:1.1rem 1.4rem;box-shadow:0 18px 40px rgba(11,46,61,.22)}
+.ratebadge strong{font-family:Archivo;font-size:1.15rem;color:#0b2e3d;display:block}
+.ratebadge small{color:#45606e}
+.trust{background:#0b2e3d;color:#e6f2f6;padding:1.6rem 0}
+.trust .wrap{display:flex;gap:2.5rem;flex-wrap:wrap;justify-content:space-between;font-weight:600}
+.trust span::before{content:"✓ ";color:#f97316;font-weight:800}
+section{padding:6rem 0}.sec-head{max-width:52rem;margin-bottom:3.2rem}
+.sec-head p{margin-top:1rem;font-size:1.12rem}
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem}
+.scard{background:#fff;border-radius:22px;padding:2.2rem;box-shadow:0 8px 30px rgba(11,46,61,.07);transition:.3s;position:relative}
+.scard:hover{transform:translateY(-8px);box-shadow:0 22px 44px rgba(11,46,61,.14)}
+.snum{font-family:Archivo;font-weight:900;font-size:2.4rem;color:#fde3d2;position:absolute;top:1.2rem;right:1.6rem}
+.scard p{margin:.7rem 0 1.4rem}
+.smeta{display:flex;align-items:baseline;gap:.8rem;border-top:1px solid #e4eef2;padding-top:1.1rem}
+.smeta strong{font-family:Archivo;font-size:1.7rem;color:#0e5a74}.smeta span{color:#7a939f;font-weight:600}
+.slink{display:inline-block;margin-top:1rem;font-weight:700;color:#f97316;text-decoration:none}
+.slink:hover{text-decoration:underline}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem}
+.step{background:linear-gradient(150deg,#0e5a74,#0b2e3d);color:#e6f2f6;border-radius:22px;padding:2.4rem}
+.step h3{color:#fff;margin:.8rem 0}.step p{color:#c4dde7}
+.step .n{font-family:Archivo;font-weight:900;font-size:2.6rem;color:#f97316}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:4.5rem;align-items:center}
+.split img{width:100%;height:560px;object-fit:cover;border-radius:28px}
+.split p{margin-top:1.1rem;font-size:1.08rem}
+.checks{list-style:none;margin-top:1.6rem;display:grid;gap:.8rem;font-weight:600;color:#0b2e3d}
+.checks li::before{content:"✓";display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#f97316;color:#fff;margin-right:.7rem;font-size:.85rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.8rem;margin-top:3.5rem}
+.stat{background:#fff;border-radius:20px;padding:2rem;text-align:center;box-shadow:0 8px 30px rgba(11,46,61,.07)}
+.stat strong{font-family:Archivo;font-size:2.6rem;color:#0e5a74;display:block}
+.stat span{color:#45606e;font-weight:600}
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem}
+.rcard{background:#fff;border-radius:22px;padding:2.2rem;box-shadow:0 8px 30px rgba(11,46,61,.07);transition:.3s}
+.rcard:hover{transform:translateY(-6px)}
+.rtop{display:flex;gap:1rem;align-items:center;margin-bottom:1rem}
+.avatar{width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,#0e5a74,#f97316);color:#fff;display:grid;place-items:center;font-family:Archivo;font-weight:800;flex:none}
+.rtop strong{display:block;color:#0b2e3d}.rtop small{color:#7a939f}
+.rcard p{margin-top:.8rem}
+.ctaband{background:linear-gradient(120deg,#0b2e3d,#0e5a74);text-align:center;padding:6.5rem 0}
+.ctaband h2{color:#fff}.ctaband p{color:#c4dde7;max-width:44rem;margin:1.2rem auto 0;font-size:1.15rem}
+.ctaband .btnrow{justify-content:center}
+.pagehero{background:linear-gradient(120deg,#eef6f8,#fdf3ea);padding:5rem 0 4.5rem}
+.pagehero p{margin-top:1.2rem;font-size:1.18rem;max-width:46rem}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem}
+.tcard{background:#fff;border-radius:22px;padding:2.4rem;box-shadow:0 8px 30px rgba(11,46,61,.07)}
+.tcard .avatar{width:70px;height:70px;font-size:1.3rem;margin-bottom:1.2rem}
+.tcard small{color:#f97316;font-weight:700;text-transform:uppercase;letter-spacing:.1em}
+.tcard p{margin-top:.8rem}
+.faq{max-width:62rem}.faq .item{background:#fff;border-radius:16px;margin-bottom:1rem;box-shadow:0 6px 24px rgba(11,46,61,.06);overflow:hidden}
+.faq button{width:100%;text-align:left;background:none;border:0;padding:1.4rem 1.8rem;font-family:Archivo;font-weight:700;font-size:1.1rem;color:#0b2e3d;cursor:pointer;display:flex;justify-content:space-between;gap:1rem}
+.faq button span{color:#f97316;font-size:1.4rem;transition:.25s}
+.faq .ans{max-height:0;overflow:hidden;transition:.35s}.faq .ans p{padding:0 1.8rem 1.5rem}
+.faq .item.open .ans{max-height:300px}.faq .item.open button span{transform:rotate(45deg)}
+.book{background:#fff;border-radius:26px;padding:2.6rem;box-shadow:0 18px 44px rgba(11,46,61,.12);display:grid;gap:1.2rem}
+.book label{font-weight:600;color:#0b2e3d;display:grid;gap:.45rem}
+.book input,.book select,.book textarea{font:inherit;padding:.95rem 1.1rem;border:2px solid #d9e7ed;border-radius:14px;background:#fbfdfe;width:100%}
+.book input:focus,.book select:focus,.book textarea:focus{outline:none;border-color:#f97316}
+.fnote{font-size:.95rem}.fnote a{color:#f97316;font-weight:700}
+.thanks{text-align:center;padding:2rem 0}.thanks h3{margin-bottom:.8rem}
+.cdetails{background:#0b2e3d;color:#d8ebf2;border-radius:26px;padding:2.6rem}
+.cdetails h3,.cdetails h4{color:#fff}.cdetails h4{margin:1.6rem 0 .6rem;font-family:Archivo}
+.cdetails p{color:#c4dde7}.cdetails a{color:#ffb27a;text-decoration:none;font-weight:700}
+.cphone a{font-family:Archivo;font-size:2rem;color:#fff}
+.chours{list-style:none;display:grid;gap:.5rem}
+.chours li{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid rgba(255,255,255,.14);padding-bottom:.5rem}
+.contactgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:start}
+.contactphoto{width:100%;height:380px;object-fit:cover;border-radius:26px;margin-top:2rem}
+footer{background:#081f2a;color:#b9d2dd;padding:5rem 0 0}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:3rem;padding-bottom:3.5rem}
+footer .wordmark{color:#fff}footer p{color:#9dbecb;margin-top:1.1rem}
+footer h4{color:#fff;font-family:Archivo;margin-bottom:1.2rem}
+.flinks,.fhours{list-style:none;display:grid;gap:.7rem}
+.flinks a{color:#b9d2dd;text-decoration:none}.flinks a:hover{color:#ffb27a}
+.fhours li{display:flex;justify-content:space-between;gap:1rem}
+.fbase{border-top:1px solid rgba(255,255,255,.12);padding:1.6rem 0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.92rem}
+.fbase a{color:#ffb27a;text-decoration:none;font-weight:700}
+.mobilebar{display:none}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media(max-width:1020px){.herogrid,.split,.contactgrid{grid-template-columns:1fr}.sgrid,.rgrid,.steps,.team{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}.fgrid{grid-template-columns:1fr 1fr}.herophoto img{height:460px}.ratebadge{left:1rem}}
+@media(max-width:760px){.menu{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:1.4rem 3%;gap:1.1rem;box-shadow:0 24px 40px rgba(11,46,61,.16)}
+.menu.open{display:flex}.burger{display:block}.btn-call{display:none}
+.sgrid,.rgrid,.steps,.team,.stats,.fgrid{grid-template-columns:1fr}
+section{padding:4rem 0}.hero{padding:3.5rem 0}.herophoto img{height:360px}.split img{height:340px}
+body{padding-bottom:64px}
+.mobilebar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60}
+.mobilebar a{text-align:center;padding:1.05rem .5rem;font-weight:800;text-decoration:none;color:#fff;background:#0e5a74}
+.mobilebar a:last-child{background:#f97316}}
+</style></head><body><div class="utility"><div class="wrap"><span>2145 South Holly Street, Denver, CO 80222</span><span>Mon–Thu 6:30 AM – 7:30 PM · <a href="tel:+17205550316">(720) 555-0316</a></span></div></div><header class=""><div class="wrap navrow">
+<a class="logo" href=""><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lgA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e5a74"/><stop offset="1" stop-color="#f97316"/></linearGradient></defs><rect x="2" y="2" width="60" height="60" rx="16" fill="url(#lgA)"/><path d="M10 38c8-16 14-22 22-22 6 0 9 4 13 4 4 0 7-3 9-6" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M12 48h10l4-8 5 12 4-6h17" fill="none" stroke="#ffd9bd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="16" r="4" fill="#fff"/></svg><span class="wordmark">Restore Motion<small>Denver, CO</small></span></a>
+<nav class="menu" id="menu"><a href="" class="active">Home</a><a href="about/" class="">About</a><a href="services/" class="">Services</a><a href="reviews/" class="">Reviews</a><a href="contact/" class="">Contact</a></nav>
+<a class="btn btn-call" href="tel:+17205550316">Call (720) 555-0316</a>
+<button class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
 </div></header>
-<section class="hero"><div class="wrap"><div class="hero-grid">
-<div>
-<p class="eyebrow">Physiotherapy · Denver, CO</p>
-<h1>Move better. <em>Stay active.</em> Get back out there.</h1>
-<p class="lead">One-to-one physiotherapy in Denver for runners, skiers, lifters and desk workers alike. We find the real cause of your pain and build a plan around your goals — not a generic sheet of exercises.</p>
-<div class="hero-actions"><a href="tel:+17205550316" class="btn btn-main">Call (720) 555-0316</a><a href="#services" class="btn btn-outline">See Services &amp; Prices</a></div>
-<p class="hero-note"><strong>One-to-one sessions</strong> · Evening appointments · Most insurance accepted</p>
-</div>
-<div class="hero-img"><img src="https://images.unsplash.com/photo-1571019613914-85f342c6a11e?auto=format&fit=crop&w=1600&q=80" alt="Physiotherapist providing hands-on treatment">
-<div class="hero-card"><div class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div><b>5.0 out of 5</b><span>from 520+ patient reviews</span></div></div>
-</div></div></section>
-<section id="services" class="section"><div class="wrap">
-<div class="section-head"><p class="eyebrow">Services &amp; Pricing</p><h2>Clear prices, no surprises.</h2><p>Everything below is priced up front. If your needs are different, call us and we will give you an honest quote before you commit to anything.</p></div>
-<div class="services-grid"><article class="service"><div class="service-num">1</div><h3>Initial Assessment</h3><p>Full assessment, diagnosis and a first treatment session with your plan.</p><div class="service-foot"><span class="price">$145 <small>60 minutes</small></span><a href="tel:+17205550316">Book now &rarr;</a></div></article><article class="service"><div class="service-num">2</div><h3>Follow-Up Treatment</h3><p>Hands-on therapy plus progressed rehab exercises each visit.</p><div class="service-foot"><span class="price">$110 <small>60 minutes</small></span><a href="tel:+17205550316">Book now &rarr;</a></div></article><article class="service"><div class="service-num">3</div><h3>Dry Needling</h3><p>Targeted needling for stubborn muscle pain and tension headaches.</p><div class="service-foot"><span class="price">$95 <small>45 minutes</small></span><a href="tel:+17205550316">Book now &rarr;</a></div></article><article class="service"><div class="service-num">4</div><h3>Sports Rehabilitation</h3><p>Return-to-sport testing and staged loading for athletes.</p><div class="service-foot"><span class="price">$125 <small>60 minutes</small></span><a href="tel:+17205550316">Book now &rarr;</a></div></article><article class="service"><div class="service-num">5</div><h3>Post-Operative Rehab</h3><p>Guided recovery after knee, shoulder and spine surgery.</p><div class="service-foot"><span class="price">$115 <small>60 minutes</small></span><a href="tel:+17205550316">Book now &rarr;</a></div></article><article class="service"><div class="service-num">6</div><h3>Movement Screening</h3><p>Strength and mobility screening with a written action plan.</p><div class="service-foot"><span class="price">$85 <small>45 minutes</small></span><a href="tel:+17205550316">Book now &rarr;</a></div></article></div>
-</div></section>
-<section id="about" class="section about"><div class="wrap"><div class="about-grid">
-<div class="about-img"><img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=1200&q=80" alt="Runner training at sunrise on a trail" loading="lazy"></div>
-<div><p class="eyebrow">About Us</p><h2>Treatment that fits your life, not the other way round.</h2><p class="body">Every session at Restore Motion is a full hour with your physiotherapist — hands-on treatment, progressive rehab and honest timelines. Whether it is a marathon build or a stubborn back, we map the route back together.</p>
-<ul class="checks"><li>60-minute one-to-one sessions</li><li>Strength testing with measurable targets</li><li>Home programme in our patient app</li></ul><div class="stats"><div class="stat"><b>60 min</b><span>Every appointment</span></div><div class="stat"><b>9</b><span>Specialist physios</span></div><div class="stat"><b>92%</b><span>Reach their main goal</span></div></div></div>
-</div></div></section>
-<section id="reviews" class="section"><div class="wrap">
-<div class="section-head"><p class="eyebrow">Reviews</p><h2>What our customers say.</h2><p>Rated 5.0 out of 5 from 520+ patient reviews.</p></div>
-<div class="reviews-grid"><article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Back running pain-free after two years of Achilles trouble. The testing gave me real confidence.&rdquo;</p><cite>Marcus H. <span>Wash Park · Marathon runner</span></cite></article><article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;An hour of actual attention every visit. My shoulder finally moves like it should.&rdquo;</p><cite>Dana P. <span>University Hills · Post-op rehab</span></cite></article><article class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;They explained my back pain clearly and gave me a plan that fit around work and kids.&rdquo;</p><cite>Tom W. <span>Cherry Creek · Back pain</span></cite></article></div>
-</div></section>
-<section id="visit" class="section visit"><div class="wrap">
-<div class="section-head"><p class="eyebrow">Visit &amp; Contact</p><h2>Find us in Denver.</h2><p>On South Holly Street with free parking, bike racks and a fully equipped rehab gym on site.</p></div>
-<div class="visit-grid">
-<div class="visit-card"><h3>Opening Hours</h3><table class="hours"><tr><td>Monday – Thursday</td><td>6:30 AM – 7:30 PM</td></tr><tr><td>Friday</td><td>6:30 AM – 5:00 PM</td></tr><tr><td>Saturday</td><td>8:00 AM – 12:00 PM</td></tr></table><p class="visit-note">Holiday hours may vary — please call ahead on public holidays.</p></div>
-<div class="visit-card"><h3>Location &amp; Contact</h3>
-<p class="contact-line"><strong>Address</strong>2145 South Holly Street<br>Denver, CO 80222</p>
-<p class="contact-line"><strong>Phone</strong><a href="tel:+17205550316">(720) 555-0316</a></p>
-<p class="contact-line" style="margin-bottom:0"><strong>Email</strong><a href="mailto:book@restoremotionphysio.com">book@restoremotionphysio.com</a></p>
-</div></div>
-</div></section>
-<section class="section cta"><div class="wrap">
-<p class="eyebrow">Restore Motion Physio · Denver, CO</p><h2>Start moving like yourself again.</h2><p>Book an assessment this week and leave with a clear diagnosis, a realistic timeline and your first steps already underway.</p>
-<div class="cta-actions"><a href="tel:+17205550316" class="btn btn-main">Call (720) 555-0316</a><a href="mailto:book@restoremotionphysio.com" class="btn btn-dark">Email Us</a></div>
-</div></section>
-<footer><div class="wrap">
-<div class="footer-grid">
-<div class="footer-brand"><a href="#" class="logo"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="8" fill="#ea580c"/><path d="M7 21c5-9 9-12 18-13-1 8-5 13-13 15" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/><circle cx="9" cy="10" r="2.6" fill="#fff"/></svg>Restore Motion Physio</a><p>One-to-one physiotherapy in Denver for runners, skiers, lifters and desk workers alike. We find the real cause of your pain and build a plan around your goals — not a generic sheet of exercises.</p></div>
-<div class="footer-col"><h4>Explore</h4><a href="#services">Services &amp; Pricing</a><a href="#about">About Us</a><a href="#reviews">Reviews</a><a href="#visit">Visit &amp; Contact</a></div>
-<div class="footer-col"><h4>Contact</h4><a href="tel:+17205550316">(720) 555-0316</a><a href="mailto:book@restoremotionphysio.com">book@restoremotionphysio.com</a><a href="#visit">2145 South Holly Street, Denver, CO 80222</a></div>
-</div>
-<div class="footer-bottom"><span>&copy; 2026 Restore Motion Physio, Denver, CO. All rights reserved.</span>
-<span>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></span></div>
-</div></footer>
-</body>
-</html>
+<section class="hero"><div class="wrap herogrid"><div class="rv">
+<p class="eyebrow">Physiotherapy · Denver, CO</p><h1>Move better. Stay active. <em>Get back out there.</em></h1><p class="lead">One-to-one physiotherapy in Denver for runners, skiers, lifters and desk workers alike. We find the real cause of your pain and build a plan around your goals — not a generic sheet of exercises.</p>
+<div class="btnrow"><a class="btn btn-main" href="tel:+17205550316">Call (720) 555-0316</a>
+<a class="btn btn-alt" href="services/">See Services &amp; Prices</a></div>
+<p style="margin-top:1.6rem"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span> <strong>5.0 out of 5</strong> from 520+ patient reviews</p></div>
+<div class="herophoto rv"><img src="https://images.unsplash.com/photo-1571019613914-85f342c6a11e?q=80&w=1600&auto=format&fit=crop" alt="Restore Motion Physio physiotherapy in Denver, CO">
+<div class="ratebadge"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><strong>5.0 out of 5</strong><small>from 520+ patient reviews</small></div></div>
+</div></section><div class="trust"><div class="wrap"><span>One-to-one sessions</span><span>Evening appointments</span><span>Most insurance accepted</span><span>Free parking on site</span></div></div>
+<section><div class="wrap"><div class="sec-head rv"><p class="eyebrow">Services &amp; Pricing</p>
+<h2>Clear prices, no surprises.</h2><p>Everything below is priced up front. If your needs are different, call us and we will give you an honest quote before you commit to anything.</p></div>
+<div class="sgrid"><article class="scard rv"><span class="snum">01</span><h3>Initial Assessment</h3><p>Full assessment, diagnosis and a first treatment session with your plan.</p>
+<div class="smeta"><strong>$145</strong><span>60 minutes</span></div>
+<a class="slink" href="contact/">Book now →</a></article><article class="scard rv"><span class="snum">02</span><h3>Follow-Up Treatment</h3><p>Hands-on therapy plus progressed rehab exercises each visit.</p>
+<div class="smeta"><strong>$110</strong><span>60 minutes</span></div>
+<a class="slink" href="contact/">Book now →</a></article><article class="scard rv"><span class="snum">03</span><h3>Dry Needling</h3><p>Targeted needling for stubborn muscle pain and tension headaches.</p>
+<div class="smeta"><strong>$95</strong><span>45 minutes</span></div>
+<a class="slink" href="contact/">Book now →</a></article><article class="scard rv"><span class="snum">04</span><h3>Sports Rehabilitation</h3><p>Return-to-sport testing and staged loading for athletes.</p>
+<div class="smeta"><strong>$125</strong><span>60 minutes</span></div>
+<a class="slink" href="contact/">Book now →</a></article><article class="scard rv"><span class="snum">05</span><h3>Post-Operative Rehab</h3><p>Guided recovery after knee, shoulder and spine surgery.</p>
+<div class="smeta"><strong>$115</strong><span>60 minutes</span></div>
+<a class="slink" href="contact/">Book now →</a></article><article class="scard rv"><span class="snum">06</span><h3>Movement Screening</h3><p>Strength and mobility screening with a written action plan.</p>
+<div class="smeta"><strong>$85</strong><span>45 minutes</span></div>
+<a class="slink" href="contact/">Book now →</a></article></div></div></section>
+<section style="background:#eef6f8"><div class="wrap"><div class="sec-head rv"><p class="eyebrow">How It Works</p>
+<h2>From first visit to full strength.</h2></div><div class="steps"><div class="step rv"><span class="n">01</span><h3>Assess &amp; diagnose</h3><p>A full assessment, a clear explanation of what is going on, and treatment starting at visit one.</p></div><div class="step rv"><span class="n">02</span><h3>Treat &amp; rebuild</h3><p>Hands-on therapy plus progressive rehab, measured against targets we set together.</p></div><div class="step rv"><span class="n">03</span><h3>Return with confidence</h3><p>Objective re-testing before discharge, so you return to sport and life knowing you are ready.</p></div></div></div></section>
+<section><div class="wrap split"><img class="rv" src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=1600&auto=format&fit=crop" alt="Rehab training at Restore Motion Physio">
+<div class="rv"><p class="eyebrow">About Us</p><h2>Treatment that fits your life, not the other way round.</h2><p>Every session at Restore Motion is a full hour with your physiotherapist — hands-on treatment, progressive rehab and honest timelines. Whether it is a marathon build or a stubborn back, we map the route back together.</p><ul class="checks"><li>60-minute one-to-one sessions</li><li>Strength testing with measurable targets</li><li>Home programme in our patient app</li><li>Same physio from first visit to discharge</li></ul>
+<div class="btnrow"><a class="btn btn-main" href="about/">Meet the Team →</a></div></div></div>
+<div class="wrap"><div class="stats"><div class="stat rv"><strong data-count="60" data-suffix=" min">0 min</strong><span>Every appointment</span></div><div class="stat rv"><strong data-count="9" data-suffix="">0</strong><span>Specialist physios</span></div><div class="stat rv"><strong data-count="92" data-suffix="%">0%</strong><span>Reach their main goal</span></div><div class="stat rv"><strong data-count="520" data-suffix="+">0+</strong><span>Five-star reviews</span></div></div></div></section>
+<section style="background:#fdf3ea"><div class="wrap"><div class="sec-head rv"><p class="eyebrow">Patient Reviews</p>
+<h2>What our patients say.</h2><p>Rated 5.0 out of 5 from 520+ patient reviews across Wash Park, Cherry Creek, Hilltop, University Hills, Glendale and greater Denver.</p></div>
+<div class="rgrid"><article class="rcard rv"><div class="rtop"><span class="avatar">MH</span>
+<div><strong>Marcus H.</strong><small>Wash Park · Marathon runner</small></div></div><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><p>“Back running pain-free after two years of Achilles trouble. The testing gave me real confidence.”</p></article><article class="rcard rv"><div class="rtop"><span class="avatar">DP</span>
+<div><strong>Dana P.</strong><small>University Hills · Post-op rehab</small></div></div><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><p>“An hour of actual attention every visit. My shoulder finally moves like it should.”</p></article><article class="rcard rv"><div class="rtop"><span class="avatar">TW</span>
+<div><strong>Tom W.</strong><small>Cherry Creek · Back pain</small></div></div><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><p>“They explained my back pain clearly and gave me a plan that fit around work and kids.”</p></article></div>
+<div class="btnrow"><a class="btn btn-alt" href="reviews/">Read All Reviews →</a></div></div></section>
+<section class="ctaband"><div class="wrap rv"><p class="eyebrow light">Restore Motion Physio · Denver, CO</p>
+<h2>Start moving like yourself again.</h2><p>Book an assessment this week and leave with a clear diagnosis, a realistic timeline and your first steps already underway.</p>
+<div class="btnrow"><a class="btn btn-light" href="tel:+17205550316">Call (720) 555-0316</a>
+<a class="btn btn-ghostlight" href="contact/">Book Online →</a></div></div></section><footer><div class="wrap fgrid">
+<div class="fbrand"><a class="logo" href=""><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lgA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e5a74"/><stop offset="1" stop-color="#f97316"/></linearGradient></defs><rect x="2" y="2" width="60" height="60" rx="16" fill="url(#lgA)"/><path d="M10 38c8-16 14-22 22-22 6 0 9 4 13 4 4 0 7-3 9-6" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M12 48h10l4-8 5 12 4-6h17" fill="none" stroke="#ffd9bd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="16" r="4" fill="#fff"/></svg><span class="wordmark">Restore Motion<small>Denver, CO</small></span></a>
+<p>One-to-one physiotherapy in Denver for runners, skiers, lifters and desk workers alike. We find the real cause of your pain and build a plan around your goals — not a generic sheet of exercises.</p><p class="frate"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span> 5.0 from 520+ patient reviews</p></div>
+<div><h4>Explore</h4><ul class="flinks">
+<li><a href="">Home</a></li><li><a href="about/">About Us</a></li>
+<li><a href="services/">Services &amp; Pricing</a></li><li><a href="reviews/">Patient Reviews</a></li>
+<li><a href="contact/">Contact &amp; Booking</a></li></ul></div>
+<div><h4>Contact</h4><ul class="flinks">
+<li><a href="tel:+17205550316">(720) 555-0316</a></li><li><a href="mailto:book@restoremotionphysio.com">book@restoremotionphysio.com</a></li>
+<li>2145 South Holly Street, Denver, CO 80222</li><li>Serving Wash Park, Cherry Creek, Hilltop, University Hills, Glendale and greater Denver</li></ul></div>
+<div><h4>Opening Hours</h4><ul class="fhours"><li><span>Monday – Thursday</span><span>6:30 AM – 7:30 PM</span></li><li><span>Friday</span><span>6:30 AM – 5:00 PM</span></li><li><span>Saturday</span><span>8:00 AM – 12:00 PM</span></li><li><span>Sunday</span><span>Closed</span></li></ul></div>
+</div><div class="wrap fbase"><span>© 2026 Restore Motion Physio, Denver, CO. All rights reserved.</span><span>Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a></span></div></footer>
+<div class="mobilebar"><a href="tel:+17205550316">Call (720) 555-0316</a><a href="contact/">Book a Visit</a></div><script>
+const hdr=document.querySelector('header');addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>10),{passive:true});
+const burger=document.querySelector('.burger'),menu=document.querySelector('.menu');
+if(burger)burger.addEventListener('click',()=>{menu.classList.toggle('open');burger.setAttribute('aria-expanded',menu.classList.contains('open'))});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('[data-count]').forEach(el=>{const end=parseFloat(el.dataset.count),dec=el.dataset.count.includes('.')?1:0,suf=el.dataset.suffix||'';const o=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;o.disconnect();let t0=null;const step=t=>{if(!t0)t0=t;const p=Math.min((t-t0)/1400,1);el.textContent=(end*p).toFixed(dec)+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.4});o.observe(el)});
+document.querySelectorAll('.faq button').forEach(b=>b.addEventListener('click',()=>{const it=b.parentElement,open=it.classList.contains('open');document.querySelectorAll('.faq .item').forEach(i=>i.classList.remove('open'));if(!open)it.classList.add('open')}));
+const form=document.querySelector('form.book');if(form)form.addEventListener('submit',e=>{e.preventDefault();form.innerHTML='<div class="thanks"><h3>Thank you — request received.</h3><p>We will call you back within one business day to confirm your appointment. Need us sooner? Call the clinic and we will fit you in.</p></div>'});
+</script></body></html>

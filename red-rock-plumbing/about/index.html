@@ -1,0 +1,171 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Red Rock Plumbing, Albuquerque, NM</title>
+<meta name="description" content="Red Rock started in 2004 with one truck and a simple promise: show up when we say we will, charge what we quoted, and leave the house cleaner than we found it. Twenty years later, that promise has not changed — we have just added more trucks.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2b1a12;--muted:#6f5747;--brand:#b44a22;--brand2:#8f3717;--sand:#faf3ec;--line:#ecdcc9;--gold:#e8a33d}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Public Sans',system-ui,sans-serif;color:var(--ink);line-height:1.68;background:#fff;overflow-x:hidden}
+h1,h2,h3{font-family:'Bitter',serif;line-height:1.14}
+.wrap{max-width:min(94%,1680px);margin:0 auto;padding:0 24px}
+header.site{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .35s,box-shadow .35s}
+header.site .navrow{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 0}
+header.site.scrolled{background:rgba(255,250,244,.97);box-shadow:0 12px 34px rgba(43,26,18,.16)}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;color:#fff;font-family:'Bitter';font-weight:800;font-size:1.32rem;transition:color .35s}
+.logo em{font-style:normal;color:var(--gold)}
+header.site.scrolled .logo{color:var(--ink)}
+.menu{display:flex;gap:30px;align-items:center}
+.menu a{text-decoration:none;color:#fff;font-weight:600;position:relative;padding:6px 0;transition:color .35s}
+header.site.scrolled .menu a{color:var(--ink)}
+.menu a::after{content:'';position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--gold);border-radius:3px;transition:width .3s}
+.menu a:hover::after,.menu a.active::after{width:100%}
+.burger{display:none;background:none;border:0;font-size:1.7rem;cursor:pointer;color:#fff}
+header.site.scrolled .burger{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:16px 32px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem;transition:transform .25s,box-shadow .25s;border:2px solid transparent;cursor:pointer;font-family:inherit}
+.btn.primary{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;box-shadow:0 14px 30px rgba(180,74,34,.38)}
+.btn.primary:hover{transform:translateY(-3px);box-shadow:0 20px 40px rgba(180,74,34,.45)}
+.btn.ghost{border-color:rgba(255,255,255,.7);color:#fff;background:rgba(255,255,255,.08)}
+.btn.ghost:hover{transform:translateY(-3px);background:rgba(255,255,255,.18)}
+.btn.dark{border-color:var(--line);color:var(--ink);background:#fff}
+.btn.dark:hover{transform:translateY(-3px);border-color:var(--brand)}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase;color:var(--brand);margin-bottom:16px}
+section{padding:100px 0}.sand{background:var(--sand)}
+h1{font-size:clamp(2.6rem,5.6vw,4.2rem);font-weight:800}
+h2{font-size:clamp(2rem,3.9vw,2.8rem);font-weight:800;margin-bottom:16px}
+.lead{font-size:1.15rem;color:var(--muted);max-width:640px}
+.hero{position:relative;min-height:92vh;display:flex;align-items:center;text-align:center;color:#fff;padding:150px 0 110px}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,26,18,.62),rgba(43,26,18,.45) 55%,rgba(43,26,18,.78))}
+.hero .wrap{position:relative;z-index:2;max-width:880px}
+.hero .eyebrow{color:var(--gold)}
+.hero p.sub{font-size:1.2rem;color:#f3e4d5;margin:24px auto 36px;max-width:680px}
+.hero-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.hero-rate{margin-top:34px;font-weight:700}
+.stars{color:var(--gold);letter-spacing:3px}
+.page-hero{position:relative;padding:180px 0 90px;text-align:center;color:#fff}
+.page-hero .hero-bg{filter:brightness(.55)}
+.page-hero .wrap{position:relative;z-index:2}
+.page-hero .lead{margin:0 auto;color:#f3e4d5}
+.stats-band{background:var(--ink);color:#fff;padding:56px 0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.stat b{font-family:'Bitter';font-size:clamp(2.1rem,4.2vw,3rem);color:var(--gold);display:block}
+.stat span{color:#d9c3ae;font-weight:600}
+.alt-row{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding:44px 0}
+.alt-row img{width:100%;height:420px;object-fit:cover;border-radius:8px 42px 8px 42px;box-shadow:0 30px 60px rgba(43,26,18,.22)}
+.alt-row.flip img{order:2;border-radius:42px 8px 42px 8px}
+.alt-row h3{font-size:1.7rem;margin-bottom:12px}
+.alt-row p{color:var(--muted);margin-bottom:20px;font-size:1.06rem}
+.price{font-family:'Bitter';font-size:1.8rem;font-weight:800;color:var(--brand)}
+.price small{font-size:.88rem;color:var(--muted);font-family:'Public Sans';font-weight:600}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:48px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:34px;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-8px);box-shadow:0 26px 50px rgba(43,26,18,.15)}
+.card h3{font-size:1.3rem;margin-bottom:10px}.card p{color:var(--muted);margin-bottom:20px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.split img{width:100%;height:470px;object-fit:cover;border-radius:8px 42px 8px 42px;box-shadow:0 28px 56px rgba(43,26,18,.2)}
+.checklist{list-style:none;margin-top:24px}
+.checklist li{padding:12px 0 12px 38px;position:relative;font-weight:600;border-bottom:1px solid var(--line)}
+.checklist li::before{content:'✓';position:absolute;left:0;top:10px;width:26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.85rem;font-weight:900}
+.wall{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:48px}
+.review{background:#fff;border:1px solid var(--line);border-radius:20px;padding:32px;transition:transform .3s,box-shadow .3s}
+.review:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(43,26,18,.13)}
+.rev-head{display:flex;gap:14px;align-items:center;margin-bottom:12px}
+.avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--gold));color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Bitter';font-weight:800;font-size:1.2rem;flex-shrink:0}
+.rev-head small{display:block;color:var(--muted)}
+.review p{color:var(--muted);margin-top:10px}
+.rating-summary{text-align:center}.rating-summary .big{font-family:'Bitter';font-size:4.4rem;font-weight:800;color:var(--brand)}
+.faq{max-width:840px;margin:44px auto 0}
+.faq-item{border:1px solid var(--line);border-radius:16px;margin-bottom:14px;background:#fff;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:22px 26px;font:inherit;font-weight:700;font-size:1.05rem;cursor:pointer;display:flex;justify-content:space-between;gap:16px;color:var(--ink)}
+.faq-q span{color:var(--brand);font-size:1.4rem;line-height:1;transition:transform .3s}
+.faq-item.open .faq-q span{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.faq-item.open .faq-a{max-height:280px}.faq-a p{padding:0 26px 24px;color:var(--muted)}
+.cta{background:linear-gradient(135deg,var(--brand2),var(--ink));color:#fff;border-radius:30px;padding:66px;text-align:center}
+.cta h2{color:#fff}.cta p{color:#f0ddc9;max-width:620px;margin:0 auto 30px;font-size:1.1rem}
+form.quote{background:#fff;border:1px solid var(--line);border-radius:24px;padding:40px;box-shadow:0 26px 54px rgba(43,26,18,.12)}
+form.quote label{display:block;font-weight:700;margin-bottom:18px;font-size:.95rem}
+form.quote input,form.quote select,form.quote textarea{width:100%;margin-top:8px;padding:15px 18px;border:1.5px solid var(--line);border-radius:14px;font:inherit;font-size:1rem;background:#fffdfa}
+form.quote input:focus,form.quote select:focus,form.quote textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(180,74,34,.14)}
+.form-note{color:var(--muted);font-size:.92rem;margin-top:16px}
+.thanks{text-align:center;padding:30px 10px}.thanks h3{font-size:1.6rem;margin-bottom:10px}
+.hours{width:100%;border-collapse:collapse}.hours td{padding:13px 4px;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:700}
+footer{background:var(--ink);color:#d9c3ae;padding:76px 0 110px}
+.foot-grid{display:grid;grid-template-columns:1.4fr .7fr 1fr 1fr;gap:44px}
+.foot-logo{color:#fff;margin-bottom:16px}
+footer h4{color:#fff;font-family:'Bitter';margin-bottom:16px}
+footer a{color:#d9c3ae;text-decoration:none;display:block;padding:4px 0}
+footer a:hover{color:#fff}
+.foot-grid p a{display:inline;padding:0}
+.foot-rate{margin-top:14px;font-weight:700;color:#fff}
+.foot-base{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.15);margin-top:48px;padding-top:26px;font-size:.92rem}
+.foot-base a{display:inline;color:#fff;font-weight:700}
+.mobile-bar{display:none}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media(max-width:900px){
+ .menu{display:none;position:absolute;top:100%;left:0;right:0;background:#fffaf4;flex-direction:column;align-items:stretch;padding:18px 24px 26px;gap:6px;box-shadow:0 24px 44px rgba(43,26,18,.2)}
+ .menu.open{display:flex}.menu a{color:var(--ink);padding:12px 4px;font-size:1.05rem}
+ .burger{display:block}.nav-call{display:none}
+ .alt-row,.split{grid-template-columns:1fr;gap:36px}
+ .alt-row.flip img{order:0}
+ .alt-row img,.split img{height:320px}
+ .svc-grid,.wall{grid-template-columns:1fr}
+ .stats{grid-template-columns:repeat(2,1fr)}
+ section{padding:68px 0}.cta{padding:44px 26px}
+ .foot-grid{grid-template-columns:1fr 1fr}
+ .hero{min-height:86vh;padding:130px 0 84px}
+ .mobile-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;box-shadow:0 -8px 28px rgba(43,26,18,.25)}
+ .mobile-bar a{flex:1;text-align:center;padding:17px 8px;font-weight:800;text-decoration:none;font-size:1rem}
+ .mb-call{background:var(--brand);color:#fff}.mb-book{background:var(--gold);color:var(--ink)}
+}
+</style></head><body><header class="site"><div class="wrap navrow">
+<a class="logo" href="../"><svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 38 L18 14 L27 28 L33 18 L43 38 Z" fill="#b44a22"/><circle cx="36" cy="11" r="5" fill="#e8a33d"/></svg>Red <em>Rock</em></a>
+<nav class="menu" aria-label="Main"><a href="../" class="">Home</a><a href="../about/" class="active">About</a><a href="../services/" class="">Services</a><a href="../reviews/" class="">Reviews</a><a href="../contact/" class="">Contact</a></nav>
+<a class="btn primary nav-call" href="tel:+15055550182">Call (505) 555-0182</a>
+<button class="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+</div></header><section class="page-hero"><img class="hero-bg" src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?q=80&w=1600&auto=format&fit=crop" alt="Red Rock Plumbing in Albuquerque, NM">
+<div class="wrap"><span class="eyebrow" style="color:var(--gold)">Our Story</span><h1>A local crew that knows<br>New Mexico homes.</h1>
+<p class="lead">Red Rock started in 2004 with one truck and a simple promise: show up when we say we will, charge what we quoted, and leave the house cleaner than we found it. Twenty years later, that promise has not changed — we have just added more trucks.</p></div></section>
+<section><div class="wrap split"><div class="rv"><img class="" src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?q=80&w=1600&auto=format&fit=crop" alt="Kitchen remodel plumbing by Red Rock" loading="lazy"></div>
+<div><span class="eyebrow">Since 2004</span><h2>One truck, one promise.</h2>
+<p class="lead">Adobe walls, slab foundations, hard water, and old galvanized lines — we have seen what Albuquerque homes throw at plumbers, and we know how to fix it for good.</p>
+<ul class="checklist"><li>Show up when we say we will</li><li>Charge what we quoted — in writing</li><li>Leave the house cleaner than we found it</li><li>2-year warranty on labor, manufacturer warranty on parts</li></ul></div></div></section>
+<div class="stats-band"><div class="wrap"><div class="stats"><div class="stat rv"><b><span data-count="22">0</span>yrs</b><span>In business since 2004</span></div><div class="stat rv"><b><span data-count="14000">0</span>+</b><span>Jobs completed</span></div><div class="stat rv"><b><span data-count="4.8">0</span></b><span>Local rating</span></div><div class="stat rv"><b><span data-count="700">0</span>+</b><span>Local reviews</span></div></div></div></div>
+<section><div class="wrap split"><div><span class="eyebrow">Desert-Tested</span>
+<h2>Hard water, slab foundations, old lines — handled.</h2>
+<p class="lead">Adobe walls and galvanized pipe need a crew that has seen it before. That is why Albuquerque homeowners have trusted Red Rock for over twenty years and 14,000 jobs.</p>
+<p style="margin-top:26px"><a class="btn primary" href="../services/">See services &amp; prices →</a></p></div>
+<div class="rv"><img class="" src="https://images.unsplash.com/photo-1604709177225-055f99402ea3?q=80&w=1600&auto=format&fit=crop" alt="Bathroom finished by Red Rock Plumbing" loading="lazy"></div></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="cta rv">
+<span class="eyebrow" style="color:var(--gold)">Need a plumber today?</span>
+<h2>Call Red Rock — same-day service, honest price.</h2>
+<p>Talk to a real person, get a straight answer, and book a tech who shows up on time. Emergencies answered around the clock.</p>
+<div class="hero-cta"><a class="btn primary" href="tel:+15055550182">Call (505) 555-0182 →</a>
+<a class="btn ghost" href="../contact/">Book online</a></div></div></div></section><footer><div class="wrap foot-grid">
+<div><div class="foot-logo"><svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 38 L18 14 L27 28 L33 18 L43 38 Z" fill="#b44a22"/><circle cx="36" cy="11" r="5" fill="#e8a33d"/></svg>Red <em>Rock</em></div><p>Red Rock Plumbing — serving Albuquerque, Rio Rancho, Bernalillo and Los Ranchos de Albuquerque.</p>
+<p class="foot-rate"><span class="stars">★★★★★</span> 4.8 from [('Robert M.', 'Nob Hill · Repiping', 'They repiped our whole 1960s home in two days and left everything spotless. Water pressure is like a new house. Worth every penny.'), ('Marisol G.', 'Rio Rancho · Water softener', 'Our water softener made a night-and-day difference — no more spots, no more dry skin. They explained everything and the price never moved.'), ('Karen L.', 'North Valley · Leak repair', 'Called at 8 AM with a slab leak, tech was here by 10, fixed by lunch. Honest, fast, and fair — I recommend them to everyone.'), ('David C.', 'Bernalillo · Water heater', 'Tankless heater installed in a day. Endless hot water and the crew walked me through maintenance before they left.'), ('Elena V.', 'Los Ranchos · Sewer repair', 'Camera inspection showed the break, trenchless repair fixed it without digging up our yard. Impressive work.'), ('Sam R.', 'Albuquerque · Remodel plumbing', 'They handled all the plumbing for our bathroom remodel. On schedule, to code, and zero surprises on the invoice.')] reviews</p></div>
+<div><h4>Pages</h4><a href="../" class="">Home</a><a href="../about/" class="">About</a><a href="../services/" class="">Services</a><a href="../reviews/" class="">Reviews</a><a href="../contact/" class="">Contact</a></div>
+<div><h4>Contact</h4><p><a href="tel:+15055550182">(505) 555-0182</a><br><a href="mailto:hello@redrockplumbingnm.com">hello@redrockplumbingnm.com</a><br>1800 Central Avenue SE, Albuquerque, NM 87106</p></div>
+<div><h4>Hours</h4><p>Monday – Friday: 7:30 AM – 5:30 PM<br>Saturday: 8:00 AM – 2:00 PM<br>Sunday: Emergency calls only<br>Emergencies: 24/7</p></div>
+</div><div class="wrap foot-base"><span>© 2026 Red Rock Plumbing, Albuquerque, NM. NM Licensed Plumber #JP-2214 · Bonded & insured.</span>
+<span>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></span></div></footer>
+<div class="mobile-bar"><a class="mb-call" href="tel:+15055550182">Call (505) 555-0182</a><a class="mb-book" href="../contact/">Book online</a></div>
+<script>
+const hdr=document.querySelector('header.site');
+addEventListener('scroll',()=>{hdr.classList.toggle('scrolled',scrollY>10)},{passive:true});
+const burger=document.querySelector('.burger'),menu=document.querySelector('.menu');
+if(burger){burger.addEventListener('click',()=>{menu.classList.toggle('open');burger.setAttribute('aria-expanded',menu.classList.contains('open'))})}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,end=parseFloat(el.dataset.count),dec=String(el.dataset.count).includes('.')?1:0,t0=performance.now();
+ const tick=t=>{const p=Math.min((t-t0)/1400,1);el.textContent=(end*(1-Math.pow(1-p,3))).toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec});if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick);cio.unobserve(el)}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+document.querySelectorAll('.faq-q').forEach(q=>q.addEventListener('click',()=>{const it=q.parentElement,open=it.classList.contains('open');
+ document.querySelectorAll('.faq-item.open').forEach(i=>i.classList.remove('open'));if(!open)it.classList.add('open')}));
+const form=document.querySelector('form.quote');
+if(form){form.addEventListener('submit',e=>{e.preventDefault();form.innerHTML='<div class="thanks"><h3>Thank you — request received.</h3><p>We will call you back shortly during business hours. For emergencies, call us now and a real person will answer.</p></div>'})}
+</script></body></html>
