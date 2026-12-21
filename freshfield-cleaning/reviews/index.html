@@ -4,6 +4,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 
+<style>
 :root{--pine:#0a352e;--teal:#0f766e;--teal2:#14a08e;--mint:#d9f2e7;--mint2:#eefaf4;--cream:#fbf8f1;--sand:#f4efe3;--ink:#18302a;--muted:#5a7168;--line:#dce8df;--gold:#e9a23b;--white:#fff;--shadow:0 24px 60px rgba(10,53,46,.14);--r:24px}
 *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:'Public Sans',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.7;font-size:17px;overflow-x:hidden}
 h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.08;font-weight:600;letter-spacing:-.01em}
@@ -200,12 +201,22 @@ footer p{font-size:16px}
 .summary-card{grid-template-columns:1fr;gap:22px;padding:38px 30px}
 .foot-grid{grid-template-columns:1fr;gap:36px}.mobile-bar{display:flex}
 .btn-book{display:none}.foot-bottom{padding-bottom:112px}.split img.photo{height:340px}.stats{gap:14px}}
-</style></head><body><header id="siteHeader"><div class="nav"><a class="logo" href="../"><span class="mark"><svg width="24" height="24" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 27c-6-1.5-9-6-9-12C7 8 12 4 20 3c3 6 2 13-2 17-1.6 1.6-3.6 2.6-6 3" fill="#a7e8d4"/><path d="M10 24c2-6 6-11 12-15" stroke="#0a352e" stroke-width="2" stroke-linecap="round"/></svg></span>Fresh<em>field</em></a>
-<nav aria-label="Main navigation"><ul class="pillmenu"><li><a href="../">Home</a></li><li><a href="../about/">About</a></li><li><a href="../services/">Services</a></li><li><a href="../reviews/" class="active">Reviews</a></li><li><a href="../contact/">Contact</a></li></ul></nav>
+</style><style>html,body{overflow-x:clip!important}</style><style>
+/* responsive overflow fix 2026-12-21 */
+.foot-grid>*,footer .cols>*,.foot>*,.split>*,.contact-grid>*,.stats>*,.info-row>*{min-width:0}
+.foot-grid a,footer .cols a,.foot a,.info-row a,.info-row strong{overflow-wrap:anywhere}
+@media(max-width:640px){
+.foot-grid,footer .cols,.foot{grid-template-columns:minmax(0,1fr)!important;gap:2rem}
+.stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}
+.stat{padding:1rem .35rem}
+}
+</style>
+<style>/*hdr-cta-fix*/header .hdr-cta{text-decoration:none!important;color:#fff!important;background:linear-gradient(135deg,#0f766e,#0b5a54)!important;}header .hdr-cta:hover{text-decoration:none!important;color:#fff!important;background:linear-gradient(135deg,#0f766e,#0b5a54)!important;}header .hdr-cta::after,header .hdr-cta::before{content:none!important;display:none!important}</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M16%2027c-6-1.5-9-6-9-12C7%208%2012%204%2020%203c3%206%202%2013-2%2017-1.6%201.6-3.6%202.6-6%203%22%20fill%3D%22%23a7e8d4%22%2F%3E%3Cpath%20d%3D%22M10%2024c2-6%206-11%2012-15%22%20stroke%3D%22%230a352e%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E"></head><body><header id="siteHeader"><div class="nav"><a class="logo" href="../"><span class="mark"><svg width="24" height="24" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 27c-6-1.5-9-6-9-12C7 8 12 4 20 3c3 6 2 13-2 17-1.6 1.6-3.6 2.6-6 3" fill="#a7e8d4"/><path d="M10 24c2-6 6-11 12-15" stroke="#0a352e" stroke-width="2" stroke-linecap="round"/></svg></span>Fresh<em>field</em></a>
+<nav aria-label="Main navigation"><ul class="pillmenu"><li><a href="../">Home</a></li><li><a href="../about/">About</a></li><li><a href="../services/">Services</a></li><li><a href="../reviews/" class="active">Reviews</a></li><li></li></ul></nav>
 <div class="nav-cta"><a class="nav-phone" href="tel:+17165550166">(716) 555-0166</a>
-<a class="btn btn-teal btn-book" href="../contact/">Book a clean <span class="arr">&rarr;</span></a>
+<a class="btn btn-teal btn-book hdr-cta" href="../contact/">Book a clean <span class="arr">&rarr;</span></a>
 <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button></div></div>
-<div class="mobile-menu" id="mobileMenu"><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/" class="active">Reviews</a><a href="../contact/">Contact</a><a href="tel:+17165550166">Call (716) 555-0166</a></div></header>
+<div class="mobile-menu" id="mobileMenu"><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/" class="active">Reviews</a><a href="tel:+17165550166">Call (716) 555-0166</a></div></header>
 <section class="page-hero"><div class="wrap">
 <p class="eyebrow reveal in">Reviews</p>
 <h1 class="reveal in">Buffalo homes, <em>happily spotless.</em></h1>
