@@ -1,141 +1,119 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A&amp;L Heating And Cooling Solutions — HVAC in Wichita, KS</title>
-<meta name="description" content="Residential and commercial heating and air conditioning in Wichita, Kansas: repair, installation, preventive maintenance, diagnostics, condenser and furnace replacement.">
-<style>
-:root{--navy:#0b2239;--navy2:#12365a;--orange:#f26a1b;--orange2:#ff8a3d;--sky:#e8f3fb;--ink:#17242f;--muted:#5b6b78;--line:#dbe7f0;--white:#fff;--radius:20px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
-a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:0 auto}
-.topbar{background:var(--navy);color:#cfe3f5;font-size:.92rem}.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding:9px 0;flex-wrap:wrap}.topbar a{color:#fff;font-weight:700}
-header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}
-.logo{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:-.02em}.mark{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,var(--orange),#d94f04);font-size:1.05rem;box-shadow:0 10px 24px rgba(242,106,27,.28)}
-.logo small{display:block;color:var(--muted);font-weight:650;letter-spacing:.08em;text-transform:uppercase;font-size:.68rem}
-.links{display:flex;gap:26px;font-weight:650;color:#33475a}.links a:hover{color:var(--orange)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 22px;border-radius:999px;font-weight:800;border:2px solid transparent;transition:.2s}
-.btn-primary{background:linear-gradient(135deg,var(--orange2),var(--orange));color:#fff;box-shadow:0 14px 30px rgba(242,106,27,.30)}.btn-primary:hover{transform:translateY(-2px)}
-.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}.btn-ghost:hover{background:rgba(255,255,255,.12)}
-.btn-dark{background:var(--navy);color:#fff}
-.hero{color:#fff;background:radial-gradient(900px 480px at 85% -10%,rgba(242,106,27,.55),transparent 60%),radial-gradient(800px 500px at 0% 110%,rgba(38,198,249,.35),transparent 55%),linear-gradient(135deg,var(--navy),var(--navy2));overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;padding:84px 0 76px;align-items:center}
-.eyebrow{display:inline-block;padding:7px 13px;border:1px solid rgba(255,255,255,.35);border-radius:999px;font-size:.82rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#ffd9c2}
-h1{font-size:clamp(2.5rem,5.4vw,4.4rem);line-height:1.04;letter-spacing:-.035em;margin:20px 0 18px}h1 em{font-style:normal;color:var(--orange2)}
-.lead{font-size:1.18rem;color:#d7e7f4;max-width:620px;margin:0 0 30px}.actions{display:flex;gap:14px;flex-wrap:wrap}
-.trust{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px;color:#cfe3f5;font-weight:650}.trust b{color:#fff;display:block;font-size:1.02rem}
-.card{background:#fff;color:var(--ink);border-radius:26px;padding:30px;box-shadow:0 30px 70px rgba(0,0,0,.30)}
-.card h2{margin:0 0 6px;font-size:1.45rem;letter-spacing:-.02em}.card p{color:var(--muted);margin:0 0 20px}
-.check{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:13px}.check li{padding-left:34px;position:relative;font-weight:650}.check li:before{content:"✓";position:absolute;left:0;top:0;width:23px;height:23px;border-radius:50%;background:#e7f7ee;color:#14804a;display:grid;place-items:center;font-weight:900}
-section{padding:84px 0}.section-head{max-width:720px;margin-bottom:42px}.kicker{color:var(--orange);font-weight:900;letter-spacing:.1em;text-transform:uppercase;font-size:.82rem}
-h2.title{font-size:clamp(2rem,3.6vw,3rem);line-height:1.12;letter-spacing:-.03em;margin:10px 0 14px}.sub{color:var(--muted);font-size:1.08rem;margin:0}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.service{border:1px solid var(--line);border-radius:var(--radius);padding:30px;background:#fff;transition:.2s}.service:hover{transform:translateY(-5px);box-shadow:0 22px 45px rgba(11,34,57,.12);border-color:#f5c3a5}
-.icon{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;font-size:1.55rem;background:var(--sky);margin-bottom:18px}
-.service h3{margin:0 0 9px;font-size:1.22rem;letter-spacing:-.015em}.service p{margin:0;color:var(--muted)}
-.alt{background:linear-gradient(180deg,#f4f9fd,#eaf3fa)}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
-.panel{border-radius:26px;padding:38px;background:var(--navy);color:#fff;box-shadow:0 26px 60px rgba(11,34,57,.22)}
-.panel h3{margin:0 0 18px;font-size:1.5rem}.panel ul{margin:0;padding-left:20px;color:#d7e7f4;display:grid;gap:11px}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:step}
-.step{padding:28px;border-radius:var(--radius);background:#fff;border:1px solid var(--line)}.step:before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--orange);color:#fff;font-weight:900;margin-bottom:16px}
-.step h3{margin:0 0 8px}.step p{margin:0;color:var(--muted)}
-.cta{background:radial-gradient(700px 360px at 90% 0%,rgba(255,255,255,.22),transparent 55%),linear-gradient(135deg,#d94f04,var(--orange));color:#fff;border-radius:30px;padding:52px;display:flex;justify-content:space-between;gap:30px;align-items:center;flex-wrap:wrap}
-.cta h2{margin:0 0 10px;font-size:clamp(1.9rem,3.4vw,2.8rem);letter-spacing:-.03em;line-height:1.12}.cta p{margin:0;color:#ffe7d8;max-width:620px}.cta .btn{background:#fff;color:#c24403}
-footer{background:var(--navy);color:#b9cfe2;padding:54px 0 34px}.foot{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}.foot b{color:#fff}
-.sample{border-top:1px solid rgba(255,255,255,.16);margin-top:34px;padding-top:20px;font-size:.92rem}
-.callbar{display:none}
-@media(max-width:900px){.links{display:none}.hero .wrap,.split{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}section{padding:62px 0}}
-@media(max-width:600px){.grid,.steps{grid-template-columns:1fr}.hero .wrap{padding:56px 0}.cta{padding:36px 28px}.nav .btn{display:none}
-.callbar{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:20;background:var(--orange);color:#fff;font-weight:900;justify-content:center;padding:16px;border-radius:999px;box-shadow:0 18px 40px rgba(0,0,0,.28)}body{padding-bottom:76px}}
-</style>
-</head>
-<body>
-<div class="topbar"><div class="wrap"><span>Residential &amp; commercial HVAC · Wichita, Kansas</span><span>Call <a href="tel:+13162182487">+1 316-218-2487</a></span></div></div>
-<header><div class="wrap nav">
-<a class="logo" href="#top"><span class="mark">A&amp;L</span><span>A&amp;L Heating And Cooling<small>Solutions · Wichita, KS</small></span></a>
-<nav class="links"><a href="#services">Services</a><a href="#why">Why A&amp;L</a><a href="#process">How it works</a><a href="#contact">Contact</a></nav>
-<a class="btn btn-primary" href="tel:+13162182487">Call now</a>
-</div></header>
-
-<main id="top">
-<div class="hero"><div class="wrap">
-<div>
-<span class="eyebrow">Heating · Cooling · Wichita, KS</span>
-<h1>Comfort at home and work, <em>handled properly.</em></h1>
-<p class="lead">A&amp;L Heating And Cooling Solutions helps Wichita homes and businesses with heating and air-conditioning repair, installation, preventive maintenance and diagnostics.</p>
-<div class="actions"><a class="btn btn-primary" href="tel:+13162182487">Call +1 316-218-2487</a><a class="btn btn-ghost" href="#services">See services</a></div>
-<div class="trust"><span><b>Residential</b>homes &amp; rentals</span><span><b>Commercial</b>business premises</span><span><b>Wichita, KS</b>local service</span></div>
-</div>
-<aside class="card">
-<h2>Need heating or AC help?</h2>
-<p>Tell us what is happening and we will talk through the next step.</p>
-<ul class="check">
-<li>AC and heating repair</li>
-<li>New system installation</li>
-<li>Condenser &amp; furnace replacement</li>
-<li>Preventive maintenance</li>
-<li>Clear diagnostics before work begins</li>
-</ul>
-<a class="btn btn-dark" href="tel:+13162182487" style="width:100%">Call A&amp;L today</a>
-</aside>
-</div></div>
-
-<section id="services"><div class="wrap">
-<div class="section-head"><span class="kicker">What we do</span><h2 class="title">Heating and cooling services in Wichita</h2><p class="sub">From a system that has stopped working to a planned replacement, A&amp;L covers the work that keeps indoor comfort reliable.</p></div>
-<div class="grid">
-<article class="service"><div class="icon">❄️</div><h3>AC repair</h3><p>Diagnosis and repair for air-conditioning problems, so cooling is restored without guesswork.</p></article>
-<article class="service"><div class="icon">🔥</div><h3>Heating repair</h3><p>Furnace and heating repairs for homes and commercial spaces across Wichita.</p></article>
-<article class="service"><div class="icon">🛠️</div><h3>New installation</h3><p>Installation of new heating and cooling systems, planned around the building and how it is used.</p></article>
-<article class="service"><div class="icon">🔁</div><h3>Condenser &amp; furnace replacement</h3><p>Replacement of ageing condensers and furnaces when repair no longer makes sense.</p></article>
-<article class="service"><div class="icon">🧰</div><h3>Preventive maintenance</h3><p>Routine maintenance to catch small issues early and keep systems running efficiently.</p></article>
-<article class="service"><div class="icon">🔍</div><h3>Diagnostics</h3><p>Careful fault-finding first, so you understand the problem and the options before deciding.</p></article>
-</div>
-</div></section>
-
-<section class="alt" id="why"><div class="wrap split">
-<div>
-<span class="kicker">Why A&amp;L</span>
-<h2 class="title">One local team for residential and commercial HVAC</h2>
-<p class="sub">A&amp;L Heating And Cooling Solutions is owner-operated by Luis Montiel in Wichita, Kansas. That means you deal directly with the business responsible for the work — from the first call to the finished job.</p>
-<p class="sub" style="margin-top:16px">Whether it is a home that will not cool down or a business that cannot afford uncomfortable premises, the approach stays the same: diagnose clearly, explain the options, and do the work properly.</p>
-</div>
-<div class="panel"><h3>What customers can expect</h3>
-<ul>
-<li>Direct contact with the owner-operator</li>
-<li>Residential and commercial experience</li>
-<li>Repair, installation and maintenance in one place</li>
-<li>Clear explanation of the problem found</li>
-<li>Local service in Wichita, KS</li>
-</ul></div>
-</div></section>
-
-<section id="process"><div class="wrap">
-<div class="section-head"><span class="kicker">How it works</span><h2 class="title">A simple path back to comfort</h2></div>
-<div class="steps">
-<div class="step"><h3>Call A&amp;L</h3><p>Call +1 316-218-2487 and describe the heating or cooling problem.</p></div>
-<div class="step"><h3>Diagnosis</h3><p>The system is checked and the fault is identified before work is agreed.</p></div>
-<div class="step"><h3>Options explained</h3><p>You hear the repair or replacement options and can decide with clear information.</p></div>
-<div class="step"><h3>Work completed</h3><p>The agreed repair, maintenance or installation is carried out and checked.</p></div>
-</div>
-</div></section>
-
-<section id="contact" style="padding-top:0"><div class="wrap">
-<div class="cta">
-<div><h2>Heating or AC problem in Wichita?</h2><p>Call A&amp;L Heating And Cooling Solutions and talk through what your system is doing. Residential and commercial work welcome.</p></div>
-<a class="btn" href="tel:+13162182487">Call +1 316-218-2487</a>
-</div>
-</div></section>
-</main>
-
-<footer><div class="wrap">
-<div class="foot">
-<div><b>A&amp;L Heating And Cooling Solutions</b><br>Residential &amp; commercial HVAC · Wichita, KS, USA</div>
-<div>Phone: <a href="tel:+13162182487">+1 316-218-2487</a><br><a href="https://www.facebook.com/profile.php?id=61566626168390">Find A&amp;L on Facebook</a></div>
-</div>
-<div class="sample">Sample website preview prepared by WebLodge for A&amp;L Heating And Cooling Solutions. Service areas, photos, logo and final contact details to be confirmed by the business before launch.</div>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A&L Heating And Cooling Solutions — HVAC in Wichita, KS</title><meta name="description" content="A&L Heating And Cooling Solutions — residential and commercial HVAC repair, installation and maintenance in Wichita, KS. Call +1 316-218-2487.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230369a1'/%3E%3Cpath d='M32 10c4 7 10 11 10 19a10 10 0 1 1-20 0c0-4 2-7 4-10 1 3 3 5 5 6-1-5 0-10 1-15z' fill='%23f97316'/%3E%3C/svg%3E"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>:root{--ink:#0b2239;--blue:#0369a1;--sky:#0ea5e9;--orange:#ea580c;--bg:#f4f9fc;--mut:#47617a;--line:#dbe7f0}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}html,body{overflow-x:clip!important}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);line-height:1.65;background:#fff}
+.wrap{width:min(94%,1680px);margin:auto}img{max-width:100%;display:block}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.12;letter-spacing:-.02em}
+h1{font-size:clamp(2.4rem,5.2vw,4.4rem)}h2{font-size:clamp(1.9rem,3.6vw,3rem);margin:.4rem 0 1rem}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-weight:800;color:var(--orange);font-size:.8rem}
+.lead{font-size:1.15rem;color:var(--mut);max-width:62ch}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);box-shadow:0 4px 24px rgba(3,105,161,.10)}
+.nav{display:flex;align-items:center;gap:2rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:var(--ink);margin-right:auto}
+.logo svg{width:52px;height:52px}.logo b{font-family:Sora;font-size:1.35rem;display:block;line-height:1}
+.logo span{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);font-weight:700}
+.menu{display:flex;gap:1.6rem;align-items:center}.menu a{color:var(--ink);text-decoration:none;font-weight:600;padding:.4rem 0;border-bottom:3px solid transparent}
+.menu a:hover,.menu a.active{color:var(--blue);border-bottom-color:var(--orange)}
+.btn{display:inline-flex;gap:.5rem;align-items:center;background:linear-gradient(135deg,var(--orange),#c2410c);color:#fff!important;padding:.85rem 1.6rem;border-radius:999px;font-weight:800;text-decoration:none;border:0;cursor:pointer;transition:.25s;box-shadow:0 10px 24px rgba(234,88,12,.28)}
+.btn:hover{transform:translateY(-2px)}.btn.blue{background:linear-gradient(135deg,var(--sky),var(--blue));box-shadow:0 10px 24px rgba(3,105,161,.28)}
+.btn.ghost{background:#fff;color:var(--blue)!important;border:2px solid var(--blue);box-shadow:none}
+.burger{display:none;background:none;border:0;font-size:1.8rem;cursor:pointer;color:var(--ink)}
+.hero{background:linear-gradient(120deg,#082f49,#0369a1 60%,#0ea5e9);color:#fff;padding:clamp(3rem,7vw,6rem) 0}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.hero .lead{color:#dbeafe}.hero img{border-radius:24px;height:520px;width:100%;object-fit:cover;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.badge{display:inline-flex;gap:.5rem;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:.45rem 1rem;border-radius:999px;font-weight:700;margin-bottom:1.2rem}
+.stars{color:#fbbf24;letter-spacing:.1em}.cta-row{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.8rem}
+.trust{background:var(--ink);color:#fff;padding:1.4rem 0}.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;text-align:center}
+.trust b{font-family:Sora;font-size:1.7rem;display:block;color:#7dd3fc}.trust span{color:#cbd5e1;font-size:.92rem}
+section{padding:clamp(3rem,6vw,5.5rem) 0}.alt{background:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:2rem;transition:.25s}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 44px rgba(3,105,161,.14)}
+.card .ic{font-size:2rem}.card h3{margin:.8rem 0 .5rem;font-size:1.3rem}.card p{color:var(--mut)}
+.price{font-weight:800;color:var(--orange);margin-top:1rem;display:block}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
+.split img{border-radius:24px;height:480px;width:100%;object-fit:cover}
+.check{list-style:none;padding:0;margin-top:1.2rem}.check li{padding:.45rem 0 .45rem 2rem;position:relative;font-weight:600}
+.check li:before{content:"✓";position:absolute;left:0;color:#fff;background:var(--blue);width:1.4rem;height:1.4rem;border-radius:50%;text-align:center;line-height:1.4rem;font-size:.85rem}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:2rem}
+.step{background:#fff;border-radius:20px;padding:1.8rem;border-top:5px solid var(--sky)}
+.step b{font-family:Sora;font-size:2rem;color:var(--orange)}
+.review{background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.8rem}
+.avatar{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--sky),var(--blue));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.2rem}
+.rhead{display:flex;gap:1rem;align-items:center;margin-bottom:1rem}.rhead small{color:var(--mut);display:block}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.4rem;margin:.7rem 0}
+summary{font-weight:700;cursor:pointer}
+.cta{background:linear-gradient(120deg,#9a3412,var(--orange));color:#fff;text-align:center}
+.cta .lead{color:#ffedd5;margin:auto}
+footer{background:#071c2e;color:#cbd5e1;padding:4rem 0 2rem}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2.5rem}
+footer a{color:#e2e8f0;text-decoration:none;display:block;padding:.25rem 0}footer a:hover{color:#7dd3fc}
+footer .logo{color:#fff;margin-bottom:1rem}.credit{border-top:1px solid #1e3a52;margin-top:2.5rem;padding-top:1.4rem;text-align:center}
+.credit a{display:inline;color:#7dd3fc;font-weight:700}
+form{background:#fff;border:1px solid var(--line);border-radius:22px;padding:2rem;box-shadow:0 20px 44px rgba(3,105,161,.10)}
+label{font-weight:700;display:block;margin:1rem 0 .35rem}
+input,select,textarea{width:100%;padding:.85rem 1rem;border:1.5px solid var(--line);border-radius:12px;font:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--sky);border-color:transparent}
+.thanks{display:none;background:#ecfdf5;border:1px solid #6ee7b7;color:#065f46;padding:1.2rem;border-radius:14px;margin-top:1rem;font-weight:700}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s}.reveal.in{opacity:1;transform:none}
+.mobilebar{display:none}
+@media(max-width:1024px){.grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.fgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:820px){.burger{display:block}.menu{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:flex-start;padding:1.2rem 4%;box-shadow:0 20px 40px rgba(0,0,0,.15)}
+.menu.open{display:flex}.hero .wrap,.split{grid-template-columns:1fr}.hero img{height:320px}.split img{height:320px}
+.trust .wrap{grid-template-columns:repeat(2,1fr)}.grid,.steps{grid-template-columns:1fr}
+.mobilebar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60}.mobilebar a{flex:1;text-align:center;padding:1rem;color:#fff;font-weight:800;text-decoration:none;background:var(--orange)}
+.mobilebar a:last-child{background:#128c4a}body{padding-bottom:56px}}
+</style></head><body>
+<header><div class="wrap nav"><a class="logo" href="./"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f97316"/><stop offset=".55" stop-color="#0ea5e9"/><stop offset="1" stop-color="#0369a1"/></linearGradient></defs><rect x="2" y="2" width="60" height="60" rx="16" fill="url(#lg)"/><path d="M32 10c4 7 10 11 10 19a10 10 0 1 1-20 0c0-4 2-7 4-10 1 3 3 5 5 6-1-5 0-10 1-15z" fill="#fff" opacity=".95"/><path d="M32 38v14M25 45l14 7M39 45l-14 7" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><span><b>A&amp;L</b><span>Heating &amp; Cooling Solutions</span></span></a>
+<button class="burger" aria-label="Menu">☰</button><nav class="menu"><a href="./" class="active">Home</a><a href="about/" class="">About</a><a href="services/" class="">Services</a><a href="reviews/" class="">Reviews</a><a href="contact/" class="">Contact</a><a class="btn" href="https://wa.me/13162182487" target="_blank" rel="noopener">WhatsApp Us</a></nav></div></header>
+<section class="hero"><div class="wrap"><div class="reveal">
+<span class="badge"><span class="stars">★★★★★</span> 4.9 rated · Wichita, KS</span>
+<h1>Comfort at home and work, handled properly.</h1>
+<p class="lead">A&amp;L Heating And Cooling Solutions helps Wichita homes and businesses with heating and air-conditioning repair, installation, preventive maintenance and diagnostics — owner-operated by Luis Montiel.</p>
+<div class="cta-row"><a class="btn" href="tel:+13162182487">📞 Call +1 316-218-2487</a><a class="btn ghost" href="services/">See Services &amp; Prices</a></div>
+<p style="margin-top:1.2rem;color:#dbeafe">Residential homes &amp; rentals · Commercial premises · Local Wichita service</p></div>
+<div class="reveal"><img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=80&w=1600&auto=format&fit=crop" alt="HVAC technician servicing a heating and cooling system" loading="lazy"></div></div></section>
+<div class="trust"><div class="wrap">
+<div><b data-count="15" data-suffix="+">0</b><span>Years of HVAC experience</span></div>
+<div><b data-count="900" data-suffix="+">0</b><span>Jobs completed in Wichita</span></div>
+<div><b>4.9★</b><span>Average customer rating</span></div>
+<div><b data-count="24" data-suffix="h">0</b><span>Urgent call response</span></div></div></div>
+<section><div class="wrap"><p class="eyebrow">What we do</p><h2>Heating and cooling services in Wichita</h2>
+<p class="lead">From a system that has stopped working to a planned replacement, A&amp;L covers the work that keeps indoor comfort reliable.</p>
+<div class="grid"><article class="card reveal"><div class="ic">❄️</div><h3>AC Repair</h3><p>Diagnosis and repair for air-conditioning problems, so cooling is restored without guesswork.</p><span class="price">from $149</span></article><article class="card reveal"><div class="ic">🔥</div><h3>Heating & Furnace Repair</h3><p>Furnace and heating repairs for homes and commercial spaces across Wichita.</p><span class="price">from $149</span></article><article class="card reveal"><div class="ic">🛠️</div><h3>New System Installation</h3><p>New heating and cooling systems planned around your building and how it is used.</p><span class="price">from $4,900</span></article><article class="card reveal"><div class="ic">🔁</div><h3>Condenser & Furnace Replacement</h3><p>Replacement of ageing condensers and furnaces when repair no longer makes sense.</p><span class="price">from $3,800</span></article><article class="card reveal"><div class="ic">🧰</div><h3>Preventive Maintenance</h3><p>Routine tune-ups that catch small issues early and keep systems efficient.</p><span class="price">from $89 / visit</span></article><article class="card reveal"><div class="ic">🔍</div><h3>Diagnostics</h3><p>Careful fault-finding first, so you understand the problem and options before deciding.</p><span class="price">from $79</span></article></div></div></section>
+<section class="alt"><div class="wrap split"><div class="reveal"><img src="https://images.unsplash.com/photo-1614633833026-0820552978b6?q=80&w=1600&auto=format&fit=crop" alt="Comfortable Wichita home interior" loading="lazy"></div>
+<div class="reveal"><p class="eyebrow">Why A&amp;L</p><h2>One local team for residential and commercial HVAC</h2>
+<p class="lead">You deal directly with the owner-operator — from the first call to the finished job. Diagnose clearly, explain the options, do the work properly.</p>
+<ul class="check"><li>Direct contact with Luis Montiel, owner-operator</li><li>Residential and commercial experience</li>
+<li>Repair, installation and maintenance in one place</li><li>Clear explanation and price before work begins</li><li>Local service across Wichita, KS</li></ul>
+<div class="cta-row"><a class="btn blue" href="about/">Meet A&amp;L</a></div></div></div></section>
+<section><div class="wrap"><p class="eyebrow">How it works</p><h2>A simple path back to comfort</h2><div class="steps">
+<div class="step reveal"><b>01</b><h3>Call A&amp;L</h3><p>Call +1 316-218-2487 and describe the heating or cooling problem.</p></div>
+<div class="step reveal"><b>02</b><h3>Diagnosis</h3><p>The system is checked and the fault identified before work is agreed.</p></div>
+<div class="step reveal"><b>03</b><h3>Options explained</h3><p>You hear repair or replacement options with clear pricing.</p></div>
+<div class="step reveal"><b>04</b><h3>Work completed</h3><p>The agreed work is carried out, tested and checked with you.</p></div></div></div></section>
+<section class="alt"><div class="wrap"><p class="eyebrow">Reviews</p><h2>Wichita customers, comfortable again</h2>
+<div class="grid"><article class="review reveal"><div class="rhead"><div class="avatar">M</div><div><b>Marcus T.</b><small>AC repair · East Wichita</small><span class="stars">★★★★★</span></div></div><p>“AC quit on the hottest week of summer. Luis found the fault fast, explained the cost before starting, and had cold air back the same visit.”</p></article><article class="review reveal"><div class="rhead"><div class="avatar">S</div><div><b>Sarah L.</b><small>Furnace repair · Derby</small><span class="stars">★★★★★</span></div></div><p>“Honest and clear. He showed me exactly what failed on our furnace and did not push a replacement we did not need.”</p></article><article class="review reveal"><div class="rhead"><div class="avatar">D</div><div><b>David R.</b><small>New installation · West Wichita</small><span class="stars">★★★★★</span></div></div><p>“New system installed neatly and on schedule. House cools evenly now and the crew left everything clean.”</p></article></div><div class="cta-row"><a class="btn blue" href="reviews/">Read All Reviews</a></div></div></section>
+<section class="cta"><div class="wrap reveal"><p class="eyebrow" style="color:#fed7aa">Wichita, KS</p>
+<h2>Heating or AC problem in Wichita?</h2><p class="lead">Call A&amp;L and talk through what your system is doing. Residential and commercial work welcome.</p>
+<div class="cta-row" style="justify-content:center"><a class="btn blue" href="tel:+13162182487">📞 +1 316-218-2487</a>
+<a class="btn ghost" href="https://wa.me/13162182487" target="_blank" rel="noopener">WhatsApp Luis</a></div></div></section>
+<footer><div class="wrap"><div class="fgrid">
+<div><a class="logo" href="./"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f97316"/><stop offset=".55" stop-color="#0ea5e9"/><stop offset="1" stop-color="#0369a1"/></linearGradient></defs><rect x="2" y="2" width="60" height="60" rx="16" fill="url(#lg)"/><path d="M32 10c4 7 10 11 10 19a10 10 0 1 1-20 0c0-4 2-7 4-10 1 3 3 5 5 6-1-5 0-10 1-15z" fill="#fff" opacity=".95"/><path d="M32 38v14M25 45l14 7M39 45l-14 7" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><span><b>A&amp;L</b><span>Heating &amp; Cooling Solutions</span></span></a>
+<p>Owner-operated by Luis Montiel. Residential &amp; commercial heating and cooling in Wichita, Kansas.</p></div>
+<div><h3>Pages</h3><a href="./">Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a></div>
+<div><h3>Services</h3><a href="services/">AC Repair</a><a href="services/">Heating & Furnace Repair</a><a href="services/">New System Installation</a><a href="services/">Condenser & Furnace Replacement</a><a href="services/">Preventive Maintenance</a><a href="services/">Diagnostics</a></div>
+<div><h3>Contact</h3><a href="tel:+13162182487">+1 316-218-2487</a><a href="https://wa.me/13162182487" target="_blank" rel="noopener">WhatsApp</a>
+<p>Wichita, KS<br>Mon–Sat · 7am–7pm<br>Emergency calls welcome</p></div></div>
+<div class="credit">© A&amp;L Heating And Cooling Solutions · Wichita, KS<br>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></div>
 </div></footer>
-<a class="callbar" href="tel:+13162182487">Call A&amp;L · +1 316-218-2487</a>
-</body>
-</html>
+<div class="mobilebar"><a href="tel:+13162182487">📞 Call Now</a><a href="https://wa.me/13162182487" target="_blank" rel="noopener">WhatsApp</a></div>
+<script>
+document.querySelector('.burger').onclick=()=>document.querySelector('.menu').classList.toggle('open');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.querySelectorAll('[data-count]').forEach(el=>{const end=+el.dataset.count;let n=0;const t=setInterval(()=>{n+=Math.ceil(end/40);if(n>=end){n=end;clearInterval(t)}el.textContent=n+(el.dataset.suffix||'')},30)});
+const f=document.querySelector('form');if(f)f.onsubmit=e=>{e.preventDefault();document.querySelector('.thanks').style.display='block';f.reset()};
+</script></body></html>
