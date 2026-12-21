@@ -1,0 +1,163 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About — Gateway Air & Heat, St. Louis</title><meta name="description" content="Gateway Air & Heat — heating and air conditioning in St. Louis, MO. 24/7 emergency service, flat-rate pricing, 4.9-star rated.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;color:#24352b;background:#fbfaf6;line-height:1.65;overflow-x:hidden}
+.wrap{width:min(94%,1680px);margin:0 auto}img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:'DM Serif Display',serif;font-weight:400;line-height:1.12;color:#0b3520}
+h1{font-size:clamp(2.7rem,6vw,5.4rem)}h2{font-size:clamp(2.1rem,4vw,3.5rem)}
+.eyebrow{text-transform:uppercase;letter-spacing:.2em;font-size:.76rem;font-weight:700;color:#b9832f;margin-bottom:.9rem}
+.btn{display:inline-flex;align-items:center;gap:.55rem;background:#14532d;color:#fff;font-weight:700;padding:1rem 2rem;border-radius:999px;transition:.3s;box-shadow:0 14px 30px rgba(20,83,45,.3)}
+.btn:hover{transform:translateY(-3px);background:#0b3520}
+.btn.gold{background:#d9a441;color:#23180a;box-shadow:0 14px 30px rgba(217,164,65,.4)}
+.btn.ghost{background:transparent;color:#14532d;box-shadow:inset 0 0 0 2px #c9d8cc}
+header{position:sticky;top:0;z-index:50;background:rgba(251,250,246,.96);backdrop-filter:blur(8px);transition:.3s}
+header.scrolled{box-shadow:0 12px 34px rgba(11,53,32,.13)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:.9rem 0}
+.logo{display:flex;align-items:center;gap:.8rem}.logo .mark{width:52px;height:52px;flex:none}
+.logo b{font-family:'DM Serif Display';font-size:1.4rem;color:#0b3520;display:block;line-height:1.05}
+.logo small{letter-spacing:.18em;text-transform:uppercase;font-size:.64rem;color:#b9832f;font-weight:700}
+.navlinks{display:flex;align-items:center;gap:.4rem;background:#eef3ec;border-radius:999px;padding:.4rem;font-weight:700}
+.navlinks a{padding:.55rem 1.15rem;border-radius:999px;transition:.25s}
+.navlinks a:hover{background:#dde8dc}.navlinks a.active{background:#14532d;color:#fff}
+.navlinks .btn{padding:.7rem 1.5rem}
+.hamb{display:none;background:none;border:none;cursor:pointer;padding:.5rem}.hamb span{display:block;width:26px;height:3px;background:#0b3520;margin:5px 0;border-radius:2px}
+section{padding:clamp(4rem,8vw,7.5rem) 0}
+.hero{padding:clamp(3rem,6vw,5.5rem) 0;background:radial-gradient(900px 500px at 85% 10%,#e7f0e4,transparent),#fbfaf6}
+.hero .wrap{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.hero p.lead{font-size:1.22rem;color:#47604f;margin:1.5rem 0 2.2rem;max-width:35rem}
+.hero .cta{display:flex;gap:1rem;flex-wrap:wrap}
+.collage{position:relative;padding-bottom:5.5rem}
+.collage .main{border-radius:30px 30px 30px 8px;height:min(600px,68vh);width:88%;object-fit:cover;box-shadow:0 34px 70px rgba(11,53,32,.25)}
+.collage .small{position:absolute;right:0;bottom:0;width:52%;height:300px;object-fit:cover;border-radius:24px;border:8px solid #fbfaf6;box-shadow:0 26px 54px rgba(11,53,32,.28)}
+.floatcard{position:absolute;left:-10px;bottom:6.2rem;background:#fff;border-radius:18px;padding:1rem 1.3rem;box-shadow:0 20px 44px rgba(11,53,32,.18)}
+.floatcard .stars{color:#d9a441;letter-spacing:.15em}.floatcard b{font-family:'DM Serif Display';font-size:1.25rem}
+.floatcard small{display:block;color:#6b7f6f}
+.trust{background:#0b3520;color:#dcebe0;padding:1.7rem 0}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+.trust div{display:flex;gap:.8rem;align-items:center;font-weight:700}.trust svg{width:30px;height:30px;flex:none}
+.ptable{background:#fff;border-radius:26px;box-shadow:0 18px 48px rgba(11,53,32,.1);overflow:hidden;margin-top:3rem}
+.prow{display:grid;grid-template-columns:1.1fr 1.6fr auto;gap:2rem;align-items:center;padding:1.9rem 2.4rem;border-bottom:1px solid #edf1ea;transition:.3s}
+.prow:last-child{border-bottom:none}.prow:hover{background:#f4f8f2}
+.prow h3{font-size:1.55rem}.prow p{color:#47604f}
+.prow .price{font-family:'DM Serif Display';font-size:2rem;color:#14532d;white-space:nowrap;text-align:right}
+.prow .price small{display:block;font-family:'DM Sans';font-size:.75rem;text-transform:uppercase;letter-spacing:.12em;color:#8aa08e}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.split img{border-radius:26px;height:520px;width:100%;object-fit:cover;box-shadow:0 28px 60px rgba(11,53,32,.2)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;margin-top:3rem}
+.step{background:#fff;border-radius:22px;padding:2.2rem;box-shadow:0 8px 30px rgba(11,53,32,.07);transition:.35s}
+.step:hover{transform:translateY(-7px)}
+.step .num{width:52px;height:52px;border-radius:50%;background:#14532d;color:#d9a441;font-family:'DM Serif Display';font-size:1.5rem;display:grid;place-items:center}
+.step h3{font-size:1.5rem;margin:1rem 0 .6rem}.step p{color:#47604f}
+.timeline{margin-top:3rem;border-left:3px solid #d9e4d6;padding-left:2.2rem;display:grid;gap:2.2rem}
+.tl{position:relative}.tl:before{content:'';position:absolute;left:-2.72rem;top:.4rem;width:17px;height:17px;border-radius:50%;background:#d9a441;border:4px solid #fbfaf6}
+.tl b{font-family:'DM Serif Display';font-size:1.6rem;color:#14532d}.tl h3{font-size:1.35rem;margin:.2rem 0}
+.tl p{color:#47604f;max-width:44rem}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;margin-top:3rem}
+.check{background:#fff;border-radius:22px;padding:2.2rem;box-shadow:0 8px 30px rgba(11,53,32,.07)}
+.check h3{font-size:1.55rem;margin-bottom:1rem}.check ul{list-style:none}
+.check li{padding:.4rem 0 .4rem 1.7rem;position:relative;color:#33473a}
+.check li:before{content:'✓';position:absolute;left:0;color:#b9832f;font-weight:900}
+.check.guarantee{background:#14532d;color:#dcebe0}.check.guarantee h3{color:#fff}
+.check.guarantee li{color:#dcebe0}.check.guarantee li:before{color:#d9a441}
+.stats{background:#0b3520;color:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center}
+.stats b{font-family:'DM Serif Display';font-size:clamp(2.4rem,4.5vw,3.8rem);display:block;color:#d9a441}
+.stats span{color:#b9d2bf}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;margin-top:3rem}
+.rcard{background:#fff;border-radius:22px;padding:2.1rem;box-shadow:0 8px 30px rgba(11,53,32,.07);transition:.35s}
+.rcard:hover{transform:translateY(-6px)}.stars{color:#d9a441;letter-spacing:.18em}
+.rcard p{margin:1rem 0 1.4rem;color:#33473a}
+.who{display:flex;gap:.85rem;align-items:center}
+.ava{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,#14532d,#0b3520);color:#d9a441;display:grid;place-items:center;font-family:'DM Serif Display';font-size:1.15rem;flex:none}
+.who small{display:block;color:#6b7f6f}
+.faq{background:#fff;border-radius:16px;margin-bottom:.9rem;box-shadow:0 4px 18px rgba(11,53,32,.06);overflow:hidden}
+.faq button{width:100%;background:none;border:none;font:inherit;font-weight:700;text-align:left;padding:1.25rem 1.6rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:#0b3520}
+.faq button span{color:#b9832f;font-size:1.3rem;transition:.3s}.faq.open button span{transform:rotate(45deg)}
+.faq .fa{max-height:0;overflow:hidden;transition:max-height .4s ease}.faq.open .fa{max-height:260px}
+.faq .fa p{padding:0 1.6rem 1.4rem;color:#47604f}
+.ctaband{background:linear-gradient(120deg,#0b3520,#14532d);color:#fff;text-align:center}
+.ctaband h2{color:#fff}.ctaband p{margin:1rem auto 2.2rem;max-width:42rem;color:#dcebe0;font-size:1.12rem}
+.pagehero{background:linear-gradient(120deg,#0b3520,#14532d);color:#fff;padding:clamp(3.5rem,7vw,6rem) 0}
+.pagehero h1{color:#fff}.pagehero p{color:#cfe0d2;font-size:1.18rem;margin-top:1rem;max-width:46rem}
+form.book{background:#fff;border-radius:24px;padding:2.4rem;box-shadow:0 20px 50px rgba(11,53,32,.13)}
+form.book label{font-weight:700;font-size:.9rem;display:block;margin:1.1rem 0 .4rem;color:#0b3520}
+form.book input,form.book select,form.book textarea{width:100%;padding:.95rem 1.1rem;border:2px solid #dbe6da;border-radius:14px;font:inherit;background:#fdfdfa}
+form.book input:focus,form.book select:focus,form.book textarea:focus{outline:none;border-color:#14532d}
+form.book .btn{margin-top:1.6rem;width:100%;justify-content:center;border:none;cursor:pointer;font-size:1.05rem}
+.thanks{text-align:center;padding:2rem 0}.thanks h3{font-size:1.8rem;margin-bottom:.7rem}
+.infocard{background:#fff;border-radius:20px;padding:1.8rem;box-shadow:0 8px 30px rgba(11,53,32,.07);margin-bottom:1.2rem}
+.infocard h3{font-size:1.45rem;margin-bottom:.5rem}.infocard a{color:#14532d;font-weight:700}
+footer{background:#072416;color:#a9c2ae;padding:4.5rem 0 0}
+footer .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2.5rem}
+footer h4{color:#fff;font-family:'DM Serif Display';font-size:1.25rem;margin-bottom:1rem}
+footer li{list-style:none;padding:.3rem 0}footer a:hover{color:#d9a441}footer .logo b{color:#fff}
+.credit{border-top:1px solid rgba(255,255,255,.12);margin-top:3rem;padding:1.4rem 0;text-align:center;font-size:.9rem}
+.credit a{color:#d9a441;font-weight:700}
+.callbar{display:none}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+@media(max-width:1020px){.grid3,.steps{grid-template-columns:1fr 1fr}.prow{grid-template-columns:1fr auto}.prow p{grid-column:1/-1}}
+@media(max-width:860px){.hero .wrap,.split,.checks{grid-template-columns:1fr}
+.trust .wrap,.stats .wrap{grid-template-columns:1fr 1fr}footer .cols{grid-template-columns:1fr 1fr}}
+@media(max-width:680px){.grid3,.steps{grid-template-columns:1fr}
+.navlinks{display:none;position:absolute;top:100%;left:3%;right:3%;flex-direction:column;align-items:stretch;border-radius:20px;padding:1rem;box-shadow:0 24px 44px rgba(11,53,32,.18);background:#fff}
+.navlinks.open{display:flex}.hamb{display:block}.collage .main{width:100%}
+.callbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60}
+.callbar a{text-align:center;padding:1rem;font-weight:800;color:#fff;background:#0b3520}
+.callbar a:last-child{background:#d9a441;color:#23180a}body{padding-bottom:56px}}</style></head><body><header><div class="wrap nav"><a class="logo" href="../"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14532d"/><stop offset="1" stop-color="#0b3520"/></linearGradient></defs><rect x="3" y="3" width="42" height="42" rx="13" fill="url(#lgC)"/><path d="M14 38V24a10 10 0 0 1 20 0v14" fill="none" stroke="#d9a441" stroke-width="3.6" stroke-linecap="round"/><path d="M19 38V26a5 5 0 0 1 10 0v12" fill="none" stroke="#7fd4f7" stroke-width="3" stroke-linecap="round"/><path d="M11 38h26" stroke="#d9a441" stroke-width="3.6" stroke-linecap="round"/></svg><span><b>Gateway Air &amp; Heat</b><small>St. Louis · Missouri</small></span></a>
+<nav class="navlinks"><a href="../" class="">Home</a><a href="../about/" class="active">About</a><a href="../services/" class="">Services</a><a href="../reviews/" class="">Reviews</a><a href="../contact/" class="">Contact</a><a class="btn gold" href="tel:+13145550147">Call (314) 555-0147</a></nav>
+<button class="hamb" aria-label="Menu"><span></span><span></span><span></span></button></div></header>
+<section class="pagehero"><div class="wrap"><p class="eyebrow" style="color:#d9a441">About Us</p>
+<h1>Locally owned, St. Louis proud</h1>
+<p>Two vans in 2013, ten trucks today — and the same promise on every job.</p></div></section>
+<section><div class="wrap split"><div class="rv"><p class="eyebrow">Our Story</p>
+<h2>As reliable as the systems we install</h2>
+<p style="margin:1.2rem 0;color:#47604f">Gateway Air &amp; Heat started in 2013 with two vans and a belief that HVAC companies should be as reliable as the systems they install. Today we run ten trucks across the metro — but we still answer our own phones, and the owner still checks in on every install.</p>
+<p style="color:#47604f">Our technicians are NATE-certified, background-checked, and paid by the job, not by commission. They will never sell you something you do not need — and if a repair makes more sense than a replacement, that is what we will recommend.</p></div>
+<img class="rv" src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1600&auto=format&fit=crop" alt="Gateway Air and Heat team"></div>
+<div class="wrap"><div class="timeline">
+<div class="tl rv"><b>2013</b><h3>Two vans and a promise</h3><p>Founded in St. Louis with two vans, flat-rate pricing, and a rule: quote it in writing, then honour it.</p></div>
+<div class="tl rv"><b>2017</b><h3>Downtown office on Washington Avenue</h3><p>We opened our Washington Avenue office and grew to serve the whole city and county, same-day.</p></div>
+<div class="tl rv"><b>2021</b><h3>5,000th home served</h3><p>From Tower Grove to Chesterfield, our neighbours made us one of the highest-rated HVAC teams in the metro.</p></div>
+<div class="tl rv"><b>Today</b><h3>Ten trucks, 8,000+ homes, 4.9 stars</h3><p>Still locally owned. Still answering our own phones. Still no overtime fees, ever.</p></div>
+</div></div></section>
+<section style="background:#eef3ec"><div class="wrap"><p class="eyebrow rv">Our Standards</p>
+<h2 class="rv">What every Gateway visit includes</h2>
+<div class="checks">
+<div class="check rv"><h3>The Gateway checklist</h3><ul>
+<li>NATE-certified, background-checked technicians</li><li>Photo ID and marked trucks on every visit</li>
+<li>Flat-rate price approved before work begins</li><li>Shoe covers and drop cloths in your home</li>
+<li>Old parts shown to you, options explained plainly</li><li>Work area left cleaner than we found it</li></ul></div>
+<div class="check guarantee rv"><h3>Our guarantee</h3><ul>
+<li>Every repair backed for 2 years, parts and labour</li><li>New systems: 10-year parts warranty</li>
+<li>No overtime fees — nights, weekends, holidays</li><li>Price quoted is the price you pay</li>
+<li>Owner check-in on every install</li></ul></div>
+</div></div></section>
+<section class="stats"><div class="wrap">
+<div class="rv"><b data-count="13">0</b><span>Years in St. Louis</span></div>
+<div class="rv"><b data-count="8000" data-suf="+">0</b><span>Homes served</span></div>
+<div class="rv"><b data-count="10">0</b><span>Trucks on the road</span></div>
+<div class="rv"><b data-count="4.9" data-dec="1">0</b><span>Average rating</span></div>
+</div></section>
+<section class="ctaband"><div class="wrap"><h2 class="rv">Meet the team your neighbours trust</h2>
+<p class="rv">Same-day appointments across St. Louis, with upfront pricing and no overtime fees.</p>
+<a class="btn gold rv" href="../contact/">Book a Visit →</a></div></section>
+<footer><div class="wrap"><div class="cols">
+<div><a class="logo" href="../"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14532d"/><stop offset="1" stop-color="#0b3520"/></linearGradient></defs><rect x="3" y="3" width="42" height="42" rx="13" fill="url(#lgC)"/><path d="M14 38V24a10 10 0 0 1 20 0v14" fill="none" stroke="#d9a441" stroke-width="3.6" stroke-linecap="round"/><path d="M19 38V26a5 5 0 0 1 10 0v12" fill="none" stroke="#7fd4f7" stroke-width="3" stroke-linecap="round"/><path d="M11 38h26" stroke="#d9a441" stroke-width="3.6" stroke-linecap="round"/></svg><span><b>Gateway Air &amp; Heat</b><small>St. Louis · Missouri</small></span></a>
+<p style="margin-top:1.1rem">Heating and air conditioning in St. Louis since 2013. Locally owned, flat-rate pricing, and 24/7 emergency service with no overtime fees.</p></div>
+<div><h4>Pages</h4><ul><li><a href="../">Home</a></li><li><a href="../about/">About</a></li><li><a href="../services/">Services</a></li><li><a href="../reviews/">Reviews</a></li><li><a href="../contact/">Contact</a></li></ul></div>
+<div><h4>Services</h4><ul><li><a href="../services/">AC Repair — $89 diagnostic</a></li><li><a href="../services/">Furnace Repair — $89 diagnostic</a></li><li><a href="../services/">New System Install — $5,800 from</a></li><li><a href="../services/">Seasonal Tune-Up — $99 per visit</a></li><li><a href="../services/">Ductless Mini-Splits — $3,800 from</a></li></ul></div>
+<div><h4>Contact</h4><ul><li>3200 Washington Avenue, St. Louis, MO 63103</li><li><a href="tel:+13145550147">(314) 555-0147</a></li><li><a href="mailto:hello@gatewayairheat.com">hello@gatewayairheat.com</a></li><li>Mon–Fri: 7 AM – 7 PM</li><li>Sat: 8 AM – 4 PM · 24/7 emergency</li></ul></div>
+</div><p class="credit">Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a></p></div></footer>
+<div class="callbar"><a href="tel:+13145550147">Call Now</a><a href="../contact/">Book Service</a></div><script>
+const hb=document.querySelector('.hamb'),nv=document.querySelector('.navlinks');
+if(hb)hb.addEventListener('click',()=>{nv.classList.toggle('open');hb.classList.toggle('x')});
+addEventListener('scroll',()=>{document.querySelector('header').classList.toggle('scrolled',scrollY>10)},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,t=parseFloat(el.dataset.count),dec=el.dataset.dec?1:0,suf=el.dataset.suf||'';let s=null;const step=ts=>{if(!s)s=ts;const p=Math.min((ts-s)/1400,1);el.textContent=(t*p).toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec})+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step);cio.unobserve(el)}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+document.querySelectorAll('.faq button').forEach(b=>b.addEventListener('click',()=>{const f=b.parentElement,o=f.classList.contains('open');document.querySelectorAll('.faq').forEach(x=>x.classList.remove('open'));if(!o)f.classList.add('open')}));
+const form=document.querySelector('form.book');
+if(form)form.addEventListener('submit',e=>{e.preventDefault();form.innerHTML='<div class="thanks"><h3>Thank you — request received.</h3><p>We will call you back shortly to confirm your appointment window. For emergencies, call us any time, day or night.</p></div>'});
+</script></body></html>

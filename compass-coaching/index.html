@@ -1,345 +1,225 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Compass Coaching &amp; Tutoring — Tutoring in Birmingham, AL</title>
-<meta name="description" content="Compass Coaching & Tutoring offers one-on-one tutoring, study coaching, and SAT/ACT prep in Birmingham, AL — in person and online.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home — Compass Coaching & Tutoring, Homewood, AL</title>
+<meta name="description" content="Compass Coaching & Tutoring — one-on-one tutoring and study coaching in Homewood, AL and Birmingham. Math, reading, science, SAT &amp; ACT prep. Free first session. Call (205) 555-0110.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --forest:#2e4a38; --forest-dark:#1f3327; --forest-light:#e7efe8; --gold:#c49a3c; --gold-dark:#a37f2c;
-    --cream:#fbf9f4; --sand:#f2ecdf; --ink:#26291f; --muted:#5e665a; --line:#e3ddcc;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{font-family:'Source Sans 3',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;font-size:17px}
-  h1,h2,h3{font-family:'Lora',Georgia,serif;line-height:1.18;font-weight:600}
-  a{color:inherit;text-decoration:none}
-  img{display:block;max-width:100%}
-  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-  .section{padding:88px 0}
-  .eyebrow{font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-dark);margin-bottom:12px}
-  .section-title{font-size:clamp(30px,4.5vw,42px);color:var(--forest);margin-bottom:14px}
-  .section-sub{color:var(--muted);max-width:620px;font-size:18px}
-  .btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:700;font-size:16px;transition:.2s}
-  .btn:hover{transform:translateY(-1px)}
-  .btn-primary{background:var(--forest);color:#fff}
-  .btn-primary:hover{background:var(--forest-dark)}
-  .btn-gold{background:var(--gold);color:#fff}
-  .btn-gold:hover{background:var(--gold-dark)}
-  .btn-outline{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.9)}
-  .btn-outline:hover{background:rgba(255,255,255,.16)}
-  .nav{position:sticky;top:0;z-index:100;background:rgba(251,249,244,.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-  .nav-inner{max-width:1120px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:72px}
-  .logo{display:inline-flex;align-items:center;gap:11px;font-family:'Lora',Georgia,serif;font-size:24px;font-weight:700;color:var(--forest)}
-  .logo span{color:var(--gold-dark);font-style:italic}
-  .nav-links{display:flex;gap:30px;list-style:none}
-  .nav-links a{color:#3d443a;font-weight:600;font-size:15px}
-  .nav-links a:hover{color:var(--forest)}
-  .hero{position:relative;min-height:86vh;display:flex;align-items:center;color:#fff;background:var(--forest-dark) url('https://images.unsplash.com/photo-1434030216411-0b793f4b4173?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat}
-  .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(31,51,39,.9) 0%,rgba(31,51,39,.62) 55%,rgba(31,51,39,.25) 100%)}
-  .hero-inner{position:relative;max-width:1120px;margin:0 auto;padding:110px 24px;width:100%}
-  .hero-copy{max-width:620px}
-  .hero-copy .eyebrow{color:var(--gold)}
-  .hero h1{font-size:clamp(38px,5.5vw,58px);margin-bottom:18px}
-  .hero h1 em{color:var(--gold)}
-  .hero p{font-size:clamp(18px,2.4vw,21px);color:#e9efe7;margin-bottom:32px;max-width:540px}
-  .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
-  .hero-meta{margin-top:34px;display:flex;gap:30px;flex-wrap:wrap;font-size:14px;color:#d3ddd1;border-top:1px solid rgba(255,255,255,.22);padding-top:20px;max-width:560px}
-  .hero-meta strong{display:block;color:#fff;font-size:16px}
-  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-  .about-grid img{border-radius:14px;width:100%;height:420px;object-fit:cover}
-  .about-copy p{color:var(--muted);margin-bottom:16px;font-size:18px}
-  .about-stats{display:flex;gap:36px;margin-top:26px;flex-wrap:wrap}
-  .stat b{display:block;font-family:'Lora',Georgia,serif;font-size:36px;color:var(--forest)}
-  .stat span{font-size:14px;color:var(--muted)}
-  .services-section{background:var(--forest-light)}
-  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px}
-  .service{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.2s}
-  .service:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(46,74,56,.12)}
-  .service img{width:100%;height:180px;object-fit:cover}
-  .service-body{padding:22px}
-  .service-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:8px}
-  .service h3{font-size:20px;color:var(--forest)}
-  .price{font-family:'Lora',Georgia,serif;font-size:20px;font-weight:700;color:var(--gold-dark);white-space:nowrap}
-  .service-body p{color:var(--muted);font-size:15px}
-  .service-meta{margin-top:12px;font-size:12px;color:var(--muted);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
-  .services-note{text-align:center;color:var(--muted);margin-top:28px;font-size:15px}
-  .services-note a{color:var(--gold-dark);font-weight:700}
-  .tutors-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px}
-  .tutor{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 6px 20px rgba(46,74,56,.08);text-align:center}
-  .tutor img{width:100%;height:300px;object-fit:cover}
-  .tutor-body{padding:24px 20px 28px}
-  .tutor-body h3{font-size:21px;color:var(--forest);margin-bottom:4px}
-  .role{color:var(--gold-dark);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:10px}
-  .tutor-body p{color:var(--muted);font-size:15px}
-  .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px}
-  .review{background:var(--sand);border-radius:14px;padding:30px 26px;border:1px solid var(--line)}
-  .stars{color:var(--gold);letter-spacing:2px;font-size:18px;margin-bottom:14px}
-  .review blockquote{font-size:17px;margin-bottom:18px}
-  .review cite{font-style:normal;font-weight:700;color:var(--forest)}
-  .review cite span{display:block;font-weight:400;font-size:14px;color:var(--muted)}
-  .visit-section{background:var(--forest);color:#dde6dc}
-  .visit-section .section-title{color:#fff}
-  .visit-section .eyebrow{color:var(--gold)}
-  .visit-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;margin-top:46px;align-items:start}
-  .visit-grid img{border-radius:14px;width:100%;height:340px;object-fit:cover}
-  .visit-block{margin-bottom:26px}
-  .visit-block h3{font-size:22px;color:#fff;margin-bottom:8px}
-  .visit-block p,.visit-block a{color:#c9d4c7}
-  .visit-block a:hover{color:#fff}
-  .hours-table{width:100%;border-collapse:collapse}
-  .hours-table td{padding:6px 0;border-bottom:1px solid rgba(255,255,255,.16);color:#c9d4c7}
-  .hours-table td:last-child{text-align:right;color:#fff;font-weight:600}
-  .cta{text-align:center}
-  .cta h2{font-size:clamp(30px,4.5vw,42px);color:var(--forest);margin-bottom:14px}
-  .cta p{color:var(--muted);font-size:18px;max-width:560px;margin:0 auto 30px}
-  .cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-  .cta-phone{margin-top:22px;color:var(--muted)}
-  .cta-phone a{color:var(--gold-dark);font-weight:700}
-  footer{background:#16241c;color:#9fb0a2;padding:42px 0;text-align:center;font-size:15px}
-  footer .logo{font-size:22px;display:block;margin-bottom:10px;color:#fff}
-  footer .logo svg{vertical-align:-6px}
-  footer a{color:var(--gold);font-weight:700}
-  footer a:hover{text-decoration:underline}
-  @media (max-width:900px){.services-grid,.tutors-grid{grid-template-columns:1fr 1fr}.reviews-grid{grid-template-columns:1fr}}
-  @media (max-width:820px){
-    .section{padding:64px 0}
-    .nav-links{display:none}
-    .about-grid,.visit-grid{grid-template-columns:1fr;gap:32px}
-    .about-grid img{height:300px}
-  }
-  @media (max-width:560px){
-    .services-grid,.tutors-grid{grid-template-columns:1fr}
-    .hero-inner{padding:80px 24px}
-    .tutor img{height:280px}
-  }
-</style>
-</head>
-<body>
+:root{--ink:#1c2b24;--pine:#123c2d;--pine2:#1e5c46;--brass:#c9a24b;--cream:#faf6ec;--paper:#fffdf6;--mut:#5d6d63;--line:#e7dec6;--r:20px}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:"DM Serif Display",serif;line-height:1.12;font-weight:400}
+h1{font-size:clamp(2.7rem,5.8vw,4.4rem)}h2{font-size:clamp(2rem,3.8vw,2.9rem)}h3{font-size:1.4rem}
+img{max-width:100%;display:block}.wrap{max-width:min(94%,1680px);margin:0 auto;padding:0 24px}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.76rem;font-weight:700;color:var(--brass)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.95rem 1.8rem;border-radius:999px;font-weight:700;text-decoration:none;transition:.25s;border:2px solid transparent;cursor:pointer;font-size:1rem}
+.btn-pine{background:linear-gradient(135deg,var(--pine2),var(--pine));color:#fff;box-shadow:0 14px 30px rgba(18,60,45,.32)}
+.btn-pine:hover{transform:translateY(-3px);box-shadow:0 20px 38px rgba(18,60,45,.4)}
+.btn-brass{background:linear-gradient(135deg,#dcb968,var(--brass));color:#2a2007;box-shadow:0 14px 30px rgba(201,162,75,.4)}
+.btn-brass:hover{transform:translateY(-3px)}
+.btn-ghost{border-color:var(--pine);color:var(--pine);background:transparent}
+.btn-ghost:hover{background:var(--pine);color:#fff;transform:translateY(-3px)}
+header.site{position:sticky;top:14px;z-index:50;padding:0 16px}
+.nav{max-width:min(94%,1680px);margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+background:rgba(255,253,246,.94);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:999px;padding:.55rem .6rem .55rem 1.2rem;transition:.25s}
+header.site.scrolled .nav{box-shadow:0 18px 42px rgba(18,60,45,.18)}
+.logo{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:var(--ink)}
+.logo-mark{width:44px;height:44px;flex:none}
+.wordmark{font-family:"DM Serif Display",serif;font-size:1.42rem;line-height:1}
+.wordmark small{display:block;font-family:"DM Sans",sans-serif;font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--brass);font-weight:700;margin-top:.22rem}
+.menu{display:flex;gap:.35rem;align-items:center;background:var(--cream);border-radius:999px;padding:.35rem}
+.menu a{color:var(--ink);text-decoration:none;font-weight:600;padding:.5rem 1.05rem;border-radius:999px;transition:.2s}
+.menu a:hover{background:#fff}
+.menu a.active{background:var(--pine);color:#fff}
+.nav .btn{padding:.72rem 1.4rem}
+.burger{display:none;background:var(--cream);border:0;border-radius:50%;width:46px;height:46px;font-size:1.35rem;cursor:pointer;color:var(--pine)}
+.mobile-menu{display:none;flex-direction:column;max-width:min(94%,1680px);margin:.6rem auto 0;background:#fff;border:1px solid var(--line);border-radius:22px;padding:1rem 1.4rem}
+.mobile-menu.open{display:flex}.mobile-menu a{padding:.75rem 0;text-decoration:none;color:var(--ink);font-weight:600;border-bottom:1px solid var(--line)}
+.hero{padding:5.4rem 0 6rem;background:radial-gradient(860px 460px at 6% -8%,#e9f0e2,transparent),var(--cream)}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:3.6rem;align-items:center}
+.hero p.lead{font-size:1.17rem;color:var(--mut);margin:1.35rem 0 2.1rem;max-width:33rem}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap}
+.collage{position:relative;min-height:540px}
+.collage .main{position:absolute;right:0;top:0;width:82%;height:440px;object-fit:cover;border-radius:28px;box-shadow:0 34px 68px rgba(18,60,45,.28)}
+.collage .small{position:absolute;left:0;bottom:0;width:52%;height:270px;object-fit:cover;border-radius:24px;border:7px solid var(--paper);box-shadow:0 26px 52px rgba(18,60,45,.25)}
+.float-card{position:absolute;right:8px;bottom:26px;background:#fff;border-radius:18px;padding:1rem 1.3rem;box-shadow:0 20px 44px rgba(18,60,45,.22)}
+.float-card strong{font-family:"DM Serif Display",serif;font-size:1.65rem;color:var(--pine)}
+.stars{color:var(--brass);letter-spacing:.12em}
+.float-card small{display:block;color:var(--mut)}
+.trust{background:var(--pine);color:#e8f0e6}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;padding-top:1.6rem;padding-bottom:1.6rem}
+.trust div{display:flex;gap:.7rem;align-items:center;font-weight:600}
+section{padding:5.4rem 0}
+.sec-head{max-width:44rem;margin-bottom:3rem}
+.sec-head p{color:var(--mut);margin-top:.9rem;font-size:1.08rem}
+.price-table{background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:0 24px 52px rgba(18,60,45,.09)}
+.pt-row{display:grid;grid-template-columns:1.1fr 1.6fr auto;gap:1.6rem;align-items:center;padding:1.7rem 2.2rem;border-bottom:1px dashed var(--line);transition:.25s}
+.pt-row:last-child{border:0}
+.pt-row:hover{background:var(--cream);padding-left:2.5rem}
+.pt-row p{color:var(--mut)}
+.pt-row .meta{font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--brass)}
+.pt-price{font-family:"DM Serif Display",serif;font-size:1.85rem;color:var(--pine);white-space:nowrap;text-align:right}
+.pt-price small{display:block;font-family:"DM Sans",sans-serif;font-size:.78rem;color:var(--mut)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3.6rem;align-items:center}
+.split img{border-radius:26px;height:460px;width:100%;object-fit:cover;box-shadow:0 28px 56px rgba(18,60,45,.2)}
+.checks{list-style:none;margin-top:1.5rem;display:grid;gap:.85rem}
+.checks li{display:flex;gap:.7rem;font-weight:600}
+.checks li::before{content:"✓";flex:none;width:26px;height:26px;border-radius:50%;background:var(--pine);color:#fff;display:grid;place-items:center;font-size:.85rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;text-align:center}
+.stat strong{font-family:"DM Serif Display",serif;font-size:clamp(2.3rem,4.2vw,3.3rem);color:var(--pine);display:block}
+.stat span{color:var(--mut);font-weight:600}
+.timeline{position:relative;max-width:760px;margin:0 auto;padding-left:2.4rem}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:3px;border-radius:3px;background:linear-gradient(var(--brass),var(--pine2))}
+.t-item{position:relative;padding-bottom:2.4rem}
+.t-item::before{content:"";position:absolute;left:-2.4rem;top:4px;width:21px;height:21px;border-radius:50%;background:#fff;border:5px solid var(--brass)}
+.t-item b{color:var(--brass);letter-spacing:.1em;text-transform:uppercase;font-size:.82rem}
+.t-item p{color:var(--mut);margin-top:.4rem}
+.guarantee{background:linear-gradient(130deg,var(--pine),var(--pine2));color:#fff;border-radius:30px;padding:3.4rem;display:grid;grid-template-columns:1.3fr .7fr;gap:2.5rem;align-items:center}
+.guarantee p{color:#cfe0d2;margin-top:.9rem;font-size:1.08rem}
+.guarantee .badge{text-align:center;background:rgba(255,255,255,.1);border:1.5px dashed var(--brass);border-radius:22px;padding:2rem}
+.guarantee .badge strong{font-family:"DM Serif Display",serif;font-size:2.6rem;color:#f3e5c3;display:block}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1.95rem;transition:.3s;display:flex;flex-direction:column;gap:.8rem}
+.review:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(18,60,45,.13)}
+.r-head{display:flex;gap:.85rem;align-items:center}
+.avatar{width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,var(--pine2),var(--pine));color:#f3e5c3;display:grid;place-items:center;font-weight:700;flex:none}
+.r-head small{display:block;color:var(--mut)}
+.review p{color:#3a4a40;flex:1}
+.r-svc{align-self:flex-start;background:var(--cream);color:var(--pine);font-weight:700;font-size:.8rem;padding:.3rem .85rem;border-radius:999px}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.member{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:2.1rem;transition:.3s}
+.member:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(18,60,45,.13)}
+.member .avatar{width:64px;height:64px;font-size:1.3rem;margin-bottom:1.1rem}
+.member small{color:var(--brass);font-weight:700;text-transform:uppercase;letter-spacing:.09em;font-size:.77rem}
+.member p{color:var(--mut);margin-top:.7rem}
+.page-hero{background:radial-gradient(800px 400px at 92% -20%,#e9f0e2,transparent),var(--cream);padding:4.8rem 0 4rem;text-align:center}
+.page-hero p{color:var(--mut);max-width:38rem;margin:1rem auto 0;font-size:1.12rem}
+.faq{border:1px solid var(--line);border-radius:16px;margin-bottom:1rem;background:#fff;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1.25rem 1.5rem;font:inherit;font-weight:700;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink)}
+.faq-q span{color:var(--brass);font-size:1.3rem;transition:.3s}
+.faq.open .faq-q span{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s}
+.faq.open .faq-a{max-height:260px}
+.faq-a p{padding:0 1.5rem 1.4rem;color:var(--mut)}
+.cta{background:linear-gradient(130deg,var(--pine),var(--pine2));color:#fff;border-radius:32px;padding:3.6rem;text-align:center}
+.cta p{color:#cfe0d2;max-width:36rem;margin:1rem auto 2rem;font-size:1.1rem}
+form.book{display:grid;gap:1.1rem;background:#fff;border:1px solid var(--line);border-radius:24px;padding:2.2rem;box-shadow:0 24px 52px rgba(18,60,45,.11)}
+form.book label{font-weight:700;display:grid;gap:.45rem}
+form.book input,form.book select,form.book textarea{font:inherit;padding:.9rem 1.05rem;border:1.5px solid #ddd2b2;border-radius:13px;background:var(--paper);width:100%}
+form.book input:focus,form.book select:focus,form.book textarea:focus{outline:2px solid var(--brass);border-color:var(--brass)}
+.form-note{color:var(--mut);font-size:.9rem;text-align:center}
+.thanks{text-align:center;padding:2rem 0}.thanks p{color:var(--mut);margin-top:.6rem}
+.info-card{background:var(--cream);border-radius:var(--r);padding:2rem;margin-bottom:1.4rem}
+.info-card h3{margin-bottom:.8rem}.info-card a{font-weight:700;color:var(--pine);text-decoration:none}
+.h-row{display:flex;justify-content:space-between;padding:.45rem 0;border-bottom:1px dashed #ddd2b2}
+.h-row:last-child{border:0}
+footer{background:#0c2b1f;color:#b9cdc0;padding:4.4rem 0 0}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2.6rem;padding-bottom:3rem}
+footer .wordmark{color:#fff}
+footer h4{color:#fff;margin-bottom:1rem}
+footer a{color:#b9cdc0;text-decoration:none;display:block;padding:.32rem 0;transition:.2s}
+footer a:hover{color:#f3e5c3;transform:translateX(3px)}
+.foot-base{border-top:1px solid rgba(255,255,255,.13);padding:1.4rem 0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.92rem}
+.foot-base a{display:inline;color:#fff;font-weight:700}
+.mobile-bar{display:none}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:1020px){.menu,.nav .btn{display:none}.burger{display:block}}
+@media(max-width:960px){.hero-grid,.split,.guarantee{grid-template-columns:1fr}
+.reviews,.team{grid-template-columns:1fr 1fr}.trust .wrap,.stats{grid-template-columns:1fr 1fr}
+.foot-grid{grid-template-columns:1fr 1fr}.collage{min-height:460px}.collage .main{height:370px}
+.pt-row{grid-template-columns:1fr auto}.pt-row p{grid-column:1/-1;order:3}}
+@media(max-width:620px){.reviews,.team,.foot-grid{grid-template-columns:1fr}
+section{padding:3.8rem 0}.cta,.guarantee{padding:2.4rem 1.5rem}body{padding-bottom:66px}
+.mobile-bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;box-shadow:0 -8px 28px rgba(18,60,45,.25)}
+.mobile-bar a{padding:1.05rem;text-align:center;font-weight:700;text-decoration:none}
+.mobile-bar a:first-child{background:#fff;color:var(--pine)}
+.mobile-bar a:last-child{background:linear-gradient(135deg,var(--pine2),var(--pine));color:#fff}}
+</style></head><body>
+<header class="site"><nav class="nav">
+<a class="logo" href=""><svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e5c46"/><stop offset="1" stop-color="#123c2d"/></linearGradient></defs><circle cx="24" cy="24" r="22" fill="url(#lgC)"/><circle cx="24" cy="24" r="18.5" fill="none" stroke="#c9a24b" stroke-width="1.6"/><path d="M31 17l-3.4 10.6L17 31l3.4-10.6z" fill="#c9a24b"/><path d="M31 17l-6.4 6.4L17 31l6.4-6.4z" fill="#f3e5c3"/><circle cx="24" cy="24" r="2.2" fill="#123c2d"/></svg><span class="wordmark">Compass<small>Coaching · Homewood</small></span></a>
+<div class="menu"><a href="" class="active">Home</a><a href="about/" class="">About</a><a href="services/" class="">Services</a><a href="reviews/" class="">Reviews</a><a href="contact/" class="">Contact</a></div>
+<a class="btn btn-brass" href="contact/">Book a Free Trial</a>
+<button class="burger" aria-label="Menu" aria-expanded="false">☰</button></nav>
+<div class="mobile-menu"><a href="">Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a><a href="tel:+12055550110">Call (205) 555-0110</a></div></header>
 
-<header class="nav">
-  <div class="nav-inner">
-    <a href="#" class="logo"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="#2e4a38"/><circle cx="16" cy="16" r="9.5" fill="none" stroke="#c49a3c" stroke-width="1.5"/><path d="M16 8.5 19 16l-3 7.5L13 16l3-7.5Z" fill="#c49a3c"/><path d="M16 8.5 19 16l-3 7.5" fill="#fbf9f4" opacity=".55"/><circle cx="16" cy="16" r="1.8" fill="#fbf9f4"/></svg>Compass <span>Coaching</span></a>
-    <nav aria-label="Main navigation">
-      <ul class="nav-links">
-        <li><a href="#subjects">Subjects</a></li>
-        <li><a href="#tutors">Tutors</a></li>
-        <li><a href="#reviews">Reviews</a></li>
-        <li><a href="#visit">Visit</a></li>
-      </ul>
-    </nav>
-    <a href="#book" class="btn btn-primary">Book a Free Trial</a>
-  </div>
-</header>
+<div class="hero"><div class="wrap hero-grid">
+<div class="reveal in"><p class="eyebrow">Tutoring &amp; Study Coaching — Birmingham, AL</p>
+<h1>Find your direction. We’ll walk with you.</h1><p class="lead">One-on-one tutoring and study coaching that builds skills, habits, and confidence — in person in Homewood or online, with a free first session.</p>
+<div class="hero-btns"><a class="btn btn-pine" href="contact/">Book a Free Trial →</a>
+<a class="btn btn-ghost" href="services/">See Subjects &amp; Rates</a></div></div>
+<div class="collage reveal in">
+<img class="main" src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?q=80&w=1600&auto=format&fit=crop" alt="Student planning study goals with a Compass coach in Homewood">
+<img class="small" src="https://images.unsplash.com/photo-1471107340929-a87cd0f5b5f3?q=80&w=1600&auto=format&fit=crop" alt="Organized study desk at Compass Coaching">
+<div class="float-card"><strong>4.9</strong> <span class="stars" aria-label="5 star rating">★★★★★</span><small>from 900+ Birmingham families</small></div>
+</div></div></div>
+<div class="trust"><div class="wrap">
+<div>🧭 Signature study coaching</div><div>✨ Free first session</div>
+<div>📈 Updates after every session</div><div>💻 In person &amp; online</div></div></div>
+<section><div class="wrap"><div class="sec-head reveal"><p class="eyebrow">Subjects &amp; Rates</p>
+<h2>Clear pricing, no contracts</h2><p>Every session is one-on-one and built around your child’s goals. Book week by week — pause or stop any time.</p></div>
+<div class="price-table"><div class="pt-row reveal"><div><h3>Math Tutoring</h3><span class="meta">Grades 3–12 · AP included</span></div>
+<p>Arithmetic through AP Calculus — clear, patient help that builds lasting understanding.</p><div class="pt-price">$52<small>per hr</small></div></div><div class="pt-row reveal"><div><h3>Reading & Writing</h3><span class="meta">Grades 3–12 · All levels</span></div>
+<p>Reading comprehension, essay writing, and grammar — for support, enrichment, or both.</p><div class="pt-price">$48<small>per hr</small></div></div><div class="pt-row reveal"><div><h3>Science Tutoring</h3><span class="meta">Grades 6–12 · AP included</span></div>
+<p>Biology, chemistry, and physics with clear explanations and plenty of guided practice.</p><div class="pt-price">$52<small>per hr</small></div></div><div class="pt-row reveal"><div><h3>Study Coaching</h3><span class="meta">Grades 5–12 · Weekly plans</span></div>
+<p>Our signature program: organization, time management, focus, and motivation — habits for life.</p><div class="pt-price">$45<small>per hr</small></div></div><div class="pt-row reveal"><div><h3>SAT & ACT Prep</h3><span class="meta">8–12 week programs</span></div>
+<p>Real practice tests, proven strategies, and a study plan built around your target score.</p><div class="pt-price">$62<small>per hr</small></div></div><div class="pt-row reveal"><div><h3>College Admissions</h3><span class="meta">Juniors & seniors</span></div>
+<p>Essay coaching, application strategy, and interview prep from experienced counselors.</p><div class="pt-price">$72<small>per hr</small></div></div></div>
+<p style="text-align:center;margin-top:2.4rem"><a class="btn btn-ghost" href="services/">View Program Details →</a></p></div></section>
+<section style="background:var(--cream)"><div class="wrap split">
+<div class="reveal"><p class="eyebrow">How We Work</p><h2>Tutoring is the map. Coaching is the compass.</h2>
+<p style="color:var(--mut);margin-top:1rem">Compass opened in 2020 in Homewood with a simple belief: students do best when they understand both the subject and themselves. Our tutors teach the material; our coaches build the habits — planning, focus, and confidence — that make learning stick.</p>
+<ul class="checks"><li>Free first session & consultation</li><li>Certified teachers & trained coaches</li><li>Progress update after every session</li><li>In person in Homewood or online across Alabama</li></ul>
+<p style="margin-top:1.8rem"><a class="btn btn-pine" href="about/">Meet the Team →</a></p></div>
+<img class="reveal" src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?q=80&w=1600&auto=format&fit=crop" alt="Books and resources at the Compass Coaching center in Homewood">
+</div></section>
+<section><div class="wrap">
+<div class="stats reveal"><div class="stat"><strong data-count="6" data-suffix="">6</strong><span>Years in Birmingham</span></div><div class="stat"><strong data-count="900" data-suffix="+">900+</strong><span>Students coached</span></div><div class="stat"><strong data-count="4.9" data-suffix="">4.9</strong><span>Average family rating</span></div><div class="stat"><strong data-count="350" data-suffix="+">350+</strong><span>Families served</span></div></div>
+<div class="guarantee reveal" style="margin-top:4rem">
+<div><p class="eyebrow" style="color:#f3e5c3">The Compass Guarantee</p>
+<h2>Progress you can see — or we change the plan.</h2>
+<p>Every student gets a personal plan and an update after every session. If grades and habits are not moving within the first two months, we rebuild the plan with you at no extra cost.</p></div>
+<div class="badge"><strong>2 mo</strong><span>progress promise<br>on every plan</span></div></div>
+</div></section>
+<section style="background:var(--cream)"><div class="wrap">
+<div class="sec-head reveal"><p class="eyebrow">Parent Reviews</p><h2>What Birmingham families say</h2></div>
+<div class="reviews"><article class="review reveal"><div class="r-head"><span class="avatar">MG</span>
+<div><strong>Melissa G.</strong><small>Mom of a 9th grader · Homewood</small></div></div><span class="stars" aria-label="5 star rating">★★★★★</span>
+<p>&ldquo;The study coaching changed everything for my son. He plans his week now, gets his work done early, and his grades followed.&rdquo;</p><span class="r-svc">Study Coaching</span></article><article class="review reveal"><div class="r-head"><span class="avatar">CP</span>
+<div><strong>Chris P.</strong><small>Dad of a 10th grader · Mountain Brook</small></div></div><span class="stars" aria-label="5 star rating">★★★★★</span>
+<p>&ldquo;Rachel made math make sense for the first time. My daughter went from a D to a B+ in one semester — and she’s proud of it.&rdquo;</p><span class="r-svc">Math Tutoring</span></article><article class="review reveal"><div class="r-head"><span class="avatar">SK</span>
+<div><strong>Susan K.</strong><small>Mom of a senior · Vestavia Hills</small></div></div><span class="stars" aria-label="5 star rating">★★★★★</span>
+<p>&ldquo;Grace’s essay coaching was wonderful. My son’s applications felt like him — honest, clear, and confident. He got into Auburn.&rdquo;</p><span class="r-svc">College Admissions</span></article></div>
+<p style="text-align:center;margin-top:2.4rem"><a class="btn btn-ghost" href="reviews/">Read More Reviews →</a></p>
+<p style="text-align:center;color:var(--mut);margin-top:2.6rem">📍 Serving Homewood, Mountain Brook, Vestavia Hills, Hoover, Crestline, and families across Birmingham — plus online sessions across Alabama.</p></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="cta reveal">
+<p class="eyebrow" style="color:#f3e5c3">Free First Session</p>
+<h2>Try a session — free, no strings attached.</h2>
+<p>Meet a tutor or coach, set a goal, and see how it feels. If it is a good fit, we will build a plan together.</p>
+<a class="btn btn-brass" href="contact/">Book Your Free Session →</a>
+&nbsp;<a class="btn btn-ghost" style="border-color:#fff;color:#fff" href="tel:+12055550110">Call (205) 555-0110</a></div></div></section>
+<footer><div class="wrap"><div class="foot-grid">
+<div><a class="logo" href=""><svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e5c46"/><stop offset="1" stop-color="#123c2d"/></linearGradient></defs><circle cx="24" cy="24" r="22" fill="url(#lgC)"/><circle cx="24" cy="24" r="18.5" fill="none" stroke="#c9a24b" stroke-width="1.6"/><path d="M31 17l-3.4 10.6L17 31l3.4-10.6z" fill="#c9a24b"/><path d="M31 17l-6.4 6.4L17 31l6.4-6.4z" fill="#f3e5c3"/><circle cx="24" cy="24" r="2.2" fill="#123c2d"/></svg><span class="wordmark">Compass<small>Coaching · Homewood</small></span></a>
+<p style="margin-top:1.1rem">One-on-one tutoring and study coaching in Homewood and Birmingham. Skills, habits, and confidence — in person and online.</p></div>
+<div><h4>Explore</h4><a href="">Home</a><a href="about/">About Us</a><a href="services/">Subjects &amp; Rates</a><a href="reviews/">Parent Reviews</a><a href="contact/">Contact</a></div>
+<div><h4>Contact</h4><a href="tel:+12055550110">(205) 555-0110</a><a href="mailto:hello@compasscoaching.com">hello@compasscoaching.com</a><p>2840 18th Street South, Suite 150<br>Homewood, AL 35209</p></div>
+<div><h4>Hours</h4><p>Mon – Thu: 2 PM – 8 PM<br>Friday: 2 PM – 6 PM<br>Saturday: 9 AM – 4 PM<br>Sunday: Closed</p></div>
+</div><div class="foot-base"><span>© 2026 Compass Coaching & Tutoring, Homewood AL. All rights reserved.</span>
+<span>Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a></span></div></div></footer>
+<div class="mobile-bar"><a href="tel:+12055550110">📞 Call Now</a><a href="contact/">Free Trial →</a></div>
 
-<section class="hero">
-  <div class="hero-inner">
-    <div class="hero-copy">
-      <p class="eyebrow">Tutoring &amp; Study Coaching — Birmingham, AL</p>
-      <h1>Find your direction. <em>We'll walk with you.</em></h1>
-      <p>One-on-one tutoring and study coaching that builds skills, habits, and confidence — in person in Homewood or online, with a free first session.</p>
-      <div class="hero-actions">
-        <a href="#subjects" class="btn btn-gold">See Subjects &amp; Rates</a>
-        <a href="#book" class="btn btn-outline">Book a Free Trial</a>
-      </div>
-      <div class="hero-meta">
-        <div><strong>4.9 rating</strong>from 350+ families</div>
-        <div><strong>Free first session</strong>no commitment</div>
-        <div><strong>Homewood, Birmingham</strong>in person &amp; online</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="about" class="section">
-  <div class="wrap">
-    <div class="about-grid">
-      <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?q=80&w=1200&auto=format&fit=crop" alt="A coach working one-on-one with a student" loading="lazy">
-      <div class="about-copy">
-        <p class="eyebrow">How We Work</p>
-        <h2 class="section-title">Tutoring is the map. Coaching is the compass.</h2>
-        <p>Compass opened in 2020 in Homewood with a simple belief: students do best when they understand both the subject and themselves. Our tutors teach the material; our coaches build the habits — planning, focus, and confidence — that make learning stick.</p>
-        <p>Every student starts with a free consultation and a personal plan. Parents get a progress update after every session.</p>
-        <div class="about-stats">
-          <div class="stat"><b>6</b><span>Years in Birmingham</span></div>
-          <div class="stat"><b>900+</b><span>Students coached</span></div>
-          <div class="stat"><b>4.9</b><span>Average family rating</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="subjects" class="section services-section">
-  <div class="wrap">
-    <p class="eyebrow">Subjects &amp; Rates</p>
-    <h2 class="section-title">Clear pricing, no contracts</h2>
-    <p class="section-sub">Every session is one-on-one and built around your child's goals. Book week by week — pause or stop any time.</p>
-    <div class="services-grid">
-      <article class="service">
-        <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?q=80&w=800&auto=format&fit=crop" alt="Math tutoring session" loading="lazy">
-        <div class="service-body">
-          <div class="service-top"><h3>Math Tutoring</h3><span class="price">$52/hr</span></div>
-          <p>Arithmetic through AP Calculus — clear, patient help that builds lasting understanding.</p>
-          <p class="service-meta">Grades 3–12 &middot; AP included</p>
-        </div>
-      </article>
-      <article class="service">
-        <img src="https://images.unsplash.com/photo-1456406644174-8ddd4cd52a06?q=80&w=800&auto=format&fit=crop" alt="Reading and writing tutoring" loading="lazy">
-        <div class="service-body">
-          <div class="service-top"><h3>Reading &amp; Writing</h3><span class="price">$48/hr</span></div>
-          <p>Reading comprehension, essay writing, and grammar — for support, enrichment, or both.</p>
-          <p class="service-meta">Grades 3–12 &middot; All levels</p>
-        </div>
-      </article>
-      <article class="service">
-        <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?q=80&w=800&auto=format&fit=crop" alt="Science tutoring" loading="lazy">
-        <div class="service-body">
-          <div class="service-top"><h3>Science Tutoring</h3><span class="price">$52/hr</span></div>
-          <p>Biology, chemistry, and physics with clear explanations and plenty of guided practice.</p>
-          <p class="service-meta">Grades 6–12 &middot; AP included</p>
-        </div>
-      </article>
-      <article class="service">
-        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=800&auto=format&fit=crop" alt="Study coaching session" loading="lazy">
-        <div class="service-body">
-          <div class="service-top"><h3>Study Coaching</h3><span class="price">$45/hr</span></div>
-          <p>Our signature program: organization, time management, focus, and motivation — habits for life.</p>
-          <p class="service-meta">Grades 5–12 &middot; Weekly plans</p>
-        </div>
-      </article>
-      <article class="service">
-        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?q=80&w=800&auto=format&fit=crop" alt="SAT and ACT test prep" loading="lazy">
-        <div class="service-body">
-          <div class="service-top"><h3>SAT &amp; ACT Prep</h3><span class="price">$62/hr</span></div>
-          <p>Real practice tests, proven strategies, and a study plan built around your target score.</p>
-          <p class="service-meta">8–12 week programs</p>
-        </div>
-      </article>
-      <article class="service">
-        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=800&auto=format&fit=crop" alt="College admissions coaching" loading="lazy">
-        <div class="service-body">
-          <div class="service-top"><h3>College Admissions</h3><span class="price">$72/hr</span></div>
-          <p>Essay coaching, application strategy, and interview prep from experienced counselors.</p>
-          <p class="service-meta">Juniors &amp; seniors</p>
-        </div>
-      </article>
-    </div>
-    <p class="services-note">Not sure what your child needs? <a href="tel:+12055550110">Call (205) 555-0110</a> — we'll help you figure it out, free.</p>
-  </div>
-</section>
-
-<section id="tutors" class="section">
-  <div class="wrap">
-    <p class="eyebrow">Meet the Team</p>
-    <h2 class="section-title">Teachers and coaches, in one place</h2>
-    <p class="section-sub">Every Compass tutor is a certified teacher or subject expert — and every coach is trained in study skills and motivation.</p>
-    <div class="tutors-grid">
-      <article class="tutor">
-        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=800&auto=format&fit=crop" alt="Portrait of Rachel, math tutor" loading="lazy">
-        <div class="tutor-body">
-          <h3>Rachel</h3>
-          <p class="role">Math &middot; SAT Prep</p>
-          <p>Former high school math teacher with 11 years in the classroom. Specializes in algebra and SAT math.</p>
-        </div>
-      </article>
-      <article class="tutor">
-        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&auto=format&fit=crop" alt="Portrait of Daniel, study coach" loading="lazy">
-        <div class="tutor-body">
-          <h3>Daniel</h3>
-          <p class="role">Study Coaching &middot; Science</p>
-          <p>Certified learning coach and former science teacher. Helps students build habits that outlast the homework.</p>
-        </div>
-      </article>
-      <article class="tutor">
-        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=800&auto=format&fit=crop" alt="Portrait of Grace, reading and college admissions tutor" loading="lazy">
-        <div class="tutor-body">
-          <h3>Grace</h3>
-          <p class="role">Reading &middot; College Essays</p>
-          <p>English teacher and admissions coach. Helps students find their voice — on the page and beyond it.</p>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="reviews" class="section" style="padding-top:0">
-  <div class="wrap">
-    <p class="eyebrow">Parent Reviews</p>
-    <h2 class="section-title">What Birmingham families say</h2>
-    <div class="reviews-grid">
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <blockquote>"The study coaching changed everything for my son. He plans his week now, gets his work done early, and his grades followed."</blockquote>
-        <cite>Melissa <span>Mom of a 9th grader</span></cite>
-      </article>
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <blockquote>"Rachel made math make sense for the first time. My daughter went from a D to a B+ in one semester — and she's proud of it."</blockquote>
-        <cite>Chris <span>Dad of a 10th grader</span></cite>
-      </article>
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <blockquote>"Grace's essay coaching was wonderful. My son's applications felt like him — honest, clear, and confident. He got into Auburn."</blockquote>
-        <cite>Susan <span>Mom of a senior</span></cite>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="visit" class="section visit-section">
-  <div class="wrap">
-    <p class="eyebrow">Find Us</p>
-    <h2 class="section-title">Come visit our Homewood center.</h2>
-    <div class="visit-grid">
-      <div>
-        <div class="visit-block">
-          <h3>Location</h3>
-          <p>2840 18th Street South, Suite 150<br>Homewood, AL 35209<br>Free parking in front of the building</p>
-        </div>
-        <div class="visit-block">
-          <h3>Contact</h3>
-          <p><a href="tel:+12055550110">(205) 555-0110</a><br><a href="mailto:hello@compasscoaching.com">hello@compasscoaching.com</a></p>
-        </div>
-        <div class="visit-block">
-          <h3>Opening Hours</h3>
-          <table class="hours-table">
-            <tr><td>Monday – Thursday</td><td>2:00 PM – 8:00 PM</td></tr>
-            <tr><td>Friday</td><td>2:00 PM – 6:00 PM</td></tr>
-            <tr><td>Saturday</td><td>9:00 AM – 4:00 PM</td></tr>
-            <tr><td>Sunday</td><td>Closed</td></tr>
-          </table>
-        </div>
-      </div>
-      <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=1200&auto=format&fit=crop" alt="Students learning at the Compass Coaching center" loading="lazy">
-    </div>
-  </div>
-</section>
-
-<section id="book" class="section cta">
-  <div class="wrap">
-    <p class="eyebrow">Free First Session</p>
-    <h2>Try a session — free, no strings attached.</h2>
-    <p>Meet a tutor or coach, set a goal, and see how it feels. If it's a good fit, we'll build a plan together.</p>
-    <div class="cta-actions">
-      <a href="tel:+12055550110" class="btn btn-primary">Call (205) 555-0110</a>
-      <a href="#visit" class="btn btn-gold">Visit Our Center</a>
-    </div>
-    <p class="cta-phone">Evening and weekend slots available &middot; Online sessions offered across Alabama.</p>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <span class="logo"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="#2e4a38"/><circle cx="16" cy="16" r="9.5" fill="none" stroke="#c49a3c" stroke-width="1.5"/><path d="M16 8.5 19 16l-3 7.5L13 16l3-7.5Z" fill="#c49a3c"/><path d="M16 8.5 19 16l-3 7.5" fill="#fbf9f4" opacity=".55"/><circle cx="16" cy="16" r="1.8" fill="#fbf9f4"/></svg> Compass <span>Coaching</span></span>
-    <p>2840 18th Street South, Suite 150, Homewood, AL 35209 &middot; (205) 555-0110</p>
-    <p style="margin-top: 12px;">Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a> &mdash; we build beautiful websites for small businesses.</p>
-  </div>
-</footer>
-
-</body>
-</html>
+<script>
+const hdr=document.querySelector('header.site');
+addEventListener('scroll',()=>{hdr.classList.toggle('scrolled',scrollY>10)},{passive:true});
+const burger=document.querySelector('.burger'),menu=document.querySelector('.mobile-menu');
+if(burger){burger.addEventListener('click',()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)});}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);
+ const el=e.target,end=parseFloat(el.dataset.count),dec=el.dataset.count.includes('.')?1:0,suf=el.dataset.suffix||'';
+ const t0=performance.now();const tick=t=>{const p=Math.min((t-t0)/1400,1);el.textContent=(end*(1-Math.pow(1-p,3))).toFixed(dec).replace(/\B(?=(\d{3})+(?!\d))/g,',')+suf;if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+document.querySelectorAll('.faq-q').forEach(q=>q.addEventListener('click',()=>q.parentElement.classList.toggle('open')));
+const form=document.querySelector('form.book');
+if(form){form.addEventListener('submit',e=>{e.preventDefault();form.innerHTML='<div class="thanks"><h3>Thank you — request received.</h3><p>We will call you within one business day to schedule your free first session.</p></div>'})}
+</script></body></html>

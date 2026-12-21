@@ -1,0 +1,143 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Services — The Diamond Atelier, New York, NY</title><meta name="description" content="The Diamond Atelier — New York, NY. The Diamond Atelier is a private Fifth Avenue salon for engagement rings and fine jewelry. Every diamond is ha">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>:root{--ink:#1b1e2e;--muted:#5c6070;--bg:#f7f3ea;--card:#ffffff;--soft:#efe8d8;--line:#e6ddcb;--accent:#a9823c;--accent2:#6e5320;--dark:#0d1024;--gold:#e8cf9a;--headbg:rgba(13,16,36,.9);--display:'Cormorant Garamond',serif;--body:'Jost',sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px;overflow-x:hidden}
+.wrap{width:min(94%,1680px);margin:0 auto}
+h1,h2,h3{font-family:var(--display);line-height:1.12;font-weight:600}
+h1{font-size:clamp(2.4rem,5.2vw,4.6rem)}h2{font-size:clamp(1.9rem,3.6vw,3rem);margin-bottom:.5em}
+h3{font-size:1.3rem;margin-bottom:.35em}
+section{padding:clamp(64px,8vw,120px) 0}
+.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:.78rem;font-weight:700;color:var(--accent);margin-bottom:1rem}
+.lede{font-size:clamp(1.05rem,1.6vw,1.3rem);color:var(--muted);max-width:62ch}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;padding:1rem 2rem;border-radius:999px;font-weight:700;text-decoration:none;transition:.3s;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 18px 38px rgba(0,0,0,.24)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--accent);box-shadow:none}
+.btn.ghost:hover{background:var(--accent);color:#fff}
+.stars{color:#e8a93d;letter-spacing:.15em}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+header{position:sticky;top:0;z-index:50;background:var(--headbg);backdrop-filter:blur(12px);transition:box-shadow .3s}
+header.scrolled{box-shadow:0 10px 34px rgba(0,0,0,.14)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:1rem 0}
+.logo{display:flex;align-items:center;gap:.8rem;text-decoration:none;color:var(--ink);font-family:var(--display);font-size:1.45rem;font-weight:700}
+.logo span{color:var(--accent)}.logo-mark{width:46px;height:46px;flex:none}
+.menu{display:flex;gap:2.2rem;list-style:none}
+.menu a{text-decoration:none;color:var(--ink);font-weight:600;padding:.4rem 0;border-bottom:3px solid transparent;transition:.25s}
+.menu a:hover,.menu a.active{color:var(--accent);border-color:var(--accent)}
+.burger{display:none;background:none;border:0;font-size:1.9rem;cursor:pointer;color:var(--ink)}
+.utility{background:var(--dark);color:#f3ead9;font-size:.9rem;padding:.55rem 0}
+.utility .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.utility a{color:#f3ead9;font-weight:700;text-decoration:none}
+.hero-split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.hero-img{position:relative}.hero-img img{width:100%;height:clamp(420px,58vh,680px);object-fit:cover;border-radius:28px;box-shadow:0 30px 70px rgba(0,0,0,.25)}
+.badge{position:absolute;left:-18px;bottom:28px;background:#fff;color:#222;border-radius:18px;padding:1rem 1.4rem;box-shadow:0 20px 44px rgba(0,0,0,.22)}
+.badge b{font-size:1.25rem}
+.hero-cta{display:flex;gap:1rem;flex-wrap:wrap;margin:2rem 0 1.2rem}
+.trust{background:var(--dark);color:#f3ead9;padding:1.6rem 0}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;text-align:center;font-weight:600}
+.trust i{display:block;font-style:normal;font-size:1.5rem;margin-bottom:.3rem;color:var(--gold)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem;margin-top:3rem}
+.card{background:var(--card);border-radius:22px;padding:2.2rem;box-shadow:0 14px 40px rgba(0,0,0,.08);transition:.35s;border-top:5px solid var(--accent)}
+.card:hover{transform:translateY(-8px);box-shadow:0 26px 54px rgba(0,0,0,.15)}
+.price{font-family:var(--display);font-size:1.7rem;color:var(--accent);margin:1rem 0}
+.card a{color:var(--accent);font-weight:700;text-decoration:none}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem;margin-top:3rem}
+.step{background:var(--soft);border-radius:22px;padding:2.2rem}
+.step b.num{display:inline-flex;width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:1rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.split img{width:100%;height:clamp(360px,50vh,560px);object-fit:cover;border-radius:28px;box-shadow:0 26px 60px rgba(0,0,0,.2)}
+.stats{background:linear-gradient(135deg,var(--dark),var(--accent2));color:#fff;padding:4rem 0}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center}
+.stats b{font-family:var(--display);font-size:clamp(2rem,4vw,3.2rem);display:block;color:var(--gold)}
+.review{background:var(--card);border-radius:22px;padding:2.2rem;box-shadow:0 14px 40px rgba(0,0,0,.08);transition:.35s}
+.review:hover{transform:translateY(-6px)}
+.avatar{width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.2rem;margin-bottom:1rem}
+.review footer{margin-top:1.2rem;font-weight:700}.review footer small{display:block;color:var(--muted);font-weight:500}
+.cta{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;text-align:center}
+.cta .btn{background:#fff;color:var(--dark)}
+footer.site{background:var(--dark);color:#e9e0cd;padding:5rem 0 0}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:3rem;padding-bottom:3.5rem}
+footer.site a{color:#e9e0cd;text-decoration:none}footer.site a:hover{color:var(--gold)}
+footer.site ul{list-style:none;display:grid;gap:.7rem}
+footer.site h4{color:#fff;margin-bottom:1.1rem;font-family:var(--display);font-size:1.15rem}
+.credit{border-top:1px solid rgba(255,255,255,.16);padding:1.4rem 0;text-align:center;font-size:.92rem}
+.mobilebar{display:none}
+.pagehero{background:linear-gradient(135deg,var(--dark),var(--accent2));color:#fff;padding:clamp(70px,9vw,130px) 0}
+.pagehero .lede{color:#efe6d2}
+.faq details{background:var(--card);border-radius:16px;padding:1.4rem 1.8rem;margin-bottom:1rem;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+.faq summary{font-weight:700;cursor:pointer;font-size:1.08rem}
+.faq p{margin-top:.8rem;color:var(--muted)}
+table.prices{width:100%;border-collapse:collapse;background:var(--card);border-radius:22px;overflow:hidden;box-shadow:0 16px 44px rgba(0,0,0,.09)}
+table.prices td{padding:1.5rem 1.8rem;border-bottom:1px solid var(--line);vertical-align:top}
+table.prices td:last-child{text-align:right;font-family:var(--display);font-size:1.35rem;color:var(--accent);white-space:nowrap}
+table.prices tr:hover td{background:var(--soft)}
+form{display:grid;gap:1.1rem;background:var(--card);padding:2.4rem;border-radius:24px;box-shadow:0 18px 48px rgba(0,0,0,.1)}
+label{font-weight:700;display:grid;gap:.45rem}
+input,select,textarea{font:inherit;padding:.95rem 1.1rem;border:2px solid var(--line);border-radius:14px;background:#fff;width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent)}
+.thanks{display:none;background:var(--soft);border:2px solid var(--accent);border-radius:16px;padding:1.4rem;font-weight:600}
+.checks{list-style:none;display:grid;gap:.9rem;margin:1.6rem 0}
+.checks li{padding-left:2.1rem;position:relative}
+.checks li::before{content:"✓";position:absolute;left:0;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.85rem;font-weight:800}
+.timeline{display:grid;gap:0;margin-top:2.5rem}
+.timeline div{border-left:3px solid var(--accent);padding:0 0 2.2rem 2rem;position:relative}
+.timeline div::before{content:"";position:absolute;left:-11px;top:4px;width:19px;height:19px;border-radius:50%;background:var(--gold);border:3px solid var(--bg)}
+.timeline b{font-family:var(--display);font-size:1.3rem;color:var(--accent)}
+.altrow{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center;padding:3rem 0}
+.altrow img{width:100%;height:clamp(320px,44vh,500px);object-fit:cover;border-radius:26px;box-shadow:0 24px 56px rgba(0,0,0,.22)}
+.altrow.rev>div:first-child{order:2}
+.fullhero{position:relative;min-height:92vh;display:flex;align-items:center;color:#fff;text-align:center}
+.fullhero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fullhero::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(8,10,24,.62),rgba(8,10,24,.78))}
+.fullhero .wrap{position:relative;z-index:2}
+.fullhero .lede{color:#f0e7d3;margin:1.4rem auto}
+.fullhero .hero-cta{justify-content:center}
+body.b header{position:fixed;left:0;right:0;background:transparent}
+body.b header .logo,body.b header .menu a,body.b .burger{color:#fff}
+body.b header.scrolled{background:rgba(10,12,28,.94)}
+body.b .subhero{padding-top:150px}
+.pillnav .menu{background:var(--soft);padding:.55rem;border-radius:999px;gap:.4rem}
+.pillnav .menu a{padding:.55rem 1.25rem;border-radius:999px;border:0}
+.pillnav .menu a.active,.pillnav .menu a:hover{background:var(--accent);color:#fff}
+.collage{position:relative}
+.collage img.main{width:88%;height:clamp(420px,56vh,640px);object-fit:cover;border-radius:30px;box-shadow:0 30px 70px rgba(0,0,0,.25)}
+.collage img.small{position:absolute;right:0;bottom:-46px;width:46%;height:250px;object-fit:cover;border-radius:24px;border:8px solid var(--bg);box-shadow:0 24px 50px rgba(0,0,0,.25)}
+@media(max-width:980px){.grid3,.steps{grid-template-columns:1fr 1fr}.trust .wrap,.stats .wrap{grid-template-columns:1fr 1fr}.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){
+ .menu{display:none;position:absolute;top:100%;left:3%;right:3%;background:var(--card);flex-direction:column;padding:1.4rem;border-radius:18px;box-shadow:0 24px 50px rgba(0,0,0,.2)}
+ .menu.open{display:flex}.menu a{color:var(--ink)!important}.burger{display:block}
+ .nav .btn{display:none}
+ .hero-split,.split,.altrow{grid-template-columns:1fr}.altrow.rev>div:first-child{order:0}
+ .grid3,.steps{grid-template-columns:1fr}.badge{left:14px}
+ .mobilebar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60}
+ .mobilebar a{text-align:center;padding:1.05rem;font-weight:800;text-decoration:none;color:#fff;background:var(--dark)}
+ .mobilebar a:last-child{background:linear-gradient(135deg,var(--accent),var(--accent2))}
+ body{padding-bottom:58px}.foot-grid{grid-template-columns:1fr}
+ table.prices td{padding:1.1rem}table.prices td:last-child{font-size:1.1rem}
+}
+</style></head><body class="b"><header><div class="wrap nav"><a class="logo" href="../"><svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgda" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8cf9a"/><stop offset="1" stop-color="#b08a3e"/></linearGradient></defs><circle cx="24" cy="24" r="21" fill="none" stroke="url(#lgda)" stroke-width="2"/><path d="M14 18h20l-10 16z" fill="url(#lgda)"/><path d="M14 18l5-6h10l5 6M19 12l5 6 5-6M24 18v16" fill="none" stroke="#f7efdd" stroke-width="1.5"/></svg>The Diamond <span>Atelier</span></a>
+<ul class="menu"><li><a class="" href="../">Home</a></li><li><a class="" href="../about/">About</a></li><li><a class="active" href="../services/">Services</a></li><li><a class="" href="../reviews/">Reviews</a></li><li><a class="" href="../contact/">Contact</a></li></ul><a class="btn" href="../contact/">Book a Visit →</a><button class="burger" aria-label="Menu">☰</button></div></header><section class="pagehero subhero"><div class="wrap reveal"><p class="eyebrow" style="color:var(--gold)">Services &amp; Pricing</p><h1>What we offer, with honest prices.</h1><p class="lede">Clear pricing before you commit, and friendly advice on what is right for you — including what can wait. No pressure, no surprises.</p></div></section><section><div class="wrap"><div class="altrow"><div class="reveal"><img src="https://images.unsplash.com/photo-1600003014755-ba31aa59c4b6?q=80&w=1600&auto=format&fit=crop" alt="Engagement Rings"></div>
+<div class="reveal"><p class="eyebrow">Service</p><h2>Engagement Rings</h2><p class="lede">Solitaire, halo and three-stone settings in platinum and 18k gold, built around your chosen diamond.</p><p class="price">from $4,900</p><a class="btn" href="../contact/">Enquire →</a></div></div><div class="altrow rev"><div class="reveal"><img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?q=80&w=1600&auto=format&fit=crop" alt="Loose Diamonds"></div>
+<div class="reveal"><p class="eyebrow">Service</p><h2>Loose Diamonds</h2><p class="lede">GIA-certified natural and lab-grown diamonds from 0.5 to 10 carats, compared side by side in person.</p><p class="price">from $1,200</p><a class="btn" href="../contact/">Enquire →</a></div></div><div class="altrow"><div class="reveal"><img src="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?q=80&w=1600&auto=format&fit=crop" alt="Wedding Bands"></div>
+<div class="reveal"><p class="eyebrow">Service</p><h2>Wedding Bands</h2><p class="lede">Plain, pavé and eternity bands, made to sit flush against your engagement ring.</p><p class="price">from $890</p><a class="btn" href="../contact/">Enquire →</a></div></div><div class="grid3"><article class="card reveal"><h3>Fine Jewelry</h3><p>Diamond studs, tennis bracelets and pendants from our own workshop collection.</p><p class="price">from $650</p><a href="../contact/">Enquire →</a></article><article class="card reveal"><h3>Bespoke Commissions</h3><p>A full design service with sketches, wax models and a dedicated designer from first meeting to delivery.</p><p class="price">from $6,500</p><a href="../contact/">Enquire →</a></article><article class="card reveal"><h3>Care &amp; Valuation</h3><p>Complimentary cleaning and inspection for life, plus insurance valuations by our in-house gemologist.</p><p class="price">valuations $95</p><a href="../contact/">Enquire →</a></article></div></div></section><section><div class="wrap"><p class="eyebrow reveal">Questions</p><h2 class="reveal">Frequently asked questions.</h2><div class="faq"><details class="reveal"><summary>Do I need an appointment?</summary><p>Appointments are recommended so a gemologist and a selection of diamonds are reserved for you. Same-day appointments are often available — call us.</p></details><details class="reveal"><summary>Are your diamonds certified?</summary><p>Every diamond over 0.3 carats is independently certified, with GIA reports for natural stones. You compare certificates and stones side by side.</p></details><details class="reveal"><summary>Natural or lab-grown — which should I choose?</summary><p>We stock both and will show you the honest differences in price, rarity and resale. The choice is yours; our job is clarity, not pressure.</p></details><details class="reveal"><summary>How long does a bespoke ring take?</summary><p>Typically three to five weeks from design approval, including sketches and a wax model you approve before casting.</p></details><details class="reveal"><summary>What aftercare do you offer?</summary><p>Complimentary cleaning and inspection for life, plus resizing and redesign in our own workshop.</p></details></div></div></section><section class="cta"><div class="wrap reveal"><p class="eyebrow" style="color:#fff">New York, NY</p>
+<h2>Book a private appointment.</h2><p class="lede" style="color:#fff;margin:0 auto 2rem">Welcoming clients from across New York, New Jersey and Connecticut to our Fifth Avenue salon, Suite 4 above the entrance.</p>
+<a class="btn" href="tel:+12125550338">Call (212) 555-0338 →</a> &nbsp; <a class="btn ghost" style="color:#fff;border-color:#fff" href="../contact/">Send an Enquiry</a></div></section><footer class="site"><div class="wrap"><div class="foot-grid">
+<div><a class="logo" style="color:#fff" href="../"><svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgda" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8cf9a"/><stop offset="1" stop-color="#b08a3e"/></linearGradient></defs><circle cx="24" cy="24" r="21" fill="none" stroke="url(#lgda)" stroke-width="2"/><path d="M14 18h20l-10 16z" fill="url(#lgda)"/><path d="M14 18l5-6h10l5 6M19 12l5 6 5-6M24 18v16" fill="none" stroke="#f7efdd" stroke-width="1.5"/></svg>The Diamond <span>Atelier</span></a>
+<p style="margin-top:1.2rem">The Diamond Atelier — New York, NY. Welcoming clients from across New York, New Jersey and Connecticut to our Fifth Avenue salon, Suite 4 above the entrance.</p>
+<p class="stars" style="margin-top:1rem">★★★★★ 5.0 from 610+ reviews</p></div>
+<div><h4>Explore</h4><ul><li><a href="../">Home</a></li><li><a href="../about/">About</a></li><li><a href="../services/">Services</a></li><li><a href="../reviews/">Reviews</a></li><li><a href="../contact/">Contact</a></li></ul></div>
+<div><h4>Services</h4><ul><li><a href="../services/">Engagement Rings</a></li><li><a href="../services/">Loose Diamonds</a></li><li><a href="../services/">Wedding Bands</a></li><li><a href="../services/">Fine Jewelry</a></li><li><a href="../services/">Bespoke Commissions</a></li></ul></div>
+<div><h4>Visit Us</h4><p>712 Fifth Avenue, Suite 4, New York, NY 10019<br><a href="tel:+12125550338">(212) 555-0338</a><br><a href="mailto:appointments@diamondatelierny.com">appointments@diamondatelierny.com</a></p><p style="margin-top:1rem">Monday – Saturday: 10:00 AM – 7:00 PM<br>Sunday: By appointment<br>Private viewings: Evenings on request</p></div>
+</div><div class="credit">© 2026 The Diamond Atelier, New York, NY. All rights reserved. &nbsp;·&nbsp; <a href="https://weblodge.agency" target="_blank" rel="noopener">Website designed &amp; built by Weblodge Agency</a></div></div></footer>
+<div class="mobilebar"><a href="tel:+12125550338">Call (212) 555-0338</a><a href="../contact/">Book a Visit</a></div><script>
+var h=document.querySelector('header');addEventListener('scroll',function(){h.classList.toggle('scrolled',scrollY>30)},{passive:true});
+var b=document.querySelector('.burger'),m=document.querySelector('.menu');if(b)b.onclick=function(){m.classList.toggle('open')};
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+document.querySelectorAll('[data-count]').forEach(function(el){var t=parseFloat(el.dataset.count),suf=el.dataset.suffix||'',pre=el.dataset.prefix||'';
+ var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){o.disconnect();var st=null;function step(ts){if(!st)st=ts;var p=Math.min((ts-st)/1400,1);
+ el.textContent=pre+(t%1?t.toFixed(1):Math.round(t*p).toLocaleString())+suf;if(p<1)requestAnimationFrame(step)}requestAnimationFrame(step)}},{threshold:.4});o.observe(el)});
+var f=document.querySelector('form');if(f)f.onsubmit=function(e){e.preventDefault();f.querySelector('.thanks').style.display='block';f.querySelector('button').textContent='Request sent ✓'};
+</script></body></html>

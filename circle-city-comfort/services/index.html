@@ -1,0 +1,142 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Services & Prices — Circle City Comfort, Indianapolis</title><meta name="description" content="Circle City Comfort — heating and air conditioning in Indianapolis, IN. 24/7 emergency service, flat-rate pricing, 4.9-star rated.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:#16283c;background:#f7fafb;line-height:1.65;overflow-x:hidden}
+.wrap{width:min(94%,1680px);margin:0 auto}img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:Sora,sans-serif;line-height:1.12;color:#0b2a4a}
+h1{font-size:clamp(2.4rem,5.2vw,4.6rem);letter-spacing:-.02em}h2{font-size:clamp(1.9rem,3.6vw,3.1rem);letter-spacing:-.015em}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:700;color:#0e7c86;margin-bottom:.9rem}
+.btn{display:inline-flex;align-items:center;gap:.55rem;background:linear-gradient(135deg,#ff8a3d,#f96d1b);color:#fff;font-weight:700;padding:1rem 1.9rem;border-radius:999px;transition:.3s;box-shadow:0 12px 28px rgba(249,109,27,.32)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 18px 36px rgba(249,109,27,.4)}
+.btn.ghost{background:#fff;color:#0b2a4a;box-shadow:inset 0 0 0 2px #d7e6ea}.btn.ghost:hover{box-shadow:inset 0 0 0 2px #0e7c86}
+.util{background:#0b2a4a;color:#cfe6ea;font-size:.88rem}.util .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;flex-wrap:wrap}
+.util a{color:#ffb27a;font-weight:700}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);transition:.3s}
+header.scrolled{box-shadow:0 10px 34px rgba(11,42,74,.14)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.75rem}.logo .mark{width:52px;height:52px;flex:none}
+.logo b{font-family:Sora;font-size:1.22rem;color:#0b2a4a;display:block;line-height:1.1}
+.logo small{letter-spacing:.16em;text-transform:uppercase;font-size:.66rem;color:#0e7c86;font-weight:700}
+.navlinks{display:flex;align-items:center;gap:2rem;font-weight:600}
+.navlinks a{padding:.4rem 0;border-bottom:3px solid transparent;transition:.25s}
+.navlinks a:hover,.navlinks a.active{color:#0e7c86;border-color:#ff8a3d}
+.navlinks .btn{padding:.75rem 1.5rem;color:#fff;border:none}
+.hamb{display:none;background:none;border:none;cursor:pointer;padding:.5rem}.hamb span{display:block;width:26px;height:3px;background:#0b2a4a;margin:5px 0;border-radius:2px;transition:.3s}
+section{padding:clamp(4rem,8vw,7.5rem) 0}
+.hero{padding:clamp(3rem,6vw,5.5rem) 0;background:linear-gradient(120deg,#eaf5f7 0%,#f7fafb 55%,#fff3ea 100%)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.hero p.lead{font-size:1.2rem;color:#42586e;margin:1.4rem 0 2.1rem;max-width:34rem}
+.hero .cta{display:flex;gap:1rem;flex-wrap:wrap}
+.heroimg{position:relative}.heroimg img{border-radius:28px;height:min(620px,70vh);width:100%;object-fit:cover;box-shadow:0 34px 70px rgba(11,42,74,.25)}
+.badge{position:absolute;left:-18px;bottom:28px;background:#fff;border-radius:18px;padding:1rem 1.3rem;box-shadow:0 20px 44px rgba(11,42,74,.2)}
+.badge .stars{color:#f96d1b;font-size:1.05rem;letter-spacing:.15em}.badge b{font-family:Sora;font-size:1.15rem}
+.badge small{display:block;color:#5b7186}
+.trust{background:#0b2a4a;color:#e8f3f5;padding:1.6rem 0}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+.trust div{display:flex;gap:.8rem;align-items:center;font-weight:600}.trust svg{width:30px;height:30px;flex:none}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;margin-top:3rem}
+.scard{background:#fff;border-radius:22px;padding:2.1rem;box-shadow:0 8px 30px rgba(11,42,74,.07);transition:.35s;border-top:5px solid #0e7c86}
+.scard:hover{transform:translateY(-8px);box-shadow:0 26px 50px rgba(11,42,74,.14)}
+.scard .price{font-family:Sora;font-size:2rem;color:#0e7c86}.scard .price small{font-size:.85rem;color:#7a8fa3;font-family:Inter}
+.scard h3{font-size:1.3rem;margin:.4rem 0 .7rem}.scard p{color:#4a5f74}.scard ul{list-style:none;margin-top:1rem}
+.scard li{padding:.28rem 0 .28rem 1.5rem;position:relative;color:#33475e}.scard li:before{content:'✓';position:absolute;left:0;color:#f96d1b;font-weight:800}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.split img{border-radius:26px;height:520px;width:100%;object-fit:cover;box-shadow:0 28px 60px rgba(11,42,74,.2)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;margin-top:3rem}
+.step{background:#fff;border-radius:22px;padding:2.2rem;box-shadow:0 8px 30px rgba(11,42,74,.07)}
+.step .num{font-family:Sora;font-size:2.6rem;color:#ffd9bd;line-height:1}.step h3{margin:.6rem 0}
+.stats{background:linear-gradient(120deg,#0b2a4a,#0e7c86);color:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center}
+.stats b{font-family:Sora;font-size:clamp(2.2rem,4vw,3.4rem);display:block}.stats span{color:#bfe3e8}
+.rcard{background:#fff;border-radius:22px;padding:2.1rem;box-shadow:0 8px 30px rgba(11,42,74,.07);transition:.35s}
+.rcard:hover{transform:translateY(-6px)}.stars{color:#f96d1b;letter-spacing:.18em}
+.rcard p{margin:1rem 0 1.4rem;color:#33475e}
+.who{display:flex;gap:.85rem;align-items:center}.ava{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,#0e7c86,#0b2a4a);color:#fff;display:grid;place-items:center;font-family:Sora;font-weight:700;flex:none}
+.who small{display:block;color:#7a8fa3}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;margin-top:3rem;align-items:stretch}
+.plan{background:#fff;border-radius:24px;padding:2.4rem;box-shadow:0 8px 30px rgba(11,42,74,.08);display:flex;flex-direction:column}
+.plan.hot{background:#0b2a4a;color:#e8f3f5;transform:scale(1.03)}.plan.hot h3{color:#fff}
+.plan .price{font-family:Sora;font-size:2.7rem;color:#f96d1b}.plan ul{list-style:none;margin:1.2rem 0 2rem;flex:1}
+.plan li{padding:.35rem 0 .35rem 1.5rem;position:relative}.plan li:before{content:'✓';position:absolute;left:0;color:#0e7c86;font-weight:800}
+.plan.hot li:before{color:#ffb27a}.tag{align-self:flex-start;background:#ff8a3d;color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem}
+.faq{background:#fff;border-radius:16px;margin-bottom:.9rem;box-shadow:0 4px 18px rgba(11,42,74,.06);overflow:hidden}
+.faq button{width:100%;background:none;border:none;font:inherit;font-weight:700;text-align:left;padding:1.25rem 1.6rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:#0b2a4a}
+.faq button span{color:#f96d1b;font-size:1.3rem;transition:.3s}.faq.open button span{transform:rotate(45deg)}
+.faq .fa{max-height:0;overflow:hidden;transition:max-height .4s ease}.faq.open .fa{max-height:260px}
+.faq .fa p{padding:0 1.6rem 1.4rem;color:#4a5f74}
+.ctaband{background:linear-gradient(120deg,#f96d1b,#ff8a3d);color:#fff;text-align:center}
+.ctaband h2{color:#fff}.ctaband p{margin:1rem auto 2rem;max-width:40rem}
+.ctaband .btn{background:#0b2a4a;box-shadow:0 14px 30px rgba(11,42,74,.35)}
+.pagehero{background:linear-gradient(120deg,#0b2a4a,#0e7c86);color:#fff;padding:clamp(3.5rem,7vw,6rem) 0}
+.pagehero h1{color:#fff}.pagehero p{color:#cfe6ea;font-size:1.15rem;margin-top:1rem;max-width:44rem}
+form.book{background:#fff;border-radius:24px;padding:2.4rem;box-shadow:0 20px 50px rgba(11,42,74,.12)}
+form.book label{font-weight:700;font-size:.9rem;display:block;margin:1.1rem 0 .4rem;color:#0b2a4a}
+form.book input,form.book select,form.book textarea{width:100%;padding:.95rem 1.1rem;border:2px solid #d7e6ea;border-radius:14px;font:inherit;background:#fbfdfe}
+form.book input:focus,form.book select:focus,form.book textarea:focus{outline:none;border-color:#0e7c86}
+form.book .btn{margin-top:1.6rem;width:100%;justify-content:center;border:none;cursor:pointer;font-size:1.05rem}
+.thanks{text-align:center;padding:2rem 0}.thanks h3{font-size:1.6rem;margin-bottom:.7rem}
+.infocard{background:#fff;border-radius:20px;padding:1.8rem;box-shadow:0 8px 30px rgba(11,42,74,.07);margin-bottom:1.2rem}
+.infocard h3{margin-bottom:.5rem}.infocard a{color:#0e7c86;font-weight:700}
+footer{background:#071d33;color:#b9cdd9;padding:4.5rem 0 0}
+footer .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2.5rem}
+footer h4{color:#fff;font-family:Sora;margin-bottom:1rem}footer li{list-style:none;padding:.3rem 0}
+footer a:hover{color:#ffb27a}footer .logo b{color:#fff}
+.credit{border-top:1px solid rgba(255,255,255,.12);margin-top:3rem;padding:1.4rem 0;text-align:center;font-size:.9rem}
+.credit a{color:#ffb27a;font-weight:700}
+.callbar{display:none}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+@media(max-width:980px){.hero .wrap,.split{grid-template-columns:1fr}.grid3,.steps,.plans{grid-template-columns:1fr 1fr}
+.trust .wrap,.stats .wrap{grid-template-columns:1fr 1fr}footer .cols{grid-template-columns:1fr 1fr}.plan.hot{transform:none}}
+@media(max-width:680px){.grid3,.steps,.plans{grid-template-columns:1fr}.navlinks{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:flex-start;padding:1.2rem 4%;gap:1rem;box-shadow:0 24px 40px rgba(11,42,74,.16)}
+.navlinks.open{display:flex}.hamb{display:block}header{position:sticky}.badge{left:12px}
+.callbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60}
+.callbar a{text-align:center;padding:1rem;font-weight:800;color:#fff;background:#0b2a4a}.callbar a:last-child{background:#f96d1b}
+body{padding-bottom:56px}.util .wrap{justify-content:center;text-align:center}}</style></head><body><div class="util"><div class="wrap"><span>24/7 emergency service — no overtime fees, ever</span><span>Call now: <a href="tel:+13175550145">(317) 555-0145</a> · Mon–Fri 7 AM–7 PM</span></div></div>
+<header><div class="wrap nav"><a class="logo" href="../"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e7c86"/><stop offset="1" stop-color="#0b2a4a"/></linearGradient></defs><circle cx="24" cy="24" r="22" fill="url(#lgA)"/><path d="M24 10a14 14 0 0 1 12.1 7" fill="none" stroke="#ff8a3d" stroke-width="3.4" stroke-linecap="round"/><path d="M24 38a14 14 0 0 1-12.1-7" fill="none" stroke="#4fd1d9" stroke-width="3.4" stroke-linecap="round"/><g fill="#fff"><path d="M24 24c0-5 1.8-8.6 5-10.4C30.6 17.4 28.4 21.6 24 24Z"/><path d="M24 24c4.4 2.4 8.4 2.8 11.8 1.2C34 29.6 29.2 28.6 24 24Z"/><path d="M24 24c-4.4 2.4-6.6 5.8-6.8 9.6C13.6 32 17.6 27.4 24 24Z" transform="rotate(120 24 24)"/></g><circle cx="24" cy="24" r="2.6" fill="#ff8a3d"/></svg><span><b>Circle City Comfort</b><small>Indianapolis · Indiana</small></span></a>
+<nav class="navlinks"><a href="../" class="">Home</a><a href="../about/" class="">About</a><a href="../services/" class="active">Services</a><a href="../reviews/" class="">Reviews</a><a href="../contact/" class="">Contact</a><a class="btn" href="tel:+13175550145">Call (317) 555-0145</a></nav>
+<button class="hamb" aria-label="Menu"><span></span><span></span><span></span></button></div></header>
+<section class="pagehero"><div class="wrap"><p class="eyebrow" style="color:#ffb27a">Services &amp; Pricing</p>
+<h1>Heating &amp; cooling, priced up front</h1>
+<p>Flat-rate pricing on every job, approved by you before we start. No hourly meters, no surprises.</p></div></section>
+<section><div class="wrap"><div class="grid3" style="margin-top:0"><article class="scard rv"><div class="price">$89 <small>diagnostic</small></div><h3>AC Repair</h3><p>Warm air, strange noises, or a unit that will not start — we find the problem and fix it the same day whenever possible.</p><ul><li>Full system diagnostic</li><li>Refrigerant & leak checks</li><li>Most repairs done same-day</li></ul></article><article class="scard rv"><div class="price">$89 <small>diagnostic</small></div><h3>Furnace Repair</h3><p>No heat is an emergency in an Indiana winter. We answer around the clock and carry parts for most major brands.</p><ul><li>24/7 emergency response</li><li>All major brands serviced</li><li>Carbon monoxide safety check</li></ul></article><article class="scard rv"><div class="price">$5,900 <small>from</small></div><h3>New System Install</h3><p>High-efficiency furnaces and air conditioners, sized right for your home and installed by our own certified crew.</p><ul><li>Free in-home estimate</li><li>10-year parts warranty</li><li>Financing from $99/month</li></ul></article><article class="scard rv"><div class="price">$99 <small>per visit</small></div><h3>Seasonal Tune-Up</h3><p>A full cleaning and safety check before summer and winter — the best way to avoid a breakdown on the worst day of the year.</p><ul><li>26-point inspection</li><li>Filter & coil cleaning</li><li>Safety & efficiency check</li></ul></article><article class="scard rv"><div class="price">$6,400 <small>from</small></div><h3>Heat Pumps</h3><p>One system that heats in winter and cools in summer — efficient, quiet, and great for homes without ductwork too.</p><ul><li>Ducted & ductless options</li><li>Rebate help included</li><li>10-year parts warranty</li></ul></article><article class="scard rv"><div class="price">$249 <small>from</small></div><h3>Indoor Air Quality</h3><p>Whole-home humidifiers, air purifiers, and upgraded filtration for cleaner air and fewer allergy days.</p><ul><li>Whole-home humidifiers</li><li>HEPA & UV purification</li><li>Duct cleaning available</li></ul></article></div></div></section>
+<section style="background:#eaf5f7"><div class="wrap split">
+<div class="rv"><p class="eyebrow">Maintenance Plans</p><h2>Never think about your HVAC again</h2>
+<p style="margin:1.2rem 0;color:#4a5f74">Our Comfort Club plans cover your tune-ups, give you priority scheduling, and save you money on repairs — all for less than a dollar a day.</p>
+<p style="color:#4a5f74">Every plan includes two seasonal tune-ups a year, filter changes, and an annual safety inspection. Members skip the line during heat waves and cold snaps.</p></div>
+<img class="rv" src="https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?q=80&w=1600&auto=format&fit=crop" alt="Technician servicing a home comfort system"></div>
+<div class="wrap"><div class="plans">
+<div class="plan rv"><h3>Essential</h3><div class="price">$19<small style="font-size:1rem;color:#7a8fa3">/month</small></div>
+<p>For one system, kept in good shape year-round.</p><ul><li>Two tune-ups per year</li><li>Filter changes included</li><li>10% off repairs</li><li>Annual safety inspection</li></ul>
+<a class="btn ghost" href="../contact/">Choose Essential</a></div>
+<div class="plan hot rv"><span class="tag">Most Popular</span><h3>Comfort Plus</h3><div class="price">$29<small style="font-size:1rem;color:#bfe3e8">/month</small></div>
+<p>Our best value — priority service and bigger savings.</p><ul><li>Two tune-ups per year</li><li>Filter changes included</li><li>15% off repairs, no overtime fees</li><li>Priority scheduling, same-day</li><li>Free diagnostic visits</li></ul>
+<a class="btn" href="../contact/">Choose Comfort Plus</a></div>
+<div class="plan rv"><h3>Whole Home</h3><div class="price">$49<small style="font-size:1rem;color:#7a8fa3">/month</small></div>
+<p>For larger homes with two or more systems.</p><ul><li>Covers up to 3 systems</li><li>Two tune-ups per system, per year</li><li>20% off repairs, no overtime fees</li><li>Priority 24/7 emergency service</li><li>Free diagnostic visits</li></ul>
+<a class="btn ghost" href="../contact/">Choose Whole Home</a></div>
+</div></div></section>
+<section><div class="wrap"><p class="eyebrow rv">Questions</p><h2 class="rv">Frequently asked questions</h2>
+<div style="margin-top:2.4rem;max-width:62rem"><div class="faq rv"><button type="button">How fast can you get here in an emergency?<span>+</span></button><div class="fa"><p>We answer 24/7 and dispatch around the clock across Indianapolis. Most emergency calls get a technician the same day — often within a few hours — with no overtime fees at night or on weekends.</p></div></div><div class="faq rv"><button type="button">What does the $89 diagnostic cover?<span>+</span></button><div class="fa"><p>A full system check: we find the fault, test safety components including carbon monoxide levels on furnaces, and give you a flat-rate repair price before any work begins. The diagnostic fee is waived on Comfort Plus and Whole Home plans.</p></div></div><div class="faq rv"><button type="button">Do you charge by the hour?<span>+</span></button><div class="fa"><p>Never. Every job is flat-rate and approved by you first. The price we quote is the price on the final bill.</p></div></div><div class="faq rv"><button type="button">Which brands do you service?<span>+</span></button><div class="fa"><p>All major brands — Carrier, Trane, Lennox, Goodman, Rheem, York and more. Our trucks carry parts for the most common repairs so most jobs finish in one visit.</p></div></div><div class="faq rv"><button type="button">Is financing available for a new system?<span>+</span></button><div class="fa"><p>Yes. New systems start from $5,900 with financing from $99/month on approved credit, plus help with available rebates and a 10-year parts warranty.</p></div></div><div class="faq rv"><button type="button">What areas do you serve?<span>+</span></button><div class="fa"><p>Indianapolis and the surrounding metro, including Carmel, Fishers, Greenwood, Noblesville and Avon.</p></div></div></div></div></section>
+<section class="ctaband"><div class="wrap"><h2 class="rv">Not sure what your system needs?</h2>
+<p class="rv">Book an $89 diagnostic and get a straight answer with a flat-rate price — before any work begins.</p>
+<a class="btn rv" href="tel:+13175550145">Call (317) 555-0145 →</a></div></section>
+<footer><div class="wrap"><div class="cols">
+<div><a class="logo" href="../"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e7c86"/><stop offset="1" stop-color="#0b2a4a"/></linearGradient></defs><circle cx="24" cy="24" r="22" fill="url(#lgA)"/><path d="M24 10a14 14 0 0 1 12.1 7" fill="none" stroke="#ff8a3d" stroke-width="3.4" stroke-linecap="round"/><path d="M24 38a14 14 0 0 1-12.1-7" fill="none" stroke="#4fd1d9" stroke-width="3.4" stroke-linecap="round"/><g fill="#fff"><path d="M24 24c0-5 1.8-8.6 5-10.4C30.6 17.4 28.4 21.6 24 24Z"/><path d="M24 24c4.4 2.4 8.4 2.8 11.8 1.2C34 29.6 29.2 28.6 24 24Z"/><path d="M24 24c-4.4 2.4-6.6 5.8-6.8 9.6C13.6 32 17.6 27.4 24 24Z" transform="rotate(120 24 24)"/></g><circle cx="24" cy="24" r="2.6" fill="#ff8a3d"/></svg><span><b>Circle City Comfort</b><small>Indianapolis · Indiana</small></span></a>
+<p style="margin-top:1.1rem">Heating and air conditioning in Indianapolis since 2011. Honest pricing, certified technicians, and 24/7 emergency service with no overtime fees.</p></div>
+<div><h4>Pages</h4><ul><li><a href="../">Home</a></li><li><a href="../about/">About</a></li><li><a href="../services/">Services</a></li><li><a href="../reviews/">Reviews</a></li><li><a href="../contact/">Contact</a></li></ul></div>
+<div><h4>Services</h4><ul><li><a href="../services/">AC Repair — $89 diagnostic</a></li><li><a href="../services/">Furnace Repair — $89 diagnostic</a></li><li><a href="../services/">New System Install — $5,900 from</a></li><li><a href="../services/">Seasonal Tune-Up — $99 per visit</a></li><li><a href="../services/">Heat Pumps — $6,400 from</a></li></ul></div>
+<div><h4>Contact</h4><ul><li>644 Massachusetts Avenue, Indianapolis, IN 46204</li><li><a href="tel:+13175550145">(317) 555-0145</a></li><li><a href="mailto:hello@circlecitycomfort.com">hello@circlecitycomfort.com</a></li><li>Mon–Fri: 7 AM – 7 PM</li><li>Sat: 8 AM – 4 PM · 24/7 emergency</li></ul></div>
+</div><p class="credit">Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a></p></div></footer>
+<div class="callbar"><a href="tel:+13175550145">Call Now</a><a href="../contact/">Book Service</a></div><script>
+const hb=document.querySelector('.hamb'),nv=document.querySelector('.navlinks');
+if(hb)hb.addEventListener('click',()=>{nv.classList.toggle('open');hb.classList.toggle('x')});
+addEventListener('scroll',()=>{document.querySelector('header').classList.toggle('scrolled',scrollY>10)},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,t=parseFloat(el.dataset.count),dec=el.dataset.dec?1:0,suf=el.dataset.suf||'';let s=null;const step=ts=>{if(!s)s=ts;const p=Math.min((ts-s)/1400,1);el.textContent=(t*p).toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec})+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step);cio.unobserve(el)}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+document.querySelectorAll('.faq button').forEach(b=>b.addEventListener('click',()=>{const f=b.parentElement,o=f.classList.contains('open');document.querySelectorAll('.faq').forEach(x=>x.classList.remove('open'));if(!o)f.classList.add('open')}));
+const form=document.querySelector('form.book');
+if(form)form.addEventListener('submit',e=>{e.preventDefault();form.innerHTML='<div class="thanks"><h3>Thank you — request received.</h3><p>We will call you back shortly to confirm your appointment window. For emergencies, call us any time, day or night.</p></div>'});
+</script></body></html>

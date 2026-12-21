@@ -3,347 +3,233 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Desert Current Electric | Electricians in Tucson, AZ</title>
-<meta name="description" content="Desert Current Electric is a licensed electrical contractor in Tucson, AZ. Solar-ready panels, smart home wiring, outdoor lighting and same-day service with honest pricing.">
+<title>Desert Current Electric — Electricians in Tucson, AZ</title>
+<meta name="description" content="Desert Current Electric powers Tucson homes — from solar-ready panels and smart home wiring to outdoor lighting that makes summer evenings worth staying outside for.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --copper:#b45309; --copper-2:#92400e; --clay:#78350f; --sand:#fdf8f0;
-    --sand-2:#f7ead9; --ink:#292524; --muted:#78716c; --line:#eadfd0;
-    --white:#fff; --radius:18px; --shadow:0 14px 34px rgba(120,53,15,.12);
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{font-family:'DM Sans',system-ui,sans-serif;color:var(--ink);background:var(--sand);line-height:1.65;-webkit-font-smoothing:antialiased}
-  h1,h2,h3{font-family:'DM Serif Display',Georgia,serif;line-height:1.15;color:var(--clay);font-weight:400}
-  a{color:inherit;text-decoration:none}
-  img{display:block;max-width:100%}
-  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-  .section{padding:88px 0}
-  .eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:12.5px;font-weight:700;color:var(--copper);margin-bottom:12px}
-  .section-head{max-width:640px;margin:0 auto 48px;text-align:center}
-  .section-head h2{font-size:clamp(30px,4.4vw,44px);margin-bottom:12px}
-  .section-head p{color:var(--muted);font-size:17.5px}
-  .btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:700;font-size:16px;transition:.2s;border:2px solid transparent;text-align:center}
-  .btn-copper{background:var(--copper);color:#fff}
-  .btn-copper:hover{background:var(--copper-2);transform:translateY(-1px)}
-  .btn-dark{background:var(--ink);color:#fff}
-  .btn-dark:hover{background:#44403c}
-  .btn-outline{background:transparent;color:var(--clay);border-color:var(--clay)}
-  .btn-outline:hover{background:var(--clay);color:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:min(94%,1680px);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--head);line-height:1.12;letter-spacing:-.01em}
+h1{font-size:clamp(2.4rem,5.2vw,4rem);font-weight:800}
+h2{font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:800}
+h3{font-size:1.25rem;font-weight:700}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.lead{font-size:1.13rem;color:var(--muted);max-width:620px}
+section{padding:88px 0}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:#fff;font-weight:700;font-size:1rem;padding:16px 32px;border-radius:999px;transition:.25s;box-shadow:0 12px 28px var(--shadow)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 18px 36px var(--shadow)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+header{position:sticky;top:0;z-index:50;background:var(--headerbg);backdrop-filter:blur(12px);transition:box-shadow .3s}
+header.scrolled{box-shadow:0 10px 34px rgba(0,0,0,.14)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}
+.logo{display:flex;align-items:center;gap:11px;font-family:var(--head);font-weight:800;font-size:1.28rem}
+.logo svg{width:38px;height:38px;flex-shrink:0}
+.navlinks{display:flex;align-items:center;gap:30px;font-weight:600}
+.navlinks a{padding:6px 2px;border-bottom:3px solid transparent;transition:.2s}
+.navlinks a:hover{color:var(--accent)}
+.navlinks a.active{color:var(--accent);border-color:var(--accent)}
+.nav .btn{padding:12px 24px}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:8px}
+.burger span{display:block;width:26px;height:3px;background:var(--ink);margin:5px 0;border-radius:2px}
+.trust{display:flex;flex-wrap:wrap;gap:14px 38px;align-items:center;justify-content:center;padding:26px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-weight:700}
+.trust .stars{color:var(--accent);letter-spacing:2px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:34px 30px;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 48px var(--shadow)}
+.card .price{font-family:var(--head);font-size:1.7rem;font-weight:800;color:var(--accent);margin:14px 0 4px}
+.card p{color:var(--muted)}
+.card a.more{font-weight:700;color:var(--accent);display:inline-block;margin-top:16px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.step{padding:34px 30px;border-radius:20px;background:var(--soft)}
+.step .num{font-family:var(--head);font-size:2.4rem;font-weight:800;color:var(--accent)}
+.step p{color:var(--muted)}
+.review{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px 30px;transition:.3s}
+.review:hover{transform:translateY(-5px);box-shadow:0 22px 44px var(--shadow)}
+.review .stars{color:var(--accent);letter-spacing:3px;font-size:1.05rem}
+.review p{margin:14px 0 20px;font-size:1.02rem}
+.who{display:flex;align-items:center;gap:13px}
+.avatar{width:46px;height:46px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.1rem;flex-shrink:0}
+.who small{display:block;color:var(--muted)}
+.cta{background:var(--dark);color:#fff;border-radius:28px;padding:64px 48px;text-align:center}
+.cta p{color:rgba(255,255,255,.82);max-width:560px;margin:16px auto 30px}
+details.faq{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 26px;margin-bottom:14px}
+details.faq summary{font-weight:700;cursor:pointer;font-size:1.05rem;list-style:none}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";float:right;color:var(--accent);font-size:1.4rem;line-height:1}
+details.faq[open] summary::after{content:"–"}
+details.faq p{color:var(--muted);margin-top:12px}
+form.quote{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:38px 34px;box-shadow:0 24px 54px var(--shadow)}
+form.quote label{display:block;font-weight:700;margin:0 0 8px;font-size:.95rem}
+form.quote input,form.quote select,form.quote textarea{width:100%;font:inherit;padding:14px 16px;border:1.5px solid var(--line);border-radius:12px;margin-bottom:20px;background:var(--bg);color:var(--ink)}
+form.quote input:focus,form.quote select:focus,form.quote textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px var(--shadow)}
+.thanks{text-align:center;padding:30px 10px}
+footer{background:var(--dark);color:#fff;padding:72px 0 0;margin-top:0}
+.fgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:44px;padding-bottom:52px}
+footer h4{font-family:var(--head);font-size:1.05rem;margin-bottom:18px}
+footer p,footer li{color:rgba(255,255,255,.78)}
+footer ul{list-style:none}
+footer li{margin-bottom:10px}
+footer a:hover{color:var(--accent)}
+.fbottom{border-top:1px solid rgba(255,255,255,.16);padding:24px 0;display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between;color:rgba(255,255,255,.72);font-size:.93rem}
+.fbottom a{color:#fff;font-weight:700}
+.mobilebar{display:none}
+.pagehero{padding:76px 0 20px;text-align:center}
+.pagehero .lead{margin:18px auto 0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.split img{border-radius:24px;height:100%;min-height:380px;object-fit:cover;width:100%}
+.checks{list-style:none;margin-top:24px}
+.checks li{padding:10px 0 10px 36px;position:relative;font-weight:600}
+.checks li::before{content:"✓";position:absolute;left:0;top:8px;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:800}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;text-align:center}
+.stats b{font-family:var(--head);font-size:clamp(2rem,4vw,3rem);font-weight:800;color:var(--accent);display:block}
+.stats span{color:var(--muted);font-weight:600}
+@media(max-width:900px){
+ section{padding:60px 0}
+ .grid3,.steps{grid-template-columns:1fr}
+ .split{grid-template-columns:1fr;gap:34px}
+ .stats{grid-template-columns:repeat(2,1fr)}
+ .fgrid{grid-template-columns:1fr 1fr}
+ .navlinks{display:none;position:absolute;top:100%;left:0;right:0;background:var(--headerbg);flex-direction:column;align-items:flex-start;padding:18px 24px 26px;gap:16px;box-shadow:0 24px 40px rgba(0,0,0,.16)}
+ .navlinks.open{display:flex}
+ .burger{display:block}
+ .nav .btn{display:none}
+ .cta{padding:48px 26px}
+ body{padding-bottom:72px}
+ .mobilebar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--dark);padding:12px 16px;gap:12px}
+ .mobilebar a{flex:1;text-align:center;font-weight:800;padding:14px;border-radius:999px;background:var(--accent);color:#fff}
+ .mobilebar a.alt{background:transparent;border:2px solid rgba(255,255,255,.5)}
+}
 
-  .nav{position:sticky;top:0;z-index:60;background:rgba(253,248,240,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-  .nav-inner{max-width:1120px;margin:0 auto;padding:0 24px;height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-  .logo{display:inline-flex;align-items:center;gap:11px;font-family:'DM Serif Display',Georgia,serif;font-size:24px;color:var(--clay)}
-  .logo svg{flex-shrink:0}
-  .logo span{color:var(--copper)}
-  .nav-links{display:flex;gap:30px;list-style:none;font-weight:500;font-size:15.5px}
-  .nav-links a{color:#44403c}
-  .nav-links a:hover{color:var(--copper)}
-  .nav-cta{padding:11px 22px;font-size:15px}
-
-  .hero{overflow:hidden}
-  .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:84px 0}
-  .hero h1{font-size:clamp(40px,5.6vw,60px);margin-bottom:18px}
-  .hero h1 em{font-style:normal;color:var(--copper)}
-  .hero p{font-size:18.5px;color:var(--muted);margin-bottom:30px;max-width:520px}
-  .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
-  .hero-stats{display:flex;gap:30px;flex-wrap:wrap;margin-top:34px}
-  .hero-stats div strong{display:block;font-family:'DM Serif Display',Georgia,serif;font-size:26px;color:var(--clay)}
-  .hero-stats div span{font-size:13.5px;color:var(--muted)}
-  .hero-img{position:relative}
-  .hero-img img{width:100%;height:500px;object-fit:cover;border-radius:24px;box-shadow:var(--shadow)}
-  .hero-badge{position:absolute;top:24px;right:-8px;background:#fff;border-radius:14px;padding:14px 20px;box-shadow:var(--shadow);text-align:center}
-  .hero-badge b{font-family:'DM Serif Display',Georgia,serif;font-size:22px;color:var(--clay);display:block;line-height:1.1}
-  .hero-badge span{font-size:12.5px;color:var(--muted);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
-
-  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .service{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;transition:.2s}
-  .service:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
-  .service-icon{width:52px;height:52px;border-radius:50%;background:var(--sand-2);display:grid;place-items:center;margin-bottom:18px}
-  .service h3{font-size:21px;margin-bottom:8px}
-  .service p{color:var(--muted);font-size:15.5px;margin-bottom:16px}
-  .price{font-family:'DM Serif Display',Georgia,serif;font-size:22px;color:var(--copper)}
-  .price small{font-family:'DM Sans',sans-serif;font-size:12.5px;color:var(--muted);font-weight:500}
-
-  .feature{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .feature-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:center}
-  .feature-img{border-radius:20px;overflow:hidden}
-  .feature-img img{width:100%;height:400px;object-fit:cover}
-  .feature-copy p{color:var(--muted);margin-bottom:14px;font-size:17px}
-  .feature-list{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:12px 24px;font-weight:700;font-size:15.5px}
-  .feature-list span::before{content:"\2713  ";color:var(--copper)}
-
-  .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px}
-  .stars{color:var(--copper);letter-spacing:2px;font-size:17px;margin-bottom:14px}
-  .review p{font-size:16px;margin-bottom:18px}
-  .review cite{font-style:normal;font-weight:700;color:var(--clay)}
-  .review cite span{display:block;font-weight:500;font-size:14px;color:var(--muted)}
-
-  .cta{background:linear-gradient(135deg,var(--clay) 0%,#451a03 100%);color:#fff;text-align:center;border-radius:24px}
-  .cta .wrap{padding-top:72px;padding-bottom:72px}
-  .cta h2{color:#fff;font-size:clamp(30px,4.4vw,44px);margin-bottom:14px}
-  .cta p{color:#f7ead9;font-size:18px;max-width:580px;margin:0 auto 30px}
-  .cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-  .cta .btn-outline{color:#fff;border-color:rgba(255,255,255,.8)}
-  .cta .btn-outline:hover{background:rgba(255,255,255,.14)}
-
-  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-  .visit-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 30px}
-  .visit-card h3{font-size:23px;margin-bottom:18px}
-  .hours{width:100%;border-collapse:collapse}
-  .hours td{padding:9px 0;border-bottom:1px solid #f5efe4}
-  .hours td:last-child{text-align:right;font-weight:700;color:var(--clay)}
-  .hours tr:last-child td{border-bottom:none}
-  .contact-line{margin-bottom:16px;color:var(--muted)}
-  .contact-line strong{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--copper);margin-bottom:3px}
-  .contact-line a{color:var(--clay);font-weight:700}
-  .contact-line a:hover{color:var(--copper)}
-
-  footer{background:var(--ink);color:#a8a29e;padding:48px 0 30px;font-size:14.5px}
-  .footer-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.12)}
-  .footer-brand{max-width:340px}
-  .footer-brand .logo{color:#fff}
-  .footer-brand p{margin-top:10px}
-  .footer-col h4{color:#fff;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
-  .footer-col a{display:block;margin-bottom:8px;color:#d6d3d1}
-  .footer-col a:hover{color:#fbbf24}
-  .footer-bottom{padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-  .footer-bottom a{color:#fbbf24;font-weight:700}
-  .footer-bottom a:hover{text-decoration:underline}
-
-  @media (max-width: 900px){
-    .hero-grid,.feature-grid,.visit-grid{grid-template-columns:1fr;gap:36px}
-    .services-grid,.reviews-grid{grid-template-columns:repeat(2,1fr)}
-    .hero-img img{height:360px}
-    .feature-img img{height:300px}
-    .section{padding:64px 0}
-    .hero-grid{padding:56px 0}
-  }
-  @media (max-width: 620px){
-    .nav-links{display:none}
-    .services-grid,.reviews-grid,.feature-list{grid-template-columns:1fr}
-    .hero-badge{right:8px}
-    .btn{width:100%}
-    .hero-actions .btn{width:auto;flex:1 1 auto}
-  }
+:root{--ink:#2b1a12;--muted:#71584a;--bg:#fdf8f2;--card:#ffffff;--soft:#f7ead9;--line:#ecd9c3;--accent:#c65d21;--dark:#33190b;--shadow:rgba(198,93,33,.30);--headerbg:rgba(253,248,242,.94);--head:'Sora',sans-serif;--body:'Inter',sans-serif}
+.heroB{position:relative;padding:150px 0 130px;text-align:center;color:#fff;background-size:cover;background-position:center}
+.heroB::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(51,25,11,.62),rgba(51,25,11,.78))}
+.heroB .wrap{position:relative}
+.heroB h1{max-width:820px;margin:0 auto 20px}
+.heroB .lead{color:rgba(255,255,255,.9);margin:0 auto}
+.heroB .eyebrow{color:#ffb37a}
+.heroBtns{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:36px}
+.heroB .btn.ghost{color:#fff;border-color:rgba(255,255,255,.65)}
+.band{background:var(--dark);color:#fff;padding:52px 0}
+.band .stats b{color:#ffb37a}
+.band .stats span{color:rgba(255,255,255,.78)}
+.altrow{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:44px 0}
+.altrow img{border-radius:24px;height:380px;width:100%;object-fit:cover}
+.altrow:nth-child(even) img{order:2}
+@media(max-width:900px){.altrow{grid-template-columns:1fr;gap:26px}.altrow:nth-child(even) img{order:0}.heroB{padding:100px 0 90px}}
 </style>
 </head>
 <body>
+<header><div class="wrap nav">
+<a class="logo" href="./"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#c65d21"/><circle cx="24" cy="24" r="9" fill="#fdf8f2"/><path d="M24 2v7M24 39v7M2 24h7M39 24h7M8 8l5 5M35 35l5 5M40 8l-5 5M13 35l-5 5" stroke="#fdf8f2" stroke-width="3.4" stroke-linecap="round"/></svg><span>Desert Current</span></a>
+<nav class="navlinks"><a href="./" class=active>Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a></nav>
+<a class="btn" href="tel:+15205550186">Call (520) 555-0186</a>
+<button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></header>
 
-<header class="nav">
-  <div class="nav-inner">
-    <a href="#" class="logo"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="#b45309"/><path d="M17.6 6.5 10 17.5h4.6l-1.2 8 7.6-11h-4.6l1.2-8Z" fill="#fdf8f0"/><circle cx="16" cy="16" r="14.5" stroke="#78350f" stroke-width="1.5"/></svg>Desert <span>Current</span></a>
-    <nav aria-label="Main navigation">
-      <ul class="nav-links">
-        <li><a href="#services">Services</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#reviews">Reviews</a></li>
-        <li><a href="#visit">Contact</a></li>
-      </ul>
-    </nav>
-    <a href="tel:+15205550186" class="btn btn-copper nav-cta">Call (520) 555-0186</a>
-  </div>
-</header>
+<div class="heroB" style="background-image:url('https://images.unsplash.com/photo-1613665813446-82a78c468a1d?q=80&w=1600&auto=format&fit=crop')"><div class="wrap">
+<span class="eyebrow rv">Licensed Electricians · Tucson, AZ</span>
+<h1 class="rv">Bright, safe, and ready for the desert sun.</h1><p class="lead rv">Desert Current Electric powers Tucson homes — from solar-ready panels and smart home wiring to outdoor lighting that makes summer evenings worth staying outside for.</p>
+<div class="heroBtns rv"><a class="btn" href="tel:+15205550186">Call (520) 555-0186</a>
+<a class="btn ghost" href="services/">See Services &amp; Prices</a></div>
+<p class="rv" style="margin-top:26px;font-weight:700"><span style="color:#ffb37a;letter-spacing:2px">★★★★★</span> 4.9 · 600+ reviews · Same-day service</p>
+</div></div>
+<div class="band"><div class="wrap"><div class="stats">
+<div><b data-count="12">0</b><span>Years serving Tucson</span></div>
+<div><b data-count="4.9">0</b><span>Average rating</span></div>
+<div><b data-count="600" data-suffix="+">0</b><span>Five-star reviews</span></div>
+<div><b>24/7</b><span>Emergency service</span></div></div></div></div>
+<section><div class="wrap"><span class="eyebrow rv">What we do</span>
+<h2 class="rv">Popular services, priced up front.</h2><div class="altrow"><img class="rv" src="https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?q=80&w=1600&auto=format&fit=crop" alt="Solar-Ready Panel Upgrades in Tucson, AZ">
+<div class="rv"><span class="eyebrow">Solar-Ready Panel Upgrades</span><h2>$1,950 starting</h2>
+<p class="lead" style="margin-top:16px">Tucson sun means solar — and solar needs a panel that can handle it. We upgrade to 200-amp solar-ready service, permitted and inspected.</p>
+<p style="margin-top:26px"><a class="btn" href="contact/">Book this service →</a></p></div></div><div class="altrow"><img class="rv" src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?q=80&w=1600&auto=format&fit=crop" alt="Smart Home Wiring in Tucson, AZ">
+<div class="rv"><span class="eyebrow">Smart Home Wiring</span><h2>$175 starting</h2>
+<p class="lead" style="margin-top:16px">Smart switches, thermostats, doorbells, and whole-home automation — wired cleanly and set up so everything just works.</p>
+<p style="margin-top:26px"><a class="btn" href="contact/">Book this service →</a></p></div></div><div class="altrow"><img class="rv" src="https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?q=80&w=1600&auto=format&fit=crop" alt="Outdoor & Landscape Lighting in Tucson, AZ">
+<div class="rv"><span class="eyebrow">Outdoor & Landscape Lighting</span><h2>$650 starting</h2>
+<p class="lead" style="margin-top:16px">Path lights, patio lighting, and security floods that stand up to desert heat — and make your yard usable after dark.</p>
+<p style="margin-top:26px"><a class="btn" href="contact/">Book this service →</a></p></div></div>
+<p class="rv" style="text-align:center;margin-top:20px"><a class="btn ghost" href="services/">View all services &amp; prices →</a></p></div></section>
+<section style="background:var(--soft)"><div class="wrap">
+<span class="eyebrow rv">How it works</span><h2 class="rv" style="margin-bottom:44px">Easy from first call to final inspection.</h2>
+<div class="steps"><div class="step rv"><div class="num">1</div><h3>Call or book online</h3><p>Tell us what is happening. A licensed electrician — not a call centre — confirms your appointment and arrival window.</p></div><div class="step rv"><div class="num">2</div><h3>Flat-rate quote first</h3><p>We inspect, explain your options in plain English, and quote the exact price in writing before any work starts.</p></div><div class="step rv"><div class="num">3</div><h3>Done, inspected, warrantied</h3><p>We complete the work to code, handle permits and inspections, clean up, and back it with our written warranty.</p></div></div></div></section>
+<section><div class="wrap"><div class="split">
+<div class="rv"><span class="eyebrow">About Desert Current</span>
+<h2>Tucson electricians who plan for the sun.</h2>
+<p class="lead" style="margin-top:18px">We started Desert Current in 2014 because Tucson homes deserve electricians who understand the desert — the heat, the monsoon storms, and the solar panels on half the roofs in town.</p>
+<ul class="checks"><li>Licensed Arizona electricians</li><li>Flat-rate written quotes</li>
+<li>Solar-ready expertise</li><li>3-year warranty on every install</li></ul>
+<p style="margin-top:28px"><a class="btn" href="about/">Our story →</a></p></div>
+<img class="rv" src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=1600&auto=format&fit=crop" alt="Desert landscape near Tucson, AZ">
+</div></div></section>
+<section style="background:var(--soft)"><div class="wrap">
+<span class="eyebrow rv">Review wall</span>
+<h2 class="rv">Tucson homeowners trust Desert Current.</h2>
+<p class="lead rv" style="margin:16px 0 44px">Rated 4.9 out of 5 from more than 600+ reviews.</p>
+<div class="grid3"><div class="review rv"><div class="stars">★★★★★</div>
+<p>“They upgraded our panel and pre-wired for solar in one day. When the solar company arrived, everything was ready. Brilliant planning.”</p><div class="who"><div class="avatar">D</div>
+<div><strong>David</strong><small>Oro Valley · Panel upgrade</small></div></div></div><div class="review rv"><div class="stars">★★★★★</div>
+<p>“Landscape lighting transformed our backyard — we eat outside almost every night now. The crew was careful, tidy, and fast.”</p><div class="who"><div class="avatar">S</div>
+<div><strong>Sofia</strong><small>Catalina Foothills · Outdoor lighting</small></div></div></div><div class="review rv"><div class="stars">★★★★★</div>
+<p>“Honest inspection before we bought our house — they found two real issues and told us the rest was fine. No upselling at all.”</p><div class="who"><div class="avatar">T</div>
+<div><strong>Tom</strong><small>Sam Hughes · Safety inspection</small></div></div></div><div class="review rv"><div class="stars">★★★★★</div>
+<p>“Charger installed in half a day, permit handled, and they showed me how to schedule charging for off-peak rates. Excellent.”</p><div class="who"><div class="avatar">M</div>
+<div><strong>Maria</strong><small>Marana · EV charger</small></div></div></div><div class="review rv"><div class="stars">★★★★★</div>
+<p>“Smart switches and thermostat wired through the whole house. Everything just works, and the app setup was done for us.”</p><div class="who"><div class="avatar">G</div>
+<div><strong>Greg</strong><small>Vail · Smart home</small></div></div></div><div class="review rv"><div class="stars">★★★★★</div>
+<p>“Three ceiling fans and a dedicated circuit for our mini-split before the June heat. On time, fair price, zero mess.”</p><div class="who"><div class="avatar">A</div>
+<div><strong>Anne</strong><small>Tucson · Ceiling fans</small></div></div></div></div></div></section>
+<section><div class="wrap"><span class="eyebrow rv">Questions</span>
+<h2 class="rv" style="margin-bottom:40px">Good to know</h2><details class="faq rv"><summary>What makes a panel "solar-ready"?</summary><p>A 200-amp panel with space and busbar capacity for a solar backfeed breaker, so your solar install later needs no second panel swap. We size it for your roof and future battery plans.</p></details><details class="faq rv"><summary>Do you install EV chargers for all makes?</summary><p>Yes — Tesla, Ford, Rivian, Hyundai, and every other EV. Dedicated circuit, permit, and inspection included, most jobs done in half a day.</p></details><details class="faq rv"><summary>How long does a safety inspection take?</summary><p>About 90 minutes for a typical home. You get a written report with photos, prioritised fixes, and flat-rate prices — no pressure to book the repairs with us.</p></details><details class="faq rv"><summary>Is your work warrantied?</summary><p>Every install carries a 3-year warranty, and all work is done by licensed Arizona journeymen, permitted where required.</p></details><details class="faq rv"><summary>Can you help before monsoon season?</summary><p>Yes — surge protection, panel checks, and outdoor lighting repairs are our most-booked pre-monsoon services. Same-day slots are usually available.</p></details></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="cta rv">
+<span class="eyebrow" style="color:#fff;opacity:.85">Free estimates · Same-day service</span>
+<h2>Need an electrician in Tucson?</h2>
+<p>Call now or book online. Flat-rate written quotes, licensed crews, and work backed by warranty — serving Tucson, Oro Valley, Marana, Catalina Foothills, and Vail.</p>
+<div class="heroBtns" style="justify-content:center">
+<a class="btn" href="tel:+15205550186">Call (520) 555-0186</a>
+<a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.6)" href="contact/">Book Online →</a></div>
+</div></div></section>
+<footer><div class="wrap">
+<div class="fgrid">
+<div><a class="logo" href="./"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#c65d21"/><circle cx="24" cy="24" r="9" fill="#fdf8f2"/><path d="M24 2v7M24 39v7M2 24h7M39 24h7M8 8l5 5M35 35l5 5M40 8l-5 5M13 35l-5 5" stroke="#fdf8f2" stroke-width="3.4" stroke-linecap="round"/></svg><span>Desert Current</span></a>
+<p style="margin-top:18px">Desert Current Electric powers Tucson homes — from solar-ready panels and smart home wiring to outdoor lighting that makes summer evenings worth staying outside for.</p></div>
+<div><h4>Pages</h4><ul><li><a href="./">Home</a></li><li><a href="about/">About</a></li><li><a href="services/">Services</a></li><li><a href="reviews/">Reviews</a></li><li><a href="contact/">Contact</a></li></ul></div>
+<div><h4>Services</h4><ul><li><a href="services/">Solar-Ready Panel Upgrades</a></li><li><a href="services/">Smart Home Wiring</a></li><li><a href="services/">Outdoor & Landscape Lighting</a></li><li><a href="services/">Ceiling Fans & Cooling Circuits</a></li></ul></div>
+<div><h4>Contact &amp; Hours</h4><ul>
+<li><a href="tel:+15205550186">(520) 555-0186</a></li>
+<li><a href="mailto:hello@desertcurrent.com">hello@desertcurrent.com</a></li>
+<li>4020 East Speedway Boulevard, Tucson, AZ 85716</li><li>Monday – Friday: 7:30 AM – 5:30 PM</li><li>Saturday: 8:00 AM – 3:00 PM</li><li>Sunday: Closed</li>
+<li>Serving Tucson, Oro Valley, Marana, Catalina Foothills, and Vail</li></ul></div>
+</div>
+<div class="fbottom"><span>© 2026 Desert Current Electric, Tucson, AZ. All rights reserved.</span>
+<span>AZ ROC #324117 · Bonded & insured</span><span>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></span></div>
+</div></footer>
+<div class="mobilebar"><a href="tel:+15205550186">Call Now</a><a class="alt" href="contact/">Book Online</a></div>
 
-<section class="hero">
-  <div class="wrap">
-    <div class="hero-grid">
-      <div>
-        <p class="eyebrow">Licensed Electricians &middot; Tucson, AZ</p>
-        <h1>Bright, safe, and ready for the desert sun.</h1>
-        <p>Desert Current Electric powers Tucson homes — from solar-ready panels and smart home wiring to outdoor lighting that makes summer evenings worth staying outside for.</p>
-        <div class="hero-actions">
-          <a href="tel:+15205550186" class="btn btn-copper">Call (520) 555-0186</a>
-          <a href="#services" class="btn btn-outline">See Services &amp; Prices</a>
-        </div>
-        <div class="hero-stats">
-          <div><strong>12 yrs</strong><span>Serving Tucson</span></div>
-          <div><strong>4.9 rating</strong><span>600+ reviews</span></div>
-          <div><strong>Same-day</strong><span>Service available</span></div>
-        </div>
-      </div>
-      <div class="hero-img">
-        <img src="https://images.unsplash.com/photo-1613665813446-82a78c468a1d?q=80&w=1200&auto=format&fit=crop" alt="Desert Current electrician installing a new electrical panel" loading="lazy">
-        <div class="hero-badge"><b>ROC #324117</b><span>Licensed &middot; Bonded &middot; Insured</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="services" class="section" style="padding-top:40px">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Services &amp; Upfront Pricing</p>
-      <h2>Honest work, quoted before we start.</h2>
-      <p>Flat-rate pricing in writing, permits handled for you, and a 3-year warranty on every install. No surprises, ever.</p>
-    </div>
-    <div class="services-grid">
-      <article class="service">
-        <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 11-13h-8l1-7Z"/></svg></div>
-        <h3>Solar-Ready Panel Upgrades</h3>
-        <p>Tucson sun means solar — and solar needs a panel that can handle it. We upgrade to 200-amp solar-ready service, permitted and inspected.</p>
-        <span class="price">$1,950 <small>starting</small></span>
-      </article>
-      <article class="service">
-        <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg></div>
-        <h3>Smart Home Wiring</h3>
-        <p>Smart switches, thermostats, doorbells, and whole-home automation — wired cleanly and set up so everything just works.</p>
-        <span class="price">$175 <small>starting</small></span>
-      </article>
-      <article class="service">
-        <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.4 1 2.3h6c0-.9.4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg></div>
-        <h3>Outdoor &amp; Landscape Lighting</h3>
-        <p>Path lights, patio lighting, and security floods that stand up to desert heat — and make your yard usable after dark.</p>
-        <span class="price">$650 <small>starting</small></span>
-      </article>
-      <article class="service">
-        <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></div>
-        <h3>Ceiling Fans &amp; Cooling Circuits</h3>
-        <p>Ceiling fans in every room, dedicated circuits for mini-splits and swamp coolers — installed to keep your home comfortable all summer.</p>
-        <span class="price">$185 <small>starting</small></span>
-      </article>
-      <article class="service">
-        <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 9V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/><path d="M14 9h6l-3 4h4l-6 6v-6h-3l4-4Z"/></svg></div>
-        <h3>EV Charger Installation</h3>
-        <p>Level 2 chargers for every EV make, on a dedicated circuit with permit and inspection — most installs finished in half a day.</p>
-        <span class="price">$850 <small>starting</small></span>
-      </article>
-      <article class="service">
-        <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div>
-        <h3>Safety Inspections &amp; Repairs</h3>
-        <p>Buying a home or worried about old wiring? Our full electrical inspection checks every circuit, outlet, and panel — with a written report.</p>
-        <span class="price">$129 <small>flat rate</small></span>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="about" class="section feature">
-  <div class="wrap">
-    <div class="feature-grid">
-      <div class="feature-img">
-        <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1200&auto=format&fit=crop" alt="Solar panels under the Arizona sun" loading="lazy">
-      </div>
-      <div class="feature-copy">
-        <p class="eyebrow">About Desert Current</p>
-        <h2 style="font-size:clamp(28px,3.8vw,38px);margin-bottom:16px">Tucson electricians who plan for the sun.</h2>
-        <p>We started Desert Current in 2014 because Tucson homes deserve electricians who understand the desert — the heat, the monsoon storms, and the solar panels on half the roofs in town.</p>
-        <p>Every job is done by a licensed journeyman, permitted where required, and backed by a 3-year warranty. We show up on time, explain the work in plain English, and clean up before we leave.</p>
-        <div class="feature-list">
-          <span>Licensed AZ electricians</span>
-          <span>Flat-rate written quotes</span>
-          <span>Solar-ready expertise</span>
-          <span>3-year warranty</span>
-          <span>Same-day service</span>
-          <span>Background-checked crew</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="reviews" class="section">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Customer Reviews</p>
-      <h2>Tucson homeowners trust Desert Current.</h2>
-      <p>Rated 4.9 out of 5 from more than 600 reviews across Google and Yelp.</p>
-    </div>
-    <div class="reviews-grid">
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p>&ldquo;They upgraded our panel and pre-wired for solar in one day. When the solar company arrived, everything was ready. Brilliant planning.&rdquo;</p>
-        <cite>David <span>Oro Valley &middot; Panel upgrade</span></cite>
-      </article>
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p>&ldquo;Landscape lighting transformed our backyard — we eat outside almost every night now. The crew was careful, tidy, and fast.&rdquo;</p>
-        <cite>Sofia <span>Catalina Foothills &middot; Outdoor lighting</span></cite>
-      </article>
-      <article class="review">
-        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p>&ldquo;Honest inspection before we bought our house — they found two real issues and told us the rest was fine. No upselling at all.&rdquo;</p>
-        <cite>Tom <span>Sam Hughes &middot; Safety inspection</span></cite>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="section" style="padding-top:0">
-  <div class="wrap">
-    <div class="cta">
-      <div class="wrap">
-        <p class="eyebrow" style="color:#fcd34d">Ready to get started?</p>
-        <h2>Let's power your home right.</h2>
-        <p>Call for a free estimate on panel upgrades, EV chargers, and lighting projects — or book a same-day repair across the Tucson metro.</p>
-        <div class="cta-actions">
-          <a href="tel:+15205550186" class="btn btn-copper">Call (520) 555-0186</a>
-          <a href="mailto:hello@desertcurrent.com" class="btn btn-outline">Email Us</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="visit" class="section" style="padding-top:0">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Visit &amp; Contact</p>
-      <h2>Find us on Speedway Boulevard.</h2>
-    </div>
-    <div class="visit-grid">
-      <div class="visit-card">
-        <h3>Office Hours</h3>
-        <table class="hours">
-          <tr><td>Monday – Friday</td><td>7:30 AM – 5:30 PM</td></tr>
-          <tr><td>Saturday</td><td>8:00 AM – 3:00 PM</td></tr>
-          <tr><td>Sunday</td><td>Closed</td></tr>
-          <tr><td>Emergencies</td><td>24 hours, 7 days</td></tr>
-        </table>
-        <p style="margin-top:18px;color:var(--muted);font-size:15px">Serving Tucson, Oro Valley, Marana, Catalina Foothills, and Vail.</p>
-      </div>
-      <div class="visit-card">
-        <h3>Location &amp; Contact</h3>
-        <p class="contact-line"><strong>Address</strong>4020 East Speedway Boulevard<br>Tucson, AZ 85716</p>
-        <p class="contact-line"><strong>Phone</strong><a href="tel:+15205550186">(520) 555-0186</a></p>
-        <p class="contact-line"><strong>Email</strong><a href="mailto:hello@desertcurrent.com">hello@desertcurrent.com</a></p>
-        <p class="contact-line" style="margin-bottom:0"><strong>License</strong>AZ ROC #324117 &middot; Bonded &amp; insured</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a href="#" class="logo"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="#b45309"/><path d="M17.6 6.5 10 17.5h4.6l-1.2 8 7.6-11h-4.6l1.2-8Z" fill="#fdf8f0"/></svg>Desert <span>Current</span></a>
-        <p>Licensed electricians serving Tucson and the surrounding desert since 2014 — solar-ready, smart-home savvy, and honest about price.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Services</h4>
-        <a href="#services">Panel Upgrades</a>
-        <a href="#services">EV Chargers</a>
-        <a href="#services">Smart Home</a>
-        <a href="#services">Outdoor Lighting</a>
-      </div>
-      <div class="footer-col">
-        <h4>Contact</h4>
-        <a href="tel:+15205550186">(520) 555-0186</a>
-        <a href="mailto:hello@desertcurrent.com">hello@desertcurrent.com</a>
-        <a href="#visit">4020 E Speedway Blvd, Tucson</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>&copy; 2026 Desert Current Electric, Tucson, AZ. All rights reserved.</span>
-      <span>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></span>
-    </div>
-  </div>
-</footer>
-
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const hdr=document.querySelector('header');
+addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>10),{passive:true});
+document.querySelector('.burger').addEventListener('click',()=>document.querySelector('.navlinks').classList.toggle('open'));
+document.querySelectorAll('[data-count]').forEach(el=>{
+  const target=parseFloat(el.dataset.count),dec=el.dataset.count.includes('.')?1:0,suf=el.dataset.suffix||'';
+  const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.disconnect();
+    const t0=performance.now();const tick=t=>{const p=Math.min((t-t0)/1400,1);el.textContent=(target*(1-Math.pow(1-p,3))).toFixed(dec)+suf;if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}),{threshold:.4});
+  cio.observe(el)});
+document.querySelectorAll('details.faq').forEach(d=>d.addEventListener('toggle',()=>{
+  if(d.open)document.querySelectorAll('details.faq').forEach(o=>{if(o!==d)o.open=false})}));
+const form=document.querySelector('form.quote');
+if(form)form.addEventListener('submit',e=>{e.preventDefault();form.innerHTML='<div class="thanks"><h3>Thank you — request received.</h3><p>We will call you back within one business hour to confirm details and book your visit.</p></div>'});
+</script>
 </body>
 </html>

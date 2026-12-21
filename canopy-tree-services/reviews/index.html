@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reviews — Canopy Tree Services, Atlanta, GA</title>
+<meta name="description" content="Canopy Tree Services — tree service in Atlanta, GA. Canopy Tree Services cares for the oaks, pines and magnolias that make Atlanta the city in a forest — pruning, removal, cabling and plant health care.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+.wrap{width:min(94%,1680px);margin:0 auto}
+h1,h2,h3{font-family:var(--head);line-height:1.12;font-weight:600}
+h1{font-size:clamp(2.6rem,5.2vw,4.6rem)}h2{font-size:clamp(2rem,3.6vw,3.1rem)}h3{font-size:1.35rem}
+.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:.78rem;font-weight:700;color:var(--acc)}
+.btn{display:inline-flex;align-items:center;gap:.55rem;background:var(--btn);color:#fff;padding:1rem 1.9rem;border-radius:999px;font-weight:700;transition:.3s;box-shadow:0 12px 28px -10px var(--btn)}
+.btn:hover{transform:translateY(-3px);filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.stars{color:#f2a81d;letter-spacing:.15em}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+header{position:sticky;top:0;z-index:60;transition:.3s}
+header.scrolled{box-shadow:0 10px 34px -14px rgba(0,0,0,.35)}
+.logo{display:flex;align-items:center;gap:.8rem;font-family:var(--head);font-size:1.3rem;font-weight:700}
+.logo svg{width:46px;height:46px;flex:none}
+nav.main{display:flex;gap:2.2rem;font-weight:600}
+nav.main a{padding:.4rem 0;position:relative}
+nav.main a.active{color:var(--acc)}
+nav.main a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--acc);transition:.3s}
+nav.main a:hover::after,nav.main a.active::after{width:100%}
+.burger{display:none;background:none;border:0;font-size:1.7rem;cursor:pointer;color:inherit}
+.mnav{display:none}
+section{padding:clamp(4rem,7vw,7rem) 0}
+.sec-head{max-width:820px;margin-bottom:3rem}.sec-head p{margin-top:1rem;font-size:1.12rem;color:var(--mut)}
+.grid{display:grid;gap:1.6rem}
+.card{background:#fff;border-radius:20px;padding:2.2rem;transition:.35s;border:1px solid rgba(0,0,0,.05)}
+.card:hover{transform:translateY(-6px);box-shadow:0 26px 44px -22px rgba(0,0,0,.28)}
+.price{font-family:var(--head);font-size:2rem;color:var(--acc)}
+.price small{font-size:.85rem;color:var(--mut);font-family:var(--body)}
+.trust{display:flex;flex-wrap:wrap;gap:1rem 3rem;justify-content:space-between;font-weight:700}
+.trust span{display:flex;gap:.6rem;align-items:center}.trust i{color:var(--acc);font-style:normal}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.step{background:var(--soft);border-radius:20px;padding:2.2rem}
+.step b{font-family:var(--head);font-size:2.6rem;color:var(--acc);display:block}
+.rev-card{background:#fff;border-radius:20px;padding:2rem;border:1px solid rgba(0,0,0,.05);transition:.35s}
+.rev-card:hover{transform:translateY(-5px);box-shadow:0 24px 40px -22px rgba(0,0,0,.25)}
+.who{display:flex;gap:.9rem;align-items:center;margin-top:1.3rem}
+.avatar{width:48px;height:48px;border-radius:50%;background:var(--btn);color:#fff;display:grid;place-items:center;font-weight:800;flex:none}
+.who small{display:block;color:var(--mut)}
+.cta{background:var(--deep);color:#fff;border-radius:28px;padding:clamp(2.6rem,5vw,4.5rem);display:flex;flex-wrap:wrap;gap:2rem;align-items:center;justify-content:space-between}
+.faq{border-bottom:1px solid rgba(0,0,0,.1)}
+.faq button{width:100%;background:none;border:0;text-align:left;font:inherit;font-weight:700;font-size:1.12rem;padding:1.3rem 0;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink)}
+.faq .ans{max-height:0;overflow:hidden;transition:max-height .45s ease;color:var(--mut)}
+.faq.open .ans{max-height:260px;padding-bottom:1.3rem}
+footer{background:var(--deep);color:#e8f0ea;padding:4.5rem 0 0}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:2.6rem}
+footer h4{font-family:var(--head);margin-bottom:1.1rem;color:#fff}
+footer li{list-style:none;margin:.55rem 0}footer a:hover{color:var(--acc2)}
+.credit{border-top:1px solid rgba(255,255,255,.14);margin-top:3.2rem;padding:1.4rem 0;display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:space-between;font-size:.92rem}
+.credit a{color:var(--acc2);font-weight:700}
+.mbar{display:none}
+form.cform{display:grid;gap:1.1rem}
+form.cform label{font-weight:700;font-size:.95rem;display:grid;gap:.45rem}
+form.cform input,form.cform select,form.cform textarea{font:inherit;padding:.95rem 1.1rem;border:1.5px solid rgba(0,0,0,.16);border-radius:14px;background:#fff;width:100%}
+form.cform input:focus,form.cform select:focus,form.cform textarea:focus{outline:2px solid var(--acc);border-color:transparent}
+.thanks{background:var(--soft);border-radius:18px;padding:2.2rem}
+.pagehero{padding:clamp(3.5rem,6vw,6rem) 0 clamp(2.5rem,4vw,4rem)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem;text-align:center}
+.stats b{font-family:var(--head);font-size:clamp(2.2rem,4vw,3.4rem);display:block;color:var(--acc)}
+.check li{list-style:none;padding:.7rem 0 .7rem 2.2rem;position:relative;font-size:1.06rem}
+.check li::before{content:"✓";position:absolute;left:0;top:.55rem;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--btn);color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800}
+@media(max-width:900px){
+ nav.main{display:none}.burger{display:block}
+ .mnav{display:none;flex-direction:column;gap:0;padding:1rem 3%;background:var(--bg)}
+ .mnav.open{display:flex}.mnav a{padding:.95rem 0;border-bottom:1px solid rgba(0,0,0,.08);font-weight:700}
+ .steps,.stats{grid-template-columns:1fr 1fr}.fgrid{grid-template-columns:1fr 1fr}
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;background:var(--deep);padding:.7rem 3%;gap:.8rem}
+ .mbar a{flex:1;text-align:center;padding:.85rem;border-radius:999px;font-weight:800;background:var(--btn);color:#fff}
+ .mbar a:last-child{background:#fff;color:var(--deep)}
+ body{padding-bottom:74px}
+}
+@media(max-width:560px){.steps,.stats,.fgrid{grid-template-columns:1fr}.trust{justify-content:flex-start}}
+:root{--head:'Cormorant Garamond',serif;--body:'Jost',sans-serif;--ink:#12291e;--mut:#5c6f63;--bg:#fdfcf8;--soft:#f1f4ec;--deep:#0a2e1f;--acc:#a8822f;--acc2:#e9d8a6;--btn:linear-gradient(135deg,#c9a24b,#a8822f)}
+body{font-size:1.06rem}
+header{background:rgba(10,46,31,.92);backdrop-filter:blur(8px);color:#f3efe2}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:2rem;padding:1.05rem 0}
+header .btn{box-shadow:none}
+.hero{position:relative;padding:0;color:#fff}
+.hero>img{width:100%;height:min(92vh,820px);object-fit:cover}
+.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,30,20,.45),rgba(6,30,20,.72));display:flex;align-items:center}
+.hero .inner{text-align:center;max-width:min(94%,1680px);margin:0 auto}
+.hero h1{font-size:clamp(3rem,6.4vw,5.6rem)}
+.hero p.lead{font-size:1.28rem;margin:1.6rem auto 2.4rem;max-width:44rem;color:#eef2e6}
+.hero .btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.hero .btn.ghost{color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.hero .btn.ghost:hover{background:#fff;color:var(--deep)}
+.statsband{background:var(--deep);color:#fff;padding:3.2rem 0}
+.statsband .stats b{color:var(--acc2)}
+.rows{display:grid;gap:clamp(3rem,6vw,5.5rem)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.row:nth-child(even) img{order:2}
+.row img{border-radius:24px;height:440px;width:100%;object-fit:cover}
+.row p{color:var(--mut);margin:1rem 0 1.4rem;font-size:1.1rem}
+.rev-grid{grid-template-columns:repeat(3,1fr)}
+.pagehero{background:var(--deep);color:#fff}
+.pagehero p{color:#dfe8da;max-width:46rem;margin-top:1.1rem;font-size:1.15rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.split img{border-radius:24px;height:100%;min-height:400px;width:100%;object-fit:cover}
+@media(max-width:1000px){.row,.split{grid-template-columns:1fr}.row:nth-child(even) img{order:0}.rev-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.rev-grid{grid-template-columns:1fr}}
+</style></head><body>
+<header><div class="wrap hbar">
+<a class="logo" href="../"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14532d"/><stop offset="1" stop-color="#0a2e1f"/></linearGradient></defs><circle cx="24" cy="24" r="23" fill="url(#lgB)"/><circle cx="24" cy="24" r="20.5" fill="none" stroke="#c9a24b" stroke-width="1.4"/><path d="M24 11c6 3.5 9 8 9 13a9 9 0 1 1-18 0c0-5 3-9.5 9-13z" fill="#e9d8a6"/><path d="M24 20v15M24 26l-4.5-3.5M24 29l4.5-3.5" stroke="#0a2e1f" stroke-width="1.8" stroke-linecap="round" fill="none"/></svg><span>Canopy Tree Services</span></a>
+<nav class="main"><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/" class=active>Reviews</a><a href="../contact/">Contact</a></nav>
+<a class="btn" href="tel:+14705550356">Call (470) 555-0356</a>
+<button class="burger" aria-label="Menu">☰</button></div>
+<nav class="mnav"><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/" class=active>Reviews</a><a href="../contact/">Contact</a><a href="tel:+14705550356">Call (470) 555-0356</a></nav></header><div class="pagehero"><div class="wrap"><p class="eyebrow" style="color:var(--acc2)">Customer Reviews</p><h1 style="margin-top:.8rem">Atlanta customers rate us 4.9 out of 5.</h1><p>Based on 610+ verified reviews from local customers across Buckhead, Midtown, Decatur, Sandy Springs, Brookhaven, Virginia-Highland, Druid Hills and greater Atlanta.</p></div></div><section style="padding-top:1rem"><div class="wrap">
+<div class="rv" style="text-align:center;margin-bottom:3rem"><span class="stars">★★★★★</span>
+<p style="font-family:var(--head);font-size:3rem;line-height:1.1">4.9 / 5</p>
+<p style="color:var(--mut)">from 610+ verified local reviews</p></div>
+<div class="grid rev-grid"><article class="rev-card rv"><span class="stars">★★★★★</span><p style="margin-top:.9rem">“They cabled our 80-year-old oak instead of removing it. Two storms later it is still standing strong.”</p><div class="who"><span class="avatar">PW</span><span><b>Patricia W.</b><small>Buckhead · Cabling & Bracing</small></span></div></article><article class="rev-card rv"><span class="stars">★★★★★</span><p style="margin-top:.9rem">“Crane removal over our house was flawless — and the crew left the garden untouched.”</p><div class="who"><span class="avatar">JO</span><span><b>James O.</b><small>Decatur · Tree Removal</small></span></div></article><article class="rev-card rv"><span class="stars">★★★★★</span><p style="margin-top:.9rem">“Fair price, written estimate, and they actually showed up when they said they would.”</p><div class="who"><span class="avatar">NF</span><span><b>Nicole F.</b><small>Midtown · Crown Pruning</small></span></div></article><article class="rev-card rv"><span class="stars">★★★★★</span><p style="margin-top:.9rem">“Our magnolia went from thinning and yellow to full and glossy in one season of their care program.”</p><div class="who"><span class="avatar">RT</span><span><b>Robert T.</b><small>Virginia-Highland · Plant Health Care</small></span></div></article><article class="rev-card rv"><span class="stars">★★★★★</span><p style="margin-top:.9rem">“Stump and roots gone, bed replanted the same weekend. You cannot tell a tree was ever there.”</p><div class="who"><span class="avatar">AM</span><span><b>Angela M.</b><small>Sandy Springs · Stump Removal</small></span></div></article><article class="rev-card rv"><span class="stars">★★★★★</span><p style="margin-top:.9rem">“Cleared our lot for building while saving every healthy oak. The builder was impressed too.”</p><div class="who"><span class="avatar">DK</span><span><b>David K.</b><small>Brookhaven · Lot Clearing</small></span></div></article></div></div></section><section style="padding-top:0"><div class="wrap"><div class="cta rv">
+<div><p class="eyebrow" style="color:var(--acc2)">Free estimates</p>
+<h2 style="margin-top:.6rem">Ready when you are.</h2>
+<p style="margin-top:.8rem;color:#d7e4d8;max-width:34rem">Call Canopy Tree Services today for a free estimate and honest advice — no pressure, no obligation.</p></div>
+<div style="display:flex;gap:1rem;flex-wrap:wrap"><a class="btn" href="tel:+14705550356">Call (470) 555-0356</a>
+<a class="btn ghost" style="color:#fff;box-shadow:inset 0 0 0 2px #fff" href="../contact/">Request estimate →</a></div>
+</div></div></section><footer><div class="wrap"><div class="fgrid">
+<div><a class="logo" href="../" style="color:#fff"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14532d"/><stop offset="1" stop-color="#0a2e1f"/></linearGradient></defs><circle cx="24" cy="24" r="23" fill="url(#lgB)"/><circle cx="24" cy="24" r="20.5" fill="none" stroke="#c9a24b" stroke-width="1.4"/><path d="M24 11c6 3.5 9 8 9 13a9 9 0 1 1-18 0c0-5 3-9.5 9-13z" fill="#e9d8a6"/><path d="M24 20v15M24 26l-4.5-3.5M24 29l4.5-3.5" stroke="#0a2e1f" stroke-width="1.8" stroke-linecap="round" fill="none"/></svg><span>Canopy Tree Services</span></a>
+<p style="margin-top:1.2rem;color:#c4d6c8">Canopy Tree Services cares for the oaks, pines and magnolias that make Atlanta the city in a forest — pruning, removal, cabling and plant health care.</p>
+<p style="margin-top:1rem"><span class="stars">★★★★★</span> <b>4.9</b> from 610+ reviews</p></div>
+<div><h4>Pages</h4><ul><li><a href="../">Home</a></li><li><a href="../about/">About</a></li><li><a href="../services/">Services</a></li><li><a href="../reviews/">Reviews</a></li><li><a href="../contact/">Contact</a></li></ul></div>
+<div><h4>Services</h4><ul><li><a href="../services/">Crown Pruning</a></li><li><a href="../services/">Tree Removal</a></li><li><a href="../services/">Cabling & Bracing</a></li><li><a href="../services/">Stump Removal</a></li></ul></div>
+<div><h4>Contact</h4><ul>
+<li><a href="tel:+14705550356">(470) 555-0356</a></li>
+<li><a href="mailto:hello@canopytreeservices.com">hello@canopytreeservices.com</a></li>
+<li>1420 Peachtree Street NE, Suite 310<br>Atlanta, GA 30309</li><li>Mon–Sat · 7 AM – 7 PM</li></ul></div></div>
+<div class="credit"><span>© 2026 Canopy Tree Services, Atlanta, GA. All rights reserved.</span>
+<span>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></span></div></div></footer>
+<div class="mbar"><a href="tel:+14705550356">Call now</a><a href="../contact/">Free estimate</a></div><script>
+var hd=document.querySelector('header');addEventListener('scroll',function(){hd.classList.toggle('scrolled',scrollY>10)},{passive:true});
+var bg=document.querySelector('.burger'),mn=document.querySelector('.mnav');
+if(bg){bg.addEventListener('click',function(){mn.classList.toggle('open')})}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);var el=e.target,end=parseFloat(el.dataset.n),dec=(el.dataset.n.split('.')[1]||'').length,t0=null;
+function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1400,1);el.textContent=(end*p).toFixed(dec).replace(/\B(?=(\d{3})+(?!=\d))/g,',');if(p<1)requestAnimationFrame(step)}requestAnimationFrame(step)})},{threshold:.4});
+document.querySelectorAll('[data-n]').forEach(function(el){cio.observe(el)});
+document.querySelectorAll('.faq button').forEach(function(b){b.addEventListener('click',function(){var f=b.parentElement,o=f.classList.contains('open');document.querySelectorAll('.faq.open').forEach(function(x){x.classList.remove('open')});if(!o)f.classList.add('open')})});
+var fm=document.querySelector('form.cform');if(fm){fm.addEventListener('submit',function(e){e.preventDefault();fm.innerHTML='<div class="thanks"><h3>Thank you — request received.</h3><p>We reply the same business day, usually much faster. For anything urgent, call us now.</p></div>'})}
+</script></body></html>

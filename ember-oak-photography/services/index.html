@@ -1,0 +1,204 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Services &amp; Packages — Ember &amp; Oak Photography, Phoenix AZ</title>
+<meta name="description" content="Ember & Oak Photography — wedding and portrait photographer in Phoenix, Arizona. Warm, honest photos of your best days.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2b1d16;--terra:#c0562f;--terra2:#e07a45;--gold:#d9a441;--cream:#fdf6ee;--sand:#f6e8d8;--mut:#7a6558}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:Fraunces,serif;line-height:1.12;font-weight:600}
+h1{font-size:clamp(2.4rem,5.4vw,4rem)}h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin-bottom:.6rem}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+.wrap{max-width:min(94%,1680px);margin:0 auto;padding:0 24px}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:700;color:var(--terra);margin-bottom:.7rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(135deg,var(--terra),var(--terra2));color:#fff;
+padding:.95rem 1.9rem;border-radius:999px;font-weight:700;transition:.3s;box-shadow:0 10px 24px rgba(192,86,47,.3)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 32px rgba(192,86,47,.38)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink);box-shadow:none}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.utility{background:var(--ink);color:#f3e2d3;font-size:.85rem;padding:.5rem 0}
+.utility .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.utility a{font-weight:700;color:#fff}
+header{position:sticky;top:0;z-index:50;background:rgba(253,246,238,.94);backdrop-filter:blur(8px);transition:.3s}
+header.scrolled{box-shadow:0 8px 30px rgba(43,29,22,.14)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+.logo{display:flex;align-items:center;gap:.7rem}
+.logo .word{font-family:Fraunces,serif;font-size:1.35rem;font-weight:700;line-height:1.05}
+.logo .word small{display:block;font-family:Inter,sans-serif;font-size:.62rem;letter-spacing:.28em;text-transform:uppercase;color:var(--terra);font-weight:700}
+.nav-links{display:flex;gap:1.8rem;align-items:center;font-weight:600}
+.nav-links a{position:relative;padding:.3rem 0}
+.nav-links a:after{content:'';position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--terra);border-radius:2px;transition:.3s}
+.nav-links a:hover:after,.nav-links a.active:after{width:100%}
+.nav .btn{padding:.65rem 1.4rem}
+.nav-toggle{display:none;background:none;border:0;font-size:1.7rem;cursor:pointer;color:var(--ink)}
+section{padding:5.5rem 0}
+.hero{padding:4.5rem 0 5rem;background:radial-gradient(900px 500px at 85% 0%,var(--sand),transparent)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3.5rem;align-items:center}
+.hero p.lead{font-size:1.18rem;color:var(--mut);margin:1.2rem 0 2rem;max-width:34rem}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap}
+.hero-photo{position:relative}
+.hero-photo img{border-radius:26px;height:560px;width:100%;object-fit:cover;box-shadow:0 30px 60px rgba(43,29,22,.25)}
+.badge{position:absolute;left:-22px;bottom:28px;background:#fff;border-radius:18px;padding:1rem 1.3rem;box-shadow:0 18px 40px rgba(43,29,22,.2)}
+.badge b{font-family:Fraunces,serif;font-size:1.5rem}
+.stars{color:var(--gold);letter-spacing:.15em}
+.trust{background:var(--ink);color:#f6e8d8;padding:1.6rem 0}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;text-align:center}
+.trust b{display:block;font-family:Fraunces,serif;font-size:1.25rem;color:#fff}
+.trust span{font-size:.88rem;opacity:.85}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem;margin-top:2.6rem}
+.card{background:#fff;border-radius:22px;padding:2.2rem;box-shadow:0 12px 34px rgba(43,29,22,.08);transition:.35s;position:relative}
+.card:hover{transform:translateY(-8px);box-shadow:0 24px 48px rgba(43,29,22,.15)}
+.card .price{font-family:Fraunces,serif;font-size:2.3rem;color:var(--terra)}
+.card ul{list-style:none;margin:1.1rem 0 1.6rem;color:var(--mut)}
+.card li{padding:.35rem 0 .35rem 1.6rem;position:relative}
+.card li:before{content:'✓';position:absolute;left:0;color:var(--terra);font-weight:800}
+.pop{position:absolute;top:-14px;right:22px;background:var(--gold);color:var(--ink);font-size:.72rem;font-weight:800;
+letter-spacing:.1em;text-transform:uppercase;padding:.35rem .9rem;border-radius:999px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
+.split img{border-radius:24px;height:480px;width:100%;object-fit:cover;box-shadow:0 24px 50px rgba(43,29,22,.2)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem;margin-top:2.6rem}
+.step{background:var(--sand);border-radius:22px;padding:2.2rem;transition:.35s}
+.step:hover{transform:translateY(-6px)}
+.step .num{font-family:Fraunces,serif;font-size:2.6rem;color:var(--terra);opacity:.55}
+.rev{background:#fff;border-radius:22px;padding:2.2rem;box-shadow:0 12px 34px rgba(43,29,22,.08);transition:.35s}
+.rev:hover{transform:translateY(-6px)}
+.rev p{margin:.9rem 0 1.2rem;font-size:1.02rem}
+.who{display:flex;align-items:center;gap:.9rem}
+.avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--terra),var(--gold));
+color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-family:Fraunces,serif}
+.who small{display:block;color:var(--mut)}
+.cta{background:linear-gradient(135deg,var(--terra),#93391b);color:#fff;text-align:center;border-radius:30px;padding:4rem 2rem}
+.cta h2{color:#fff}.cta p{opacity:.92;max-width:36rem;margin:0 auto 2rem}
+.cta .btn{background:#fff;color:var(--terra)}
+.page-hero{padding:4.5rem 0 1rem;text-align:center}
+.page-hero p{color:var(--mut);max-width:38rem;margin:1rem auto 0;font-size:1.1rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;text-align:center;margin-top:3rem}
+.stat{background:#fff;border-radius:20px;padding:2rem 1rem;box-shadow:0 12px 30px rgba(43,29,22,.08)}
+.stat b{font-family:Fraunces,serif;font-size:2.4rem;color:var(--terra);display:block}
+.check{list-style:none;margin-top:1.2rem}
+.check li{padding:.5rem 0 .5rem 2rem;position:relative}
+.check li:before{content:'✓';position:absolute;left:0;top:.45rem;width:24px;height:24px;border-radius:50%;
+background:var(--sand);color:var(--terra);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.8rem}
+.faq{max-width:820px;margin:2.5rem auto 0}
+.faq-item{background:#fff;border-radius:16px;margin-bottom:1rem;box-shadow:0 8px 24px rgba(43,29,22,.07);overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1.3rem 1.6rem;font-size:1.05rem;font-weight:700;
+cursor:pointer;display:flex;justify-content:space-between;font-family:Inter,sans-serif;color:var(--ink)}
+.faq-a{max-height:0;overflow:hidden;transition:.4s;color:var(--mut);padding:0 1.6rem}
+.faq-item.open .faq-a{max-height:220px;padding:0 1.6rem 1.4rem}
+.faq-item.open .faq-q span{transform:rotate(45deg)}
+.faq-q span{transition:.3s;color:var(--terra);font-size:1.3rem}
+.form-card{background:#fff;border-radius:24px;padding:2.6rem;box-shadow:0 18px 44px rgba(43,29,22,.1)}
+label{font-weight:700;font-size:.9rem;display:block;margin:1.1rem 0 .4rem}
+input,select,textarea{width:100%;padding:.9rem 1.1rem;border:2px solid #ead9c8;border-radius:14px;font:inherit;background:var(--cream)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--terra)}
+.thanks{text-align:center;padding:2.5rem 1rem}
+.info-card{background:var(--ink);color:#f6e8d8;border-radius:24px;padding:2.6rem}
+.info-card h3{color:#fff;margin-bottom:1rem}
+.info-card p{margin:.7rem 0}.info-card a{color:var(--gold);font-weight:700}
+footer{background:var(--ink);color:#d8c3b2;padding:4.5rem 0 0;margin-top:2rem}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2.5rem;padding-bottom:3rem}
+footer h4{color:#fff;margin-bottom:1rem;font-family:Fraunces,serif}
+footer a{display:block;padding:.3rem 0;transition:.2s}footer a:hover{color:var(--gold)}
+footer .logo .word{color:#fff}
+.credit{border-top:1px solid rgba(255,255,255,.14);padding:1.4rem 0;text-align:center;font-size:.9rem}
+.credit a{display:inline;color:var(--gold);font-weight:700}
+.mobile-bar{display:none}
+.reveal{opacity:0;transform:translateY(28px);transition:.8s cubic-bezier(.2,.7,.3,1)}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+.hero-grid,.split{grid-template-columns:1fr}.grid3,.steps{grid-template-columns:1fr}
+.trust .wrap,.stats{grid-template-columns:repeat(2,1fr)}.foot{grid-template-columns:1fr 1fr}
+.hero-photo img{height:400px}.badge{left:14px}
+.nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--cream);flex-direction:column;
+padding:1.4rem;gap:1.1rem;box-shadow:0 20px 40px rgba(43,29,22,.15)}
+.nav-links.open{display:flex}.nav-toggle{display:block}.nav .btn{display:none}
+section{padding:3.5rem 0}
+.mobile-bar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;background:#fff;
+box-shadow:0 -8px 30px rgba(43,29,22,.18);padding:.7rem;gap:.7rem}
+.mobile-bar a{flex:1;text-align:center;padding:.85rem;border-radius:999px;font-weight:800}
+.mobile-bar .call{border:2px solid var(--terra);color:var(--terra)}
+.mobile-bar .book{background:linear-gradient(135deg,var(--terra),var(--terra2));color:#fff}
+body{padding-bottom:72px}}
+</style></head><body><div class="utility"><div class="wrap"><span>Wedding &amp; Portrait Photography · Phoenix, Arizona</span>
+<span>Mon–Fri 9 AM–5 PM · <a href="tel:+16025550125">(602) 555-0125</a></span></div></div>
+<header><div class="wrap nav">
+<a class="logo" href="../"><svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><defs>
+<linearGradient id="eog" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e07a45"/><stop offset="1" stop-color="#93391b"/></linearGradient></defs>
+<rect width="52" height="52" rx="15" fill="url(#eog)"/>
+<g fill="none" stroke="#fdf6ee" stroke-width="2.4" stroke-linecap="round">
+<circle cx="26" cy="26" r="10.5"/>
+<path d="M26 15.5 L31 24 M35.1 20.8 L30.5 30.5 M35.5 31.5 L26 33.5 M26 36.5 L21 28 M16.9 31.2 L21.5 21.5 M16.5 20.5 L26 18.5"/>
+</g><circle cx="26" cy="26" r="3.2" fill="#d9a441"/></svg><span class="word">Ember &amp; Oak<small>Photography · Phoenix</small></span></a>
+<nav class="nav-links"><a href="../">Home</a><a href="../about/">About</a><a href="../services/" class="active">Services</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a></nav>
+<a class="btn" href="../contact/">Book a Session →</a>
+<button class="nav-toggle" aria-label="Menu">☰</button></div></header>
+<section class="page-hero"><div class="wrap"><p class="eyebrow reveal">Services &amp; Packages</p>
+<h1 class="reveal">Simple packages,<br>no hidden fees.</h1>
+<p class="reveal">Every package includes an online gallery, high-resolution downloads, and printing rights.</p></div></section>
+<section style="padding-top:3rem"><div class="wrap"><div class="grid3" style="margin-top:0"><div class="card reveal">
+<h3>Portrait Session</h3><div class="price">$295</div><p>Perfect for individuals, couples &amp; families</p><ul><li>1-hour session at a location of your choice</li><li>40+ edited high-resolution photos</li><li>Online gallery to share &amp; download</li><li>Printing rights included</li><li>Gallery delivered in 7 days</li></ul>
+<a class="btn" href="../contact/">Book Portraits →</a></div><div class="card reveal"><span class="pop">Most Popular</span>
+<h3>Wedding Day</h3><div class="price">$2,400</div><p>Full-day coverage for your wedding</p><ul><li>8 hours of coverage, getting ready to send-off</li><li>Second photographer included</li><li>600+ edited high-resolution photos</li><li>Engagement session included</li><li>Online gallery &amp; printing rights</li><li>Sneak peek within 48 hours</li></ul>
+<a class="btn" href="../contact/">Book Your Wedding →</a></div><div class="card reveal">
+<h3>Engagement Session</h3><div class="price">$450</div><p>Celebrate the proposal in golden light</p><ul><li>90-minute session, two locations</li><li>75+ edited high-resolution photos</li><li>Online gallery to share &amp; download</li><li>Printing rights included</li><li>Perfect for save-the-dates</li></ul>
+<a class="btn" href="../contact/">Book Engagement →</a></div></div></div></section>
+<section style="background:var(--sand)"><div class="wrap split">
+<img class="reveal" src="https://images.unsplash.com/photo-1591604466107-ec97de577aff?q=80&w=1600&auto=format&fit=crop" alt="Bride and groom celebrating at an Arizona wedding">
+<div class="reveal"><p class="eyebrow">Every Package Includes</p><h2>Everything you need,<br>nothing you don't.</h2>
+<ul class="check">
+<li>Private online gallery to share with family</li>
+<li>High-resolution downloads, no watermarks</li>
+<li>Full printing rights — print anywhere</li>
+<li>Hand-edited, warm true-to-life colour</li>
+<li>Location and outfit guidance before your session</li>
+<li>Backup photographer guarantee for weddings</li></ul>
+<p style="margin-top:1.2rem">Elopements, events, and custom coverage available — <a href="tel:+16025550125" style="font-weight:800;color:var(--terra)">call (602) 555-0125</a> for a quote.</p></div></div></section>
+<section><div class="wrap"><p class="eyebrow reveal" style="text-align:center">Questions</p>
+<h2 class="reveal" style="text-align:center">Before you book</h2><div class="faq">
+<div class="faq-item reveal"><button class="faq-q">How far ahead should we book?<span>+</span></button>
+<div class="faq-a">Wedding dates book 6–12 months ahead, especially spring and fall Saturdays. Portrait sessions usually book 2–4 weeks out.</div></div>
+<div class="faq-item reveal"><button class="faq-q">What does it take to reserve our date?<span>+</span></button>
+<div class="faq-a">A signed agreement and a 30% retainer for weekend weddings. The balance is due two weeks before your day.</div></div>
+<div class="faq-item reveal"><button class="faq-q">When do we get our photos?<span>+</span></button>
+<div class="faq-a">Weddings get a sneak peek within 48 hours and the full gallery within two weeks. Portraits are delivered in 7 days.</div></div>
+<div class="faq-item reveal"><button class="faq-q">Do you travel outside Phoenix?<span>+</span></button>
+<div class="faq-a">Happily — Sedona, Tucson, Flagstaff and beyond. Travel within 50 miles of Phoenix is included; ask for a custom quote further afield.</div></div>
+<div class="faq-item reveal"><button class="faq-q">Can we order prints and albums?<span>+</span></button>
+<div class="faq-a">Yes — museum-quality prints and heirloom albums can be ordered right from your gallery, or print anywhere with your included rights.</div></div>
+</div></div></section>
+<section style="padding-top:1rem"><div class="wrap"><div class="cta reveal"><h2>Your date is waiting.</h2>
+<p>Check availability for your wedding or session today — no obligation, just a friendly chat.</p>
+<a class="btn" href="../contact/">Check Availability →</a></div></div></section>
+<footer><div class="wrap foot">
+<div><a class="logo" href="../"><svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><defs>
+<linearGradient id="eog" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e07a45"/><stop offset="1" stop-color="#93391b"/></linearGradient></defs>
+<rect width="52" height="52" rx="15" fill="url(#eog)"/>
+<g fill="none" stroke="#fdf6ee" stroke-width="2.4" stroke-linecap="round">
+<circle cx="26" cy="26" r="10.5"/>
+<path d="M26 15.5 L31 24 M35.1 20.8 L30.5 30.5 M35.5 31.5 L26 33.5 M26 36.5 L21 28 M16.9 31.2 L21.5 21.5 M16.5 20.5 L26 18.5"/>
+</g><circle cx="26" cy="26" r="3.2" fill="#d9a441"/></svg><span class="word">Ember &amp; Oak<small>Photography · Phoenix</small></span></a>
+<p style="margin-top:1.1rem">Wedding and portrait photography in Phoenix, Arizona. Warm, honest photos of your best days.</p></div>
+<div><h4>Explore</h4><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a></div>
+<div><h4>Contact</h4><a href="tel:+16025550125">(602) 555-0125</a><a href="mailto:hello@emberandoakphoto.com">hello@emberandoakphoto.com</a>
+<p>418 E Roosevelt Street, Suite 204, Phoenix, AZ 85004</p></div>
+<div><h4>Studio Hours</h4><p>Mon – Fri: 9 AM – 5 PM<br>Saturday: By appointment<br>Sunday: Closed</p>
+<p style="margin-top:.8rem">Serving Phoenix, Scottsdale, Sedona, Tucson &amp; all of Arizona.</p></div></div>
+<div class="credit"><div class="wrap">© 2026 Ember &amp; Oak Photography, Phoenix AZ. All rights reserved.<br>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></div></div></footer>
+<div class="mobile-bar"><a class="call" href="tel:+16025550125">Call (602) 555-0125</a><a class="book" href="../contact/">Book a Session</a></div>
+<script>
+var t=document.querySelector('.nav-toggle'),m=document.querySelector('.nav-links');
+if(t)t.addEventListener('click',function(){m.classList.toggle('open')});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+window.addEventListener('scroll',function(){document.querySelector('header').classList.toggle('scrolled',window.scrollY>10)},{passive:true});
+document.querySelectorAll('[data-count]').forEach(function(el){var end=parseFloat(el.dataset.count),dec=el.dataset.count.indexOf('.')>-1,suf=el.dataset.suffix||'';
+var cio=new IntersectionObserver(function(es){if(es[0].isIntersecting){cio.disconnect();var st=null;
+function step(ts){if(!st)st=ts;var p=Math.min((ts-st)/1400,1);var v=end*(1-Math.pow(1-p,3));
+el.textContent=(dec?v.toFixed(1):Math.round(v).toLocaleString())+suf;if(p<1)requestAnimationFrame(step)}
+requestAnimationFrame(step)}});cio.observe(el)});
+document.querySelectorAll('.faq-q').forEach(function(q){q.addEventListener('click',function(){q.parentElement.classList.toggle('open')})});
+var f=document.querySelector('.contact-form');
+if(f)f.addEventListener('submit',function(e){e.preventDefault();f.innerHTML='<div class="thanks"><h3>Thank you — message received!</h3><p>We reply within one business day. Talk soon.</p></div>'});
+</script></body></html>

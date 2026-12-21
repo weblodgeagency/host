@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Crumb & Craft Bakery, Richmond VA</title>
+<meta name="description" content="Since 2015: a wood-fired oven, Virginia grain milled in-house, and bread made by hand in Carytown, Richmond.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--brown:#3b2a1c;--amber:#b07d3c;--amber2:#e0a458;--cream:#faf6ef;--parch:#f3ead9;--ink:#2c2118;--muted:#7d6c5c;--line:#e7dbc6}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;font-size:17px;overflow-x:hidden}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.08;font-weight:700}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:min(94%,1680px);margin:0 auto;padding:0 24px}
+.section{padding:104px 0}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--amber);margin-bottom:14px}
+h2.title{font-size:clamp(36px,5vw,56px);margin-bottom:16px}
+.sub{color:var(--muted);max-width:640px;font-size:18px}
+.center{text-align:center}
+.center .sub{margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:16px 34px;border-radius:999px;font-weight:600;font-size:16px;transition:all .25s;border:2px solid transparent;cursor:pointer}
+.btn .arr{transition:transform .25s}
+.btn:hover .arr{transform:translateX(4px)}
+.btn-primary{background:linear-gradient(135deg,var(--amber2),var(--amber));color:#fff;box-shadow:0 12px 28px rgba(176,125,60,.38)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 38px rgba(176,125,60,.46)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.75);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px)}
+.btn-dark{background:var(--brown);color:#fff}
+.btn-dark:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(59,42,28,.32)}
+.btn-outline{background:transparent;color:var(--brown);border-color:var(--brown)}
+.btn-outline:hover{background:var(--brown);color:#fff;transform:translateY(-2px)}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;transition:all .35s;color:#fff}
+.nav.scrolled{background:rgba(250,246,239,.96);backdrop-filter:blur(12px);color:var(--ink);box-shadow:0 10px 34px rgba(59,42,28,.16)}
+.nav.solid{background:rgba(250,246,239,.96);backdrop-filter:blur(12px);color:var(--ink)}
+.nav.solid.scrolled{box-shadow:0 10px 34px rgba(59,42,28,.16)}
+.nav-inner{max-width:min(94%,1680px);margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:80px;gap:16px}
+.logo{display:inline-flex;align-items:center;gap:11px;font-family:'Fraunces',Georgia,serif;font-size:26px;font-weight:700;white-space:nowrap}
+.logo span{color:var(--amber2)}
+.logo-badge{width:46px;height:46px;border-radius:15px;background:linear-gradient(140deg,var(--amber2),var(--amber));display:grid;place-items:center;box-shadow:0 10px 24px rgba(176,125,60,.42);flex-shrink:0}
+.nav-links{display:flex;gap:32px;list-style:none}
+.nav-links a{font-weight:500;font-size:15.5px;position:relative;padding:6px 0;opacity:.92}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--amber2);transition:width .25s}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.nav-links a.active{font-weight:700;opacity:1}
+.nav-cta{padding:12px 26px;font-size:15px}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:10px}
+.burger span{display:block;width:26px;height:2.5px;background:currentColor;margin:5.5px 0;border-radius:2px}
+.mobile-menu{display:none;background:var(--cream);color:var(--ink);border-bottom:1px solid var(--line);padding:10px 24px 22px}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;padding:13px 4px;font-weight:500;border-bottom:1px solid var(--line)}
+.mobile-menu a.active{color:var(--amber);font-weight:700}
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;background:var(--brown) center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(35,23,13,.42),rgba(35,23,13,.72))}
+.hero-inner{position:relative;max-width:860px;padding:170px 24px 130px}
+.rating-badge{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);backdrop-filter:blur(8px);border-radius:999px;padding:9px 20px;font-size:14.5px;font-weight:600;margin-bottom:30px}
+.stars{color:var(--amber2);letter-spacing:2px}
+.hero h1{font-size:clamp(48px,7.4vw,88px);margin-bottom:22px}
+.hero h1 em{color:var(--amber2)}
+.hero p.lead{font-size:clamp(18px,2.4vw,22px);color:#f3e8d8;max-width:660px;margin:0 auto 40px}
+.hero-actions{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.hero-note{margin-top:30px;font-size:15px;color:#e6d5bd}
+.page-hero{position:relative;padding:190px 0 110px;text-align:center;color:#fff;background:var(--brown) center/cover no-repeat}
+.page-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(35,23,13,.5),rgba(35,23,13,.74))}
+.page-hero .wrap{position:relative}
+.page-hero h1{font-size:clamp(44px,6.4vw,74px);margin-bottom:16px}
+.page-hero h1 em{color:var(--amber2)}
+.page-hero p{color:#f3e8d8;font-size:19px;max-width:640px;margin:0 auto}
+.stats-band{background:var(--brown);color:#fff}
+.stats-band .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;padding-top:52px;padding-bottom:52px;text-align:center}
+.stats-band b{display:block;font-family:'Fraunces',serif;font-size:clamp(36px,4.6vw,54px);color:var(--amber2);line-height:1}
+.stats-band span{font-size:14.5px;color:#d9c8ae}
+.trust{background:#fff;border-bottom:1px solid var(--line)}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-top:34px;padding-bottom:34px}
+.trust-item{display:flex;gap:14px;align-items:flex-start}
+.trust-item .ic{flex-shrink:0;width:46px;height:46px;border-radius:14px;background:var(--parch);display:grid;place-items:center;font-size:21px}
+.trust-item b{display:block;font-size:16px}
+.trust-item span{font-size:14px;color:var(--muted);line-height:1.45;display:block}
+.alt-row{display:grid;grid-template-columns:1fr 1fr;gap:68px;align-items:center;padding:56px 0}
+.alt-row + .alt-row{border-top:1px solid var(--line)}
+.alt-row img{border-radius:26px;width:100%;height:440px;object-fit:cover;box-shadow:0 30px 60px rgba(59,42,28,.22)}
+.alt-row.flip img{order:2}
+.alt-row h3{font-size:clamp(30px,3.6vw,42px);margin-bottom:14px}
+.alt-row p{color:var(--muted);font-size:17.5px;margin-bottom:16px}
+.alt-row .price{font-family:'Fraunces',serif;font-size:34px;font-weight:700;color:var(--amber)}
+.alt-row .price small{font-size:15px;color:var(--muted);font-family:'Inter',sans-serif;font-weight:500}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:52px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:34px 30px;transition:all .3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(176,125,60,.18)}
+.card .ic{width:54px;height:54px;border-radius:16px;background:var(--parch);display:grid;place-items:center;font-size:25px;margin-bottom:20px}
+.card h3{font-size:26px;margin-bottom:9px}
+.card p{color:var(--muted);font-size:15.5px}
+.card .price{font-family:'Fraunces',serif;font-size:30px;font-weight:700;color:var(--amber);margin-top:18px}
+.card .price small{font-size:15px;color:var(--muted);font-family:'Inter',sans-serif;font-weight:500}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:52px}
+.step{background:var(--parch);border-radius:20px;padding:40px 32px}
+.step .num{font-family:'Fraunces',serif;font-size:64px;font-weight:700;color:var(--amber);opacity:.3;line-height:1;margin-bottom:14px}
+.step h3{font-size:26px;margin-bottom:9px}
+.step p{color:var(--muted);font-size:15.5px}
+.wall{columns:3;column-gap:26px;margin-top:52px}
+.review{break-inside:avoid;background:#fff;border:1px solid var(--line);border-radius:20px;padding:32px 30px;margin-bottom:26px;transition:all .3s}
+.review:hover{transform:translateY(-4px);box-shadow:0 22px 44px rgba(176,125,60,.16)}
+.review blockquote{font-size:16.5px;margin:14px 0 20px}
+.review .who{display:flex;align-items:center;gap:13px}
+.avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--amber),var(--brown));color:#fff;display:grid;place-items:center;font-weight:700;font-size:18px;flex-shrink:0}
+.review cite{font-style:normal;font-weight:600;display:block}
+.review cite span{display:block;font-weight:400;font-size:14px;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.split img{border-radius:24px;width:100%;height:480px;object-fit:cover;box-shadow:0 28px 56px rgba(59,42,28,.2)}
+.split p{color:var(--muted);font-size:18px;margin-bottom:16px}
+.checklist{list-style:none;margin-top:8px}
+.checklist li{padding:11px 0 11px 38px;position:relative;font-size:17px;border-bottom:1px solid var(--line)}
+.checklist li::before{content:"✓";position:absolute;left:0;top:9px;width:26px;height:26px;border-radius:50%;background:var(--amber);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:700}
+.faq{max-width:840px;margin:52px auto 0}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 28px;margin-bottom:14px}
+.faq summary{font-weight:600;font-size:17.5px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::after{content:"+";color:var(--amber);font-size:24px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--muted);margin-top:12px}
+.cta-band{background:linear-gradient(135deg,var(--brown),#54391f);color:#fff;border-radius:30px;padding:76px 48px;text-align:center;box-shadow:0 34px 70px rgba(59,42,28,.38)}
+.cta-band h2{font-size:clamp(34px,4.6vw,54px);margin-bottom:14px}
+.cta-band p{color:#e6d5bd;font-size:18px;max-width:580px;margin:0 auto 36px}
+.price-list{margin-top:52px;background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.price-row{display:flex;justify-content:space-between;gap:24px;padding:28px 36px;border-bottom:1px solid var(--line);transition:background .2s;align-items:center}
+.price-row:last-child{border-bottom:0}
+.price-row:hover{background:var(--cream)}
+.price-row h3{font-size:26px}
+.price-row p{color:var(--muted);font-size:15px;max-width:560px}
+.price-row .amount{font-family:'Fraunces',serif;font-size:32px;font-weight:700;color:var(--amber);white-space:nowrap;text-align:right}
+.price-row .amount small{display:block;font-family:'Inter',sans-serif;font-size:13px;color:var(--muted);font-weight:500}
+.summary-band{display:flex;gap:52px;align-items:center;justify-content:center;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:24px;padding:46px;margin-top:-64px;position:relative;z-index:2;box-shadow:0 28px 56px rgba(59,42,28,.16);text-align:center}
+.summary-band .big{font-family:'Fraunces',serif;font-size:72px;font-weight:700;color:var(--amber);line-height:1}
+.summary-band .lbl{color:var(--muted);font-size:15px}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:42px;box-shadow:0 24px 52px rgba(59,42,28,.12)}
+.form-card label{display:block;font-weight:600;font-size:15px;margin:0 0 8px}
+.form-card input,.form-card select,.form-card textarea{width:100%;padding:15px 18px;border:1.5px solid var(--line);border-radius:14px;font:inherit;font-size:16px;background:var(--cream);margin-bottom:20px;transition:border-color .2s}
+.form-card input:focus,.form-card select:focus,.form-card textarea:focus{outline:none;border-color:var(--amber)}
+.form-ok{display:none;background:var(--parch);border:1px solid var(--line);border-radius:16px;padding:24px;text-align:center;font-size:17px}
+.info-block{margin-bottom:30px}
+.info-block h3{font-size:25px;margin-bottom:8px}
+.info-block p,.info-block a{color:var(--muted);font-size:17px}
+.info-block a{color:var(--amber);font-weight:600}
+.hours{width:100%;border-collapse:collapse;max-width:420px}
+.hours td{padding:8px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+.hours td:last-child{text-align:right;color:var(--ink);font-weight:500}
+footer{background:#241a10;color:#cbb99f;padding:80px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:44px;padding-bottom:56px}
+footer .logo{color:#fff;margin-bottom:16px}
+footer p{font-size:15px;line-height:1.7}
+footer h4{color:#fff;font-size:15px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:18px}
+footer ul{list-style:none}
+footer ul li{margin-bottom:11px}
+footer a{transition:color .2s}
+footer a:hover{color:var(--amber2)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding:24px 0;text-align:center;font-size:14.5px}
+.footer-bottom a{color:var(--amber2);font-weight:600}
+.call-bar{display:none}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (max-width:980px){
+  .alt-row,.split{grid-template-columns:1fr;gap:36px}
+  .alt-row.flip img{order:0}
+  .alt-row img,.split img{height:380px}
+  .trust .wrap,.stats-band .wrap{grid-template-columns:1fr 1fr}
+  .grid3,.steps{grid-template-columns:1fr 1fr}
+  .wall{columns:2}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .nav-links,.nav-cta{display:none}
+  .burger{display:block}
+  .section{padding:72px 0}
+  body{padding-bottom:72px}
+  .call-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:200;background:#fff;border-top:1px solid var(--line);box-shadow:0 -8px 28px rgba(59,42,28,.16);padding:10px 14px;gap:10px}
+  .call-bar a{flex:1;text-align:center;padding:14px;border-radius:999px;font-weight:600;font-size:15.5px}
+  .call-bar .call{background:var(--parch);color:var(--brown)}
+  .call-bar .book{background:linear-gradient(135deg,var(--amber2),var(--amber));color:#fff}
+}
+@media (max-width:600px){
+  .grid3,.steps,.trust .wrap{grid-template-columns:1fr}
+  .wall{columns:1}
+  .hero-inner{padding:140px 20px 100px}
+  .cta-band{padding:54px 26px}
+  .price-row{flex-direction:column;align-items:flex-start;gap:8px;padding:24px}
+  .price-row .amount{text-align:left}
+  .form-card{padding:30px 24px}
+  .footer-grid{grid-template-columns:1fr}
+  .summary-band{margin-top:-40px;padding:34px 22px;gap:30px}
+}
+</style>
+</head>
+<body>
+
+<header class="nav"><div class="nav-inner">
+<a href="../" class="logo"><span class="logo-badge"><svg width="27" height="27" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M4 20c0-6 5-11 12-11s12 5 12 11v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2Z" fill="#fff"/><path d="M11 14c1-1.5 2.5-2.5 4.5-2.8M17 11.5c2 .5 3.5 1.5 4.5 3" stroke="#b07d3c" stroke-width="1.8" stroke-linecap="round"/><path d="M8 25h16" stroke="#f3d9ae" stroke-width="2.5" stroke-linecap="round"/></svg></span>Crumb <span>&amp; Craft</span></a>
+<nav aria-label="Main navigation"><ul class="nav-links"><li><a href="../" class="">Home</a></li><li><a href="../about/" class="active">About</a></li><li><a href="../services/" class="">Services</a></li><li><a href="../reviews/" class="">Reviews</a></li><li><a href="../contact/" class="">Contact</a></li></ul></nav>
+<a href="../contact/" class="btn btn-primary nav-cta">Order Ahead</a>
+<button class="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+</div><div class="mobile-menu"><a href="../" class="">Home</a><a href="../about/" class="active">About</a><a href="../services/" class="">Services</a><a href="../reviews/" class="">Reviews</a><a href="../contact/" class="">Contact</a></div></header>
+
+
+<section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1517433367423-c7e5b0f35086?q=80&w=1600&auto=format&fit=crop')"><div class="wrap">
+<p class="eyebrow" style="color:var(--amber2)">About Us</p>
+<h1>Flour, water, salt, fire — <em>and patience.</em></h1>
+<p>How a wood-fired oven and a short menu became Carytown's morning ritual.</p>
+</div></section>
+<section class="section"><div class="wrap"><div class="split">
+<div class="reveal">
+<p class="eyebrow">Our Story</p>
+<h2 class="title">Great bread doesn't need shortcuts.</h2>
+<p>Crumb &amp; Craft began in 2015 with a wood-fired oven and a belief that great bread doesn't need shortcuts. Our bakers mix by hand, ferment overnight, and bake in small batches through the morning.</p>
+<p>We mill Virginia-grown grain in-house, source butter and eggs from nearby farms, and keep the menu short so everything on it is done right. Eleven years on, the line still forms before the first loaves come out.</p>
+<ul class="checklist">
+<li>Wood-fired oven, lit before dawn every bake day</li>
+<li>Virginia-grown grain, milled in-house</li>
+<li>Butter and eggs from nearby farms</li>
+<li>Short menu, everything done properly</li>
+<li>Wholesale bread for Richmond cafes and restaurants</li>
+</ul>
+</div>
+<img class="reveal" src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?q=80&w=1200&auto=format&fit=crop" alt="Baking ingredients and grain" loading="lazy">
+</div></div></section>
+<div class="stats-band"><div class="wrap">
+<div><b data-count="11">0</b><span>Years in Carytown</span></div>
+<div><b data-count="300" data-suffix="+">0</b><span>Loaves baked daily</span></div>
+<div><b data-count="4.9">0</b><span>Average guest rating</span></div>
+<div><b data-count="700" data-suffix="+">0</b><span>Neighbor reviews</span></div>
+</div></div>
+<section class="section"><div class="wrap">
+<div class="cta-band reveal"><h2>Come say hello.</h2>
+<p>3120 W Cary Street, in the heart of Carytown. Follow the smell of wood smoke and warm sourdough.</p>
+<a href="../contact/" class="btn btn-primary">Plan Your Visit <span class="arr">→</span></a></div>
+</div></section>
+
+
+<footer><div class="wrap">
+<div class="footer-grid">
+<div><a href="../" class="logo"><span class="logo-badge"><svg width="27" height="27" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M4 20c0-6 5-11 12-11s12 5 12 11v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2Z" fill="#fff"/><path d="M11 14c1-1.5 2.5-2.5 4.5-2.8M17 11.5c2 .5 3.5 1.5 4.5 3" stroke="#b07d3c" stroke-width="1.8" stroke-linecap="round"/><path d="M8 25h16" stroke="#f3d9ae" stroke-width="2.5" stroke-linecap="round"/></svg></span>Crumb <span>&amp; Craft</span></a>
+<p>A wood-fired neighborhood bakery in Carytown, Richmond. Slow-fermented loaves, hand-laminated pastries, and cakes worth crossing town for since 2015.</p></div>
+<div><h4>Explore</h4><ul>
+<li><a href="../">Home</a></li><li><a href="../about/">About Us</a></li>
+<li><a href="../services/">Services &amp; Menu</a></li><li><a href="../reviews/">Reviews</a></li>
+<li><a href="../contact/">Contact &amp; Orders</a></li></ul></div>
+<div><h4>Visit Us</h4><p>3120 W Cary Street<br>Richmond, VA 23221<br>In the heart of Carytown<br><br>
+<a href="tel:+18045550103">(804) 555-0103</a><br>
+<a href="mailto:hello@crumbandcraft.com">hello@crumbandcraft.com</a></p></div>
+<div><h4>Opening Hours</h4><p>Wednesday – Friday: 7 AM – 2 PM<br>Saturday – Sunday: 8 AM – 3 PM<br>Monday – Tuesday: Closed<br><br>Serving Carytown, The Fan, Museum District &amp; greater Richmond.</p></div>
+</div>
+<div class="footer-bottom">Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a></div>
+</div></footer>
+<div class="call-bar"><a class="call" href="tel:+18045550103">Call (804) 555-0103</a><a class="book" href="../contact/">Order Ahead</a></div>
+
+
+<script>
+var nav=document.querySelector('.nav');
+addEventListener('scroll',function(){nav.classList.toggle('scrolled',scrollY>40)},{passive:true});
+var burger=document.querySelector('.burger'),menu=document.querySelector('.mobile-menu');
+if(burger){burger.addEventListener('click',function(){menu.classList.toggle('open')});}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+var cio=new IntersectionObserver(function(es){es.forEach(function(e){
+  if(!e.isIntersecting)return;cio.unobserve(e.target);
+  var el=e.target,end=parseFloat(el.dataset.count),dec=(el.dataset.count.split('.')[1]||'').length,suf=el.dataset.suffix||'',t0=null;
+  function tick(t){if(!t0)t0=t;var p=Math.min((t-t0)/1400,1);el.textContent=(end*p).toFixed(dec)+suf;if(p<1)requestAnimationFrame(tick);}
+  requestAnimationFrame(tick);
+})},{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(function(el){cio.observe(el)});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About — Clearview Pressure Washing, Vancouver BC</title><meta name="description" content="About — Clearview Pressure Washing, Vancouver BC">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b2e2a;--pine:#0e4d43;--teal:#12836f;--lime:#8fd14f;--cream:#f7f5ee;--mut:#55706a;--line:#e2e8dc}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;color:var(--ink);line-height:1.65;background:var(--cream);overflow-x:hidden}
+h1,h2,h3{font-family:'DM Serif Display',serif;font-weight:400;line-height:1.12}
+.wrap{width:min(94%,1680px);margin:0 auto}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin-bottom:1rem}
+h1{font-size:clamp(2.9rem,6vw,5.4rem)}
+h2{font-size:clamp(2.2rem,4vw,3.5rem);margin-bottom:1rem}
+h3{font-size:1.45rem}
+.lead{font-size:clamp(1.05rem,1.4vw,1.25rem);color:var(--mut);max-width:62ch}
+section{padding:clamp(4.5rem,7vw,7.5rem) 0}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:1.05rem 2rem;border-radius:999px;font-weight:700;transition:.3s;border:2px solid transparent;cursor:pointer;font-size:1rem}
+.btn-main{background:linear-gradient(120deg,var(--teal),var(--pine));color:#fff;box-shadow:0 14px 32px rgba(14,77,67,.32)}
+.btn-main:hover{transform:translateY(-3px);box-shadow:0 20px 40px rgba(14,77,67,.42)}
+.btn-ghost{border-color:#c9d6c2;background:#fff;color:var(--ink)}
+.btn-ghost:hover{border-color:var(--teal);color:var(--teal);transform:translateY(-3px)}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .75s ease,transform .75s ease}
+.rv.in{opacity:1;transform:none}
+.stars{color:#e8a33d;letter-spacing:.15em}
+/* floating pill header */
+header{position:sticky;top:14px;z-index:60}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:999px;padding:.65rem .8rem .65rem 1.4rem;box-shadow:0 14px 40px rgba(11,46,42,.12);transition:.3s}
+header.scrolled .nav{box-shadow:0 18px 48px rgba(11,46,42,.2)}
+.logo{display:flex;align-items:center;gap:.75rem}
+.logo-mark{width:48px;height:48px;flex:none}
+.wordmark{font-family:'DM Serif Display';font-size:1.45rem;line-height:1}
+.wordmark small{display:block;font-family:'DM Sans';font-weight:700;font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--teal);margin-top:.2rem}
+.menu{display:flex;gap:.4rem;background:var(--cream);border-radius:999px;padding:.35rem}
+.menu a{padding:.55rem 1.15rem;border-radius:999px;font-weight:700;transition:.25s}
+.menu a:hover{color:var(--teal)}
+.menu a.active{background:var(--pine);color:#fff}
+.nav-call{padding:.85rem 1.6rem}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:.6rem}
+.burger span{display:block;width:26px;height:3px;background:var(--ink);margin:5px 0;border-radius:2px;transition:.3s}
+.burger.x span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.burger.x span:nth-child(2){opacity:0}
+.burger.x span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+.mnav{display:none;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:24px;margin-top:.6rem;padding:.6rem 1.4rem}
+.mnav.open{display:flex}
+.mnav a{padding:.95rem .2rem;font-weight:700;border-bottom:1px solid var(--line)}
+.mnav a:last-child{border:0}
+/* asymmetric hero */
+.hero{padding:clamp(3.5rem,6vw,6rem) 0 clamp(4rem,7vw,7rem)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.hero h1 em{font-style:italic;color:var(--teal)}
+.hero .lead{margin:1.5rem 0 2.2rem}
+.hero-cta{display:flex;gap:1rem;flex-wrap:wrap}
+.hero-note{margin-top:1.5rem;color:var(--mut);font-size:.98rem}
+.hero-note b{color:var(--ink)}
+.collage{position:relative;padding-bottom:70px}
+.collage .main-img{border-radius:30px;height:540px;width:88%;object-fit:cover;box-shadow:0 32px 70px rgba(11,46,42,.26)}
+.collage .off-img{position:absolute;right:0;bottom:0;width:52%;height:290px;object-fit:cover;border-radius:24px;border:8px solid var(--cream);box-shadow:0 26px 56px rgba(11,46,42,.28)}
+.rating-card{position:absolute;left:-14px;bottom:96px;background:#fff;border-radius:18px;padding:1rem 1.3rem;box-shadow:0 18px 44px rgba(11,46,42,.2)}
+.rating-card strong{display:block}
+.rating-card small{color:var(--mut)}
+.page-hero{padding:clamp(3.5rem,6vw,5.5rem) 0 clamp(2rem,4vw,3.5rem)}
+/* price table */
+.price-table{background:#fff;border:1px solid var(--line);border-radius:28px;padding:clamp(1.8rem,4vw,3.2rem);box-shadow:0 24px 55px rgba(11,46,42,.08);margin-top:3rem}
+.pt-row{display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:baseline;padding:1.5rem 0;border-bottom:1px dashed #cfdcc8;transition:.3s}
+.pt-row:last-child{border:0}
+.pt-row:hover{transform:translateX(8px)}
+.pt-row h3{margin-bottom:.3rem}
+.pt-row p{color:var(--mut);max-width:70ch}
+.pt-price{text-align:right}
+.pt-price b{font-family:'DM Serif Display';font-size:2.1rem;color:var(--teal);display:block;line-height:1}
+.pt-price small{color:var(--mut);font-weight:600}
+.pt-price a{font-weight:700;color:var(--teal);display:inline-block;margin-top:.4rem}
+/* split / checks / stats */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2.5rem,6vw,6rem);align-items:center}
+.split img{border-radius:28px;height:520px;width:100%;object-fit:cover;box-shadow:0 28px 62px rgba(11,46,42,.22)}
+.checks{list-style:none;margin:1.4rem 0 2rem;display:grid;gap:.85rem}
+.checks li{padding-left:2.1rem;position:relative;font-weight:600}
+.checks li::before{content:'✓';position:absolute;left:0;width:1.45rem;height:1.45rem;border-radius:50%;background:#e4f2df;color:var(--pine);display:grid;place-items:center;font-size:.85rem;font-weight:800}
+.alt{background:#fff}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.7rem;text-align:center}
+.stat b{font-family:'DM Serif Display';font-size:2.5rem;color:var(--teal);display:block}
+.stat span{color:var(--mut);font-weight:600;font-size:.92rem}
+.guarantee{background:linear-gradient(130deg,var(--pine),#0a3830);color:#fff;border-radius:30px;padding:clamp(2.4rem,5vw,4rem);display:grid;grid-template-columns:auto 1fr;gap:2.2rem;align-items:center}
+.guarantee .seal{width:120px;height:120px;border-radius:50%;border:3px dashed var(--lime);display:grid;place-items:center;text-align:center;font-family:'DM Serif Display';font-size:1.5rem;line-height:1.1;color:var(--lime)}
+.guarantee p{color:#cfe4da}
+/* timeline */
+.timeline{margin-top:3rem;display:grid;gap:0;max-width:900px}
+.tl-item{display:grid;grid-template-columns:110px 1fr;gap:2rem;padding:1.8rem 0;border-bottom:1px dashed #cfdcc8}
+.tl-item:last-child{border:0}
+.tl-year{font-family:'DM Serif Display';font-size:1.7rem;color:var(--teal)}
+.tl-item p{color:var(--mut)}
+/* reviews */
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;margin-top:3rem}
+.rev-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:2.1rem;transition:.35s}
+.rev-card:hover{transform:translateY(-7px);box-shadow:0 24px 50px rgba(11,46,42,.13)}
+.rev-card p{margin:1rem 0 1.4rem;color:#33524c}
+.rev-who{display:flex;align-items:center;gap:.9rem}
+.avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--pine));color:#fff;display:grid;place-items:center;font-weight:800}
+.rev-who small{display:block;color:var(--mut)}
+/* faq */
+.faq{max-width:min(94%,1680px);margin:2.5rem auto 0}
+.faq-item{border:1px solid var(--line);border-radius:16px;margin-bottom:1rem;background:#fff;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1.35rem 1.7rem;font:inherit;font-weight:700;cursor:pointer;display:flex;justify-content:space-between;gap:1rem}
+.faq-q span{color:var(--teal);font-size:1.4rem;line-height:1;transition:.3s}
+.faq-item.open .faq-q span{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.faq-item.open .faq-a{max-height:300px}
+.faq-a p{padding:0 1.7rem 1.5rem;color:var(--mut)}
+/* cta footer */
+.cta{background:linear-gradient(130deg,var(--pine),#0a3830);color:#fff;text-align:center;border-radius:34px;padding:clamp(3rem,6vw,5rem) 2rem}
+.cta p{color:#cfe4da;max-width:62ch;margin:1rem auto 2.2rem}
+.cta .btn-main{background:var(--lime);color:var(--ink);box-shadow:none}
+footer{background:var(--ink);color:#b9d2ca;padding:4.5rem 0 0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:3rem;padding-bottom:3rem}
+footer h4{color:#fff;margin-bottom:1.1rem;font-family:'DM Serif Display';font-size:1.25rem}
+footer ul{list-style:none;display:grid;gap:.6rem}
+footer a:hover{color:var(--lime)}
+.foot-logo{display:flex;align-items:center;gap:.75rem;margin-bottom:1rem}
+.foot-logo .wordmark{color:#fff}
+.credit{border-top:1px solid rgba(255,255,255,.14);padding:1.4rem 0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.92rem}
+.credit a{color:var(--lime);font-weight:700}
+/* contact split */
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,5vw,4.5rem);align-items:start}
+form.quote{background:#fff;border:1px solid var(--line);border-radius:26px;padding:2.5rem;box-shadow:0 26px 58px rgba(11,46,42,.11);display:grid;gap:1.2rem}
+form.quote label{font-weight:700;font-size:.95rem;display:grid;gap:.45rem}
+form.quote input,form.quote select,form.quote textarea{font:inherit;padding:.95rem 1.1rem;border:1.5px solid var(--line);border-radius:12px;background:#fcfdf9;width:100%}
+form.quote input:focus,form.quote select:focus,form.quote textarea:focus{outline:2px solid var(--teal);border-color:transparent}
+.form-note{color:var(--mut)}
+.thanks{text-align:center;padding:2rem 1rem}
+.thanks-ic{width:70px;height:70px;margin:0 auto 1.2rem;border-radius:50%;background:#e4f2df;color:var(--pine);display:grid;place-items:center;font-size:2rem;font-weight:800}
+.info-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:2.2rem;margin-bottom:1.5rem}
+.info-card img{border-radius:16px;height:220px;width:100%;object-fit:cover;margin-bottom:1.4rem}
+.info-row{display:flex;justify-content:space-between;gap:1rem;padding:.7rem 0;border-bottom:1px solid var(--line)}
+.info-row:last-child{border:0}.info-row span{color:var(--mut)}
+.mobile-bar{display:none}
+@media(max-width:1000px){.rev-grid{grid-template-columns:1fr 1fr}.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){
+ .menu,.nav-call{display:none}.burger{display:block}
+ .hero-grid,.split,.contact-grid{grid-template-columns:1fr}
+ .collage .main-img{height:380px;width:100%}
+ .collage .off-img{height:210px}
+ .rating-card{left:12px;bottom:70px}
+ .split img{height:340px}
+ .rev-grid{grid-template-columns:1fr}
+ .guarantee{grid-template-columns:1fr;text-align:center;justify-items:center}
+ .tl-item{grid-template-columns:80px 1fr;gap:1.2rem}
+ .mobile-bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:70;background:#fff;box-shadow:0 -8px 30px rgba(11,46,42,.2);padding:.7rem;gap:.7rem}
+ .mobile-bar a{text-align:center;padding:.95rem;border-radius:999px;font-weight:800}
+ .mobile-bar .call{background:linear-gradient(120deg,var(--teal),var(--pine));color:#fff}
+ .mobile-bar .quote-b{border:2px solid var(--teal);color:var(--teal)}
+ body{padding-bottom:76px}
+}
+</style></head><body><header><div class="wrap">
+<div class="nav">
+<a class="logo" href="../"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="cvg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12836f"/><stop offset="1" stop-color="#0a3830"/></linearGradient></defs><path d="M32 3l21 8v18c0 15-9.4 26.4-21 32C20.4 55.4 11 44 11 29V11z" fill="url(#cvg)"/><path d="M32 14c4.6 5.9 8.5 10.7 8.5 15.8A8.5 8.5 0 1 1 23.5 29.8C23.5 24.7 27.4 19.9 32 14z" fill="#fff"/><path d="M41 44c4.5-.4 8-3 9.4-7.4-4.5.4-8 3-9.4 7.4z" fill="#8fd14f"/></svg><span class="wordmark">Clearview<small>Pressure Washing</small></span></a>
+<nav class="menu"><a href="../" class="">Home</a><a href="../about/" class="active">About</a><a href="../services/" class="">Services</a><a href="../reviews/" class="">Reviews</a><a href="../contact/" class="">Contact</a></nav>
+<a class="btn btn-main nav-call" href="tel:+17785550330">Call (778) 555-0330</a>
+<button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</div><nav class="mnav"><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a href="../contact/">Contact</a></nav></div></header>
+<section class="page-hero"><div class="wrap"><span class="eyebrow">About Us</span>
+<h1>Eight years of West Coast clean.</h1>
+<p class="lead">Clearview started on Commercial Drive with one van and a conviction: Vancouver homes can be spotless without harsh chemicals washing into our waterways.</p></div></section>
+<section style="padding-top:1rem"><div class="wrap split">
+<div><h2>Why eco-friendly matters here.</h2>
+<p class="lead">Everything we spray eventually reaches a garden, a drain or the inlet. Our detergents are biodegradable and garden-safe, our methods use low pressure, and our moss treatment kills growth at the root so you need us less often — not more.</p>
+<ul class="checks"><li>Biodegradable, waterway-safe products</li><li>Low-pressure soft wash methods</li><li>12-month moss-free guarantee</li><li>Fully insured, strata-approved</li></ul>
+<div class="stats">
+<div class="stat"><b data-count="2900" data-suffix="+">0</b><span>Jobs completed</span></div>
+<div class="stat"><b data-count="8" data-suffix=" yrs">0</b><span>In business</span></div>
+<div class="stat"><b data-count="12" data-suffix=" mo">0</b><span>Moss-free guarantee</span></div></div></div>
+<div class="rv"><img class="" src="https://images.unsplash.com/photo-1516156008625-3a9d6067fab5?q=80&w=1600&auto=format&fit=crop" alt="Clearview crew treating a mossy roof" loading="lazy"></div>
+</div></section>
+<section class="alt"><div class="wrap">
+<span class="eyebrow">Our journey</span><h2>From one van to Vancouver's moss specialists.</h2>
+<div class="timeline">
+<div class="tl-item rv"><div class="tl-year">2018</div><div><h3>Founded on Commercial Drive</h3><p>One van, eco-friendly detergents, and a lot of north-facing walkways in Kitsilano.</p></div></div>
+<div class="tl-item rv"><div class="tl-year">2021</div><div><h3>Strata contracts begin</h3><p>Mount Pleasant councils start booking twice-yearly parkade and entrance cleans.</p></div></div>
+<div class="tl-item rv"><div class="tl-year">2024</div><div><h3>The 12-month guarantee</h3><p>Our roof and walkway treatment proves itself — we put a year-long moss-free promise in writing.</p></div></div>
+<div class="tl-item rv"><div class="tl-year">Today</div><div><h3>2,900+ jobs and counting</h3><p>Homes, strata buildings and storefronts across Vancouver, Burnaby and the North Shore.</p></div></div>
+</div>
+<div class="split" style="margin-top:4rem">
+<div class="rv"><img class="" src="https://images.unsplash.com/photo-1598228723793-52759bba239c?q=80&w=1600&auto=format&fit=crop" alt="Bright Vancouver home after Clearview clean" loading="lazy"></div>
+<div><h2>Ready when the moss is.</h2>
+<p class="lead">Free estimates, honest advice and a guarantee in writing. That is the Clearview way.</p>
+<p style="margin-top:1.6rem"><a class="btn btn-main" href="../contact/">Book a free estimate →</a></p></div>
+</div></div></section><footer><div class="wrap"><div class="foot-grid">
+<div><div class="foot-logo"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="cvg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12836f"/><stop offset="1" stop-color="#0a3830"/></linearGradient></defs><path d="M32 3l21 8v18c0 15-9.4 26.4-21 32C20.4 55.4 11 44 11 29V11z" fill="url(#cvg)"/><path d="M32 14c4.6 5.9 8.5 10.7 8.5 15.8A8.5 8.5 0 1 1 23.5 29.8C23.5 24.7 27.4 19.9 32 14z" fill="#fff"/><path d="M41 44c4.5-.4 8-3 9.4-7.4-4.5.4-8 3-9.4 7.4z" fill="#8fd14f"/></svg><span class="wordmark">Clearview<small>Pressure Washing</small></span></div>
+<p>Eco-friendly soft washing for Vancouver homes, strata buildings and storefronts — with a 12-month moss-free guarantee.</p></div>
+<div><h4>Pages</h4><ul><li><a href="../">Home</a></li><li><a href="../about/">About</a></li><li><a href="../services/">Services</a></li><li><a href="../reviews/">Reviews</a></li><li><a href="../contact/">Contact</a></li></ul></div>
+<div><h4>Services</h4><ul><li><a href="../services/">House Soft Washing</a></li><li><a href="../services/">Roof Moss Treatment</a></li><li><a href="../services/">Driveways & Walkways</a></li><li><a href="../services/">Deck Cleaning</a></li></ul></div>
+<div><h4>Contact</h4><ul><li><a href="tel:+17785550330">(778) 555-0330</a></li><li><a href="mailto:hello@clearviewpressurewashing.ca">hello@clearviewpressurewashing.ca</a></li><li>2485 Commercial Drive, Vancouver, BC V5N 4B8</li><li>Monday – Saturday: 8:00 AM – 6:00 PM<br>Sunday: Closed</li><li>Serving Vancouver, Burnaby, North Vancouver &amp; nearby</li></ul></div>
+</div>
+<div class="credit"><span>© 2026 Clearview Pressure Washing, Vancouver, BC. All rights reserved.</span>
+<span>Website designed &amp; built by <a href="https://weblodge.agency">Weblodge Agency</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="call" href="tel:+17785550330">Call now</a><a class="quote-b" href="../contact/">Free estimate</a></div><script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const hdr=document.querySelector('header');
+addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>10),{passive:true});
+document.querySelectorAll('[data-count]').forEach(el=>{
+ const target=parseFloat(el.dataset.count),dec=el.dataset.count.includes('.')?1:0,suf=el.dataset.suffix||'';
+ const o=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;o.disconnect();
+  const t0=performance.now();const tick=t=>{const p=Math.min((t-t0)/1400,1);
+   el.textContent=(target*(1-Math.pow(1-p,3))).toFixed(dec).replace(/\B(?=(\d{3})+(?!\d))/g,',')+suf;
+   if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}),{threshold:.4});o.observe(el)});
+const burger=document.querySelector('.burger'),menu=document.querySelector('.mnav');
+if(burger)burger.addEventListener('click',()=>{menu.classList.toggle('open');burger.classList.toggle('x')});
+document.querySelectorAll('.faq-q').forEach(q=>q.addEventListener('click',()=>{
+ const item=q.parentElement,open=item.classList.contains('open');
+ document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+ if(!open)item.classList.add('open')}));
+const form=document.querySelector('form.quote');
+if(form)form.addEventListener('submit',e=>{e.preventDefault();
+ form.innerHTML='<div class="thanks"><div class="thanks-ic">✓</div><h3>Request received — thank you!</h3><p>We reply within one business day with your free estimate and the next available times. Need us sooner? Call <a href="tel:+17785550330">(778) 555-0330</a>.</p></div>'});
+</script></body></html>
