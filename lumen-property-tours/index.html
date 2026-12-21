@@ -1,51 +1,445 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Lumen Property Tours — Interior 3D Walkthrough</title><meta name="description" content="Lumen Property Tours — Interior 3D Walkthrough — premium interactive 3D real estate demo by WebLodge.">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Space+Grotesk:wght@500;700&family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><style>*{margin:0;box-sizing:border-box}body{font-family:Inter;background:#17111f;color:#f3e9dc}a{color:#e8a75c}.nav{display:flex;justify-content:space-between;padding:22px 5vw;letter-spacing:.16em;text-transform:uppercase;font-size:12px}.hero{padding:18px 5vw;text-align:center}h1{font-family:'Playfair Display';font-size:clamp(42px,6vw,78px);line-height:1.02}h1 em{color:#e8a75c}.lead{color:#c9b8a6;max-width:680px;margin:18px auto}.stage{margin:20px 5vw;position:relative;border-radius:28px;overflow:hidden;border:1px solid #4a3555;background:#24182f}canvas{width:100%;height:580px;display:block;touch-action:none;cursor:grab}.stops{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);display:flex;gap:8px;flex-wrap:wrap;justify-content:center;width:94%}.stops button{border:1px solid #e8a75c;background:rgba(23,17,31,.88);color:#f3e9dc;padding:10px 16px;border-radius:99px;cursor:pointer}.stops button.on{background:#e8a75c;color:#241207}.caption{position:absolute;top:16px;left:16px;background:rgba(23,17,31,.88);padding:15px 18px;border-radius:16px;max-width:330px}.sec{padding:58px 5vw;display:grid;grid-template-columns:.8fr 1.2fr;gap:36px}.sec h2{font-family:'Playfair Display';font-size:40px}.rooms{display:grid;grid-template-columns:1fr 1fr;gap:16px}.room{border:1px solid #4a3555;border-radius:18px;padding:20px;color:#c9b8a6}.room b{color:#f3e9dc}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:0 5vw 60px}.gallery img{width:100%;height:250px;object-fit:cover;border-radius:18px}footer{padding:30px 5vw;border-top:1px solid #4a3555;color:#c9b8a6}@media(max-width:850px){.sec,.gallery,.rooms{grid-template-columns:1fr}canvas{height:450px}}</style></head><body><nav class="nav"><b>Lumen Property Tours</b><span>Interior 3D walkthroughs</span></nav>
-<section class="hero"><p style="color:#e8a75c;letter-spacing:.25em">STEP INSIDE · DUSK TOUR</p><h1>Feel the room<br>before the <em>viewing.</em></h1><p class="lead">A furnished interior buyers can orbit room by room — sofa scale, kitchen island, fireplace glow — with a floor-plan mind and a cinematic eye.</p></section>
-<div class="stage"><canvas id="c"></canvas><div class="caption"><b id="ct">Living room</b><p id="cd">Drag to look around the furnished space.</p></div>
-<div class="stops"><button onclick="room(0)">Living</button><button onclick="room(1)">Fireplace</button><button onclick="room(2)">Kitchen island</button><button onclick="room(3)">Dollhouse top-down</button><button onclick="lights()">Lights on/off</button></div></div>
-<section class="sec"><div><h2>Every room answers a buyer question</h2><p style="color:#c9b8a6;margin-top:14px">Will our sofa fit? Where does morning light land? Can six people cook together? The tour shows it, so the viewing confirms it.</p></div>
-<div class="rooms"><div class="room"><b>Living · 6.2 × 4.8m</b><p>Three-seat sofa, media wall and reading corner.</p></div><div class="room"><b>Kitchen · island for four</b><p>Stone island, stools and full-height cabinetry.</p></div><div class="room"><b>Fireplace lounge</b><p>Evening focal point with warm layered lighting.</p></div><div class="room"><b>Top-down plan</b><p>One tap lifts the roof and reads the layout.</p></div></div></section>
-<div class="gallery"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1200&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1556912167-f556f1f39fdf?q=80&w=1200&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=1200&auto=format&fit=crop"></div>
-<section class="sec"><div><h2>From dollhouse to doorstep</h2></div><div class="rooms"><div class="room"><b>Guided highlight reel</b><p>Best rooms first, in the order an agent would walk them.</p></div><div class="room"><b>Tags in the model</b><p>Finishes, appliances and upgrades labelled where they sit.</p></div></div></section><footer>Free preview demo by <a href="https://weblodge.agency">WebLodge</a> · Interactive 3D real-estate concept · <a href="https://wa.me/8801712799493">WhatsApp WebLodge</a></footer>
-<script>
-function orbit(cv,scene,cam,ren,tgt){let th=.7,ph=1.05,r=26,tx=tgt[0],ty=tgt[1],tz=tgt[2],drag=0,lx,ly,auto=1;
-function upd(){cam.position.set(tx+r*Math.sin(ph)*Math.sin(th),ty+r*Math.cos(ph),tz+r*Math.sin(ph)*Math.cos(th));cam.lookAt(tx,ty,tz)}
-cv.addEventListener('pointerdown',e=>{drag=1;lx=e.clientX;ly=e.clientY;auto=0;cv.setPointerCapture(e.pointerId)});
-cv.addEventListener('pointermove',e=>{if(!drag)return;th-=(e.clientX-lx)*.008;ph=Math.max(.25,Math.min(1.45,ph-(e.clientY-ly)*.006));lx=e.clientX;ly=e.clientY});
-addEventListener('pointerup',()=>drag=0);cv.addEventListener('wheel',e=>{e.preventDefault();r=Math.max(9,Math.min(45,r+e.deltaY*.02))},{passive:false});
-let pinch=0;cv.addEventListener('touchmove',e=>{if(e.touches.length==2){let d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);if(pinch)r=Math.max(9,Math.min(45,r+(pinch-d)*.05));pinch=d}},{passive:true});
-window.__fly=(a,b,c,d,e,f)=>{th=a;ph=b;r=c;tx=d;ty=e;tz=f;auto=0};
-(function loop(){requestAnimationFrame(loop);if(auto)th+=.0022;upd();ren.render(scene,cam)})();return{toggle:()=>auto=!auto}}
-function setup(id,bg){const cv=document.getElementById(id),ren=new THREE.WebGLRenderer({canvas:cv,antialias:true});ren.setPixelRatio(Math.min(devicePixelRatio,2));
-function rs(){ren.setSize(cv.clientWidth,cv.clientHeight,false)}rs();addEventListener('resize',rs);
-const sc=new THREE.Scene();sc.background=new THREE.Color(bg);sc.fog=new THREE.Fog(bg,45,110);
-const cam=new THREE.PerspectiveCamera(45,cv.clientWidth/cv.clientHeight,.1,300);
-sc.add(new THREE.HemisphereLight(0xffffff,0x334455,1.05));const sun=new THREE.DirectionalLight(0xffe0b3,1.5);sun.position.set(18,28,12);sc.add(sun);
-return{cv,ren,sc,cam,sun}}
-function box(sc,w,h,d,x,y,z,c,rough){const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),new THREE.MeshStandardMaterial({color:c,roughness:rough??.75,metalness:.08}));m.position.set(x,y,z);sc.add(m);return m}
-function cyl(sc,rt,rb,h,x,y,z,c){const m=new THREE.Mesh(new THREE.CylinderGeometry(rt,rb,h,20),new THREE.MeshStandardMaterial({color:c,roughness:.8}));m.position.set(x,y,z);sc.add(m);return m}
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumen Property Tours — Interactive 3D Interior Walkthroughs</title><meta name="description" content="Interactive 3D interior tours for real-estate listings: free-orbit rooms, guided stops, dollhouse plans and day-to-dusk lighting.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%2211%22%20fill%3D%22%23c0562f%22%2F%3E%3Cpath%20d%3D%22M13%2039V23a11%2011%200%200%201%2022%200v16%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2222%22%20r%3D%224.4%22%20fill%3D%22%23ffe3b8%22%2F%3E%3Cpath%20d%3D%22M13%2039h22%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip!important}
+:root{--ink:#2b2118;--mut:#7a6a5c;--bg:#faf6ef;--card:#fffdf8;--line:#eadfce;--acc:#c0562f;--acc2:#e08a3c;--deep:#3a2417;--grad:linear-gradient(120deg,#a8431f,#d9732f 55%,#e8a04c)}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.wrap{width:min(94%,1680px);margin:0 auto}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.08;font-weight:600}
+h1{font-size:clamp(42px,5.6vw,82px);letter-spacing:-.01em}
+h2{font-size:clamp(32px,3.6vw,52px)}
+h1 em,h2 em{font-style:italic;color:var(--acc)}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;font-size:12px;font-weight:700;color:var(--acc)}
+.lead{color:var(--mut);font-size:18px;max-width:640px}
+a{color:inherit}
+img{max-width:100%;display:block}
+header{position:sticky;top:0;z-index:60;background:rgba(250,246,239,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.logo .mark{flex:none;width:46px;height:46px;border-radius:14px;background:var(--grad);display:grid;place-items:center;box-shadow:0 8px 20px rgba(192,86,47,.35)}
+.logo .name{font-family:Fraunces,serif;font-size:22px;font-weight:700;white-space:nowrap}
+.logo .name small{display:block;font-family:Inter,sans-serif;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--acc);font-weight:700}
+nav.main{display:flex;align-items:center;gap:34px}
+nav.main a{text-decoration:none;font-weight:600;font-size:15px;position:relative;padding:6px 0}
+nav.main a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--grad);border-radius:2px;transition:width .3s}
+nav.main a:hover::after,nav.main a.active::after{width:100%}
+nav.main a.active{color:var(--acc)}
+.wa-btn{display:inline-flex;align-items:center;gap:9px;background:var(--grad);color:#fff!important;text-decoration:none!important;font-weight:700;font-size:15px;padding:12px 22px;border-radius:99px;box-shadow:0 10px 24px rgba(192,86,47,.35);transition:transform .25s,box-shadow .25s;border-bottom:none!important;white-space:nowrap}
+.wa-btn::after{content:none!important}
+.wa-btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(192,86,47,.45)}
+.wa-btn svg{flex:none}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:12px;width:46px;height:46px;cursor:pointer;flex:none}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;border-radius:2px}
+.hero{padding:64px 0 30px;text-align:center}
+.hero .lead{margin:20px auto 0}
+.hero-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--grad);color:#fff;text-decoration:none;font-weight:700;padding:15px 30px;border-radius:99px;box-shadow:0 12px 28px rgba(192,86,47,.35);transition:transform .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid #d8c6ab;box-shadow:none}
+.rating{display:inline-flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:8px 18px;font-weight:600;font-size:14px;margin-bottom:22px;box-shadow:0 6px 18px rgba(58,36,23,.06)}
+.stars{color:#e8a04c;letter-spacing:2px}
+.stage{position:relative;margin:34px auto 0;border-radius:32px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 90px rgba(58,36,23,.22);background:#f3e7d3}
+.stage canvas{width:100%;height:min(68vh,640px);min-height:440px;display:block;touch-action:none;cursor:grab}
+.stage canvas:active{cursor:grabbing}
+.hud-card{position:absolute;top:20px;left:20px;background:rgba(255,253,248,.94);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:20px;padding:18px 22px;max-width:340px;box-shadow:0 18px 40px rgba(58,36,23,.16)}
+.hud-card .tag{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--acc);font-weight:700}
+.hud-card h3{font-size:26px;margin:4px 0 6px}
+.hud-card p{color:var(--mut);font-size:14px}
+.hud-hint{position:absolute;top:20px;right:20px;background:rgba(43,33,24,.72);color:#fff;font-size:12.5px;font-weight:600;padding:8px 14px;border-radius:99px}
+.stops{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);display:flex;gap:8px;flex-wrap:wrap;justify-content:center;width:96%}
+.stops button{border:1px solid rgba(234,223,206,.9);background:rgba(255,253,248,.94);color:var(--ink);padding:11px 18px;border-radius:99px;cursor:pointer;font-family:Inter,sans-serif;font-weight:700;font-size:13.5px;box-shadow:0 8px 20px rgba(58,36,23,.14);transition:all .25s}
+.stops button:hover{transform:translateY(-2px)}
+.stops button.on{background:var(--grad);color:#fff;border-color:transparent}
+.trust{margin:44px auto 0;background:var(--deep);color:#f6ead9;border-radius:26px;padding:30px 36px;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.trust b{font-family:Fraunces,serif;font-size:36px;display:block;color:#f0b269}
+.trust span{font-size:13.5px;color:#d8c3ab}
+section.block{padding:88px 0 10px}
+.sec-head{max-width:760px;margin-bottom:42px}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.sec-head p{color:var(--mut);margin-top:14px;font-size:17px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 26px 54px rgba(58,36,23,.14)}
+.card .ph{position:relative}
+.card .ph img{width:100%;height:250px;object-fit:cover}
+.card .price{position:absolute;left:16px;bottom:16px;background:rgba(43,33,24,.82);color:#fff;font-weight:700;padding:7px 15px;border-radius:99px;font-size:14px}
+.card .bd{padding:24px}
+.card h3{font-size:24px;margin-bottom:6px}
+.card p{color:var(--mut);font-size:15px}
+.card .meta{display:flex;gap:16px;flex-wrap:wrap;margin-top:16px;padding-top:16px;border-top:1px solid var(--line);font-size:13.5px;font-weight:600;color:var(--ink)}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:30px;transition:transform .3s,box-shadow .3s}
+.feat:hover{transform:translateY(-5px);box-shadow:0 22px 46px rgba(58,36,23,.12)}
+.feat .ic{width:54px;height:54px;border-radius:16px;background:linear-gradient(135deg,#f7e3cd,#f3d3ae);display:grid;place-items:center;margin-bottom:18px}
+.feat h3{font-size:22px;margin-bottom:8px}
+.feat p{color:var(--mut);font-size:15px}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center}
+.split img.big{width:100%;height:520px;object-fit:cover;border-radius:28px;box-shadow:0 30px 70px rgba(58,36,23,.2)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px 24px}
+.step .n{font-family:Fraunces,serif;font-size:40px;color:var(--acc2);font-weight:700}
+.step h3{font-size:20px;margin:8px 0 6px}
+.step p{color:var(--mut);font-size:14.5px}
+.review{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:30px}
+.review p{color:#54453a;font-size:15.5px;margin:14px 0 20px}
+.who{display:flex;align-items:center;gap:13px}
+.avatar{width:48px;height:48px;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font-weight:700;font-size:17px;flex:none}
+.who b{display:block;font-size:15px}
+.who span{font-size:13px;color:var(--mut)}
+.faq{max-width:880px;margin:0 auto}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 26px;margin-bottom:14px}
+.faq summary{font-weight:700;font-size:16.5px;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq details p{color:var(--mut);margin-top:12px;font-size:15px}
+.cta{margin:90px auto 0;background:var(--deep);border-radius:34px;padding:70px 40px;text-align:center;color:#f6ead9;position:relative;overflow:hidden}
+.cta::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 50% -10%,rgba(232,160,76,.4),transparent 65%)}
+.cta>*{position:relative}
+.cta h2{color:#fff}
+.cta p{color:#d8c3ab;max-width:560px;margin:16px auto 30px}
+footer{margin-top:90px;background:#241708;color:#cdb69c;padding:64px 0 34px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px}
+footer h4{color:#fff;font-size:15px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px}
+footer a{color:#cdb69c;text-decoration:none;display:block;margin-bottom:10px;font-size:15px}
+footer a:hover{color:#f0b269}
+footer .logo .name{color:#fff}
+.credit{border-top:1px solid #3d2a16;margin-top:44px;padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
+.credit a{display:inline;color:#f0b269;font-weight:600}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.page-hero{padding:70px 0 6px;text-align:center}
+.page-hero .lead{margin:18px auto 0}
+.form-card{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:36px;box-shadow:0 24px 54px rgba(58,36,23,.09)}
+.form-card label{display:block;font-weight:700;font-size:14px;margin:18px 0 7px}
+.form-card input,.form-card select,.form-card textarea{width:100%;padding:14px 16px;border:1.5px solid var(--line);border-radius:14px;font-family:Inter,sans-serif;font-size:15px;background:#fff;color:var(--ink)}
+.form-card input:focus,.form-card select:focus,.form-card textarea:focus{outline:2px solid #e8a04c;border-color:transparent}
+.form-card button{width:100%;margin-top:26px;border:none;cursor:pointer;font-family:Inter,sans-serif;font-size:16px;justify-content:center}
+.info-card{background:var(--deep);color:#f6ead9;border-radius:26px;padding:36px}
+.info-card h3{color:#fff;font-size:26px;margin-bottom:18px}
+.info-card p{margin-bottom:14px;color:#d8c3ab;font-size:15px}
+.info-card b{color:#f0b269}
+.thanks{display:none;background:#eef7ea;border:1px solid #bfe0b2;color:#2e5b26;border-radius:16px;padding:18px 22px;margin-top:22px;font-weight:600}
+@media(max-width:1024px){
+  nav.main{position:absolute;top:100%;left:0;right:0;background:var(--card);flex-direction:column;align-items:stretch;gap:0;padding:10px 4% 20px;border-bottom:1px solid var(--line);display:none;box-shadow:0 30px 50px rgba(58,36,23,.14)}
+  nav.main.open{display:flex}
+  nav.main a{padding:14px 6px;border-bottom:1px solid var(--line)}
+  nav.main .wa-btn{margin-top:16px;justify-content:center}
+  .burger{display:block}
+  .grid3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .split{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  .grid3,.grid2,.steps{grid-template-columns:minmax(0,1fr)}
+  .trust{grid-template-columns:repeat(2,minmax(0,1fr));padding:26px 20px}
+  .hud-card{max-width:250px;padding:14px 16px}
+  .hud-card h3{font-size:20px}
+  .hud-hint{display:none}
+  .stage canvas{min-height:400px}
+  .fgrid{grid-template-columns:minmax(0,1fr)}
+  .logo .name{font-size:18px}
+  .split img.big{height:340px}
+  section.block{padding:60px 0 6px}
+}
+</style></head><body>
+<header><div class="wrap hbar">
+<a class="logo" href="index.html"><span class="mark"><svg width="28" height="28" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 42V22a14 14 0 0 1 28 0v20" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/><circle cx="24" cy="21" r="5.2" fill="#ffe3b8"/><path d="M10 42h28M17 42V30m14 12V30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg></span><span class="name">Lumen<small>Property Tours</small></span></a>
+<nav class="main" id="mainNav">
+<a href="index.html" class="active">Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a>
+<a class="wa-btn" href="https://wa.me/8801712799493" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg>WhatsApp</a>
+</nav>
+<button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+</div></header>
 
-const{cv,ren,sc,cam,sun}=setup('c',0x24182f);sun.intensity=.55;
-box(sc,24,.35,17,0,-.18,0,0x8a6844);box(sc,24,7,.4,0,3.5,-8.5,0x3d2c47);box(sc,.4,7,17,-12,3.5,0,0x4a3555);
-box(sc,9,.12,6,-4,.08,1,0x6e4a63);
-// sofa
-box(sc,6,1.1,2.2,-4,1,3.4,0xd9c6ae);box(sc,6,2,.7,-4,1.9,4.35,0xcbb696);box(sc,.8,1.7,2.2,-7.2,1.5,3.4,0xcbb696);box(sc,.8,1.7,2.2,-.8,1.5,3.4,0xcbb696);
-[-5.8,-4,-2.2].forEach(x=>box(sc,1.5,.55,1.7,x,1.75,3.25,0xe8dcc8));
-box(sc,3.4,.25,1.5,-4,.75,.4,0x2c1e33);box(sc,5.5,3.1,.18,-4,2.7,-8.15,0x11131c);box(sc,5,2.6,.08,-4,2.7,-8,0x35506e,.15);
-// fireplace right wall area on back wall
-box(sc,3.6,3.4,.7,4.5,1.7,-8,0x5a4636);const fire=box(sc,2,.9,.25,4.5,.85,-7.55,0xff8a3c,.2);fire.material.emissive=new THREE.Color(0xff6a00);fire.material.emissiveIntensity=1.4;
-const glow=new THREE.PointLight(0xff9a4c,1.6,16);glow.position.set(4.5,1.6,-5.8);sc.add(glow);
-// kitchen island + cabinets + stools
-box(sc,6,1.15,2.2,5.5,1.05,2.8,0xe8e0d2);box(sc,6.4,.22,2.6,5.5,1.72,2.8,0x2c1e33);
-for(let i=0;i<4;i++){cyl(sc,.55,.55,.18,3.4+i*1.45,1.25,5,0xe8a75c);cyl(sc,.08,.08,1.15,3.4+i*1.45,.6,5,0x222222)}
-for(let i=0;i<4;i++)box(sc,1.7,4.6,.8,8.8,2.3,-5.5+i*2.1,0x54406a);
-// lamps + plants + windows
-[[-9,-6],[1,-6],[9,6]].forEach(p=>{cyl(sc,.07,.07,3.2,p[0],1.6,p[1],0x222222);let s=new THREE.Mesh(new THREE.SphereGeometry(.55,16,12),new THREE.MeshStandardMaterial({color:0xffd9a0,emissive:0xffb45c,emissiveIntensity:.9}));s.position.set(p[0],3.45,p[1]);sc.add(s)});
-for(let i=0;i<3;i++)box(sc,2.6,4.2,.12,-8.5+i*3.4,3.4,-8.22,0x8fb8d8,.1);
-const ctl=orbit(cv,sc,cam,ren,[0,1.6,0]);__fly(.55,1.12,27,0,1.6,0);
-const rooms=[[.55,1.12,27,'Living room','Sofa scale and media wall, exactly as furnished.'],[-.25,1.18,22,'Fireplace lounge','Evening glow buyers remember after the tour.'],[2.5,1.1,24,'Kitchen island','Four stools, stone top, cooking for friends.'],[.7,.32,34,'Dollhouse top-down','Roof lifted: read the whole layout at a glance.']];
-function room(i){let r=rooms[i];__fly(r[0],r[1],r[2],0,1.6,0);ct.textContent=r[3];cd.textContent=r[4];
-[...document.querySelectorAll('.stops button')].forEach((b,j)=>b.className=j==i?'on':'')}
-let on=1;function lights(){on=!on;glow.intensity=on?1.6:.15;fire.material.emissiveIntensity=on?1.4:.15;sun.intensity=on?.55:1.15}</script></body></html>
+<main class="wrap">
+<section class="hero">
+<div class="rating"><span class="stars">★★★★★</span> 4.9 from 212 agents &amp; developers</div>
+<p class="eyebrow">Interactive 3D interior tours</p>
+<h1>Feel the room<br>before the <em>viewing.</em></h1>
+<p class="lead">A furnished interior buyers can orbit room by room — sofa scale, kitchen island, fireplace glow — with a floor-plan mind and a cinematic eye. Drag the model below.</p>
+<div class="hero-cta"><a class="btn" href="contact/">Book a tour for your listing</a><a class="btn ghost" href="services/">See tour packages</a></div>
+<div class="stage reveal">
+<canvas id="tour3d"></canvas>
+<div class="hud-card"><span class="tag" id="hudTag">Open-plan living</span><h3 id="hudTitle">Living room</h3><p id="hudText">Sofa scale, media wall and reading light — exactly as furnished, before you ever book a viewing.</p></div>
+<div class="hud-hint">Drag to orbit · Scroll or pinch to zoom</div>
+<div class="stops">
+<button data-stop="0" class="on">Living</button><button data-stop="1">Fireplace</button><button data-stop="2">Kitchen island</button><button data-stop="3">Dining</button><button data-stop="4">Dollhouse top-down</button><button id="duskBtn">☾ Dusk</button>
+</div></div>
+<div class="trust reveal">
+<div><b data-count="480" data-suffix="+">0</b><span>3D tours delivered</span></div>
+<div><b data-count="38" data-suffix="%">0</b><span>more viewing requests</span></div>
+<div><b data-count="72" data-suffix="h">0</b><span>average turnaround</span></div>
+<div><b data-count="212">0</b><span>five-star reviews</span></div>
+</div>
+</section>
+
+<section class="block">
+<div class="sec-head reveal"><p class="eyebrow">Featured tours</p><h2>Listings buyers can <em>walk through</em> tonight</h2>
+<p>Every tour ships with room stops, a dollhouse plan view and day-to-dusk lighting, so out-of-town buyers arrive already in love.</p></div>
+<div class="grid3">
+<article class="card reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1200&auto=format&fit=crop" alt="The Maplewood Residence interior" loading="lazy"><span class="price">$685,000</span></div>
+<div class="bd"><h3>The Maplewood Residence</h3><p>Sun-washed open plan with a stone fireplace and a kitchen built for slow Sunday mornings.</p>
+<div class="meta"><span>4 Beds</span><span>3 Baths</span><span>2,480 sq ft</span><span>3D tour included</span></div></div></article>
+<article class="card reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1591474200742-8e512e6f98f8?q=80&w=1200&auto=format&fit=crop" alt="The Barton Creek Villa interior" loading="lazy"><span class="price">$1,240,000</span></div>
+<div class="bd"><h3>The Barton Creek Villa</h3><p>Double-height glass, warm oak and a lounge that glows at dusk — toured room by room.</p>
+<div class="meta"><span>5 Beds</span><span>4 Baths</span><span>3,910 sq ft</span><span>3D tour included</span></div></div></article>
+<article class="card reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=1200&auto=format&fit=crop" alt="Downtown Lumen Loft interior" loading="lazy"><span class="price">$429,000</span></div>
+<div class="bd"><h3>Downtown Lumen Loft</h3><p>A compact city loft where every metre earns its place, shown at true furniture scale.</p>
+<div class="meta"><span>2 Beds</span><span>2 Baths</span><span>1,150 sq ft</span><span>3D tour included</span></div></div></article>
+</div>
+</section>
+
+<section class="block">
+<div class="split">
+<div class="reveal"><p class="eyebrow">Why it works</p><h2>Every room answers a <em>buyer question</em></h2>
+<p class="lead" style="margin-top:16px">Will our sofa fit? Where does morning light land? Can six people cook together? The tour shows it, so the viewing confirms it — and serious buyers self-select before they ever call.</p>
+<div class="hero-cta" style="justify-content:flex-start"><a class="btn" href="about/">How we build tours</a></div></div>
+<img class="big reveal" src="https://images.unsplash.com/photo-1615873968403-89e068629265?q=80&w=1400&auto=format&fit=crop" alt="Warm furnished interior with layered lighting" loading="lazy">
+</div>
+</section>
+
+<section class="block">
+<div class="sec-head center reveal"><p class="eyebrow">Inside every tour</p><h2>Built to sell the <em>feeling</em> of home</h2></div>
+<div class="grid3">
+<div class="feat reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c0562f" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14 0 18M12 3c-3 3.5-3 14 0 18"/></svg></div><h3>Free-orbit 3D</h3><p>Drag, zoom and pinch on any phone. No app, no download — the tour opens straight from the listing link.</p></div>
+<div class="feat reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c0562f" stroke-width="2"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg></div><h3>Guided room stops</h3><p>Cinematic camera flights walk buyers through the home in the order an agent would — best rooms first.</p></div>
+<div class="feat reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c0562f" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg></div><h3>Day &amp; dusk modes</h3><p>One tap relights the home for evening — fireplace, pendants and lamps — the mood that closes deals.</p></div>
+<div class="feat reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c0562f" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 12h9V3M12 21v-9h9"/></svg></div><h3>Dollhouse plan</h3><p>The roof lifts and the whole layout reads at a glance — flow, proportions and storage, no guesswork.</p></div>
+<div class="feat reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c0562f" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></div><h3>Tags in the model</h3><p>Finishes, appliances and upgrades labelled exactly where they sit, so premium details get noticed.</p></div>
+<div class="feat reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c0562f" stroke-width="2"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg></div><h3>Fast on mobile</h3><p>Optimised scenes load in seconds on hotel Wi-Fi and 4G alike — where most buyers actually browse.</p></div>
+</div>
+</section>
+
+<section class="block">
+<div class="sec-head center reveal"><p class="eyebrow">How it works</p><h2>From floor plan to <em>front door</em> in four steps</h2></div>
+<div class="steps">
+<div class="step reveal"><div class="n">01</div><h3>Send the plan</h3><p>Floor plan, photos and finishes — or invite us to scan the property in person.</p></div>
+<div class="step reveal"><div class="n">02</div><h3>We furnish it</h3><p>True-scale furniture, layered lighting and styled details matched to your buyer.</p></div>
+<div class="step reveal"><div class="n">03</div><h3>You review live</h3><p>Walk the draft tour, request tweaks, approve the room stops and dusk mode.</p></div>
+<div class="step reveal"><div class="n">04</div><h3>Publish anywhere</h3><p>One link for portals, social, email and QR codes on the for-sale board.</p></div>
+</div>
+</section>
+
+<section class="block">
+<div class="sec-head center reveal"><p class="eyebrow">Loved by sellers</p><h2>Agents who tour in 3D <em>sell the story</em> faster</h2></div>
+<div class="grid3">
+<article class="review reveal"><div class="stars">★★★★★</div><p>“Our Maplewood listing had three offers in nine days. Buyers arrived already knowing the layout — the tour did the first viewing for us.”</p>
+<div class="who"><span class="avatar">SM</span><div><b>Sarah Mitchell</b><span>Listing agent, Austin</span></div></div></article>
+<article class="review reveal"><div class="stars">★★★★★</div><p>“Out-of-state buyers used to ghost us. Now they walk the villa at dusk from their sofa and book flights with intent.”</p>
+<div class="who"><span class="avatar">DR</span><div><b>Daniel Reyes</b><span>Broker, Barton Creek</span></div></div></article>
+<article class="review reveal"><div class="stars">★★★★★</div><p>“The dollhouse view answers every layout question before the phone rings. My team saves hours every single week.”</p>
+<div class="who"><span class="avatar">AK</span><div><b>Amara Khan</b><span>Developer, Lumen Lofts</span></div></div></article>
+</div>
+</section>
+
+<section class="block">
+<div class="sec-head center reveal"><p class="eyebrow">Questions</p><h2>Before you <em>book a tour</em></h2></div>
+<div class="faq">
+<details class="reveal"><summary>How long does a 3D tour take to build?</summary><p>Most homes are live within 72 hours of receiving the floor plan and photos. Larger villas and off-plan developments typically take five to seven days.</p></details>
+<details class="reveal"><summary>Do buyers need an app to view it?</summary><p>No. The tour runs in the browser on phones, tablets and desktops. One link works on portals, social media, email and QR codes.</p></details>
+<details class="reveal"><summary>Can you tour a home that is not built yet?</summary><p>Yes — off-plan is where 3D shines. We build from architectural plans and finish schedules so buyers can walk a home that exists only on paper.</p></details>
+<details class="reveal"><summary>What does a tour cost?</summary><p>Single-home tours start at $490. Agent and developer bundles bring the per-listing price down — see the Services page for packages.</p></details>
+</div>
+</section>
+
+<div class="cta reveal"><p class="eyebrow" style="color:#f0b269">Ready when you are</p>
+<h2>Let buyers fall in love<br>before the <em style="color:#f0b269">viewing.</em></h2>
+<p>Send us one listing and we will show you exactly how its tour will feel — room stops, dusk mode and all.</p>
+<a class="btn" href="contact/">Start your first tour</a></div>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+var cv=document.getElementById('tour3d');if(!cv||typeof THREE==='undefined')return;
+var ren=new THREE.WebGLRenderer({canvas:cv,antialias:true});
+ren.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
+ren.shadowMap.enabled=true;ren.shadowMap.type=THREE.PCFSoftShadowMap;
+ren.outputEncoding=THREE.sRGBEncoding;
+var sc=new THREE.Scene();sc.background=new THREE.Color(0xf3e7d3);
+sc.fog=new THREE.Fog(0xf3e7d3,60,140);
+var cam=new THREE.PerspectiveCamera(44,1.6,.1,300);
+function rs(){var w=cv.clientWidth,h=cv.clientHeight;ren.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}
+rs();window.addEventListener('resize',rs);
+var hemi=new THREE.HemisphereLight(0xfff6e8,0x9a7a5c,.5);sc.add(hemi);
+var sun=new THREE.DirectionalLight(0xffe3b8,.95);sun.position.set(20,30,14);
+sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);
+sun.shadow.camera.left=-26;sun.shadow.camera.right=26;sun.shadow.camera.top=26;sun.shadow.camera.bottom=-26;
+sun.shadow.bias=-0.0004;sc.add(sun);
+var fill=new THREE.PointLight(0xffd9a8,.28,60);fill.position.set(-6,9,8);sc.add(fill);
+function mat(c,r,m){return new THREE.MeshStandardMaterial({color:c,roughness:r==null?.8:r,metalness:m||0})}
+function box(w,h,d,x,y,z,c,r,m){var o=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mat(c,r,m));o.position.set(x,y,z);o.castShadow=true;o.receiveShadow=true;sc.add(o);return o}
+function cyl(rt,rb,h,x,y,z,c,r){var o=new THREE.Mesh(new THREE.CylinderGeometry(rt,rb,h,24),mat(c,r));o.position.set(x,y,z);o.castShadow=true;o.receiveShadow=true;sc.add(o);return o}
+function sph(rad,x,y,z,c,em,ei){var mm=mat(c,.6);if(em){mm.emissive=new THREE.Color(em);mm.emissiveIntensity=ei||1}var o=new THREE.Mesh(new THREE.SphereGeometry(rad,24,18),mm);o.position.set(x,y,z);o.castShadow=true;sc.add(o);return o}
+/* floor: warm planks */
+for(var i=0;i<14;i++){box(26,.3,1.28,0,-.15,-8.32+i*1.28,i%2?0x9c7148:0xa97c50,.65)}
+box(11,.1,7.4,-4.5,.06,1.2,0xe6d3b8,.95);            /* rug */
+box(10.2,.12,6.6,-4.5,.07,1.2,0xdcc39f,.95);
+/* walls */
+box(26,8,.4,0,4,-9,0xe6d3b4,.95);
+box(.4,8,18.4,-13,4,0,0xdec7a4,.95);
+box(26,.5,.5,0,8.1,-9,0xd9c3a2,.9);
+/* tall windows on back wall */
+[-9.2,-5.6,-2].forEach(function(x){
+  box(2.9,5.6,.18,x,3.9,-8.78,0x8a5a34,.5);
+  var pane=box(2.55,5.25,.1,x,3.9,-8.72,0xbfe0ea,.08,.1);
+  pane.material.emissive=new THREE.Color(0x9fc8dd);pane.material.emissiveIntensity=.35;pane.castShadow=false;
+  box(.09,5.25,.12,x,3.9,-8.68,0x8a5a34,.5);box(2.55,.09,.12,x,3.9,-8.68,0x8a5a34,.5);
+});
+/* sofa with cushions + throw pillows */
+box(6.4,1.15,2.4,-4.5,1.05,3.8,0xe9dcc4,.95);
+box(6.4,2.1,.75,-4.5,2,4.85,0xdfcdaa,.95);
+box(.85,1.85,2.4,-7.95,1.6,3.8,0xdfcdaa,.95);box(.85,1.85,2.4,-1.05,1.6,3.8,0xdfcdaa,.95);
+[-6.4,-4.5,-2.6].forEach(function(x){box(1.65,.6,1.85,x,1.85,3.62,0xf4ead6,.95)});
+[[-6.9,0xc0562f],[-2.1,0xe8a04c]].forEach(function(p){var pil=box(.95,.95,.32,p[0],2.25,4.35,p[1],.9);pil.rotation.z=.18});
+/* coffee table + decor */
+box(3.6,.22,1.7,-4.5,.95,.6,0x6b4426,.45);[[-6,-.05],[-3,-.05],[-6,1.25],[-3,1.25]].forEach(function(p){cyl(.07,.07,.85,p[0],.45,p[1],0x3a2a1c,.4)});
+cyl(.42,.3,.55,-5.3,1.35,.6,0xc0562f,.6);sph(.4,-5.3,1.95,.6,0x5d7a4a);
+box(1.1,.14,.8,-3.6,1.14,.6,0x8a5a34,.6);box(.95,.12,.7,-3.6,1.27,.6,0xe8a04c,.6);
+/* media console + screen */
+box(6,.9,1,-4.5,.65,-7.9,0x7a5230,.55);
+box(5.6,3.2,.16,-4.5,3.1,-8.55,0x2b2118,.3);
+var scr=box(5.25,2.85,.08,-4.5,3.1,-8.45,0x51707e,.12,.15);
+scr.material.emissive=new THREE.Color(0x3d5a68);scr.material.emissiveIntensity=.5;scr.castShadow=false;
+/* fireplace */
+box(4,4.4,.9,3.6,2.2,-8.45,0xa08b74,.9);
+box(4.5,.35,1.2,3.6,4.55,-8.35,0x6b4426,.5);
+box(2.3,1.7,.5,3.6,1.15,-8.15,0x241708,.9);
+var fire=box(1.7,.95,.3,3.6,.95,-7.95,0xff8a3c,.2);
+fire.material.emissive=new THREE.Color(0xff6a00);fire.material.emissiveIntensity=1.6;fire.castShadow=false;
+[-.5,0,.5].forEach(function(dx){var log=cyl(.14,.14,1.3,3.6+dx,.55,-7.9,0x4a2f1a,.9);log.rotation.z=Math.PI/2});
+var glow=new THREE.PointLight(0xff9a4c,1.5,20);glow.position.set(3.6,1.8,-6.2);sc.add(glow);
+box(1.4,1.9,.1,3.6,6.1,-8.75,0xc0562f,.7);box(1.15,1.65,.12,3.6,6.1,-8.72,0xe8c9a0,.8);
+/* armchairs */
+[[.8,2.6,.5],[.8,-1.6,-.5]].forEach(function(a){
+  var g=new THREE.Group();g.position.set(a[0],0,a[1]);g.rotation.y=a[2];sc.add(g);
+  function gb(w,h,d,x,y,z,c){var o=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mat(c,.95));o.position.set(x,y,z);o.castShadow=true;o.receiveShadow=true;g.add(o)}
+  gb(1.9,1,1.9,0,.95,0,0xd9b98c);gb(1.9,1.9,.55,0,1.85,.75,0xcfa978);
+  gb(.5,1.5,1.9,-.85,1.35,0,0xcfa978);gb(.5,1.5,1.9,.85,1.35,0,0xcfa978);
+});
+/* kitchen: cabinets, island, stools, pendants */
+for(var k=0;k<4;k++){box(1.9,5.4,.95,11.9,2.7,-6.4+k*2.15,0x51604e,.7);box(.08,1.1,.1,11.35,2.7,-6.4+k*2.15,0xe8a04c,.35,.6)}
+box(2.2,1.1,7.6,11.9,.85,3.4,0x5d6e5a,.7);box(2.45,.18,7.9,11.9,1.5,3.4,0xf1e7d6,.25);
+box(2.6,1.15,6.4,6.8,1.05,2.6,0xe9dcc4,.8);box(3,.22,6.9,6.8,1.74,2.6,0x8a5a34,.35);
+for(var s=0;s<4;s++){var z=.2+s*1.65;cyl(.55,.55,.2,4.7,1.35,z,0xc0562f,.7);cyl(.08,.08,1.25,4.7,.65,z,0x3a2a1c,.4);cyl(.34,.38,.08,4.7,.06,z,0x3a2a1c,.4)}
+var pendants=[];
+[.2,2.6,5].forEach(function(z){
+  cyl(.035,.035,2.6,6.8,6.6,z,0x3a2a1c,.4);
+  var shade=cyl(.18,.62,.75,6.8,5.05,z,0x2b2118,.45);shade.material.metalness=.35;
+  var bulb=sph(.24,6.8,4.72,z,0xffd9a0,0xffb45c,1.1);bulb.castShadow=false;pendants.push(bulb);
+});
+var pl=new THREE.PointLight(0xffc98a,.85,22);pl.position.set(6.8,4.4,2.6);sc.add(pl);
+/* dining table + chairs */
+cyl(1.9,1.9,.18,7.6,1.55,-4.6,0x7a5230,.45);cyl(.16,.24,1.45,7.6,.75,-4.6,0x4a2f1a,.5);
+for(var cix=0;cix<5;cix++){var ang=cix/5*Math.PI*2+.5,x=7.6+Math.cos(ang)*2.75,z=-4.6+Math.sin(ang)*2.75;
+  var ch=new THREE.Group();ch.position.set(x,0,z);ch.rotation.y=-ang+Math.PI/2;sc.add(ch);
+  function cb(w,h,d,px,py,pz,cc){var o=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mat(cc,.9));o.position.set(px,py,pz);o.castShadow=true;o.receiveShadow=true;ch.add(o)}
+  cb(1.05,.18,1.05,0,1.02,0,0xe9dcc4);cb(1.05,1.5,.16,0,1.85,.48,0xdfcdaa);
+  [[-.42,-.42],[.42,-.42],[-.42,.42],[.42,.42]].forEach(function(l){cb(.11,1,.11,l[0],.5,l[1],0x4a2f1a)});
+}
+cyl(.4,.28,.7,7.6,2,-4.6,0xe8a04c,.55);sph(.5,7.6,2.75,-4.6,0x6d8a55);
+/* plants, lamp, bookshelf, art */
+[[-11.4,-7.2],[-11.4,6.8],[12,7.6]].forEach(function(p){
+  cyl(.62,.48,1.05,p[0],.55,p[1],0xb06a42,.8);cyl(.09,.12,1.6,p[0],1.8,p[1],0x4a5a3a,.9);
+  sph(.95,p[0],3.15,p[1],0x5d7a4a);sph(.7,p[0]+.6,2.65,p[1]+.3,0x6d8a55);sph(.65,p[0]-.55,2.7,p[1]-.25,0x52703f);
+});
+cyl(.5,.6,.14,-9.6,.08,5.6,0x3a2a1c,.4);cyl(.06,.06,3.6,-9.6,1.85,5.6,0x3a2a1c,.4);
+var lampShade=cyl(.62,.85,1.05,-9.6,3.95,5.6,0xf6e3c2,.85);
+lampShade.material.emissive=new THREE.Color(0xffc98a);lampShade.material.emissiveIntensity=.45;
+var lampLight=new THREE.PointLight(0xffc98a,.7,16);lampLight.position.set(-9.6,3.9,5.6);sc.add(lampLight);
+box(.9,5.6,4.6,-12.4,2.8,-3.4,0x7a5230,.6);
+for(var sh=0;sh<4;sh++){box(.95,.14,4.3,-12.35,1.15+sh*1.35,-3.4,0x8a5a34,.55);
+  for(var bk=0;bk<6;bk++){box(.55,.95,.34,-12.35,1.7+sh*1.35,-5.05+bk*.62,[0xc0562f,0xe8a04c,0x51604e,0x8a5a34,0xd9b98c,0x51707e][(bk+sh)%6],.8)}}
+[[7.8,5.6,0x51707e],[10,5.6,0xc0562f]].forEach(function(a){
+  box(1.7,2.3,.12,a[0],a[1],-8.76,0x6b4426,.5);box(1.45,2.05,.14,a[0],a[1],-8.73,a[2],.85);
+});
+/* camera rig: orbit + tween flights */
+var th=.62,ph=1.08,r=30,tx=0,ty=2,tz=0,auto=true,drag=false,lx=0,ly=0,tween=null;
+function upd(){cam.position.set(tx+r*Math.sin(ph)*Math.sin(th),ty+r*Math.cos(ph),tz+r*Math.sin(ph)*Math.cos(th));cam.lookAt(tx,ty,tz)}
+function stopAuto(){auto=false}
+cv.addEventListener('pointerdown',function(e){drag=true;lx=e.clientX;ly=e.clientY;stopAuto();tween=null;cv.setPointerCapture(e.pointerId)});
+cv.addEventListener('pointermove',function(e){if(!drag)return;th-=(e.clientX-lx)*.0075;ph=Math.max(.22,Math.min(1.48,ph-(e.clientY-ly)*.006));lx=e.clientX;ly=e.clientY});
+window.addEventListener('pointerup',function(){drag=false});
+cv.addEventListener('wheel',function(e){e.preventDefault();stopAuto();r=Math.max(11,Math.min(46,r+e.deltaY*.025))},{passive:false});
+var pinch=0;
+cv.addEventListener('touchmove',function(e){if(e.touches.length===2){stopAuto();var d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);if(pinch)r=Math.max(11,Math.min(46,r+(pinch-d)*.06));pinch=d}},{passive:true});
+cv.addEventListener('touchend',function(){pinch=0});
+function fly(nth,nph,nr,ntx,nty,ntz){
+  tween={t0:performance.now(),dur:1700,from:[th,ph,r,tx,ty,tz],to:[nth,nph,nr,ntx,nty,ntz]};
+  /* shortest angular path */
+  var d=tween.to[0]-tween.from[0];while(d>Math.PI){tween.to[0]-=Math.PI*2;d-=Math.PI*2}while(d<-Math.PI){tween.to[0]+=Math.PI*2;d+=Math.PI*2}
+  auto=false;
+}
+function ease(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
+var stops=[
+ {th:.62,ph:1.08,r:30,tx:0,ty:2,tz:0,tag:'Open-plan living',title:'Living room',text:'Sofa scale, media wall and reading light — exactly as furnished, before you ever book a viewing.'},
+ {th:-.12,ph:1.16,r:20,tx:2.8,ty:2,tz:-3.4,tag:'Evening mode',title:'Fireplace lounge',text:'The warm focal point buyers remember. Tap Dusk below and watch the room change mood.'},
+ {th:.38,ph:1.12,r:22,tx:5.8,ty:2,tz:1.4,tag:'Cook together',title:'Kitchen island',text:'Four stools, stone worktop and pendant light — space to cook, host and gather.'},
+ {th:.58,ph:1.14,r:21,tx:6.6,ty:1.8,tz:-3.2,tag:'Host five',title:'Dining corner',text:'A round table for five beside the kitchen, morning sun through tall windows.'},
+ {th:.7,ph:.3,r:38,tx:0,ty:1,tz:0,tag:'Floor-plan view',title:'Dollhouse top-down',text:'Roof lifted, layout readable at a glance — rooms, flow and proportions in one frame.'}
+];
+var btns=document.querySelectorAll('.stops button[data-stop]');
+var tagEl=document.getElementById('hudTag'),titleEl=document.getElementById('hudTitle'),textEl=document.getElementById('hudText');
+function go(i){var s=stops[i];fly(s.th,s.ph,s.r,s.tx,s.ty,s.tz);
+  if(tagEl)tagEl.textContent=s.tag;if(titleEl)titleEl.textContent=s.title;if(textEl)textEl.textContent=s.text;
+  btns.forEach(function(b,j){b.classList.toggle('on',j===i)});}
+btns.forEach(function(b){b.addEventListener('click',function(){go(+b.getAttribute('data-stop'))})});
+var dusk=false,duskBtn=document.getElementById('duskBtn');
+if(duskBtn)duskBtn.addEventListener('click',function(){
+  dusk=!dusk;duskBtn.textContent=dusk?'☀ Day':'☾ Dusk';duskBtn.classList.toggle('on',dusk);
+  sc.background.set(dusk?0x2b2033:0xf3e7d3);sc.fog.color.set(dusk?0x2b2033:0xf3e7d3);
+  sun.intensity=dusk?.2:.95;hemi.intensity=dusk?.3:.5;fill.intensity=dusk?.15:.28;
+  glow.intensity=dusk?2.1:1.5;pl.intensity=dusk?1.25:.85;
+  lampLight.intensity=dusk?1.15:.7;
+  fire.material.emissiveIntensity=dusk?2.2:1.6;
+  lampShade.material.emissiveIntensity=dusk?.95:.45;
+});
+var clock=0;
+(function loop(){
+  requestAnimationFrame(loop);clock+=.016;
+  if(tween){var t=Math.min(1,(performance.now()-tween.t0)/tween.dur),e=ease(t);
+    th=tween.from[0]+(tween.to[0]-tween.from[0])*e;
+    ph=tween.from[1]+(tween.to[1]-tween.from[1])*e;
+    r=tween.from[2]+(tween.to[2]-tween.from[2])*e;
+    tx=tween.from[3]+(tween.to[3]-tween.from[3])*e;
+    ty=tween.from[4]+(tween.to[4]-tween.from[4])*e;
+    tz=tween.from[5]+(tween.to[5]-tween.from[5])*e;
+    if(t>=1)tween=null;}
+  else if(auto)th+=.0021;
+  fire.material.emissiveIntensity=(dusk?2.2:1.6)+Math.sin(clock*9)*.22+Math.sin(clock*23)*.1;
+  glow.intensity=(dusk?2.1:1.5)+Math.sin(clock*11)*.16;
+  upd();ren.render(sc,cam);
+})();
+})();
+</script>
+<footer><div class="wrap">
+<div class="fgrid">
+<div><a class="logo" href="index.html"><span class="mark"><svg width="28" height="28" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 42V22a14 14 0 0 1 28 0v20" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/><circle cx="24" cy="21" r="5.2" fill="#ffe3b8"/><path d="M10 42h28M17 42V30m14 12V30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg></span><span class="name">Lumen<small>Property Tours</small></span></a>
+<p style="margin-top:18px;font-size:15px;max-width:340px">Interactive 3D interior tours that let buyers feel the room before the viewing — built for agents, developers and landlords who sell space with light.</p></div>
+<div><h4>Pages</h4><a href="index.html">Home</a><a href="about/">About</a><a href="services/">Services</a><a href="reviews/">Reviews</a><a href="contact/">Contact</a></div>
+<div><h4>Tours</h4><a href="services/">Interior walkthroughs</a><a href="services/">Dollhouse plans</a><a href="services/">Day &amp; dusk modes</a><a href="services/">Listing pages</a></div>
+<div><h4>Contact</h4><p style="font-size:15px;margin-bottom:10px">24 Lumen Lane, Austin, TX 78704</p>
+<a href="tel:+15125550147">(512) 555-0147</a><a href="mailto:hello@lumenpropertytours.com">hello@lumenpropertytours.com</a>
+<a href="https://wa.me/8801712799493" target="_blank" rel="noopener">WhatsApp us</a></div>
+</div>
+<div class="credit"><span>© 2026 Lumen Property Tours. All rights reserved.</span>
+<span>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></span></div>
+</div></footer>
+
+<script>
+document.getElementById('burger').addEventListener('click',function(){document.getElementById('mainNav').classList.toggle('open')});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+document.querySelectorAll('[data-count]').forEach(function(el){
+  var target=+el.getAttribute('data-count'),suffix=el.getAttribute('data-suffix')||'',done=false;
+  new IntersectionObserver(function(es){if(es[0].isIntersecting&&!done){done=true;var t0=performance.now();
+    (function tick(){var t=Math.min(1,(performance.now()-t0)/1600);el.textContent=Math.round(target*(1-Math.pow(1-t,3)))+suffix;if(t<1)requestAnimationFrame(tick)})();
+  }},{threshold:.4}).observe(el);
+});
+</script>
+</body></html>
