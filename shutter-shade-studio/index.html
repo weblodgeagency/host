@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shutter &amp; Shade Studio — Blinds, Curtains &amp; Shutters in Charleston</title>
+<meta name="description" content="Plantation shutters, shades and drapery designed for Charleston light — measured and installed in-house.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2056%2056%22%20aria-hidden%3D%22true%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22lg-shutter-shade-studio-fav%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231f6a66%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2317494d%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%2256%22%20height%3D%2256%22%20rx%3D%2215%22%20fill%3D%22url%28%23lg-shutter-shade-studio-fav%29%22/%3E%3Crect%20x%3D%2214%22%20y%3D%2210%22%20width%3D%2228%22%20height%3D%2236%22%20rx%3D%223%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223.4%22/%3E%3Cpath%20d%3D%22M18%2019h20M18%2026h20M18%2033h20M18%2040h20%22%20stroke%3D%22%23c19a3d%22%20stroke-width%3D%223.4%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&family=Mulish:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{overflow-x:clip}
+body{font-family:'Mulish',system-ui,-apple-system,sans-serif;color:#1d2a2b;background:#fbf8f1;line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.serif{font-family:'Playfair Display',Georgia,serif;line-height:1.12;font-weight:700;letter-spacing:-.01em}
+h1{font-size:clamp(2.5rem,5.2vw,4.4rem)}
+h1 em,h2 em{font-style:italic;color:#1f6a66}
+h2{font-size:clamp(2rem,3.8vw,3.1rem)}
+h3{font-size:1.3rem}
+.wrap{width:min(94%,1680px);margin:0 auto}
+section{padding:clamp(64px,8vw,118px) 0}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;text-transform:uppercase;letter-spacing:.22em;font-size:.78rem;font-weight:800;color:#1f6a66;margin-bottom:18px}
+.eyebrow::before{content:"";width:38px;height:2px;background:#c19a3d}
+.lead{font-size:1.18rem;color:#46525a;max-width:62ch}
+.btn{display:inline-flex;align-items:center;gap:10px;background:#17494d;color:#fff;font-weight:700;padding:16px 30px;border-radius:999px;border:2px solid #17494d;transition:.25s;cursor:pointer;font-size:1rem}
+.btn svg{width:19px;height:19px;fill:currentColor;transition:.25s}
+.btn:hover{background:#1f6a66;border-color:#1f6a66;transform:translateY(-2px);box-shadow:0 14px 28px rgba(0,0,0,.18)}
+.btn:hover svg{transform:translateX(3px)}
+.btn.ghost{background:transparent;color:#17494d}
+.btn.ghost:hover{background:#17494d;color:#fff}
+.btn.light{background:#fff;color:#17494d;border-color:#fff}
+.btn.light:hover{background:#c19a3d;border-color:#c19a3d;color:#1d2a2b}
+.btn.wa{background:#128c4a;border-color:#128c4a;color:#fff}
+.btn.wa:hover{background:#0d7340;border-color:#0d7340}
+.stars{display:inline-flex;gap:2px}
+.stars svg{width:19px;height:19px;fill:#c19a3d}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+/* header */
+.utility{background:#17494d;color:#fff;font-size:.92rem;padding:9px 0}
+.utility .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.utility a{font-weight:700}
+header.site{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);transition:box-shadow .3s}
+header.site.scrolled{box-shadow:0 10px 34px rgba(10,25,35,.14)}
+.navrow{display:flex;align-items:center;justify-content:space-between;gap:22px;padding:16px 0}
+.logo{display:flex;align-items:center;gap:13px;min-width:0}
+.logo-text{font-family:'Playfair Display',serif;font-size:1.42rem;font-weight:800;line-height:1.05;color:#17494d}
+.logo-text small{display:block;font-family:'Mulish',sans-serif;font-size:.68rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:#1f6a66;margin-top:3px}
+nav.main{display:flex;align-items:center;gap:30px}
+nav.main a.nl{font-weight:650;position:relative;padding:6px 1px}
+nav.main a.nl::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:#c19a3d;border-radius:3px;transition:width .28s}
+nav.main a.nl:hover::after,nav.main a.nl.active::after{width:100%}
+nav.main a.nl.active{color:#1f6a66}
+.wa-btn{display:inline-flex;align-items:center;gap:9px;background:#128c4a;color:#fff;font-weight:800;padding:13px 24px;border-radius:999px;transition:.25s;white-space:nowrap}
+.wa-btn svg{width:20px;height:20px;fill:#fff}
+.wa-btn:hover{background:#0d7340;transform:translateY(-2px);box-shadow:0 12px 24px rgba(18,140,74,.32)}
+.burger{display:none;background:#17494d;color:#fff;border:0;border-radius:12px;width:50px;height:50px;cursor:pointer;font-size:1.4rem;line-height:1}
+/* hero variants */
+.hero-a{padding:clamp(48px,6vw,88px) 0 clamp(64px,7vw,104px);background:linear-gradient(120deg,#efe8d8 0%,#fbf8f1 62%)}
+.hero-a .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(36px,5vw,84px);align-items:center}
+.hero-photo{position:relative}
+.hero-photo img{border-radius:28px;height:clamp(380px,44vw,620px);width:100%;object-fit:cover;box-shadow:0 34px 70px rgba(10,25,35,.24)}
+.rating-card{position:absolute;left:-26px;bottom:34px;background:#fff;border-radius:18px;padding:18px 22px;box-shadow:0 22px 46px rgba(10,25,35,.2);display:flex;gap:14px;align-items:center}
+.rating-card .num{font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:800;color:#17494d;line-height:1}
+.rating-card small{display:block;color:#5b6a72;font-weight:650}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin:32px 0 26px}
+.hero-points{display:flex;gap:22px;flex-wrap:wrap;font-weight:700;font-size:.96rem}
+.hero-points span{display:inline-flex;gap:8px;align-items:center}
+.hero-points svg{width:19px;height:19px;fill:#1f6a66}
+.hero-b{position:relative;padding:0;color:#fff}
+.hero-b .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-b .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,18,22,.44),rgba(8,18,22,.74))}
+.hero-b .inner{position:relative;text-align:center;padding:clamp(96px,13vw,190px) 0 clamp(120px,14vw,200px)}
+.hero-b h1{max-width:18ch;margin:0 auto 22px;text-shadow:0 4px 30px rgba(0,0,0,.35)}
+.hero-b h1 em{color:#c19a3d}
+.hero-b .lead{color:#eef3f2;margin:0 auto;max-width:66ch}
+.hero-b .hero-ctas{justify-content:center}
+.hero-b .eyebrow{color:#fff}
+.stats-band{position:relative;z-index:3;margin-top:-72px}
+.stats-card{background:#fff;border-radius:24px;box-shadow:0 30px 64px rgba(10,25,35,.18);display:grid;grid-template-columns:repeat(4,1fr);padding:36px clamp(20px,4vw,56px);gap:24px;text-align:center}
+.stat .n{font-family:'Playfair Display',serif;font-size:clamp(2rem,3.4vw,3rem);font-weight:800;color:#17494d;line-height:1}
+.stat .l{color:#5b6a72;font-weight:700;margin-top:7px;font-size:.94rem}
+.hero-c{padding:clamp(52px,6vw,92px) 0 clamp(70px,8vw,110px);background:radial-gradient(900px 480px at 88% -10%,#efe8d8,transparent),#fbf8f1}
+.hero-c .grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(36px,5vw,80px);align-items:center}
+.collage{position:relative;padding-bottom:74px}
+.collage .main{border-radius:30px;height:clamp(380px,42vw,580px);width:100%;object-fit:cover;box-shadow:0 34px 70px rgba(10,25,35,.22)}
+.collage .small{position:absolute;left:-34px;bottom:0;width:46%;height:230px;object-fit:cover;border-radius:22px;border:8px solid #fff;box-shadow:0 24px 50px rgba(10,25,35,.24)}
+.collage .badge{position:absolute;right:22px;top:22px;background:#17494d;color:#fff;border-radius:16px;padding:14px 18px;font-weight:800;box-shadow:0 18px 38px rgba(10,25,35,.28)}
+.collage .badge small{display:block;font-weight:650;opacity:.86}
+/* trust + sections */
+.trust{background:#17494d;color:#fff;padding:30px 0}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.trust .t{display:flex;gap:14px;align-items:flex-start}
+.trust svg{width:30px;height:30px;fill:#c19a3d;flex-shrink:0}
+.trust b{display:block;font-size:1.02rem}
+.trust span{opacity:.86;font-size:.93rem}
+.sec-head{max-width:820px;margin-bottom:clamp(38px,5vw,62px)}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.sec-head.center .eyebrow{justify-content:center}
+.sec-head p{margin-top:16px}
+.alt-bg{background:#fff}
+.soft-bg{background:#efe8d8}
+.dark-bg{background:#17494d;color:#fff}
+.dark-bg .lead{color:#dbe7ea}
+.dark-bg h2 em{color:#c19a3d}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{background:#fff;border:1px solid #e3eae6;border-radius:22px;padding:34px;transition:.3s;position:relative}
+.card:hover{transform:translateY(-7px);box-shadow:0 28px 54px rgba(10,25,35,.14);border-color:transparent}
+.card .icon{width:58px;height:58px;border-radius:16px;background:#efe8d8;display:grid;place-items:center;margin-bottom:20px}
+.card .icon svg{width:28px;height:28px;fill:#1f6a66}
+.card p{color:#52616a;margin:12px 0 20px}
+.card .meta{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #edf1ee;padding-top:18px}
+.price{font-family:'Playfair Display',serif;font-size:1.34rem;font-weight:800;color:#17494d}
+.when{font-size:.84rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:#1f6a66}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;counter-reset:step}
+.step{background:#fff;border-radius:22px;padding:36px;border:1px solid #e3eae6;transition:.3s}
+.step:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(10,25,35,.13)}
+.step .no{font-family:'Playfair Display',serif;font-size:3.2rem;font-weight:800;color:#c19a3d;line-height:1;margin-bottom:16px}
+.step p{color:#52616a;margin-top:10px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,5vw,84px);align-items:center}
+.split img.ph{border-radius:26px;height:clamp(340px,38vw,540px);width:100%;object-fit:cover;box-shadow:0 28px 60px rgba(10,25,35,.2)}
+.checklist{list-style:none;margin:24px 0;display:grid;gap:13px}
+.checklist li{display:flex;gap:12px;align-items:flex-start;font-weight:650}
+.checklist svg{width:23px;height:23px;fill:#1f6a66;flex-shrink:0;margin-top:2px}
+/* reviews */
+.review{background:#fff;border:1px solid #e3eae6;border-radius:22px;padding:32px;transition:.3s;display:flex;flex-direction:column}
+.review:hover{transform:translateY(-6px);box-shadow:0 26px 50px rgba(10,25,35,.13)}
+.review p{color:#43525b;margin:16px 0 24px;flex:1}
+.reviewer{display:flex;align-items:center;gap:15px}
+.reviewer img{width:78px;height:78px;border-radius:50%;object-fit:cover;border:3px solid #efe8d8}
+.reviewer b{display:block;font-size:1.05rem}
+.reviewer span{color:#68777f;font-size:.92rem;font-weight:650}
+/* faq */
+.faqs{display:grid;gap:16px;max-width:980px}
+.faq{background:#fff;border:1px solid #e3eae6;border-radius:18px;overflow:hidden}
+.faq button{width:100%;text-align:left;background:none;border:0;padding:24px 28px;font:inherit;font-weight:800;font-size:1.08rem;cursor:pointer;display:flex;justify-content:space-between;gap:18px;color:#1d2a2b}
+.faq button span{color:#1f6a66;font-size:1.5rem;line-height:1;transition:.3s}
+.faq .a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.faq .a p{padding:0 28px 26px;color:#52616a}
+.faq.open button span{transform:rotate(45deg)}
+/* cta + footer */
+.cta{background:linear-gradient(120deg,#17494d,#1f6a66);color:#fff;border-radius:32px;padding:clamp(44px,6vw,76px);display:flex;justify-content:space-between;align-items:center;gap:34px;flex-wrap:wrap;box-shadow:0 34px 70px rgba(10,25,35,.24)}
+.cta h2{max-width:20ch}
+.cta p{opacity:.92;margin-top:12px;max-width:56ch}
+.cta .actions{display:flex;gap:14px;flex-wrap:wrap}
+footer.site{background:#1d2a2b;color:#cfd9dc;padding:76px 0 0;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:44px;padding-bottom:52px}
+footer.site .logo-text{color:#fff}
+footer.site h4{color:#fff;font-size:1.02rem;margin-bottom:18px;letter-spacing:.04em}
+footer.site ul{list-style:none;display:grid;gap:11px}
+footer.site a:hover{color:#c19a3d}
+.foot-contact li{display:flex;gap:11px;align-items:flex-start}
+.foot-contact svg{width:20px;height:20px;fill:#c19a3d;flex-shrink:0;margin-top:3px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding:24px 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.94rem}
+.foot-bottom a{color:#fff;font-weight:700}
+.foot-bottom a:hover{color:#c19a3d}
+/* page heads + misc */
+.page-head-a{background:linear-gradient(120deg,#efe8d8,#fbf8f1);padding:clamp(56px,7vw,96px) 0}
+.page-head-b{position:relative;color:#fff;padding:0}
+.page-head-b img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.page-head-b .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,18,22,.78),rgba(8,18,22,.34))}
+.page-head-b .inner{position:relative;padding:clamp(76px,10vw,140px) 0}
+.page-head-b .lead{color:#edf3f2}
+.page-head-c{padding:clamp(52px,6vw,88px) 0 8px}
+.crumb{display:inline-flex;gap:9px;align-items:center;background:#fff;border:1px solid #e3eae6;border-radius:999px;padding:9px 18px;font-weight:750;font-size:.92rem;margin-bottom:24px}
+.crumb b{color:#1f6a66}
+.areas{display:flex;flex-wrap:wrap;gap:11px;margin-top:24px}
+.areas span{background:#fff;border:1px solid #dfe8e2;border-radius:999px;padding:9px 18px;font-weight:700;font-size:.95rem;transition:.25s}
+.areas span:hover{background:#17494d;color:#fff;transform:translateY(-2px)}
+.price-table{background:#fff;border-radius:24px;border:1px solid #e3eae6;overflow:hidden;box-shadow:0 24px 54px rgba(10,25,35,.09)}
+.pt-row{display:grid;grid-template-columns:1.2fr 2fr auto auto;gap:26px;align-items:center;padding:28px 34px;border-bottom:1px solid #edf1ee;transition:.25s}
+.pt-row:last-child{border-bottom:0}
+.pt-row:hover{background:#efe8d8}
+.pt-row p{color:#52616a}
+.alt-rows{display:grid;gap:clamp(44px,6vw,84px)}
+.alt-row{display:grid;grid-template-columns:1fr 1fr;gap:clamp(34px,5vw,76px);align-items:center}
+.alt-row img{border-radius:26px;height:clamp(300px,34vw,470px);width:100%;object-fit:cover;box-shadow:0 26px 56px rgba(10,25,35,.2)}
+.alt-row.flip img{order:2}
+.timeline{display:grid;gap:0;max-width:860px}
+.tl{display:grid;grid-template-columns:110px 1fr;gap:28px;padding:28px 0;border-bottom:1px solid #e3eae6}
+.tl .yr{font-family:'Playfair Display',serif;font-size:1.7rem;font-weight:800;color:#1f6a66}
+.tl p{color:#52616a;margin-top:6px}
+.guarantee{background:#17494d;color:#fff;border-radius:26px;padding:clamp(34px,4vw,54px);display:flex;gap:26px;align-items:flex-start}
+.guarantee svg{width:54px;height:54px;fill:#c19a3d;flex-shrink:0}
+.guarantee p{opacity:.93;margin-top:10px;font-size:1.08rem}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(34px,5vw,72px);align-items:start}
+.form-card{background:#fff;border-radius:26px;border:1px solid #e3eae6;padding:clamp(30px,4vw,50px);box-shadow:0 28px 60px rgba(10,25,35,.11)}
+.field{margin-bottom:20px}
+.field label{display:block;font-weight:800;margin-bottom:9px}
+.field input,.field select,.field textarea{width:100%;padding:16px 18px;border:2px solid #dbe4de;border-radius:14px;font:inherit;background:#fbfcfb;transition:.25s;color:#1d2a2b}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:#1f6a66;background:#fff;box-shadow:0 0 0 4px #efe8d8}
+.form-ok{display:none;background:#efe8d8;border:2px solid #1f6a66;border-radius:18px;padding:28px;text-align:center}
+.form-ok h3{color:#17494d;margin-bottom:8px}
+.detail-card{background:#fff;border:1px solid #e3eae6;border-radius:22px;padding:30px;margin-bottom:20px}
+.detail-card h3{margin-bottom:16px}
+.detail-line{display:flex;gap:13px;align-items:flex-start;padding:11px 0;border-bottom:1px solid #edf1ee}
+.detail-line:last-child{border-bottom:0}
+.detail-line svg{width:22px;height:22px;fill:#1f6a66;flex-shrink:0;margin-top:3px}
+.next-steps{counter-reset:nx;display:grid;gap:16px}
+.next-steps li{list-style:none;display:flex;gap:16px;align-items:flex-start}
+.next-steps li::before{counter-increment:nx;content:counter(nx);background:#17494d;color:#fff;font-weight:800;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;flex-shrink:0}
+.mobile-bar{display:none}
+@media(max-width:1080px){
+ .cards{grid-template-columns:repeat(2,1fr)}
+ .trust .wrap{grid-template-columns:repeat(2,1fr)}
+ .foot-grid{grid-template-columns:1fr 1fr}
+ .pt-row{grid-template-columns:1fr auto}
+ .pt-row p{grid-column:1/-1;order:3}
+}
+@media(max-width:860px){
+ nav.main{display:none;position:absolute;top:100%;left:3%;right:3%;background:#fff;border-radius:20px;box-shadow:0 30px 60px rgba(10,25,35,.22);flex-direction:column;align-items:stretch;padding:22px;gap:6px}
+ nav.main.open{display:flex}
+ nav.main a.nl{padding:13px 14px;border-radius:12px}
+ nav.main a.nl:hover{background:#efe8d8}
+ nav.main .wa-btn{justify-content:center;margin-top:10px}
+ .burger{display:block}
+ .hero-a .grid,.hero-c .grid,.split,.alt-row,.contact-grid{grid-template-columns:1fr}
+ .alt-row.flip img{order:0}
+ .rating-card{left:16px}
+ .collage .small{left:8px}
+ .steps{grid-template-columns:1fr}
+ .stats-card{grid-template-columns:repeat(2,1fr)}
+ body{padding-bottom:74px}
+ .mobile-bar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:70;background:#128c4a;color:#fff;border-radius:999px;padding:16px 22px;align-items:center;justify-content:center;gap:11px;font-weight:800;box-shadow:0 18px 40px rgba(18,140,74,.42)}
+ .mobile-bar svg{width:23px;height:23px;fill:#fff}
+}
+@media(max-width:560px){
+ .cards{grid-template-columns:1fr}
+ .trust .wrap{grid-template-columns:1fr}
+ .foot-grid{grid-template-columns:1fr}
+ .utility .u-right{display:none}
+ .logo-text{font-size:1.12rem;overflow-wrap:anywhere}
+ .logo-text small{font-size:.58rem;letter-spacing:.13em}
+ .logo-mark{width:42px;height:42px;flex-shrink:0}
+ .navrow{gap:12px;padding:13px 0}
+ .utility{font-size:.84rem}
+ h1{font-size:2.35rem}
+ .btn{padding:15px 24px}
+ .rating-card{left:12px;bottom:16px;padding:14px 17px}
+ .hero-points{gap:12px}
+ .cta{padding:38px 28px}
+ .tl{grid-template-columns:1fr;gap:6px}
+ .reviewer img{width:78px;height:78px}
+}
+
+header.site{background:rgba(255,255,255,.97)}
+</style>
+</head>
+<body>
+
+<header class="site"><div class="wrap navrow">
+<a class="logo" href="./" aria-label="Shutter & Shade Studio home"><svg class="logo-mark" width="46" height="46" viewBox="0 0 56 56" aria-hidden="true"><defs><linearGradient id="lg-shutter-shade-studio-head" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f6a66"/><stop offset="1" stop-color="#17494d"/></linearGradient></defs><rect width="56" height="56" rx="15" fill="url(#lg-shutter-shade-studio-head)"/><rect x="14" y="10" width="28" height="36" rx="3" fill="none" stroke="#fff" stroke-width="3.4"/><path d="M18 19h20M18 26h20M18 33h20M18 40h20" stroke="#c19a3d" stroke-width="3.4" stroke-linecap="round"/></svg>
+<span class="logo-text">Shutter & Shade Studio<small>Blinds, Curtains & Shutters · Charleston</small></span></a>
+<button class="burger" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+<nav class="main" aria-label="Main navigation"><a class="nl active" href="./">Home</a><a class="nl" href="about/">About</a><a class="nl" href="services/">Services</a><a class="nl" href="reviews/">Reviews</a><a class="nl" href="contact/">Contact</a>
+<a class="wa-btn" href="https://wa.me/18435550224" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg> WhatsApp us</a></nav>
+</div></header>
+<div class="hero-b"><img class="bgimg" src="https://images.unsplash.com/photo-1609757754057-8a8e17eb73b2?q=80&w=1600&auto=format&fit=crop" alt="Charleston-style home with shutters and azaleas">
+<div class="shade"></div><div class="wrap inner reveal in">
+<span class="eyebrow">Blinds, Curtains & Shutters · Charleston, South Carolina</span>
+<h1>Charleston light, <em>beautifully controlled.</em></h1><p class="lead">Plantation shutters, woven shades and custom drapery for Lowcountry homes — designed in our King Street studio, measured at home, installed by our own team.</p>
+<div class="hero-ctas"><a class="btn light" href="contact/">Get my fixed quote <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h11.2l-4.6-4.6L13 5l7 7-7 7-1.4-1.4 4.6-4.6H5z"/></svg></a>
+<a class="btn wa" href="https://wa.me/18435550224" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg> WhatsApp (843) 555-0224</a></div>
+<div><span class="stars" role="img" aria-label="Rated 5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span> <b>4.9</b> from 504 reviews</div>
+</div></div>
+<div class="wrap stats-band"><div class="stats-card reveal"><div class="stat"><div class="n" data-count="4.9" data-dec="1" data-suffix="">4.9</div><div class="l">Average rating</div></div><div class="stat"><div class="n" data-count="5600" data-dec="" data-suffix="+">5600+</div><div class="l">Jobs completed</div></div><div class="stat"><div class="n" data-count="15" data-dec="" data-suffix="">15</div><div class="l">Years in business</div></div><div class="stat"><div class="n" data-count="504" data-dec="" data-suffix="">504</div><div class="l">Verified reviews</div></div></div></div><div class="trust"><div class="wrap"><div class="t reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5zm-1.2 14.6-3.4-3.4 1.4-1.4 2 2 4.4-4.4 1.4 1.4z"/></svg><div><b>Guaranteed work</b><span>Shutters carry a lifetime warranty</span></div></div><div class="t reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.6 4.2 2.5-.8 1.3L11 13.5V7h2z"/></svg><div><b>Fast local response</b><span>Serving Charleston and nearby areas, with honest arrival windows.</span></div></div><div class="t reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 4.8 11.5l-1.9 1.9 6.6 6.6L21 8.5l-1.9-1.9z"/></svg><div><b>Upfront pricing</b><span>Fixed, itemised quotes agreed before any work begins.</span></div></div><div class="t reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1z"/></svg><div><b>Real people, real answers</b><span>Call (843) 555-0224 and talk to the team, not a call centre.</span></div></div></div></div><section><div class="wrap"><div class="sec-head center reveal">
+<span class="eyebrow">What we do</span><h2>Popular services, <em>honest prices</em></h2>
+<p class="lead">Every price below is a starting point we confirm in writing before work begins — no hourly meters, no surprises.</p></div>
+<div class="alt-rows"><div class="alt-row  reveal"><img src="https://images.unsplash.com/photo-1768488314310-3742b3c75579?q=80&w=1600&auto=format&fit=crop" alt="Living room with deep green wall and window light" loading="lazy">
+<div><span class="eyebrow">01 · 4–6 weeks</span><h2 style="font-size:clamp(1.8rem,3vw,2.5rem)">Plantation shutters</h2>
+<p class="lead" style="margin:16px 0 22px">Hardwood and composite shutters built for Lowcountry humidity, with hidden tilt and café or full-height styles.</p>
+<p><span class="price">from $389 / window</span> &nbsp;<a href="services/" style="font-weight:800;color:#1f6a66">Full price list →</a></p></div></div><div class="alt-row flip reveal"><img src="https://images.unsplash.com/photo-1773578978637-c9771e7a9913?q=80&w=1600&auto=format&fit=crop" alt="Open-plan room with tall windows in Charleston" loading="lazy">
+<div><span class="eyebrow">02 · 3–5 weeks</span><h2 style="font-size:clamp(1.8rem,3vw,2.5rem)">Custom drapery</h2>
+<p class="lead" style="margin:16px 0 22px">Linen and performance fabrics, lined and interlined, with rods and hardware selected to suit your architecture.</p>
+<p><span class="price">from $549</span> &nbsp;<a href="services/" style="font-weight:800;color:#1f6a66">Full price list →</a></p></div></div><div class="alt-row  reveal"><img src="https://images.unsplash.com/photo-1558308508-4e7a8fdff9c0?q=80&w=1600&auto=format&fit=crop" alt="Blue house with yellow shutters" loading="lazy">
+<div><span class="eyebrow">03 · 2–3 weeks</span><h2 style="font-size:clamp(1.8rem,3vw,2.5rem)">Woven wood shades</h2>
+<p class="lead" style="margin:16px 0 22px">Natural woven shades that soften glare while keeping the view — a Charleston favourite for porches and sunrooms.</p>
+<p><span class="price">from $279</span> &nbsp;<a href="services/" style="font-weight:800;color:#1f6a66">Full price list →</a></p></div></div></div></div></section><section class="alt-bg"><div class="wrap"><div class="sec-head center reveal">
+<span class="eyebrow">How it works</span><h2>Simple from <em>first call to finished</em></h2></div>
+<div class="steps"><div class="step reveal"><div class="no">01</div><h3>In-home consultation</h3><p>We bring finishes and fabrics to your home, measure precisely and design around your light and architecture.</p></div><div class="step reveal"><div class="no">02</div><h3>Made for your windows</h3><p>Shutters and shades are built to your measurements; drapery is sewn in our workroom.</p></div><div class="step reveal"><div class="no">03</div><h3>Installed & styled</h3><p>Our own installers fit, level and style everything, then walk you through care and controls.</p></div></div></div></section><section class="soft-bg"><div class="wrap split">
+<div class="reveal"><span class="eyebrow">Why Shutter & Shade</span><h2>The team Charleston <em>calls first</em></h2>
+<p class="lead" style="margin-top:16px">Shutter & Shade Studio opened on King Street in 2011 with a simple idea: Charleston homes deserve window treatments designed for Charleston — the glare off the harbor, the humidity, the tall windows of a single house, the screened porch that is really a second living room.</p>
+<ul class="checklist"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 4.8 11.5l-1.9 1.9 6.6 6.6L21 8.5l-1.9-1.9z"/></svg><span>Free in-home consultation</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 4.8 11.5l-1.9 1.9 6.6 6.6L21 8.5l-1.9-1.9z"/></svg><span>Our own installers, never subcontracted</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 4.8 11.5l-1.9 1.9 6.6 6.6L21 8.5l-1.9-1.9z"/></svg><span>Lifetime shutter warranty</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 4.8 11.5l-1.9 1.9 6.6 6.6L21 8.5l-1.9-1.9z"/></svg><span>Coastal-humidity expertise</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 4.8 11.5l-1.9 1.9 6.6 6.6L21 8.5l-1.9-1.9z"/></svg><span>Trade program for designers</span></li></ul>
+<a class="btn" href="about/">Meet the team <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h11.2l-4.6-4.6L13 5l7 7-7 7-1.4-1.4 4.6-4.6H5z"/></svg></a></div>
+<div class="reveal"><div class="guarantee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5zm-1.2 14.6-3.4-3.4 1.4-1.4 2 2 4.4-4.4 1.4 1.4z"/></svg><div><h3>Our guarantee</h3><p>Shutters carry a lifetime warranty; shades and drapery are covered for 5 years, installation included.</p></div></div>
+<div class="stats-card" style="margin-top:24px;grid-template-columns:repeat(2,1fr)"><div class="stat"><div class="n" data-count="4.9" data-dec="1" data-suffix="">4.9</div><div class="l">Average rating</div></div><div class="stat"><div class="n" data-count="5600" data-dec="" data-suffix="+">5600+</div><div class="l">Jobs completed</div></div><div class="stat"><div class="n" data-count="15" data-dec="" data-suffix="">15</div><div class="l">Years in business</div></div><div class="stat"><div class="n" data-count="504" data-dec="" data-suffix="">504</div><div class="l">Verified reviews</div></div></div></div>
+</div></section><section><div class="wrap"><div class="sec-head center reveal">
+<span class="eyebrow">Customer reviews</span><h2>4.9 stars from <em>504 neighbours</em></h2>
+<p class="lead"><span class="stars" role="img" aria-label="Rated 5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span> Real reviews from real jobs across Charleston.</p></div>
+<div class="cards"><article class="review reveal"><span class="stars" role="img" aria-label="Rated 5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span><p>&ldquo;Shutters for our 1840s single house, matched to the original trim. The craftsmanship is impeccable and the light in the parlour is transformed.&rdquo;</p>
+<div class="reviewer"><img src="https://randomuser.me/api/portraits/women/59.jpg" alt="Portrait of Elizabeth M." width="78" height="78" loading="lazy">
+<div><b>Elizabeth M.</b><span>South of Broad · Plantation shutters</span></div></div></article><article class="review reveal"><span class="stars" role="img" aria-label="Rated 5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span><p>&ldquo;Whole-home motorised shades on a schedule. Mornings open gently, evenings close for privacy. Installation was immaculate.&rdquo;</p>
+<div class="reviewer"><img src="https://randomuser.me/api/portraits/men/44.jpg" alt="Portrait of James R." width="78" height="78" loading="lazy">
+<div><b>James R.</b><span>Mount Pleasant · Motorised shades</span></div></div></article><article class="review reveal"><span class="stars" role="img" aria-label="Rated 5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span><p>&ldquo;Linen drapery for a two-story great room. They handled the height, the hardware and the styling flawlessly.&rdquo;</p>
+<div class="reviewer"><img src="https://randomuser.me/api/portraits/women/31.jpg" alt="Portrait of Sarah-Kate W." width="78" height="78" loading="lazy">
+<div><b>Sarah-Kate W.</b><span>Daniel Island · Custom drapery</span></div></div></article></div>
+<p style="text-align:center;margin-top:36px"><a class="btn ghost" href="reviews/">Read all reviews <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h11.2l-4.6-4.6L13 5l7 7-7 7-1.4-1.4 4.6-4.6H5z"/></svg></a></p></div></section><section class="alt-bg"><div class="wrap split">
+<div class="reveal"><span class="eyebrow">Service area</span><h2>Proudly covering <em>Charleston</em></h2>
+<p class="lead" style="margin-top:16px">Based at 728 King St, Charleston, SC 29403, we cover the neighbourhoods below and everywhere in between. Not listed? Ask — we often travel further for larger projects.</p>
+<div class="areas"><span>Downtown Charleston</span><span>Mount Pleasant</span><span>Daniel Island</span><span>James Island</span><span>West Ashley</span><span>Sullivan's Island</span><span>Isle of Palms</span><span>North Charleston</span><span>Summerville</span><span>Johns Island</span><span>Folly Beach</span><span>Hanahan</span></div></div>
+<div class="reveal"><span class="eyebrow">Common questions</span><h2 style="font-size:clamp(1.7rem,2.6vw,2.3rem);margin-bottom:26px">Before you book</h2>
+<div class="faqs"><div class="faq reveal"><button type="button" aria-expanded="false">How much do plantation shutters cost?<span>+</span></button><div class="a"><p>Most Charleston windows run $389–$650 installed depending on size and material. Your consultation quote is itemised per window with no pressure to decide on the spot.</p></div></div><div class="faq reveal"><button type="button" aria-expanded="false">Will shutters handle coastal humidity?<span>+</span></button><div class="a"><p>Yes. We specify composite and properly finished hardwood for bathrooms and coastal homes, backed by a lifetime warranty on the shutter itself.</p></div></div><div class="faq reveal"><button type="button" aria-expanded="false">How long from consultation to install?<span>+</span></button><div class="a"><p>Shades are typically installed in 2–3 weeks, drapery in 3–5, and custom shutters in 4–6 weeks.</p></div></div></div></div></div></section><section style="padding-top:0"><div class="wrap"><div class="cta reveal">
+<div><h2>Ready when you are, Charleston.</h2><p>Plantation shutters, shades and drapery designed for Charleston light — measured and installed in-house. Message us on WhatsApp for a fast reply, or send the short form and we will come back within one working day.</p></div>
+<div class="actions"><a class="btn light" href="contact/">Get my quote <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h11.2l-4.6-4.6L13 5l7 7-7 7-1.4-1.4 4.6-4.6H5z"/></svg></a>
+<a class="btn wa" href="https://wa.me/18435550224" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg> (843) 555-0224</a></div>
+</div></div></section>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="./"><svg class="logo-mark" width="46" height="46" viewBox="0 0 56 56" aria-hidden="true"><defs><linearGradient id="lg-shutter-shade-studio-foot" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f6a66"/><stop offset="1" stop-color="#17494d"/></linearGradient></defs><rect width="56" height="56" rx="15" fill="url(#lg-shutter-shade-studio-foot)"/><rect x="14" y="10" width="28" height="36" rx="3" fill="none" stroke="#fff" stroke-width="3.4"/><path d="M18 19h20M18 26h20M18 33h20M18 40h20" stroke="#c19a3d" stroke-width="3.4" stroke-linecap="round"/></svg><span class="logo-text">Shutter & Shade Studio<small>Blinds, Curtains & Shutters · Charleston</small></span></a>
+<p style="margin:20px 0 18px;max-width:38ch">Plantation shutters, shades and drapery designed for Charleston light — measured and installed in-house.</p>
+<span class="stars" role="img" aria-label="Rated 5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span> <b style="color:#fff">4.9</b> from 504 reviews</div>
+<div><h4>Pages</h4><ul><li><a href="./">Home</a></li><li><a href="about/">About</a></li><li><a href="services/">Services</a></li><li><a href="reviews/">Reviews</a></li><li><a href="contact/">Contact</a></li></ul></div>
+<div><h4>Popular services</h4><ul><li><a href="services/">Plantation shutters</a></li><li><a href="services/">Custom drapery</a></li><li><a href="services/">Woven wood shades</a></li><li><a href="services/">Roman & roller shades</a></li><li><a href="services/">Motorisation & smart shades</a></li></ul></div>
+<div><h4>Get in touch</h4><ul class="foot-contact">
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>728 King St, Charleston, SC 29403</span></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1z"/></svg><a href="tel:+18435550224">(843) 555-0224</a></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.4L4.2 7h15.6z"/></svg><a href="mailto:hello@shutterandshadestudio.com">hello@shutterandshadestudio.com</a></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.6 4.2 2.5-.8 1.3L11 13.5V7h2z"/></svg><span>Mon–Sat 9am–6pm · In-home consultations by appointment</span></li>
+</ul></div>
+</div>
+<div class="foot-bottom"><span>&copy; 2026 Shutter & Shade Studio. All rights reserved.</span>
+<span>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></span></div>
+</div></footer>
+<a class="mobile-bar" href="https://wa.me/18435550224" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg> WhatsApp Shutter & Shade</a>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+ var burger=document.querySelector('.burger'),nav=document.querySelector('nav.main');
+ if(burger&&nav){burger.addEventListener('click',function(){nav.classList.toggle('open');burger.setAttribute('aria-expanded',nav.classList.contains('open'));});}
+ var header=document.querySelector('header.site');
+ function onScroll(){if(header)header.classList.toggle('scrolled',window.scrollY>10);}
+ window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+ var cio=new IntersectionObserver(function(es){es.forEach(function(e){
+   if(!e.isIntersecting)return;cio.unobserve(e.target);
+   var el=e.target,target=parseFloat(el.getAttribute('data-count')),dec=el.getAttribute('data-dec')?1:0,suf=el.getAttribute('data-suffix')||'',start=null;
+   function tick(ts){if(!start)start=ts;var p=Math.min((ts-start)/1500,1);var val=target*(1-Math.pow(1-p,3));
+     el.textContent=(dec?val.toFixed(1):Math.round(val).toLocaleString('en-US'))+suf;
+     if(p<1)requestAnimationFrame(tick);}
+   requestAnimationFrame(tick);
+ });},{threshold:.4});
+ document.querySelectorAll('[data-count]').forEach(function(el){cio.observe(el);});
+ document.querySelectorAll('.faq button').forEach(function(btn){
+   btn.addEventListener('click',function(){
+     var item=btn.parentElement,ans=item.querySelector('.a'),open=item.classList.contains('open');
+     document.querySelectorAll('.faq.open').forEach(function(o){o.classList.remove('open');o.querySelector('.a').style.maxHeight='0px';});
+     if(!open){item.classList.add('open');ans.style.maxHeight=ans.scrollHeight+'px';}
+   });
+ });
+ var form=document.querySelector('form.quote');
+ if(form){form.addEventListener('submit',function(ev){ev.preventDefault();
+   form.style.display='none';
+   var ok=document.querySelector('.form-ok');if(ok){ok.style.display='block';ok.scrollIntoView({behavior:'smooth',block:'center'});}
+ });}
+});
+</script>
+</body>
+</html>
