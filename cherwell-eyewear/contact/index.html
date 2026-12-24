@@ -42,6 +42,10 @@ input,select,textarea{width:100%;padding:14px 16px;border:1.5px solid #d7dde6;bo
 @media(max-width:1024px){.menu{display:none;position:absolute;top:100%;left:3%;right:3%;background:#fff;flex-direction:column;align-items:stretch;padding:20px;border-radius:18px;box-shadow:0 24px 48px rgba(0,0,0,.16)}.menu.open{display:flex}.burger{display:block}.hero-grid,.split{grid-template-columns:1fr}.grid3,.steps{grid-template-columns:1fr 1fr}.trust{grid-template-columns:1fr 1fr}.foot{grid-template-columns:1fr 1fr}.hero-img{height:420px}}
 @media(max-width:640px){.grid3,.steps,.trust,.foot{grid-template-columns:1fr}section{padding:54px 0}.hero{padding:44px 0 60px}.hero-img{height:320px}.brand span{font-size:1rem}
 .mobilebar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:200;gap:10px}.mobilebar a{flex:1;text-align:center;padding:15px;border-radius:999px;font-weight:700;text-decoration:none;color:#fff;background:#2b2350;box-shadow:0 14px 30px rgba(0,0,0,.25)}.mobilebar a:last-child{background:#5b4bc4}body{padding-bottom:76px}}
+
+/* premium photo band */
+.dark.cta{background-image:linear-gradient(rgba(7,17,27,.84),rgba(7,17,27,.84)),url('https://images.unsplash.com/photo-1622253692010-333f2da6031d?q=80&w=1600&auto=format&fit=crop')!important;background-size:cover!important;background-position:center!important;color:#fff!important}
+.dark.cta h2,.dark.cta h3,.dark.cta p,.dark.cta li{color:#fff!important}
 </style></head>
 <body><header><div class="wrap nav"><a class="brand" href="../"><svg width="46" height="46" viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="13" fill="#2b2350"/><g transform="translate(4,4) scale(0.833)"><rect x="5" y="16" width="16" height="14" rx="7" fill="none" stroke="#fff" stroke-width="3"/><rect x="27" y="16" width="16" height="14" rx="7" fill="none" stroke="#fff" stroke-width="3"/><path d="M21 21h6" stroke="#e07a5f" stroke-width="3" stroke-linecap="round"/></g></svg><span>Cherwell Eyewear</span></a>
 <nav class="menu" id="menu"><a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../reviews/">Reviews</a><a class="btn" href="../contact/">Book an eye test</a></nav>
@@ -49,7 +53,7 @@ input,select,textarea{width:100%;padding:14px 16px;border:1.5px solid #d7dde6;bo
 <p class="lead">17 Little Clarendon Street, Oxford OX1 2HP<br>Mon–Sat 9am–5:30pm<br>Serving Jericho, Summertown, Headington & Cowley.</p>
 <p><a class="btn" href="tel:+441865496366">Call 01865 496366</a></p>
 <p style="margin-top:16px"><a href="mailto:hello@cherwelleyewear.co.uk" style="font-weight:700">hello@cherwelleyewear.co.uk</a></p>
-<img class="reveal" src="https://images.unsplash.com/photo-1632053002928-1919605ee6f7?q=80&w=1600&auto=format&fit=crop" alt="Visit Cherwell Eyewear" style="border-radius:24px;height:300px;width:100%;object-fit:cover;margin-top:28px"></div>
+<img class="reveal" src="https://images.unsplash.com/photo-1692160756320-c1ad81bc1598?q=80&w=1600&auto=format&fit=crop" alt="Customer wearing fitted eyeglasses" style="border-radius:24px;height:300px;width:100%;object-fit:cover;margin-top:28px"></div>
 <form onsubmit="event.preventDefault();this.innerHTML='<h3>Thank you!</h3><p style=margin-top:12px>We received your message and will reply within one working hour.</p>'">
 <h3>Send a message</h3><label>Your name</label><input required name="name"><label>Phone or email</label><input required name="contact">
 <label>I would like</label><select><option>Eye test</option><option>Frames from</option><option>Varifocal lenses</option><option>Contact lens check</option><option>Student eye test</option><option>Repairs & reglaze</option></select><label>Message</label><textarea name="message"></textarea>
