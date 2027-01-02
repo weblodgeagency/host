@@ -1,4 +1,4 @@
-const CACHE="mu-mortgages-pwa-v1";
+const CACHE="mu-mortgages-pwa-v3";
 const CORE=["./","first-time-buyers/","remortgages/","buy-to-let/","home-movers/","protection/","calculator/","guides/","about/","contact/","manifest.webmanifest"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
